@@ -661,7 +661,16 @@ Company: AI For Humans
 Tags: ai, ai agents, ai coding
 File: `transcripts/AI For Humans/2026-01-09-the-ai-robot-uprising-has-begun-and-its-weirder-than-you-think.md`
 
-## How I AI (84 episodes)
+## How I AI (87 episodes)
+
+### 2026-11-25 — [Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark](https://www.youtube.com/watch?v=HnUtw3IWT3k)
+File: `transcripts/How I AI/2026-11-25-gemini-4-neon-beat-gpt-62-and-claude-in-my-25-task-ai-benchmark.md`
+
+### 2026-11-23 — [He built a personal AI Chief of Staff with OpenClaw](https://www.youtube.com/watch?v=DuYVOYsoJcw)
+File: `transcripts/How I AI/2026-11-23-he-built-a-personal-ai-chief-of-staff-with-openclaw.md`
+
+### 2026-11-16 — [Token fraud is here and it’s BAD. Here’s what you need to know.](https://www.youtube.com/watch?v=ZDpP7JXPlhc)
+File: `transcripts/How I AI/2026-11-16-token-fraud-is-here-and-its-bad-heres-what-you-need-to-know.md`
 
 ### 2026-11-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ZDpP7JXPlhc)
 Host-only account of token fraud against ChatPRD: six abuse patterns, why free trials and promo codes were killed, and the business, technical and AI-agent controls used to classify, downgrade or ban abusers.
@@ -1167,7 +1176,10 @@ Company: Wade Foster
 Tags: ai, ai agents, startups, founder stories, hiring
 File: `transcripts/How I AI/2026-01-05-zapiers-ceo-shares-his-personal-ai-stack-wade-foster.md`
 
-## Lenny's Podcast (62 episodes)
+## Lenny's Podcast (64 episodes)
+
+### 2026-11-22 — [Why “everyone becoming a builder” isn't working](https://www.youtube.com/watch?v=hRtmV1mCBSE)
+File: `transcripts/Lenny's Podcast/2026-11-22-why-everyone-becoming-a-builder-isnt-working.md`
 
 ### 2026-11-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WY0cdD4gNoQ)
 Meta's Muse product lead on launching a personal AI agent: quality-gated launch, word of mouth and starter prompts as the adoption levers, agent swarms over user feedback, handwritten system prompts, layered evals and a four-PM team.
@@ -1186,6 +1198,9 @@ Wispr Flow's head of content on running a performance-paid creator programme wit
 Company: Wispr Flow (Hector Serrano; Tribe)
 Tags: growth, go-to-market, hiring, team building, startups, careers
 File: `transcripts/Lenny's Podcast/2026-11-01-a-ugc-masterclass-from-the-22-year-old-who-built-wispr-flows-growth-machine-hect.md`
+
+### 2026-10-25 — [How to find product-market fit (but, actually) | Rob Snyder (Author, The Power of Pull)](https://www.youtube.com/watch?v=19qrLchbQEc)
+File: `transcripts/Lenny's Podcast/2026-10-25-how-to-find-product-market-fit-but-actually-rob-snyder-author-the-power-of-pull.md`
 
 ### 2026-10-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=19qrLchbQEc)
 Rob Snyder's PULL framework (Project, Unavoidable, List of options, Limitations) for finding product-market fit, plus cold outreach benchmarks, the Hail Mary question and why he avoids design partners.

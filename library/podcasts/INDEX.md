@@ -329,7 +329,10 @@ Company: Metaview
 Tags: ta leadership, ai strategy
 File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podcast.md`
 
-## Brainfood (163 episodes)
+## Brainfood (164 episodes)
+
+### 2026-11-27 — [Brainfood Live On Air   Ep420   Sourcing & AI Sourcing Agents](https://www.youtube.com/watch?v=nIEUOM7wE3I)
+File: `transcripts/Brainfood/2026-11-27-brainfood-live-on-air-ep420-sourcing-ai-sourcing-agents.md`
 
 ### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XEu7UCjq-Wg)
 Brainfood panel on skills-based hiring in 2026: Greenhouse survey says 86% of employers changed hiring because of fake or AI applications and 48% of those added a live skills test, yet career history still decides who advances; CodeSignal on letting candidates use AI in assessments and scoring real work artefacts.
@@ -2153,7 +2156,22 @@ Company: Growth by Design
 Tags: stakeholder management, recruiting metrics, ta leadership, hiring manager alignment, market mapping, talent density
 File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-service-providers-to-trusted-advisors-with-adam.md`
 
-## PromptMates (71 episodes)
+## PromptMates (76 episodes)
+
+### 2026-11-27 — [AI Interviewers & the Future of ATS | Benjamin Encz (Ashby CEO)](https://www.youtube.com/watch?v=SCXYrEKSXjU)
+File: `transcripts/PromptMates/2026-11-27-ai-interviewers-the-future-of-ats-benjamin-encz-ashby-ceo.md`
+
+### 2026-11-26 — [How People Teams Should Use AI in Performance Reviews | PM Live](https://www.youtube.com/watch?v=Uyrg0U92-1I)
+File: `transcripts/PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md`
+
+### 2026-11-26 — [AI & Performance Reviews](https://www.youtube.com/watch?v=FWfW0cX3sI0)
+File: `transcripts/PromptMates/2026-11-26-ai-performance-reviews.md`
+
+### 2026-11-25 — [Sourcing Agents & the Future of Outreach | Ishan Gupta (Juicebox CTO)](https://www.youtube.com/watch?v=i3duTK1WOxQ)
+File: `transcripts/PromptMates/2026-11-25-sourcing-agents-the-future-of-outreach-ishan-gupta-juicebox-cto.md`
+
+### 2026-11-22 — [How DeepL Runs Engineering Hiring with Claude Skills](https://www.youtube.com/watch?v=Ura0p6le8hA)
+File: `transcripts/PromptMates/2026-11-22-how-deepl-runs-engineering-hiring-with-claude-skills.md`
 
 ### 2026-11-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ldRyBCD6Ius)
 Live two hour special: Juicebox's CTO says agent sourced leads get 30% higher response rates, Zapier's Dan McCarthy benchmarks Haiku, Sonnet and Opus on a recruiting task ($4 against $41 per 1,000 runs), and Ashby's CEO explains its opt in AI interviewer with 92.9% positive candidate responses.
@@ -2581,7 +2599,13 @@ Company: SDI Scout
 Tags: building ai tools, custom gpts, ai sourcing, ai market research, sourcing, talent mapping, recruiter workflow, talent intelligence
 File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.md`
 
-## Recruiting Future (311 episodes)
+## Recruiting Future (313 episodes)
+
+### 2026-11-27 — [Ep 843: Building Collective AI Fluency](https://www.youtube.com/watch?v=mO9UgJwF-Y4)
+File: `transcripts/Recruiting Future/2026-11-27-ep-843-building-collective-ai-fluency.md`
+
+### 2026-11-24 — [Ep 842: Why AI Is Making Hiring More Human](https://www.youtube.com/watch?v=GH7Avr4xRjM)
+File: `transcripts/Recruiting Future/2026-11-24-ep-842-why-ai-is-making-hiring-more-human.md`
 
 ### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i5XeamN7IZ8)
 Cyberr CMO Samantha Swift walks through a deepfake candidate with suspected North Korea links caught in a backend engineer interview: the tells, the fake phone number and degree, how job adverts leak the tech stack, and why first calls should be on video.
@@ -4577,7 +4601,10 @@ Company: Boulevard
 Tags: fractional recruiting, startup hiring, early-stage hiring, outbound sourcing, offer closing, candidate experience, recruiting metrics, gtm hiring
 File: `transcripts/Recruiting Roadshow/2026-04-02-what-great-recruiters-do-differently-alan-leung-boulevard-the-recruiting-roadsho.md`
 
-## The Debrief (10 episodes)
+## The Debrief (11 episodes)
+
+### 2026-11-24 — [What Your CFO Actually Wants From Talent | The Debrief](https://www.youtube.com/watch?v=PhqO09TL9CA)
+File: `transcripts/The Debrief/2026-11-24-what-your-cfo-actually-wants-from-talent-the-debrief.md`
 
 ### 2026-11-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zPGi6tJeiIw)
 The Debrief panel on where tech companies hire: a location scorecard beyond cost, hidden overhead of entities, token spend equal to one FTE at Zapier, GTM overtaking engineering, and why TA should lead workforce design.
