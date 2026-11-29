@@ -1,3 +1,34 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Ishan Gupta, co-founder and CTO of Juicebox, the AI sourcing agent vendor, speaking about his own product and its internal response data at PromptMates Live in San Francisco  ·  **Show:** PromptMates, 25 Nov 2026
+**Tags:** ai sourcing, ai agents, outbound sourcing, sourcing, rec tech, hiring manager alignment, human-ai collaboration
+
+**When to use this:** You are deciding whether sourcing agents will flood candidates with outreach or sharpen it, and you want to know which signals make a cold message land.
+
+**Big idea:** Agents spend their effort on working out who is the right fit before anyone is contacted, so good agent sourcing means reaching out to fewer people and hearing back from more of them.
+
+**Frameworks & plays:**
+- Compare agent sourced and human sourced leads on the same sequence before you change your outreach copy. Gupta says Juicebox sees 30% higher response rates from agent sourced leads with the "exact same sequence, exact same company, exact same talent brand", which is the vendor's own internal measure.
+- Target on timing and location signals, not just skills. His example is a search engineer who has built search for the last 10 years, is at the tenure when they usually switch roles, has just hit a vesting cliff, and has already lived in the city you are hiring in, which makes relocation easier.
+- Judge an agent on the quality of a small daily batch. One host admitted his first reaction to about 20 agent sourced candidates a day was "only 20", until he saw that a well researched 20 can be enough for a first interview list.
+- Make recruiting a business wide priority by having every hiring manager look at profiles, calibrate and run intakes. Gupta credits this, alongside the talent team, for Juicebox growing from about 25 people to 110 in a year.
+- Put the agent where hiring managers already are. Gupta wants agents in Slack, through MCPs and on mobile, able to ping a hiring manager for feedback when that is what unblocks the search.
+
+**Data & benchmarks:**
+- Agent sourced leads got 30% higher response rates than human sourced leads on an identical sequence, according to Juicebox's internal tracking. No sample size or method was given.
+
+**Tools & prompts:**
+- Juicebox has launched on mobile, has moved into healthcare recruiting, and was due to launch a feature the captions call "Blends" the next day, which lets agents pull context from across your stack without being told.
+- Gupta's direction of travel is proactive agents that watch the ATS, read rejection reasons and adjust their own criteria without being asked.
+
+**Contrarian take:**
+- Gupta calls recruiting a zero sum game, because within any period there is a finite number of people who fit a role and another company gets whoever you miss.
+- A host argued AI has damaged inbound far more than outbound, and Gupta says companies using agents end up contacting fewer people to fill the same role.
+
+**Steal this (do tomorrow):**
+- Add two filters to your next search, people at their usual switching tenure and people who have lived in your hiring city before.
+- Split your next sequence by lead source and compare reply rates before rewriting the message.
+<!--/SUMMARY-->
 # Sourcing Agents & the Future of Outreach | Ishan Gupta (Juicebox CTO)
 
 - **Podcast:** PromptMates

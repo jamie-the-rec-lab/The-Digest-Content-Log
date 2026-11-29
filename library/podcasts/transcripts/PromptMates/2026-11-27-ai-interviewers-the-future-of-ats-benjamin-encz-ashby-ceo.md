@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Benjamin (Benji) Encz, co-founder and CEO of Ashby, the ATS vendor, speaking the day after launching Ashby's own AI Interviewer and drawing on its use in Ashby's own hiring  ·  **Show:** PromptMates, 27 Nov 2026
+**Tags:** ai interviewing, candidate experience, candidate communication, rec tech, ai agents, inbound recruiting, high-volume hiring, interview design, talent density, ai interview notes
+
+**When to use this:** You are weighing up an AI interviewer and want to know how to introduce it without wrecking candidate experience, and where it finds hires you would otherwise miss.
+
+**Big idea:** An AI interview works when it is offered to a narrowed, informed group as an extra way in, not thrown at every applicant, and its real value is interviewing promising people you never had calendar time for.
+
+**Frameworks & plays:**
+- Start opt-in and explain it. Ashby let candidates choose a human video call or the AI interview and told them why it exists, how it will be reviewed and what happens next, and Encz reports 92.9% positive candidate responses across early access, which is the vendor's own figure.
+- Run a "second look" path. The strongest CVs go straight to a human as before, and promising runners-up are told plainly they missed the first cut but can take an AI screen to earn a place in the funnel. Encz says Ashby has made about five hires from one such initiative and six from another.
+- Go back to people you rejected a year ago purely for lack of interview capacity and invite the most promising to an AI interview. Ashby made "another couple of hires" this way.
+- Never send every inbound applicant to an AI interview. With 1,000 applicants and one hire each person has a 0.1% chance and will resent the time, so screen CVs first and give feedback afterwards.
+- Do not cap the length for fear of drop-off. Ashby saw interviews from 10 to 40 minutes with no negative effect on candidate experience.
+- Tell candidates at the start that you will interrupt them. Encz says shallow, list-driven questioning is the most common fault he sees in interviewers from other companies, and deeper probing is the most effective fix he has made.
+
+**Data & benchmarks:**
+- The AI Interviewer was rebuilt over nine or 10 months after Ashby acquired the TalentLlama team, and tested with 20 or 30 design partner companies on real candidates.
+
+**Tools & prompts:**
+- Ashby's AI Interviewer has a slider with three levels of probing depth.
+- Encz says Ashby is building intake, scheduling agents, MCP and API access to everything, and an assistant you can talk to from Slack, while partnering with Juicebox for sourcing.
+
+**Contrarian take:**
+- Encz does not accept that every candidate must get an identical process, since referrals and senior candidates have always taken different routes, and he says the scarcer the talent pool, the higher touch the experience should be.
+- He describes himself as "frustratingly patient" in hiring, and says several times a month he argues against making a hire even when the gap hurts.
+
+**Steal this (do tomorrow):**
+- Pull last year's "no capacity" rejections for one role and plan a second look for the best of them.
+- Open your next interview by saying you will interrupt so you can make the most of the candidate's time.
+<!--/SUMMARY-->
 # AI Interviewers & the Future of ATS | Benjamin Encz (Ashby CEO)
 
 - **Podcast:** PromptMates

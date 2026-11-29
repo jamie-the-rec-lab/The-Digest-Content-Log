@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Thomas Forstner, VP People and Talent at Juro, and Jennifer McCarthy, senior talent partner at Airbnb, two people leaders who have each rebuilt or challenged review processes from the inside  ·  **Show:** PromptMates, 26 Nov 2026 (unedited livestream; the edited cut of this same episode is 2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md, which is the canonical copy)
+**Tags:** human-ai collaboration, ai governance, ai bias, onboarding, talent density, stakeholder management, context engineering, building ai tools
+
+**When to use this:** Review season is coming, managers are already writing feedback with AI, and you need to decide where AI belongs in the cycle and where it does not.
+
+**Big idea:** Let AI gather the evidence, challenge the manager and draft the plan, but keep the face to face conversation and the final decision with a named human, and run reviews often enough that you can tune them like a product.
+
+**Frameworks & plays:**
+- Trade weight for frequency. Juro, at 80 people, dropped formal peer reviews and kept self-reflection informal so it could review every two months, and Forstner reports 100% participation with about 50% of reviews done in the first week.
+- Cut formal 360 feedback if it tells managers nothing new. After four to five years of six-monthly 360s Forstner found most peer comments amounted to "they're great", so feedback now flows through a "just say it" principle, a Slack shout-outs channel, and AI review prep that pulls in those shout-outs and Granola conversations.
+- Separate recommend from decide, as the RAPID decision framework does. Forstner is happy for AI to point out that someone missed results in three of the last five cycles and ask whether the manager has talked about it, as long as a human owns the decision.
+- State your own view first, then tell the AI to "fight me" and back its challenge with data. McCarthy wants managers to bring a hypothesis to calibration rather than a finished rating.
+- Keep one Claude conversation per role through the whole search so it can draft the 90-day plan from everything learned. Juro's checkpoints are a manager conversation by day 30, a clear pass, extend or fail view by day 45, and the decision effectively made by day 60.
+- Present rating data to the executive team after every cycle beside business performance and ask whether both can be true. Forstner says that after 18 months of tweaking, Juro's ratings now correlate with net dollar retention and EBITDA.
+
+**Data & benchmarks:**
+- A host cited a Harvard Business Review study of 4,500 managers in which 62% of rating variation came from manager quirks and 21% from actual performance, quoted from memory with no link.
+- A host cited an unnamed survey in which 78% of managers used AI for feedback and only 16% of employees were told how.
+
+**Contrarian take:**
+- Asked for best practice in performance reviews, Forstner said "I do not think there are any anymore", and that most people can say what best practice is but not why.
+- McCarthy warns that AI "can be very wrong" and "sound very right", and that the person promoted is often the one whose manager writes the best justification.
+
+**Steal this (do tomorrow):**
+- Before your next review or calibration, write your view down and ask an AI to argue against it with evidence.
+- Add day 30, day 45 and day 60 checkpoints to your next new hire's 90-day plan.
+- Replace a long strategy document with an interactive artifact, as McCarthy did with clickable data pop outs and sliders in place of a 55 page document.
+<!--/SUMMARY-->
 # AI & Performance Reviews
 
 - **Podcast:** PromptMates

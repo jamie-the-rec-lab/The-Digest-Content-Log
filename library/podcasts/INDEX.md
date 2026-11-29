@@ -331,7 +331,10 @@ File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podc
 
 ## Brainfood (164 episodes)
 
-### 2026-11-27 — [Brainfood Live On Air   Ep420   Sourcing & AI Sourcing Agents](https://www.youtube.com/watch?v=nIEUOM7wE3I)
+### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=nIEUOM7wE3I)
+Hung Lee's year-in-review panel on AI sourcing agents: Archer's CEO on agents that run outreach end to end and stay pre-apply for EU AI Act reasons, a Datadog sourcer's reusable 'taste file', Adobe's guardrails on ranking, and why sourcers now spend their time on context and judgement.
+Company: Brainfood Live On Air (Hung Lee; panel from Archer, Adobe, Datadog and Jane)
+Tags: ai sourcing, ai agents, sourcing, outbound sourcing, building ai tools, context engineering, ai governance, rec tech, talent pools, in-person sourcing
 File: `transcripts/Brainfood/2026-11-27-brainfood-live-on-air-ep420-sourcing-ai-sourcing-agents.md`
 
 ### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XEu7UCjq-Wg)
@@ -2158,19 +2161,34 @@ File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-se
 
 ## PromptMates (76 episodes)
 
-### 2026-11-27 — [AI Interviewers & the Future of ATS | Benjamin Encz (Ashby CEO)](https://www.youtube.com/watch?v=SCXYrEKSXjU)
+### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=SCXYrEKSXjU)
+Clip from the 19 Nov 2026 San Francisco live show: Ashby's CEO on its new AI Interviewer, run opt-in with a second look path for runner-up and previously rejected candidates that produced hires, 92.9% positive candidate responses by Ashby's own count, and why he stays frustratingly patient when hiring.
+Company: Ashby (Benji Encz, co-founder and CEO; vendor discussing own product)
+Tags: ai interviewing, candidate experience, candidate communication, rec tech, ai agents, inbound recruiting, high-volume hiring, interview design, talent density, ai interview notes
 File: `transcripts/PromptMates/2026-11-27-ai-interviewers-the-future-of-ats-benjamin-encz-ashby-ceo.md`
 
-### 2026-11-26 — [How People Teams Should Use AI in Performance Reviews | PM Live](https://www.youtube.com/watch?v=Uyrg0U92-1I)
+### 2026-11-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Uyrg0U92-1I)
+Juro's VP People runs reviews every two months with no formal peer reviews and 100% participation, uses Claude for review prep and 90-day plans, and says ratings now track net dollar retention; Airbnb's Jennifer McCarthy has AI argue against her view before calibration; Shapes sponsored.
+Company: Juro and Airbnb (Thomas Forstner, Jennifer McCarthy; sponsor Shapes)
+Tags: human-ai collaboration, ai governance, ai bias, onboarding, talent density, stakeholder management, context engineering, building ai tools
 File: `transcripts/PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md`
 
-### 2026-11-26 — [AI & Performance Reviews](https://www.youtube.com/watch?v=FWfW0cX3sI0)
+### 2026-11-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=FWfW0cX3sI0)
+Unedited livestream of the 26 Nov performance review show (duplicate of the PM Live edited cut): Juro reviews every two months with no formal peer reviews and 100% participation, AI may recommend but a human decides, and Airbnb's Jennifer McCarthy has AI argue against her view; Shapes sponsored.
+Company: Juro and Airbnb (Thomas Forstner, Jennifer McCarthy; sponsor Shapes; duplicate, canonical copy is the PM Live cut)
+Tags: human-ai collaboration, ai governance, ai bias, onboarding, talent density, stakeholder management, context engineering, building ai tools
 File: `transcripts/PromptMates/2026-11-26-ai-performance-reviews.md`
 
-### 2026-11-25 — [Sourcing Agents & the Future of Outreach | Ishan Gupta (Juicebox CTO)](https://www.youtube.com/watch?v=i3duTK1WOxQ)
+### 2026-11-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i3duTK1WOxQ)
+Clip from the 19 Nov 2026 San Francisco live show: Juicebox's CTO says agent sourced leads get 30% higher response rates on the same sequence because agents narrow on tenure, vesting and relocation signals, so teams contact fewer people; vendor discussing its own product.
+Company: Juicebox (Ishan Gupta, co-founder and CTO; vendor discussing own product)
+Tags: ai sourcing, ai agents, outbound sourcing, sourcing, rec tech, hiring manager alignment, human-ai collaboration
 File: `transcripts/PromptMates/2026-11-25-sourcing-agents-the-future-of-outreach-ishan-gupta-juicebox-cto.md`
 
-### 2026-11-22 — [How DeepL Runs Engineering Hiring with Claude Skills](https://www.youtube.com/watch?v=Ura0p6le8hA)
+### 2026-11-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Ura0p6le8hA)
+Clip from the 16 Sep 2026 show: DeepL's lead talent partner maps about 20 Claude skills to each hiring stage, from a five tab kickoff toolkit and a 200 company talent map to screen summaries with no recommendation, all human approved under GDPR, the EU AI Act and a works council.
+Company: DeepL (Jake Lamb, Lead Talent; tools: Claude Enterprise, Ashby, Granola, Confluence)
+Tags: building ai tools, context engineering, ai governance, ai job descriptions, talent mapping, hiring manager alignment, engineering hiring, recruiter productivity, outbound sourcing
 File: `transcripts/PromptMates/2026-11-22-how-deepl-runs-engineering-hiring-with-claude-skills.md`
 
 ### 2026-11-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ldRyBCD6Ius)
@@ -2601,10 +2619,16 @@ File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.m
 
 ## Recruiting Future (313 episodes)
 
-### 2026-11-27 — [Ep 843: Building Collective AI Fluency](https://www.youtube.com/watch?v=mO9UgJwF-Y4)
+### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mO9UgJwF-Y4)
+Clarinet co-founder Diane Sadowski-Joseph on moving a team from individual AI use to collective use: 'decision-grade fluency', assessing it in hiring by having candidates walk through how they used AI, tackling shadow AI with psychological safety, and the 30% capacity question for leaders.
+Company: Clarinet (Diane Sadowski-Joseph, Co-Founder)
+Tags: ai upskilling, ai governance, human-ai collaboration, take-home assessments, interview design, ta leadership, recruiter productivity
 File: `transcripts/Recruiting Future/2026-11-27-ep-843-building-collective-ai-fluency.md`
 
-### 2026-11-24 — [Ep 842: Why AI Is Making Hiring More Human](https://www.youtube.com/watch?v=GH7Avr4xRjM)
+### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=GH7Avr4xRjM)
+Form3 CHRO Anna Savage on hiring remote engineers when AI writes the applications: recruiters as part verifier, the tells they watch for, taking every candidate off script on their own test or presentation, and training hiring managers without turning into the HR police.
+Company: Form3 (Anna Savage, CHRO)
+Tags: candidate fraud, interview cheating, candidate ai tools, take-home assessments, interview design, candidate experience, interviewer training, engineering hiring, global hiring
 File: `transcripts/Recruiting Future/2026-11-24-ep-842-why-ai-is-making-hiring-more-human.md`
 
 ### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i5XeamN7IZ8)
@@ -4603,7 +4627,10 @@ File: `transcripts/Recruiting Roadshow/2026-04-02-what-great-recruiters-do-diffe
 
 ## The Debrief (11 episodes)
 
-### 2026-11-24 — [What Your CFO Actually Wants From Talent | The Debrief](https://www.youtube.com/watch?v=PhqO09TL9CA)
+### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PhqO09TL9CA)
+The Debrief hosts on partnering with the CFO: argue why a role matters rather than what it saves, vet headcount with Zapier's 'four Bs', bring talent market data finance lacks (the forward deployed engineer example), sit in budget versus actuals meetings, and use AI to learn the finance side.
+Company: The Debrief (Ben Sesser, Chris Abbass, Tracy St. Dic; Zapier examples)
+Tags: stakeholder management, headcount planning, ta leadership, recruiting metrics, quality of hire, talent intelligence, ai market research, global hiring, capacity planning
 File: `transcripts/The Debrief/2026-11-24-what-your-cfo-actually-wants-from-talent-the-debrief.md`
 
 ### 2026-11-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zPGi6tJeiIw)

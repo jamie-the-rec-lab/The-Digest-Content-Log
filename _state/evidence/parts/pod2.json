@@ -1,0 +1,284 @@
+[
+  {
+    "path": "PromptMates/2026-11-22-how-deepl-runs-engineering-hiring-with-claude-skills.md",
+    "show": "PromptMates",
+    "title": "How DeepL Runs Engineering Hiring with Claude Skills",
+    "date": "2026-11-22",
+    "url": "https://www.youtube.com/watch?v=Ura0p6le8hA",
+    "guest": {
+      "name": "Jake Lamb",
+      "role": "Lead Talent",
+      "company": "DeepL",
+      "note": "Name and title from the episode description; in the transcript he says he owns end-to-end senior engineering hiring (engineering manager to VP, staff to principal) and has 12 years in technical executive hiring."
+    },
+    "key_points": [
+      {
+        "point": "He built about 20 stage-by-stage Claude skills in two months, one per hiring stage, backed by always-on and foundational skills.",
+        "quote": "I've kind of got 20 skills that I've developed in in a two month period. So each stage, which I'll go through stage by stage, has its own skill and it has its own use.",
+        "timecode": "5:18"
+      },
+      {
+        "point": "A 'hiring toolkit builder' skill produces a five tab kickoff pack (kickoff doc, JD, recruiter screen scorecards, sourcing plan) in under five minutes, sent to the manager before the kickoff call.",
+        "quote": "within five minutes with a simple prompt, I can build a five tab document which has a kickoff document filled out to a very high quality, a JD which is filled out to a very high quality and consistent with the JDs that we've got for other roles, recruiter screens scorecards, and a sourcing plan in less than five minutes.",
+        "timecode": "7:29"
+      },
+      {
+        "point": "A master talent map of over 200 companies in London and New York was built in about two hours by sending 12 agents per area; every sourcing strategy reads from it.",
+        "quote": "literally two hours of work, I put together a list of 200 companies in London and New York, the two areas that we hire in, and I sent out 12 agents per area, and it created a master document that has over 200 companies that have been put into tabs with whatever tracks that we hire for.",
+        "timecode": "8:13"
+      },
+      {
+        "point": "The recruiter screen summary skill takes a CV, the Ashby notetaker transcript and the job, and writes strengths and growth areas with no recommendation; he says write-up time fell from four or five hours to about 30 minutes in a heavy week.",
+        "quote": "It goes down from four five hours of writing to maybe 30 minutes.",
+        "timecode": "11:42"
+      },
+      {
+        "point": "Compliance is designed in: nothing screens, ranks or scores candidates, every output is a draft checked by a human, and works council approval for candidate-facing AI in Germany takes one to three months.",
+        "quote": "Nothing screens, ranks, or scores of candidates. So every output is a draft and is always checked by human.",
+        "timecode": "3:32"
+      },
+      {
+        "point": "A scheduled task reads public layoff data and sends him a Slack summary every two weeks so he can approach people quickly.",
+        "quote": "it will send me a Slack blast every two weeks with companies that have recently made layoffs",
+        "timecode": "10:02"
+      }
+    ],
+    "flags": [
+      "This is a 15 minute clip cut from a full episode (description links to youtube.com/watch?v=gpPhW4Hvfko), which is already in the library as PromptMates/2026-09-16-how-to-build-claude-skills-for-recruiting.md. Check the featured log before using it so the same material is not featured twice.",
+      "Not a vendor: Lamb is an in-house practitioner describing his own setup. All time savings are his own estimates, not measured figures ('I can't put a number on it, but a million times better').",
+      "He gives two different skill counts: '30 plus skills that I use' overall and 'kind of got 20 skills' mapped to the hiring funnel. Do not merge them.",
+      "Says DeepL is 'a series C AI translation company' with 'about 900 employees' and got Claude Enterprise 'in February this year'; the clip is from a September 2026 recording, so 'this year' is 2026. Company facts are his statements, not independently checked.",
+      "Captions garble the company name ('Deep L', 'D PAL', 'Deep Talent') and 'Ashby Notaker'; spelling DeepL and Jake Lamb taken from the title and description.",
+      "The rollout is a pilot with the R&D hiring team, set up by him alone; he says plainly 'It is absolutely not perfect'."
+    ],
+    "worth": "Highly practical for in-house TA: a concrete stage-by-stage map of what to build with Claude skills, from a practitioner working under EU constraints. Most useful takeaway: send the hiring manager an AI-drafted kickoff pack before the kickoff call, and keep recommendations out of the AI screen summary."
+  },
+  {
+    "path": "PromptMates/2026-11-25-sourcing-agents-the-future-of-outreach-ishan-gupta-juicebox-cto.md",
+    "show": "PromptMates",
+    "title": "Sourcing Agents and the Future of Outreach",
+    "date": "2026-11-25",
+    "url": "https://www.youtube.com/watch?v=i3duTK1WOxQ",
+    "guest": {
+      "name": "Ishan Gupta",
+      "role": "Co-Founder and CTO",
+      "company": "Juicebox",
+      "note": "Name and title from the episode title and description. The captions open with 'Let's welcome in Jashan' and a host is later addressed as 'Jashan', so the caption spelling is unreliable."
+    },
+    "key_points": [
+      {
+        "point": "Juicebox's internal tracking shows 30% higher response rates from agent sourced leads than human sourced leads on the identical sequence.",
+        "quote": "for the exact same sequence, exact same company, exact same talent brand, we see 30% higher response rates coming from lead sourced by an agent than lead sourced by humans.",
+        "timecode": "12:31"
+      },
+      {
+        "point": "Companies using agents end up contacting fewer people for the same role, because the agent spends its effort on fit.",
+        "quote": "Companies who use agents end up reaching out to less people to fill the exact same role and get the exact same number of interested people in their pipeline",
+        "timecode": "12:31"
+      },
+      {
+        "point": "The signals that lift replies are timing and location: long track record in the exact skill, usual switching tenure, a vesting cliff just passed, and having lived in the hiring city before.",
+        "quote": "they're also exactly at the right tenure when they usually switch their roles. It's also exactly the time when they just hit their vesting cliff. It's also exactly the city that you're reaching out to where they already lived in the past, so they're more open to relocating.",
+        "timecode": "13:21"
+      },
+      {
+        "point": "He credits Juicebox's own growth to making recruiting a business wide priority, with hiring managers reviewing profiles, calibrating and doing intakes.",
+        "quote": "in the last year we've gone from I think 25 people in the beginning of the year to now 110 people, which is a lot of growth.",
+        "timecode": "5:52"
+      },
+      {
+        "point": "Next for sourcing agents: present in Slack, MCP and mobile, able to ping hiring managers, and proactive rather than reactive, reading ATS rejection reasons and adjusting criteria.",
+        "quote": "They look at rejections, reasons in the ATS. They understand feedback and they're able to adjust based on it.",
+        "timecode": "9:49"
+      },
+      {
+        "point": "He frames recruiting as a zero sum game: a finite number of people fit a given role in any period.",
+        "quote": "within a specific period of time, there's a finite number of people who are a fit for a specific given role.",
+        "timecode": "3:34"
+      }
+    ],
+    "flags": [
+      "VENDOR: the guest is the co-founder and CTO of Juicebox, the sourcing-agent product being discussed, and the event was held in the Juicebox office ('we are in the Juicebox office who are kindly kindly hosting us'). Treat product claims as marketing.",
+      "The 30% response-rate figure is Juicebox's own internal metric ('a metric we measure internally very closely'). No sample size, time period or method is given. Attribute it to Juicebox; do not present it as independent research. The caption starts mid-sentence at 12:31 ('get better response rates...'), so the opening words of his answer are missing.",
+      "'25 people ... to now 110 people' is hedged with 'I think'.",
+      "This is a 15 minute clip from the San Francisco live show (description links to youtube.com/watch?v=ldRyBCD6Ius), already in the library as PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md, whose summary already carries the 30% claim. Check the featured log to avoid repeating it.",
+      "A product launch 'tomorrow' is named in the captions as 'Blends'; spelling not confirmed and not in the description.",
+      "'Wall Street Journal article about how labs are starting to look like NBA teams' and 'hundreds of millions of dollars in comp' for AI researchers are passing remarks with no detail.",
+      "A third speaker who hires healthcare and warehouse roles is not named in the clip. Hosts are not named in the clip either."
+    ],
+    "worth": "Moderately useful and light on method: an interesting vendor claim plus a few targeting ideas, but little a recruiter can run without the product. Most useful takeaway: target on timing and location signals (usual switching tenure, vesting cliff, previously lived in your city) so you contact fewer, better matched people."
+  },
+  {
+    "path": "PromptMates/2026-11-26-ai-performance-reviews.md",
+    "show": "PromptMates",
+    "title": "AI and Performance Reviews",
+    "date": "2026-11-26",
+    "url": "https://www.youtube.com/watch?v=FWfW0cX3sI0",
+    "canonical": false,
+    "duplicate_of": "PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md",
+    "guest": {
+      "name": "Thomas Forstner and Jennifer McCarthy",
+      "role": "VP People & Talent (Forstner); Senior Talent Business Partner (McCarthy)",
+      "company": "Juro (Forstner); Airbnb (McCarthy)",
+      "note": "Names, titles and companies from the episode description. In the transcript McCarthy says 'I am a senior talent partner at Airbnb right now' and that she is also an executive coach. Hosts are Joe Atkinson and Jason Miller (description)."
+    },
+    "key_points": [
+      {
+        "point": "Juro dropped formal peer reviews and kept self-reflection informal so it could run reviews every two months; participation is 100%.",
+        "quote": "initially monthly and now every two months um kind of review process that um for instance has 100% participation um rate um and it gets to like 50% of people having done them within the first week.",
+        "timecode": "15:47"
+      },
+      {
+        "point": "After four to five years of six-monthly 360s, Forstner found formal peer feedback told managers nothing new.",
+        "quote": "most of it was just they're great, I like them.",
+        "timecode": "16:59"
+      },
+      {
+        "point": "AI may recommend (for example flag a pattern of missed results) but a human must own the decision; he borrows the recommend and decide roles from the RAPID framework.",
+        "quote": "I would make a strong distinction between recommend and decide.",
+        "timecode": "37:59"
+      },
+      {
+        "point": "McCarthy has managers state their own view first and ask AI to challenge it, and wants hypotheses rather than decisions brought to calibration.",
+        "quote": "Like here's what I think as a human about this employee um fight me.",
+        "timecode": "43:18"
+      },
+      {
+        "point": "Juro keeps one Claude conversation per role through the search and uses it to draft the 90-day plan, with checkpoints at day 30, 45 and 60.",
+        "quote": "By like day 45, we should more or less be having a very clear idea back to the point of like pip or not or whatever in this case it's like pass, extend, fail.",
+        "timecode": "48:31"
+      },
+      {
+        "point": "Presenting ratings to the exec team every cycle beside business results has, after 18 months of tweaking, made ratings correlate with net dollar retention and EBITDA.",
+        "quote": "has helped performance data now actually correlate a lot better and in in some cases actually predictively when you do a regression analysis with like net dollar retention and EBITDA",
+        "timecode": "54:12"
+      }
+    ],
+    "flags": [
+      "SAME EPISODE as the other 2026-11-26 PromptMates file. Video ids differ (FWfW0cX3sI0, 1:00:46, raw livestream titled 'AI & Performance Reviews'; Uyrg0U92-1I, 56:28, edited cut titled 'How People Teams Should Use AI in Performance Reviews | PM Live'). Same guests, same questions, same answers in the same order; about 93% of the words match. The edited cut adds a 27 second cold open of highlight quotes and removes about 2.5 minutes of pre-show banter, the audio-dropout exchanges and a few sentences (including Forstner's aside that Netflix ran for years without a performance system). Nothing substantive is in one and not the other. Feature at most one. THIS FILE IS THE RAW LIVESTREAM AND IS NOT THE CANONICAL COPY; use the PM Live edited cut.",
+      "Not a recruiting episode: it is about performance management and HR. Recruiting relevance is limited to the 90-day onboarding plan built from the hiring search context.",
+      "Sponsor: Shapes (an HR platform) supported the show; the first three and a half minutes include the hosts praising and demoing Shapes. Neither guest works for Shapes.",
+      "Statistics cited by the host from memory with no link: 'Harvard Business Review um did a study of 4,500 managers' (62% of rating variation from manager quirks, 21% from actual performance); an unnamed survey 'a few weeks ago' (78% of managers using AI for feedback, 16% of employees told how); and an unnamed data point that 50% of employees say AI feedback is more specific and 50% more generic. None is sourced in the transcript. Do not print them as fact without finding the source.",
+      "Forstner's correlation claim is hedged: 'sort of getting there after like 18 months of tweaking'. No figures given. His '50% of people were rated like as exceptional' is explicitly invented for illustration ('I'm making something up').",
+      "Forstner's audio was poor (hosts say 'a little bit robotic'); his first answer at 7:03 to 8:26 is partly garbled in this file. Company size 'we're just 80 people' is his statement.",
+      "Names the captions get wrong or that I could not confirm: 'Jessica Swan' and 'Jesse's one' (possibly Jessica Zwaan, a previous guest; not confirmed), 'Emily Peck', 'Aminat' (audience member), 'Jesse from Stacked'. The framework called 'oil check' is as captioned.",
+      "McCarthy speaks from her own experience across her HR career; she does not describe Airbnb's process and nothing here should be attributed to Airbnb policy."
+    ],
+    "worth": "Useful for people leaders and TA leaders who also own performance, but only tangential for in-house recruiters. Most useful takeaway: let AI recommend and challenge but never decide, and use the hiring conversation's context to draft a 90-day plan with day 30, 45 and 60 checkpoints."
+  },
+  {
+    "path": "PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md",
+    "show": "PromptMates",
+    "title": "How People Teams Should Use AI in Performance Reviews",
+    "date": "2026-11-26",
+    "url": "https://www.youtube.com/watch?v=Uyrg0U92-1I",
+    "canonical": true,
+    "duplicate_of": null,
+    "duplicate_copy": "PromptMates/2026-11-26-ai-performance-reviews.md",
+    "guest": {
+      "name": "Thomas Forstner and Jennifer McCarthy",
+      "role": "VP People & Talent (Forstner); Senior Talent Business Partner (McCarthy)",
+      "company": "Juro (Forstner); Airbnb (McCarthy)",
+      "note": "Names, titles and companies from the episode description. In the transcript McCarthy says 'I am a senior talent partner at Airbnb right now' and that she is also an executive coach. Hosts are Joe Atkinson and Jason Miller (description)."
+    },
+    "key_points": [
+      {
+        "point": "Juro dropped formal peer reviews and kept self-reflection informal so it could run reviews every two months; participation is 100%.",
+        "quote": "we currently do not do any peer reviews at all. Even the kind of self-reflection is fairly informal.",
+        "timecode": "11:53"
+      },
+      {
+        "point": "After four to five years of six-monthly 360s, Forstner found formal peer feedback told managers nothing new.",
+        "quote": "most of it was just they're great. I like them.",
+        "timecode": "13:58"
+      },
+      {
+        "point": "AI may recommend (for example flag a pattern of missed results) but a human must own the decision; he borrows the recommend and decide roles from the RAPID framework.",
+        "quote": "The important part is that the human is still the one responsible for that decision.",
+        "timecode": "34:20"
+      },
+      {
+        "point": "McCarthy has managers state their own view first and ask AI to challenge it, and wants hypotheses rather than decisions brought to calibration.",
+        "quote": "I would encourage a manager to start with here's my opinion like fight me on it. Challenge my assumptions.",
+        "timecode": "40:36"
+      },
+      {
+        "point": "Juro keeps one Claude conversation per role through the search and uses it to draft the 90-day plan, with checkpoints at day 30, 45 and 60.",
+        "quote": "by like day 45 we should more or less be having a very clear idea back to the point of like pip or not or whatever in this case like pass extend fail",
+        "timecode": "43:58"
+      },
+      {
+        "point": "Presenting ratings to the exec team every cycle beside business results has, after 18 months of tweaking, made ratings correlate better with net dollar retention and EBITDA.",
+        "quote": "Normally performance data and business data are seen as completely separate and now they're not.",
+        "timecode": "50:49"
+      }
+    ],
+    "flags": [
+      "SAME EPISODE as the other 2026-11-26 PromptMates file. Video ids differ (FWfW0cX3sI0, 1:00:46, raw livestream titled 'AI & Performance Reviews'; Uyrg0U92-1I, 56:28, edited cut titled 'How People Teams Should Use AI in Performance Reviews | PM Live'). Same guests, same questions, same answers in the same order; about 93% of the words match. The edited cut adds a 27 second cold open of highlight quotes and removes about 2.5 minutes of pre-show banter, the audio-dropout exchanges and a few sentences (including Forstner's aside that Netflix ran for years without a performance system). Nothing substantive is in one and not the other. Feature at most one. THIS FILE IS THE EDITED CUT AND IS THE CANONICAL COPY.",
+      "Not a recruiting episode: it is about performance management and HR. Recruiting relevance is limited to the 90-day onboarding plan built from the hiring search context.",
+      "Sponsor: Shapes (an HR platform) supported the show; the opening minutes include the hosts praising and demoing Shapes. Neither guest works for Shapes.",
+      "Statistics cited by the host from memory with no link: 'Harvard Business Review um did a study of 4,500 managers' (62% of rating variation from manager quirks, 21% from actual performance); an unnamed survey 'a few weeks ago' (78% of managers using AI for feedback, 16% of employees told how); and an unnamed data point that 50% of employees say AI feedback is more specific and 50% more generic. None is sourced in the transcript. Do not print them as fact without finding the source.",
+      "Forstner's correlation claim is hedged: 'sort of getting there after like 18 months of tweaking'. No figures given. His '50% of people were rated like as exceptional' is explicitly invented for illustration ('I'm making something up').",
+      "Captions in this cut spell the company 'Jurro' and render EBITDA as 'EBIT DA'; correct spelling Juro and Forstner taken from the description. Forstner's first answer (about 4:27 to 6:21) is still partly garbled ('payable 80% 70%' is probably 'payroll'); do not quote it. Company size 'We're just 80 people' is his statement.",
+      "Names the captions get wrong or that I could not confirm: 'Jessica  Swan' and 'Jesse Zan' (possibly Jessica Zwaan, a previous guest; not confirmed), 'Emily P', 'Aminat'/'Ammonad' (audience member), 'Jesse from Stacked'. The framework called 'oil check' is as captioned.",
+      "McCarthy speaks from her own experience across her HR career; she does not describe Airbnb's process and nothing here should be attributed to Airbnb policy."
+    ],
+    "worth": "Useful for people leaders and TA leaders who also own performance, but only tangential for in-house recruiters. Most useful takeaway: let AI recommend and challenge but never decide, and use the hiring conversation's context to draft a 90-day plan with day 30, 45 and 60 checkpoints."
+  },
+  {
+    "path": "PromptMates/2026-11-27-ai-interviewers-the-future-of-ats-benjamin-encz-ashby-ceo.md",
+    "show": "PromptMates",
+    "title": "AI Interviewers and the Future of ATS",
+    "date": "2026-11-27",
+    "url": "https://www.youtube.com/watch?v=SCXYrEKSXjU",
+    "guest": {
+      "name": "Benjamin (Benji) Encz",
+      "role": "Co-Founder and CEO",
+      "company": "Ashby",
+      "note": "Name and title from the episode title and description; hosts call him Benji."
+    },
+    "key_points": [
+      {
+        "point": "Ashby reports 92.9% positive candidate responses to its AI Interviewer in early access, which Encz puts down to running it opt-in with clear communication.",
+        "quote": "I think yesterday we said 92.9% positive responses and I think that's, you know, across all these early access things",
+        "timecode": "3:19"
+      },
+      {
+        "point": "A 'second look' path lets promising runners-up who missed the first cut take an AI screen to get into the funnel; Ashby has hired from it.",
+        "quote": "hey, you didn't make the first cut, but if you're really excited about us, but you can take this AI screen and you can make your way into the funnel that way. So we made a number of hires from that path",
+        "timecode": "4:28"
+      },
+      {
+        "point": "Ashby also re-invited the most promising people it had no capacity to interview a year earlier, and hired from that pool too.",
+        "quote": "we invited the most promising from that pool to an AI interview and we made another couple of hires out of that as well.",
+        "timecode": "4:28"
+      },
+      {
+        "point": "Sending every applicant to an AI interview is the way to get a bad reputation; narrow the pool first and follow up with feedback.",
+        "quote": "if you're going to have like 1,000 people doing an AI interview and they know their chance of getting hired is like um what is the math that is 0.1% I think, um then I think they'll have a bad experience.",
+        "timecode": "7:37"
+      },
+      {
+        "point": "Interview length did not hurt candidate experience in Ashby's data.",
+        "quote": "So we've seen ranges from 10 to even 40 minutes, but I think the general feedback on the shape of the conversation has been really positive.",
+        "timecode": "8:16"
+      },
+      {
+        "point": "On his own hiring, the most effective change has been getting interviewers to probe with follow-up questions rather than work through a list at surface level.",
+        "quote": "going through a list of questions and staying really surface level and that is probably the number one intervention that that we've done over the years that's been most impactful.",
+        "timecode": "22:45"
+      }
+    ],
+    "flags": [
+      "VENDOR: the guest is the co-founder and CEO of Ashby, speaking the day after launching Ashby's own AI Interviewer. Every product claim, the 92.9% figure and the hires are Ashby's own account of its own product.",
+      "The 92.9% positive figure is hedged ('I think yesterday we said'), covers early-access users only, and he adds that candidates opted in, 'which obviously changes the perception'. No sample size. Attribute to Ashby and keep the opt-in caveat.",
+      "Hire counts are hedged: 'I think five hires in one case and six in another', then 'a number of hires' and 'another couple of hires'. Do not turn these into a firm total.",
+      "This is a 24 minute clip from the San Francisco live show (description links to youtube.com/watch?v=ldRyBCD6Ius), already in the library as PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md, whose summary already carries the 92.9% figure. Check the featured log to avoid repeating it.",
+      "Transcript gap: the captions jump from 16:16 to 17:50 mid-sentence, so about a minute and a half on how Ashby's product is architected is missing.",
+      "Captions render Ashby as 'HP' in several places ('leaders at HP', 'HP Assistant') and the acquired company as 'Talent Lama' (description: TalentLlama). 'we did a lot of emails on the quality of the conversations' is probably 'evals'; do not quote it. Acquisition timing is given as 'end of last year' and rebuild as 'nine or 10 months'.",
+      "The blog post he cites is captioned 'the Church of Interruption'; title not verified.",
+      "Roadmap items (intake, scheduling agents, MCP and API access, an assistant in Slack) are statements of intent, not shipped features, except where he says so."
+    ],
+    "worth": "Practical and directly relevant to in-house TA teams weighing AI interviewing, with the caveat that it is the vendor talking. Most useful takeaway: use an AI interview as an opt-in second look for runner-up and previously rejected candidates you had no time to interview, never as a gate for every applicant."
+  }
+]

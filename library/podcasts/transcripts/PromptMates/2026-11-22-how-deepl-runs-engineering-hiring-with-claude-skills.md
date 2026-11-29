@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Jake Lamb, Lead Talent at DeepL, a Series C AI translation company of about 900 people, who built 30 plus Claude skills for senior engineering and research hiring under GDPR, the EU AI Act and a German works council  ·  **Show:** PromptMates, 22 Nov 2026
+**Tags:** building ai tools, context engineering, ai governance, ai job descriptions, talent mapping, hiring manager alignment, engineering hiring, recruiter productivity, outbound sourcing
+
+**When to use this:** You want to turn one recruiter's know-how into reusable Claude skills across the hiring funnel, especially in a European company where legal sign-off and human review are mandatory.
+
+**Big idea:** Write down how your best recruiter already runs each stage as a skill, so every kickoff, screen summary and debrief comes out at the same standard whoever the hiring manager is, with a human approving everything before it goes anywhere.
+
+**Frameworks & plays:**
+- Build one skill per hiring stage rather than one large assistant. Lamb built about 20 stage skills in two months, on top of a few always-on and foundational skills that the others draw on.
+- Send the hiring manager a finished draft before the kickoff call instead of a blank form. His "hiring toolkit builder" turns a couple of bullet points into a five tab document holding the kickoff doc, the job description, recruiter screen scorecards and a sourcing plan in under five minutes, and a second skill checks the job description against the levelling framework.
+- Build a master talent map once and let every sourcing strategy read from it. In about two hours on a Friday he sent 12 agents per location across London and New York and got one Google Sheet of over 200 companies, split into tabs by hiring track, built from public information.
+- Have the screen summary skill write strengths and growth areas but no recommendation. It takes the CV, the full transcript from the Ashby notetaker and the job, and the recruiter adds the yes or no.
+- Give the hiring manager a pre-debrief synthesis of all the interviewer feedback, tied to the interview playbook, so the debrief argues from evidence rather than impressions.
+- Run a scheduled task that reads public layoff data and posts a Slack summary every two weeks, so you can approach newly available people quickly.
+
+**Data & benchmarks:**
+- In weeks with 10 to 15 recruiter screens, his write ups fell from four or five hours to about 30 minutes, by his own estimate.
+- Works council approval for an AI workflow that touches candidates in Germany often takes one to three months.
+
+**Tools & prompts:**
+- Claude Enterprise is connected read-only to Confluence, Granola, Slack and Gmail, and nothing is written or sent without a person approving it.
+- His foundational skills are a voice skill that mimics how he writes, a document builder skill that took weeks of iteration, and a start of day, end of day and Friday brief.
+
+**Contrarian take:**
+- Lamb says "I wasn't automating recruitment. I was writing it down how I do it more effectively." Nothing in his setup screens, ranks or scores candidates.
+
+**Steal this (do tomorrow):**
+- Pick the admin task you put off most, which for him was recruiter screen summaries, and write your first skill for that.
+- If you hire in the EU, bring legal and operations in before you build anything that touches candidates, not after.
+<!--/SUMMARY-->
 # How DeepL Runs Engineering Hiring with Claude Skills
 
 - **Podcast:** PromptMates
