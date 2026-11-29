@@ -1,0 +1,100 @@
+{
+ "date": "2026-11-29",
+ "result": "mismatches",
+ "items_checked": 17,
+ "claims_checked": 168,
+ "mismatches": [
+  {
+   "item": "Recruiting Future, Why AI Is Making Hiring More Human",
+   "where": "standout",
+   "digest_line": "Form3's CHRO now follows every candidate presentation or exercise with a live step that adds new information and takes the candidate off script, after one superb presentation fell apart in conversation.",
+   "source_says": "No causation or sequence is stated. The failed presentation is given as an example of the existing practice catching someone: \"what we typically do with all of our roles now is we ask them for to do a some sort of test or presentation ... when we actually met and got them to sort of bring that to life, talk about it, the candidate just couldn't do that at all\". The off-script step is run by \"the recruiter or the hiring manager\", not the CHRO.",
+   "severity": "overstated",
+   "suggested_fix": "Form3 now follows every candidate presentation or exercise with a live step that adds new information and takes the candidate off script. In one recent search a superb presentation fell apart in conversation. A process change you could copy this week."
+  },
+  {
+   "item": "Data Driven Recruiter, Why are we still Ghosting Candidates?",
+   "where": "standout",
+   "digest_line": "Luke Eaton's fixes start with a feedback deadline agreed with every interviewer at kickoff, 24 hours for a screen and 48 for a final.",
+   "source_says": "The feedback deadline is fix 3 of four. The list starts \"1. Send the map straight after the first recruiter call.\" then \"2. End every conversation with a date.\" then \"3. Agree feedback times with hiring managers before the role opens. ... At the kickoff, agree a feedback deadline with every interviewer. 24 hours for a screen, 48 for a final is a sensible place to start.\"",
+   "severity": "wrong",
+   "suggested_fix": "Ghosting hit 53% of job seekers in Criteria's 2026 report. One of Luke Eaton's four fixes is a feedback deadline agreed with every interviewer at kickoff, 24 hours for a screen and 48 for a final."
+  },
+  {
+   "item": "Indeed and Glassdoor, 2027 U.S. Hiring and Worklife Trends Report",
+   "where": "standout",
+   "digest_line": "the authors estimate 349,000 more workers a month would quit if they could",
+   "source_says": "\"Given the current level of worker satisfaction and assuming a consistent historical relationship between the two, the quits rate should be 0.22 percentage points higher than it is, which corresponds to 349,000 more quits on a monthly basis. The soft hiring environment may be locking those unhappy workers into their jobs\". 'Would quit if they could' is the digest's flourish; the source hedges the lock-in with 'may'.",
+   "severity": "overstated",
+   "suggested_fix": "US senior-level postings sit 19.2% above January 2025 levels while entry-level and mid-level postings are each down around 4%, and the authors estimate quits are running 349,000 a month below what worker dissatisfaction would predict. Free to read."
+  },
+  {
+   "item": "NACE, Job Outlook 2027",
+   "where": "bullet 1",
+   "digest_line": "US employers project a median 14% increase in hiring for the Class of 2027 compared with the Class of 2026, in NACE's survey of 311 employers.",
+   "source_says": "The 14% projection is not based on the 311: \"Of the 311 total respondents, 133 were NACE employer members ... nonmember companies ... an additional 17 responses ... employer partners, which provided an additional 161 respondents. While the overall hiring projection is based on NACE members and nonmembers, as it has been in the past, the remaining findings are based upon the total group of 311.\"",
+   "severity": "wrong",
+   "suggested_fix": "US employers project a median 14% increase in hiring for the Class of 2027 compared with the Class of 2026, though 56% expect to keep hiring at last year's levels."
+  },
+  {
+   "item": "NACE, Job Outlook 2027",
+   "where": "brief",
+   "digest_line": "US employers plan to hire 14% more graduates from the Class of 2027.",
+   "source_says": "\"Employers project a median 14% increase in hiring for the Class of 2027 compared with the Class of 2026.\" A median projected increase per employer is not the same as employers hiring 14% more graduates; the same page says \"the majority (56%) expect to maintain hiring at last year's levels\".",
+   "severity": "overstated",
+   "suggested_fix": "UK job postings on Indeed rose 4.1% in a month, and US employers project a median 14% rise in hiring for the Class of 2027."
+  },
+  {
+   "item": "Ashby Community, Your Talent Insights from Ashby This Month",
+   "where": "bullet 1",
+   "digest_line": "Technical roles now average 17.6 interviews per hire in Ashby's data, a 52% increase from 2021, against 11.7 interviews per hire for business roles, up 36%.",
+   "source_says": "Figures are right but the market is EMEA and the bullet names none: \"Technical roles are averaging 17.6 interviews per hire (a 52% increase from 2021), vs. business roles averaging 11.7 interviews per hire (a 36% increase from 2021). ... Source: Ashby EMEA Recruiter Productivity report (2026)\". STYLE.md: always name the market the number belongs to.",
+   "severity": "overstated",
+   "suggested_fix": "Technical roles now average 17.6 interviews per hire in Ashby's EMEA data, a 52% increase from 2021, against 11.7 interviews per hire for business roles, up 36%."
+  },
+  {
+   "item": "The Debrief, What Your CFO Actually Wants From Talent",
+   "where": "bullet 2",
+   "digest_line": "Zapier's talent leader showed her CFO how long and difficult forward deployed engineers are to recruit, then the two took alternative pathways to the sales leaders together.",
+   "source_says": "Taking it to sales is described as the next step, not something done: \"I was able to have just this week a conversation with my CFO of like, what are different pathways to securing that talent? ... that then we can bring to our sales team and actually have a recommendation. ... Now let's actually bring some proposals to our sales executives\".",
+   "severity": "overstated",
+   "suggested_fix": "Zapier's talent leader showed her CFO how long and difficult forward deployed engineers are to recruit, and the two now plan to bring alternative pathways to the sales leaders together."
+  },
+  {
+   "item": "Lenny's Podcast, Why “everyone becoming a builder” isn't working",
+   "where": "standout",
+   "digest_line": "within about a month people were back in their traditional jobs. Mansour's verdict: \"throughput's not our problem. Direction's our problem.\"",
+   "source_says": "\"After about a month he comes back and he's like everyone's gone back to doing their traditional jobs. ... It's like we realize throughput's not our problem. Directions are problem.\" Source says after about a month, not within, and the line is the team PM's conclusion as relayed (and endorsed) by Mansour. The item's own bullet 1 has it right ('after about a month').",
+   "severity": "overstated",
+   "suggested_fix": "Atlassian tried squads where everyone was an AI builder, and after about a month people were back in their traditional jobs. The lesson Mansour relays: \"throughput's not our problem. Direction's our problem.\""
+  },
+  {
+   "item": "Brainfood, Sourcing & AI Sourcing Agents",
+   "where": "bullet 1",
+   "digest_line": "A senior technical sourcer at Datadog judges every batch of 10 profiles his sourcing agents return",
+   "source_says": "The 10 is an illustration, not a fixed figure: \"you are the judge for every batch of let's say 10 candidates that it produces ... I call it my taste file. So I can transfer that from one agent to another\".",
+   "severity": "overstated",
+   "suggested_fix": "A senior technical sourcer at Datadog judges each batch of around 10 profiles his sourcing agents return, then saves the rules as a 'taste file' he can transfer from one agent to another."
+  }
+ ],
+ "unconfirmable": [
+  "The Debrief: captions carry no speaker names. 'Zapier's talent leader ... her CFO' rests on the library summary line identifying Tracy St. Dic as the Zapier speaker; the transcript has a speaker who reports to 'our CFO/COO at Zapier' and separately 'I'm Tracy St. Deek', but does not tie the two together. Not contradicted.",
+  "Brainfood: the Datadog sourcer (captions 'Vun'/'Verun') and Adobe's EMEA sourcing lead ('Kish') are unnamed in the digest; roles confirmed in the transcript ('senior technical sourcer for Data Dog', 'I lead sourcing for Adobe Imia'). 'his' for the Datadog sourcer is an assumption. Spelling 'Chaffey' appears only in the library summary (captions say 'Chaffy'); CEO of Archer and show sponsor are confirmed in the transcript ('Thank you so much for sponsoring the show').",
+  "Data Driven Recruiter: the surname Eaton is not in the email body (only 'Luke'); it comes from the library note 'By Luke Eaton' and _state/evidence/newsletters.json.",
+  "TA Unboxed: 'Darren Bush' comes from the library note 'By Darren Bush', not the body text.",
+  "How I AI: 'Claire Vo' is confirmed only by the library summary and the caption 'Clairvo bench' / description 'Claire Annoyance Bench'. 'ahead of Anthropic's Fable 5.2' is inferred from 'Before I added Neon into the mix, Fable 52 was at the top of the list'; no full ranking is spoken.",
+  "NACE: 'US' is not stated in the NACE text itself; it rests on NACE being a US association and the library header ('311 US employer respondents').",
+  "Live pages were not fetched; links were checked against the library file headers only."
+ ],
+ "notes": [
+  "Links: all 12 non-newsletter links match the URL in the source file header. All 5 newsletter Gmail permalinks match thread ids in _state/evidence/newsletters.json (PromptMates 1a2089a2dda1406c, Ashby 1a2182751990d008, DDR 1a212956a5d371d2, TA Unboxed 1a20ca0654ae1cba, Full Stack Recruiter 1a20405233bb7ed9).",
+  "Dates: all 17 item dates match the source dates. Korn Ferry (22 Oct) and Robert Half (15 Oct) are inside the 8 week window ending 29 Nov.",
+  "NACE free to read: the linked landing page is public and carries 14%, 79% and 67% (also 56/34/10). The 1% and 11% figures and the 311 sample are not on the landing page; they are on NACE's free findings article of 18 Nov (naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027), which the landing page links to. The full report is a free download behind a form and was not read. The digest does not label NACE 'Free to read', which is right.",
+  "Indeed/Glassdoor standout says 'Free to read': supported (library extraction notes no gate).",
+  "Style: no em or en dashes in the content, no banned words, tics or vendor adjectives found, British spelling throughout, all 51 bullets between 15 and 35 words. scripts/final_check.py reports only 10 non-blocking comma-count prompts.",
+  "Brief: every topic named is covered by an item. 'Zapier's talent team shows how to argue headcount with finance' is one Zapier talent leader speaking on The Debrief; acceptable. 'rose 4.1% in a month' is four weeks to 13 November (the source infographic also says month-over-month).",
+  "Debrief bullet 3 expands QBRs to 'quarterly business reviews' (source says 'QBRs and MBRs', conditional on 'a company that is really transparent'); standard expansion, not flagged.",
+  "Glassdoor bullet 3 mirrors the source's own wording ('a slim majority (51%) of reviews now mention AI only in the cons section'); the chart makes clear this is 51% of reviews that mention AI.",
+  "Podcast key points were checked against the transcript body, not the description; all are in the body."
+ ]
+}
