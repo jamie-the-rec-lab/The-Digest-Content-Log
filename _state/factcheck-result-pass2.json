@@ -1,0 +1,29 @@
+{
+ "date": "2026-11-29",
+ "result": "mismatches",
+ "lines_checked": 11,
+ "mismatches": [
+  {
+   "item": "Recruiting Future, Why AI Is Making Hiring More Human",
+   "where": "standout",
+   "digest_line": "Form3 now follows every candidate presentation or exercise with a live step that adds new information and takes the candidate off script. In one recent search a superb presentation fell apart in conversation. A process change you could copy this week.",
+   "source_says": "No factual problem: every claim is supported (\"recently we were recruiting for a ... head of business performance role\", \"superb presentation ... the candidate just couldn't do that at all\", \"when we ask them to do some sort of presentation or exercise ... you have to take them off script. You have to give them extra information\"). The breach is length only: the row is 52 words with the item name as linked (11 words including the guest in brackets, plus 41 of reason), and docs/STYLE.md section 4 sets 25 to 50 words for item name and reason together. The correction added the second sentence and pushed it over. scripts/final_check.py does not measure standout length, so it did not catch this.",
+   "severity": "style",
+   "suggested_fix": "Form3 now follows every candidate presentation or exercise with a live step that adds new information and takes the candidate off script. In one recent search a superb presentation fell apart in conversation. A process change worth copying. (49 words with the item name; only the closing editorial sentence is shortened, no fact changes.)"
+  }
+ ],
+ "notes": [
+  "Facts: all 10 corrected lines plus the second brief paragraph are supported verbatim by their source files. The only finding is a style length breach on the podcast standout.",
+  "1 Podcast standout: 'every', 'now', 'adds new information', 'off script' and 'In one recent search' all supported (transcript 6:55 and 9:59). No causation or CHRO attribution remains.",
+  "2 DDR standout: 53% is Criteria's 2026 Candidate Experience Report; the feedback deadline is fix 3 under the heading 'Four fixes'; '24 hours for a screen, 48 for a final' verbatim. 45 words.",
+  "3 Indeed and Glassdoor standout: the report's own summary reads 'quits are running about 349,000 a month below what that discontent would predict'; 19.2% and 'each down around 4%' verbatim (as of September 2026). 48 words.",
+  "4 NACE bullet 1: 'Employers project a median 14% increase in hiring for the Class of 2027 compared with the Class of 2026' and 'the majority (56%) expect to maintain hiring at last year's levels' both verbatim. The 14% rests on members and nonmembers and the 56% on all 311 respondents; the bullet no longer ties either to a sample size. 30 words.",
+  "5 Brief: 77 + 29 = 106 words, two paragraphs, second opens 'And in the world of AI,'. Every topic maps to an item in the digest: Indeed UK 4.1%, NACE median 14%, DDR 53% ghosting, Form3 off script, Full Stack Recruiter LinkedIn export ('As of December 2026 ... no longer includes your connections' email addresses, current companies or job titles'), Metaview Analyst Agent, The Debrief/Zapier, How I AI Gemini 4 Neon, Lenny's Podcast Atlassian ('After about a month ... everyone's gone back to doing their traditional jobs').",
+  "6 Ashby bullet 1: 17.6, 52%, 11.7, 36% verbatim; 'Source: Ashby EMEA Recruiter Productivity report (2026)'. 27 words.",
+  "7 The Debrief bullet 2: 'here's what the market is showing me about how long and how difficult it is to recruit a FDE', 'just this week a conversation with my CFO', 'Now let's actually bring some proposals to our sales executives'. Future tense now matches. Speaker is Tracy St. Dic of Zapier. 30 words.",
+  "8 AI pick standout: 'Let's try to create a few squads that have AI builders', 'After about a month ... everyone's gone back to doing their traditional jobs', and the quote appears verbatim in the episode's opening ('throughput's not our problem. Direction's our problem.'). Mansour is relaying a PM's words, as the line now says. 44 words.",
+  "9 Brainfood bullet 1: 'I work as a senior technical sourcer for Datadog', 'the sourcing agents that I have built', 'every batch of let's say 10 candidates', 'I call it my taste file. So I can transfer that from one agent to another'. 33 words.",
+  "10 How I AI bullet 1: 'Before I added Neon into the mix, Fable 52 was at the top of the list', '25 tasks', 'I blind taste test them', 'two LLM as a judge, one claude model and one GPT model ... then we blend those scores'. 31 words.",
+  "Style on the corrected lines: no em or en dashes, no banned words, tics or shapes, British spelling, bullets 27 to 33 words, standouts 44 to 48 words except the podcast row at 52."
+ ]
+}
