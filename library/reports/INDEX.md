@@ -111,7 +111,13 @@ Company: Ashby
 Tags: applications per hire, hiring volume, funnel conversion, employer branding, by function, us data, trends / predictions
 File: `transcripts/Ashby/2023-05-30-applications-per-job.md`
 
-## Bullhorn (10 episodes)
+## Bullhorn (11 episodes)
+
+### 2026-11-24 — [SIA | Bullhorn Staffing Indicator, week ending November 14, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-november-24-2026)
+US staffing hours up 12% YoY and 0.3% on the week for the week ending November 14 (index 109); Commercial +14% (a 2026 high), Professional +10% (index 127), Industrial +19% and at a year-to-date high, IT +4% YoY but down 1.9% on the week, Office/Clerical -9%; average weekly hours 35.0.
+Company: Bullhorn
+Tags: hiring volume, us data, product data study, by industry, by function, trends / predictions
+File: `transcripts/Bullhorn/2026-11-24-staffing-industry-indicator-week-ending-november-14.md`
 
 ### 2026-11-17 — [SIA | Bullhorn Staffing Indicator, week ending November 7, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-november-17-2026)
 US staffing hours up 11% YoY and flat on the week for the week ending November 7 (index 109); Commercial +13%, Professional +9% (index 128), Industrial +18%, IT +4% YoY but down 1.2% on the week, Office/Clerical about -8%; average weekly hours 35.5.
@@ -319,7 +325,19 @@ Company: ISE
 Tags: uk data, early career talent, applications per hire, hiring volume, ai adoption, candidate fraud, survey, annual benchmark
 File: `transcripts/ISE/2025-10-01-student-recruitment-survey-2025.md`
 
-## Indeed (4 episodes)
+## Indeed (6 episodes)
+
+### 2026-11-24 — [UK Labour Market Snapshot, November 2026](https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/)
+UK job postings on Indeed rose 4.1% in the four weeks to 13 November 2026, the first real pick-up since spring, but sit 28% below early 2020 and 5.8% below a year ago (index 72); 35 of 49 sectors rose, led by retail, civil and electrical engineering; posted wage growth 3.6%, level with inflation; UK unemployment 4.6%, youth 15.1%; redundancy notifications back to 26,945; AI-related postings 10.6%, up from 5.7%.
+Company: Indeed
+Tags: hiring volume, compensation benchmarks, ai adoption, by industry, uk data, product data study, trends / predictions
+File: `transcripts/Indeed/2026-11-24-uk-labour-market-snapshot-november-2026.md`
+
+### 2026-11-18 — [Indeed & Glassdoor's 2027 U.S. Hiring and Worklife Trends Report](https://hiringlab.indeed.com/2026/11/18/indeed-glassdoor-2027-us-hiring-and-worklife-trends-report/)
+Indeed and Glassdoor 2027 US Hiring and Worklife Trends (US platform data plus a 10,353-person YouGov survey): US quits run about 349,000 a month below what worker dissatisfaction predicts, so a hiring rebound could become a turnover wave; postings grew YoY in 49% of US metros by September; senior-level postings up 19.2% since January 2025 while entry and mid-level fell about 4%; 50.4% of 2025 graduates underemployed; AI terms in 7.2% of postings yet only 45% of AI mentions in Glassdoor reviews are positive; advertised pay up 2.5% against 3.7% inflation.
+Company: Indeed
+Tags: attrition & retention, hiring volume, compensation benchmarks, early career talent, ai adoption, workforce planning, us data, survey, product data study, trends / predictions
+File: `transcripts/Indeed/2026-11-18-us-hiring-and-worklife-trends-report-2027.md`
 
 ### 2026-10-26 — [UK Labour Market Snapshot, October 2026](https://hiringlab.indeed.com/uk/blog/2026/10/26/uk-labour-market-snapshot-october-2026/)
 UK job postings on Indeed at 69 (31% below pre-pandemic, -7.5% YoY) as of 16 October; only 7 of 49 sectors above baseline; posted wage growth cooled to 3.5%, now only matching inflation; redundancy notifications hit 50,904 in September, highest since 2020; regional and city JPI splits.
@@ -554,6 +572,14 @@ KPMG/REC monthly survey of ~400 UK agencies (June data): temp billings hit a thr
 Company: REC
 Tags: uk data, hiring volume, compensation benchmarks, workforce planning, survey, trends / predictions
 File: `transcripts/REC/2026-07-08-report-on-jobs-july-2026.md`
+
+## Robert Half (1 episodes)
+
+### 2026-10-15 — [2027 UK Salary Guide](https://www.roberthalf.com/gb/en/insights/salary-guide)
+Robert Half 2027 UK Salary Guide (1,500 UK respondents: 500 hiring managers, 1,000 workers; free web guide with full salary tables): 40% of UK hiring managers go over budget on starting salaries, 72% of them for specialised skills; 32% pay more for AI skills; 53% expect compensation budgets to rise; 78% include or plan to include salary ranges in job adverts, with 42% reporting better candidate pools; Talent Acquisition Partner starting pay projected up 4.1% against a 1.5% HR average, midpoint 51,000.
+Company: Robert Half
+Tags: compensation benchmarks, uk data, by function, ai adoption, skills-based hiring, attrition & retention, survey, annual benchmark
+File: `transcripts/Robert Half/2026-10-15-uk-salary-guide-2027.md`
 
 ## Robert Walters (1 episodes)
 

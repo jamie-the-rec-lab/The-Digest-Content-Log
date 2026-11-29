@@ -59,7 +59,13 @@ Company: Jack & Jill
 Tags: funding, ai agents, ai sourcing, candidate experience, human-ai collaboration, uk, us
 File: `transcripts/Jack & Jill/2026-09-15-series-a-40m.md`
 
-## Metaview (1 episodes)
+## Metaview (2 episodes)
+
+### 2026-11-25 (page shows "25 Nov 2026"; page metadata article:published_time 2026-11-25T17:14:08.000Z) — [Meet your new recruiting Analyst Agent: Metaview Reports.](https://content.metaview.ai/reports-launch-recruiting-analyst-agent/)
+Metaview launched an Analyst Agent in Metaview Reports (25 Nov 2026): ask a hiring question in plain language and it builds a table, chart or dashboard from Metaview product data, interview recordings, transcripts and scorecards, and the connected ATS, with links to supporting quotes, counts beside percentages, saved reports that refresh automatically and scheduled updates by email or Slack; pricing, plans and release stage not stated
+Company: Metaview
+Tags: product launch, ai agents, analytics, ats, integrations, automation, human-ai collaboration, global
+File: `transcripts/Metaview/2026-11-25-metaview-reports-analyst-agent.md`
 
 ### 2026-09-03 — [Metaview launches Metaview Screening, an AI voice-screening agent](https://www.metaview.ai/resources/blog/ai-screening-launch)
 Metaview launched Metaview Screening, an AI voice-screening agent with adaptive follow-up questions in 18 languages and 4.7/5 candidate CSAT

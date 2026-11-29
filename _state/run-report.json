@@ -1,0 +1,338 @@
+{
+ "date": "2026-11-29",
+ "collections": {
+  "podcasts": {
+   "10x Recruiting": 0,
+   "Brainfood": 1,
+   "Building the Talent Machine": 0,
+   "Offer Accepted": 0,
+   "PromptMates": 5,
+   "Recruiting Future": 2,
+   "Recruiting Roadshow": 0,
+   "The Debrief": 1
+  },
+  "newsletters": {
+   "PromptMates Newsletter": 1,
+   "TA Unboxed": 2,
+   "RecOps Collective": 1,
+   "Data Driven Recruiter": 1,
+   "Ashby Community": 1,
+   "Full Stack Recruiter": 2,
+   "Gem Newsletter": 0,
+   "Remade.md": 0
+  },
+  "tech": {
+   "AI & I": 0,
+   "How I AI": 2,
+   "Lenny's Podcast": 1,
+   "AI For Humans": 0
+  },
+  "reports": {
+   "Indeed": 2,
+   "Bullhorn": 1,
+   "Robert Half": 1
+  },
+  "news": {
+   "Metaview": 1
+  }
+ },
+ "reports": [
+  {
+   "name": "UK Labour Market Snapshot, November 2026",
+   "extraction": "full",
+   "url": "https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/"
+  },
+  {
+   "name": "SIA | Bullhorn Staffing Indicator, week ending November 14, 2026",
+   "extraction": "full",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-november-24-2026"
+  },
+  {
+   "name": "Indeed & Glassdoor's 2027 U.S. Hiring and Worklife Trends Report",
+   "extraction": "full",
+   "url": "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoor-2027-us-hiring-and-worklife-trends-report/"
+  },
+  {
+   "name": "2027 UK Salary Guide",
+   "extraction": "full",
+   "url": "https://www.roberthalf.com/gb/en/insights/salary-guide"
+  }
+ ],
+ "to_grab": [
+  {
+   "name": "iCIMS and Kyle & Co., 2026 Talent Transformation Yearbook: AI Progress Report",
+   "url": "https://www.icims.com/talent-class-yearbook/",
+   "extraction": "blocked",
+   "reason": "Report is behind an email form. The public page (first published 2026-10-27) shows only five headline figures and the 500 HR and talent leader sample, and the main findings are already held second-hand in the iCIMS November Workforce Report, so nothing new was stored."
+  },
+  {
+   "name": "Robert Walters, Salary Survey UK 2027",
+   "url": "https://www.robertwalters.co.uk/our-services/salary-survey.html",
+   "extraction": "blocked",
+   "reason": "Unchanged from last week: behind a form, no publish date or stated sample on the page, headline numbers load only as animated counters."
+  }
+ ],
+ "index": {
+  "podcasts": {
+   "items": 779,
+   "missing": 0,
+   "blocks": 191,
+   "warnings": []
+  },
+  "tech": {
+   "items": 258,
+   "missing": 0,
+   "blocks": 98,
+   "warnings": []
+  },
+  "newsletters": {
+   "items": 97,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  },
+  "reports": {
+   "items": 101,
+   "missing": 0,
+   "blocks": 2,
+   "warnings": []
+  },
+  "news": {
+   "items": 17,
+   "missing": 0,
+   "blocks": 1,
+   "warnings": []
+  },
+  "adhoc": {
+   "items": 2,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  }
+ },
+ "zero_returns": [],
+ "launches_swept": true,
+ "launch_sweep": {
+  "ran": true,
+  "vendors_read": 13,
+  "vendors_unreadable": [
+   {
+    "vendor": "Lever",
+    "reason": "Release notes page returned HTTP 401. Not retried (permanent). Search found nothing dated in window."
+   },
+   {
+    "vendor": "SmartRecruiters",
+    "reason": "What's new page returned HTTP 403. Not retried (permanent). Search found only an undated 2026 product preview."
+   },
+   {
+    "vendor": "Workable",
+    "reason": "Help page lists no entries and workable.com/recent-updates is JavaScript-built (empty). Search found nothing."
+   },
+   {
+    "vendor": "First.cx",
+    "reason": "Substack feed and backup both returned HTTP 404 (previously a JavaScript shell). Search found nothing dated."
+   },
+   {
+    "vendor": "Screenloop",
+    "reason": "Search-only vendor; search returned nothing about the company."
+   },
+   {
+    "vendor": "Nova",
+    "reason": "Search-only vendor (nova.dweet.com); search returned only unrelated products."
+   }
+  ],
+  "material": [
+   {
+    "vendor": "Metaview",
+    "tier": "a",
+    "release": "Metaview Reports: Analyst Agent",
+    "date": "2026-11-25",
+    "url": "https://content.metaview.ai/reports-launch-recruiting-analyst-agent/",
+    "alt_url": "https://www.metaview.ai/resources/blog/reports-launch-recruiting-analyst-agent",
+    "line": "Metaview added an Analyst Agent to Metaview Reports that answers plain-language hiring questions by pulling from Metaview products, interview recordings and scorecards, and a connected ATS, and builds a table, chart or dashboard that can be saved, shared and refreshed automatically.",
+    "quote": "Metaview Reports is now your personal recruiting analyst. Ask your question, and the new Analyst Agent finds the data, analyzes it, and builds a table, chart, or complete dashboard to your specifications.",
+    "more_quotes": [
+     "Reports can analyze data from across your entire recruiting process.",
+     "Your connected ATS: Jobs, applications, hiring stages, candidate sources, offers, and hires. This includes candidates who never made it to an interview.",
+     "The important part: you don't need to tell the Analyst Agent where to find the answer.",
+     "Connect Metaview to your ATS in under 10 minutes."
+    ],
+    "why_material": "Tier A, dated inside the week (feed pubDate and page meta 2026-11-25T17:14:08Z). A net-new AI agent, filed by Metaview under Product updates, not an integration or UI tweak. The post gives no pricing, plan or availability limits and no customer results: do not state any."
+   }
+  ],
+  "not_taken": [
+   {
+    "vendor": "Pin",
+    "release": "Meet Pin's Notetaker",
+    "date": "2026-11-18",
+    "url": "https://www.pin.com/blog/meet-pins-notetaker/",
+    "why": "Seen last week and not taken. Never featured, so still eligible, but older than this week. Post not re-read this run, no quote held."
+   },
+   {
+    "vendor": "Juicebox",
+    "release": "Blends in Juicebox Agents",
+    "date": "2026-11-19",
+    "url": "https://juicebox.ai/blog/introducing-blends-in-juicebox-agents",
+    "why": "Seen last week and not taken. Never featured, so still eligible, but older than this week. Post not re-read this run, no quote held."
+   },
+   {
+    "vendor": "Juicebox",
+    "release": "Juicebox for Mobile",
+    "date": "2026-11-12",
+    "url": "https://juicebox.ai/blog/introducing-juicebox-for-mobile",
+    "why": "Left out on 16 Nov; a mobile app, not a major capability."
+   },
+   {
+    "vendor": "Juicebox",
+    "release": "Smarter Sequences",
+    "date": "2026-10-13",
+    "url": "https://juicebox.ai/blog/introducing-smarter-sequences",
+    "why": "Left out on 17 Oct; feature improvement."
+   },
+   {
+    "vendor": "Eightfold",
+    "release": "AI Recruiting Teammate (product preview)",
+    "date": "2026-11-12",
+    "url": "https://eightfold.ai/blog/meet-ai-recruiting-teammate/",
+    "why": "Tier B, older than this week, left out on 16 Nov. Source says: 'AI Recruiting Teammate is currently in product preview and is not generally available.'"
+   },
+   {
+    "vendor": "Ashby",
+    "release": "Audit Logs",
+    "date": "2026-10-20",
+    "url": "https://www.ashbyhq.com/product-updates/audit-logs",
+    "why": "Admin feature, not material. Nothing newer on the page than AI Interviewer (17 Nov, featured 22 Nov)."
+   },
+   {
+    "vendor": "Greenhouse",
+    "release": "Release notes: October 2026 (Notetaker consent and recording options, partner integrations)",
+    "date": "2026-10 (last updated 2026-10-30)",
+    "url": "https://support.greenhouse.io/hc/en-us/articles/57772545835675-Release-notes-October-2026",
+    "why": "Settings change and integrations only. No November 2026 release notes article exists yet."
+   },
+   {
+    "vendor": "Teamtailor",
+    "release": "Decide how candidates reschedule their interviews (newest entry), plus 12 to 16 Nov entries",
+    "date": "2026-11-18",
+    "url": "https://www.teamtailor.com/en/productnews/decide-how-candidates-reschedule-their-interviews/",
+    "why": "Minor tweaks. Nothing dated 22 to 29 Nov."
+   },
+   {
+    "vendor": "Jack & Jill",
+    "release": "Company Insights",
+    "date": "2026-11-04",
+    "url": "https://www.jackandjill.ai/blog/company-insights",
+    "why": "A feature inside Jill, not a net-new product; older than this week. Nothing product-related since."
+   },
+   {
+    "vendor": "Pin",
+    "release": "Pin's New Navigation",
+    "date": "2026-11-03",
+    "url": "https://www.pin.com/blog/pins-new-navigation/",
+    "why": "UI change."
+   },
+   {
+    "vendor": "Pinpoint",
+    "release": "API changelog entry (titled 'November 2027' in the feed, pubDate 19 Nov 2026)",
+    "date": "2026-11-19",
+    "url": "https://developers.pinpointhq.com/changelog/1029",
+    "why": "Developer API endpoints only."
+   },
+   {
+    "vendor": "iCIMS",
+    "release": "Fall Release 2026 (Hiring Agent for Microsoft Teams, fraud detection)",
+    "date": null,
+    "url": "https://www.icims.com/en-gb/products/whats-new/",
+    "why": "Release name unchanged since it was considered and dropped on 4 Nov; the page shows no date, so it is a gap."
+   },
+   {
+    "vendor": "Gem",
+    "release": "none in window",
+    "date": null,
+    "url": "https://www.gem.com/blog",
+    "why": "Blog shows no dates; search found nothing dated November 2026 (GeMCP already featured 16 Sep)."
+   },
+   {
+    "vendor": "hackajob",
+    "release": "none in window",
+    "date": null,
+    "url": null,
+    "why": "Search found only the February 2026 Archer release."
+   },
+   {
+    "vendor": "Workday",
+    "release": "none in window",
+    "date": null,
+    "url": null,
+    "why": "Search found no recruiting release dated in window (Talent Acquisition Agent already covered 17 Oct)."
+   }
+  ]
+ },
+ "ai_news": "None this week. Five searches found no new regulation, ruling or major AI development for recruiters dated 22 to 29 November; the nearest (Workday asking to decertify the Mobley age-bias collective, filed 10 November) is outside the week and rests on one dated source. Item dropped, not forced.",
+ "evidence_files": [
+  "_state/evidence/parts/pod1.json",
+  "_state/evidence/parts/pod2.json",
+  "_state/evidence/parts/tech1.json",
+  "_state/evidence/newsletters.json",
+  "_state/evidence/reports.json",
+  "_state/evidence/launches.json"
+ ],
+ "problems": [
+  {
+   "phase": 0,
+   "source": "reconcile",
+   "what": "No pending-review.json: Version 10 was merged and reconciled on 23 November, so nothing to reconcile.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "tech duplicates",
+   "what": "Two retitled duplicates fetched again and removed (same video ids as files already held): How I AI 'Token fraud is here' (16 Nov) and Lenny's Podcast Rob Snyder (25 Oct). The fetcher dedupes by title, not video id; this is the fourth week running for the Rob Snyder one.",
+   "severity": "degraded",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "PromptMates",
+   "what": "Five PromptMates files saved. Two are the same 26 Nov performance reviews episode (raw live stream and edited cut); three are clips cut from episodes already held (DeepL from 16 Sep, Juicebox and Ashby from the 19 Nov San Francisco episode). All summarised so the index is clean.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "launch sweep",
+   "what": "Six vendors unreadable: Lever (401), SmartRecruiters (403), Workable (JavaScript page), First.cx (feed and backup both 404, new this week), Screenloop and Nova (search found nothing).",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "reports",
+   "what": "Unreachable report sources: Gem resource library (404), APSCo insights (404), REC press page (empty without scripts), Korn Ferry insights and LinkedIn talent resources (no items listed). Blocked behind a form and added to _TO_GRAB: iCIMS and Kyle & Co. Talent Transformation Yearbook; Robert Walters Salary Survey UK 2027 (unchanged).",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "reports",
+   "what": "Robert Half added as a new publisher (2027 UK Salary Guide, 15 Oct, free with no form) and two rows added to the reports watchlist (Indeed and Glassdoor annual trends report, Robert Half UK Salary Guide).",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "newsletters",
+   "what": "Gem Newsletter and Remade.md: searches ran and returned nothing in the last 14 days (Remade.md latest held is 18 September).",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "ai news",
+   "what": "No AI news item this week: nothing dated inside the week cleared the bar, so the item was dropped, not forced.",
+   "severity": "decision",
+   "resolved": "yes"
+  }
+ ]
+}
