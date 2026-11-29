@@ -3,7 +3,13 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## Ashby Community (4 episodes)
+## Ashby Community (5 episodes)
+
+### 2026-11-26 — [Your Talent Insights from Ashby This Month]()
+Ashby's November newsletter: AI Interviewer now on all All-in-One plans with mandatory human review, eight smaller releases and 22 new integrations; Ashby data showing technical roles average 17.6 interviews per hire (up 52% on 2021) against 11.7 for business roles; Built In and CIPD survey figures; Offer Accepted episodes 78 and 79.
+Company: Ashby
+Tags: ai interviewing, ai interview notes, rec tech, recruiting metrics, talent market data, candidate ai tools, interviewer training, interview design, recruiter productivity
+File: `transcripts/Ashby Community/2026-11-26-your-talent-insights-from-ashby-this-month.md`
 
 ### 2026-10-30 — [Your Talent Insights from Ashby This Month]()
 Ashby October newsletter: Audit Logs, scheduled Custom Agents, Slack feedback reminders and offer packet templates; inbound now over half of hires (54.3% EMEA, 51.9% AMER) but referrals score higher on quality (4.0 vs 3.8); Anthropic junior hiring data, California No Robo Bosses Act, iHire fraud and ghost job figures.
@@ -29,7 +35,13 @@ Company: Ashby
 Tags: rec tech, recruiting operations, ai interviewing, ai interview notes, talent intelligence, talent market data, recruiting metrics, recruiting enablement, ai agents, context engineering
 File: `transcripts/Ashby Community/2026-08-03-your-talent-insights-from-ashby-this-month.md`
 
-## Data Driven Recruiter (10 episodes)
+## Data Driven Recruiter (11 episodes)
+
+### 2026-11-25 — [Issue 86 - Why are we still Ghosting Candidates?]()
+Luke Eaton on candidate ghosting: 2026 research showing 53% of job seekers ghosted (Criteria) and ghosting peaking after the recruiter call and the hiring manager interview (47% each, Greenhouse), then four fixes: send the process map within 24 hours, end every call with a date, agree feedback deadlines at kickoff, and close every loop sized to the stage.
+Company: Data Driven Recruiter
+Tags: candidate experience, candidate communication, rejections, hiring manager alignment, recruiting operations, recruiting metrics, talent market data, employer branding
+File: `transcripts/Data Driven Recruiter/2026-11-25-ddr86-why-are-we-still-ghosting-candidates.md`
 
 ### 2026-11-11 — [Issue 85 - The Hiring Safety Playbook]()
 Luke Eaton's full hiring safety playbook after the Binance fake-interview hack: an eight-step candidate trust stack, protecting high-access staff, onboarding on company devices only, fake-candidate checks, copy-and-paste templates and incident response.
@@ -91,7 +103,19 @@ Company: Data Driven Recruiter
 Tags: candidate experience, candidate communication, ai screening, ai interviewing, rec tech, recruiter productivity, high-volume hiring, ai strategy
 File: `transcripts/Data Driven Recruiter/2026-07-01-ddr77-are-we-enshitifying-recruitment.md`
 
-## Full Stack Recruiter (6 episodes)
+## Full Stack Recruiter (8 episodes)
+
+### 2026-11-28 — [What Does LinkedIn Think About You and Me?]()
+A file-by-file guide to the LinkedIn data export: the inferences file (gender, "Human resources professional: No"), credibility scores on 117 topics, ad targeting groups, endorsements and skills, with a short and a long prompt for analysing the scores with AI, and a warning to keep search history, logins and security files out of AI tools.
+Company: Full Stack Recruiter
+Tags: prompt engineering, recruitment marketing, employer branding, recruiter career growth, ai upskilling, rec tech, recruiter workflow, ai bias
+File: `transcripts/Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md`
+
+### 2026-11-22 — [LinkedIn Hoped You Wouldn't Notice. Download Your Data Now!]()
+LinkedIn's data export drops connections' email, company and job title from December 2026, so export now and keep your network in your own sheet or CRM; plus a round-up of recent LinkedIn changes for recruiters: hidden AI comments and pods, the Network feed test, Collaborative Posts, Hiring Assistant 2's memory and its bias risk, verification and fake profiles.
+Company: Full Stack Recruiter
+Tags: rec tech, sourcing, talent pools, ai agents, ai bias, candidate fraud, recruitment marketing, employer branding, recruiter workflow
+File: `transcripts/Full Stack Recruiter/2026-11-22-linkedin-hoped-you-wouldnt-notice-download-your-data-now.md`
 
 ### 2026-11-02 — [Every Dead Link in Your Outreach Is a Candidate You Paid For and Lost]()
 Dead job links in outreach: one agency's 1,657 messages produced 232 clicks (14%) on filled roles, 31 reached the ATS and 2 were hired after a redirect page; promotes the author's own free tool Shorthop.
@@ -129,7 +153,13 @@ Company: Full Stack Recruiter
 Tags: recruitment marketing, employer branding, employer storytelling, recruiter workflow, building ai tools, prompt engineering, recruiter productivity
 File: `transcripts/Full Stack Recruiter/2026-07-14-the-linkedin-posts-you-remember-are-lying-to-you.md`
 
-## PromptMates Newsletter (23 episodes)
+## PromptMates Newsletter (24 episodes)
+
+### 2026-11-23 — [Anthropic grew revenue 86x. Staff grew only 5x]()
+Anthropic's IPO prospectus as a hiring document (about 5,300 staff from about 940, revenue up 86 times, roughly 1% regrettable attrition); an HBS paper finding retention models no better than chance at another employer; EvenUp's home-built candidate portal; Greenhouse on real candidates rejected as fake; Ashby AI Interviewer and Slack agents; Jack & Jill sponsored.
+Company: PromptMates Newsletter
+Tags: ai screening, ai interviewing, ai bias, building ai tools, candidate experience, retention, candidate fraud, rec tech, talent market data, equity
+File: `transcripts/PromptMates Newsletter/2026-11-23-anthropic-grew-revenue-86x-staff-grew-only-5x.md`
 
 ### 2026-11-16 — [Recruiter demand is at a record high]()
 TrueUp: 2,857 open tech recruiter jobs, up 323% from 676, while US engineering hires sit below half the 2022 peak; JFrog AccuraSoftHire fake employer; UK pay-in-ads pledge (Indeed: 58% of UK postings show pay); OpenAI CPO on recruiters as agent managers; Grok Bot hiring admin (Juicebox sponsored).
@@ -269,7 +299,13 @@ Company: PromptMates
 Tags: ai agents, building ai tools, claude code, recruiter workflow, ai bias, outbound sourcing, ai screening, context engineering, candidate fraud, deepfake candidates
 File: `transcripts/PromptMates Newsletter/2026-06-16-rebuilding-your-talent-team-around-ai.md`
 
-## RecOps Collective (19 episodes)
+## RecOps Collective (20 episodes)
+
+### 2026-11-26 — [Week of November 23rd, 2026]()
+Thanksgiving week issue with a short thank-you note in place of a lead essay; awards nominations close 4 December; the weekly list of articles and podcasts, vendor updates (Findem, HiPeople, Honeit, iCIMS, Metaview), events into mid December and six recops jobs.
+Company: RecOps Collective
+Tags: recruiting operations, rec tech, ai agents, ai sourcing, interviewer training, talent density, talent market data, recruiting enablement
+File: `transcripts/RecOps Collective/2026-11-26-week-of-november-23rd-2026.md`
 
 ### 2026-11-20 — [Week of November 16th, 2026]()
 Lead piece on how Compensation prices skills in a confidential internal study and what a candidate-facing "dynamic pricing" offer calculator could do; plus awards nominations (close 4 December) and the weekly list of articles, vendor updates (Brighthire, Dover, Draup, Greenhouse, Juicebox, Metaview), events and recops jobs.
@@ -399,7 +435,19 @@ Company: Remade.md
 Tags: ai agents, ai sourcing, context engineering, building ai tools, ai upskilling, ai strategy, recruiting operations, talent intelligence, recruiter workflow
 File: `transcripts/Remade.md/2026-07-20-stop-tokenmaxxing-start-roi-maxxing.md`
 
-## TA Unboxed (25 episodes)
+## TA Unboxed (27 episodes)
+
+### 2026-11-27 — [What did you improve this quarter?]()
+Darren Bush argues continuous improvement should be a behaviour, not a department: everyone in hiring picks one thing to improve each quarter using three questions (Simpler, Better, Different), leaders make room for it, and a three-question quarterly review makes it visible without turning it into a KPI; Metaview fillmore sponsored.
+Company: TA Unboxed
+Tags: recruiting operations, ta leadership, recruiting enablement, candidate experience, candidate communication, recruiter productivity, skills-based hiring, stakeholder management
+File: `transcripts/TA Unboxed/2026-11-27-what-did-you-improve-this-quarter.md`
+
+### 2026-11-24 — [Why is TA is the home of the workaround?]()
+Darren Bush on hiring workarounds (approvals chased in chat, feedback that never reaches the ATS) as the reason TA reporting cannot see the work: ask recruiters to log every workaround for a week, then ask four questions of each before simplifying, connecting tools and automating; Pinpoint sponsored and plugged in the body.
+Company: TA Unboxed
+Tags: recruiting operations, recruiting metrics, hiring manager alignment, stakeholder management, recruiter workflow, rec tech, ai agents, recruiter productivity
+File: `transcripts/TA Unboxed/2026-11-24-why-is-ta-is-the-home-of-the-workaround.md`
 
 ### 2026-11-20 — [Is sourcing about to make a big comeback?]()
 Darren Bush argues AI-inflated application volume is bringing sourcing back: test 20% of sourcing tech budget on alternatives to LinkedIn Recruiter, source before the advert (market map, ATS rediscovery, networks), and revive Glen Cathey's meta-sourcing; Metaview fillmore sponsored.

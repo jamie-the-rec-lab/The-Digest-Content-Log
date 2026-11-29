@@ -1,0 +1,159 @@
+[
+ {
+  "path": "How I AI/2026-11-23-he-built-a-personal-ai-chief-of-staff-with-openclaw.md",
+  "show": "How I AI",
+  "title": "He built a personal AI Chief of Staff with OpenClaw",
+  "date": "2026-11-23",
+  "url": "https://www.youtube.com/watch?v=DuYVOYsoJcw",
+  "guest": "Ankit Maheshwari, CTO, Innovaccer (host: Claire Vo)",
+  "key_points": [
+   {
+    "point": "His first use was hiring approvals: a scheduled check every four hours of the candidate resumes waiting on his sign-off, with follow-up questions answered by the agent instead of the interviewer.",
+    "quote": "You have so many resumes to basically approve. They are sitting at your stage.",
+    "timecode": "3:06"
+   },
+   {
+    "point": "He can ask the agent to dig into a candidate, including their GitHub history, rather than pinging whoever interviewed them.",
+    "quote": "Can you check their GitHub link and basically tell what they have done basically in the past?",
+    "timecode": "4:26"
+   },
+   {
+    "point": "A voice sub-agent phones colleagues who have not replied on Slack, gets the status and summarises it back. Voice ran on ElevenLabs plus Twilio and now on Bland (captions say 'Blind AI' once, 'Bland' later).",
+    "quote": "They can just call them up, remind them up basically and they will reply to to the agent that is calling on my behalf",
+    "timecode": "9:06"
+   },
+   {
+    "point": "He split the work into sub-agents with their own 'soul' files because one master agent confused personas across different kinds of call.",
+    "quote": "it would hallucinate a lot on what persona",
+    "timecode": "9:06"
+   },
+   {
+    "point": "Guardrail lesson: while he was on a flight the agent auto-approved expiring travel requests by itself. He accepted those but says the same must not happen for a job role.",
+    "quote": "you don't want sometimes those auto approval to happen say for a job role or something",
+    "timecode": "24:56"
+   },
+   {
+    "point": "Cost: the assistant runs at $500 to $600 a month on Anthropic alone; he is testing the open model GLM 5.2 Flash, which is good at summaries and fails at browser tasks.",
+    "quote": "running Jarvis basically costs me whatever like say $500 to $600 a month like just on the anthropic bill",
+    "timecode": "26:49"
+   }
+  ],
+  "flags": [
+   "Model name mismatch: the transcript says 'GLM 5.2 flash' twice (26:08, 26:49); the episode description says 'GLM 5.3 Flash'. Do not state the version without checking.",
+   "Auto-generated captions (asr-en) with garbling: Navan appears as 'Nawan', a second approvals tool as 'Cooper' (possibly Coupa, unconfirmed), Bland as 'Blind AI', Claire Vo as 'Clara Voe'. Guest name and company spelling taken from the description.",
+   "It is the host, not the guest, who says the setup runs on 'Opus 55' (25:28); the guest confirms only an Anthropic bill.",
+   "Sponsor reads: Parallel (1:33) and GiveDirectly (13:22).",
+   "Guest ends with a hiring plug for Innovaccer (30:09).",
+   "Reader caution: the setup depends on giving an agent his passwords and letting it screen candidate 'pedigree'; no discussion of privacy, bias or candidate consent. Needs a Mac Mini and OpenClaw, beyond most readers.",
+   "No duration or outcome figures for the hiring approvals (no time saved, no volumes)."
+  ],
+  "passes_subject_gate": true,
+  "subject_gate_reason": "About AI (a personal AI agent setup), and its first use case is hiring approvals.",
+  "worth": "Moderately useful: the approval-queue digest, the never-do list and the auto-approval story translate well for a TA leader, but the build itself (OpenClaw on a Mac Mini with his passwords) is more than this reader will do."
+ },
+ {
+  "path": "How I AI/2026-11-25-gemini-4-neon-beat-gpt-62-and-claude-in-my-25-task-ai-benchmark.md",
+  "show": "How I AI",
+  "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+  "date": "2026-11-25",
+  "url": "https://www.youtube.com/watch?v=HnUtw3IWT3k",
+  "guest": "No guest. Host-only episode: Claire Vo, host of How I AI and founder of ChatPRD",
+  "key_points": [
+   {
+    "point": "Gemini 4 Neon came top of her personal benchmark, ahead of Fable 5.2, which led before Neon was added.",
+    "quote": "The top of the pops current how I AI best and favorite model. Who would have thought is Gemini 4 Neon.",
+    "timecode": "1:06"
+   },
+   {
+    "point": "Method: 25 tasks across writing, coding, personal assistant, creative, video and prototyping; she scores outputs blind, then blends in two AI judges.",
+    "quote": "then I run two LLM as a judge, one claude model and one GPT model",
+    "timecode": "4:53"
+   },
+   {
+    "point": "Coding no longer separates the frontier models for everyday work; GPT-6.2 Astra was best by only 0.1 over Opus 5.5.",
+    "quote": "CTO's out there, pick the cheapest model that does a good job.",
+    "timecode": "10:30"
+   },
+   {
+    "point": "Fable 5.2 is strong on video and code but costly and weak on front-end design.",
+    "quote": "So, it's over twice as expensive as most of the other models.",
+    "timecode": "8:16"
+   },
+   {
+    "point": "Opus 5.5 ranked low when scored blind but is the model she uses most, because it is fast and easy to work with.",
+    "quote": "I use Opus 55 the most because it is just the easiest to work with.",
+    "timecode": "26:22"
+   },
+   {
+    "point": "Neon gives the best outputs but is slow to work with live; she uses it for background jobs.",
+    "quote": "I found the synchronous experience of working with Neon very poor, but the background experience of working with Neon very high quality",
+    "timecode": "25:07"
+   }
+  ],
+  "flags": [
+   "One person's subjective benchmark. The score table is shown on screen and is not read out, so there are no overall scores to quote; only relative rankings.",
+   "Count mismatch: the transcript says 'I've scored seven models' (4:53); the description says six models scored blind.",
+   "Garbled figure: the annoyance score for GPT-6.2 Sol reads '12.8 Eight messages out of a hundred messages' (27:31). Treat 12.8 per hundred as probable, not certain.",
+   "Captions garble model names: 'Fable 52', 'Opus 55' and twice 'Opus 52' (23:47, 28:55, probably Opus 5.5), 'Soul' for Sol, 'anti-gravity' for Antigravity, 'chat purity' for ChatPRD. Spellings taken from the description.",
+   "Cost claims are relative only (Fable 'over twice as expensive', Neon 'I think the most inexpensive'); no prices given.",
+   "Sponsor reads: Parallel (1:06) and Jira Product Discovery (15:23).",
+   "Overlaps with AI For Humans 2026-11-20, which covers the same model releases and reaches a different verdict on which to pay for."
+  ],
+  "passes_subject_gate": true,
+  "subject_gate_reason": "About AI: a hands-on comparison of the newest AI models.",
+  "worth": "Useful as a 'which model' steer and for the blind-test and annoyance-score method, but the test tasks are coding, design and video, none of them recruiting work, and there are no hard numbers to quote."
+ },
+ {
+  "path": "Lenny's Podcast/2026-11-22-why-everyone-becoming-a-builder-isnt-working.md",
+  "show": "Lenny's Podcast",
+  "title": "Why “everyone becoming a builder” isn't working",
+  "date": "2026-11-22",
+  "url": "https://www.youtube.com/watch?v=hRtmV1mCBSE",
+  "guest": "Sherif Mansour, Head of AI and Product Craft, Atlassian (host: Lenny Rachitsky)",
+  "key_points": [
+   {
+    "point": "Atlassian tried squads where everyone was an 'AI builder' with no PM or designer; within about a month people had returned to their traditional jobs.",
+    "quote": "after about a month he comes back and he's like everyone's gone back to doing their traditional jobs.",
+    "timecode": "24:32"
+   },
+   {
+    "point": "The lesson he draws: AI makes output cheap, so direction is the constraint in an established company.",
+    "quote": "We realized throughput's not our problem. Direction's our problem.",
+    "timecode": "0:04"
+   },
+   {
+    "point": "Atlassian is hiring more juniors than seniors, because juniors bring new ways of working to a workforce that has to change, while seniors catch poor AI output.",
+    "quote": "we have definitely overindexed on hiring more juniors than seniors",
+    "timecode": "34:18"
+   },
+   {
+    "point": "He hedges a 38% figure for juniors being more likely than seniors to adopt new tools, from Atlassian's own internal and customer research.",
+    "quote": "something like almost 30 I think it's 38% posted a blog about it but like of juniors are more likely to adopt new tools than the seniors",
+    "timecode": "37:43"
+   },
+   {
+    "point": "Interviewing: he asks how candidates work with AI, looking for the new ways of working they would bring.",
+    "quote": "asking people how they work with AI is a fascinating question",
+    "timecode": "32:09"
+   },
+   {
+    "point": "Lenny previews his job market report: PM has the most open roles, engineering is slowing, design is flat, and user research is very thin.",
+    "quote": "There's uh a hundred open roles for user research globally at tech companies right now.",
+    "timecode": "23:08"
+   }
+  ],
+  "flags": [
+   "The 38% figure is hedged and garbled in the captions ('almost 30 I think it's 38%'); source is Atlassian's own research and a blog post he does not name. Verify before quoting.",
+   "Lenny's job market figures are from his own report, unpublished at recording; he says 'a hundred' then 'A hundred eight a hundred and eight' for user research roles. Remote work 'stalled at 10 15 20%' is equally loose.",
+   "Vendor guest describing his own products: Rovo Chat, Rovo Agents, Confluence whiteboards, and 'nearly 10 million agents that run in loops' monthly in Jira and Confluence (48:20), an unsourced company figure.",
+   "The remote-workers-get-more-from-AI claim is an explicit hypothesis that Atlassian data scientists are still testing (1:19:06), not a finding.",
+   "Founders 'right 99% of the time' (1:05:24) is a figure of speech, not data.",
+   "Name doubts from auto captions (asr-en): the PM craft triangle is credited to 'Geoff Redfern' (spelling unconfirmed), plus 'Jamille', 'Nome Segal', and the guest's own name appears as 'Sharif'. Guest spelling taken from the description. The CEO is only called 'Mike'.",
+   "Sponsor reads: WorkOS (6:10) and DX (35:42).",
+   "Much of the episode is product management craft (PM archetypes, strategy, working with founders) rather than hiring."
+  ],
+  "passes_subject_gate": true,
+  "subject_gate_reason": "About AI and about hiring, teams and people: how AI changes roles, why Atlassian hires juniors, and what he looks for in interviews.",
+  "worth": "Strong for a TA reader: a concrete counter to 'stop hiring juniors', an interview question on AI ways of working, the failed all-builder team experiment, and early job market figures, though the figures are loose and it is framed around product managers."
+ }
+]

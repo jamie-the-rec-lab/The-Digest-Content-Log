@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Host:** Ben Sesser, Chris Abbass and Tracy St. Dic, three talent leaders including a former CFO (Ben) and a Zapier talent leader who reports to its CFO/COO (Tracy)  ·  **Show:** The Debrief, 24 Nov 2026
+**Tags:** stakeholder management, headcount planning, ta leadership, recruiting metrics, quality of hire, talent intelligence, ai market research, global hiring, capacity planning
+
+**When to use this:** You are handed a headcount plan after it is locked, or your budget conversations with finance keep collapsing into cost per hire.
+
+**Big idea:** A CFO already knows what a role costs, so talent earns influence by explaining why the role matters to the business and by bringing market knowledge that finance does not have.
+
+**Frameworks & plays:**
+- Vet every headcount request with Zapier's "four Bs" before it reaches finance. Show that the team cannot automate the role, borrow the capacity or build it internally, and only then make the case to buy.
+- Bring talent market evidence finance cannot see. Tracy took her CFO data on how long and how hard forward deployed engineers are to recruit and where Zapier is competitive, then they proposed alternative, lower cost routes to the sales leaders together.
+- Start from the CFO's worry. Ben says a CFO hears the same request as a threat to gross margin and cost of sales, so pitch how to hit the goal without hurting margin.
+- If you are not in the room, run a "skip level road show" across engineering, product and sales. Tracy also joins "BVA meetings", meaning budget versus actuals, or reads the transcripts.
+- Argue quality of hire with a story. Ben compares the best engineer with an average one and claims "a 5x difference" in enterprise value created.
+- When you lack data, tell finance which data you need, why it is missing and what you would do about it.
+
+**Tools & prompts:**
+- Feed QBRs and MBRs into an AI tool and ask "what are the one, two, three things that, you know, the CFO might be thinking about?" before a meeting.
+- One host pulled every interview record through the BrightHire MCP and analysed it with AI to work on a business problem, and says a CSV export from your ATS works the same way.
+- Ben recommends building a financial model of your own business, with Claude if needed, and learning how enterprise value is calculated.
+
+**Contrarian take:**
+- Ben, a former CFO, says leading with cost savings, time to hire and efficiency undermines the relationship, because a good CFO treats cost as "one KPI" and is a strategist first.
+
+**Steal this (do tomorrow):**
+- Run your next role request through the four Bs and write one line on what the hire unlocks.
+- Put your next idea into a spreadsheet before pitching it. Chris says he often found "it was a stupid idea" once he did.
+<!--/SUMMARY-->
+
 # What Your CFO Actually Wants From Talent | The Debrief
 
 - **Podcast:** The Debrief

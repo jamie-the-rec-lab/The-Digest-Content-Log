@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Sherif Mansour, Head of AI and Product Craft at Atlassian, who has spent 17 years there and oversees how the company hires and develops product managers  ·  **Show:** Lenny's Podcast, 22 Nov 2026
+**Tags:** product management, hiring, careers, team building, leadership, management, ai, ai agents, future of work
+
+**When to use this:** Someone tells you AI means you no longer need juniors, specialists or separate roles, or you are deciding what to look for when hiring into a team that has to change how it works.
+
+**Big idea:** Mansour argues that AI makes output cheap, so in an established company the scarce thing is direction and shared context, which is why specialists and juniors still earn their place.
+
+**Frameworks & plays:**
+- Test the idea that everyone becomes a builder before you reorganise. Atlassian ran squads with no product manager or designer roles where everybody built with AI, and after about a month people had returned to their usual jobs because "throughput's not our problem. Direction's our problem."
+- Hire juniors to change how an established team works. He says juniors bring new ways of working but cannot spot poor AI output, while seniors "can pick AI slop a mile away", so Atlassian has "overindexed on hiring more juniors than seniors".
+- Run an AI builder week. Every function stops normal work for the same week to experiment with AI, and he sees juniors demoing tools while seniors concentrate on quality checks.
+- Ask candidates how they work with AI and push past "I use it to summarize stuff". He is looking for what new way of working the person would bring to the team.
+- Sort candidates with one question, "what's your favorite product and what will you do to make it better". A general manager type answers with market size, a scientist with a hypothesis to test, and an artist with a picture of the experience.
+- When a senior leader gives an opinion, ask "who owns this decision?" and how strongly they hold it.
+
+**Data & benchmarks:**
+- Mansour cites a figure of 38%, which he hedges, for juniors being more likely than seniors to adopt new tools in Atlassian's internal and customer research, while seniors get better quality from the tools they use.
+- Host Lenny Rachitsky, previewing his own tech job market report, says product management has the most open roles of any role, engineering openings are slowing, design is flat, and user research has only about a hundred open roles globally at tech companies.
+
+**Contrarian take:**
+- Mansour says "PMs are some of the worst solution designers in the world", because access to a tool does not make you an expert, and AI amplifies weaknesses as well as strengths.
+- He has an untested hypothesis that remote staff get more out of AI than co-located staff because they write more down.
+
+**Steal this (do tomorrow):**
+- Add a question on how the candidate works with AI to your interview guide and probe for a specific recent example.
+- Pair a junior and a senior on one AI experiment, with the junior finding the tool and the senior judging the output.
+<!--/SUMMARY-->
+
 # Why “everyone becoming a builder” isn't working
 
 - **Podcast:** Lenny's Podcast

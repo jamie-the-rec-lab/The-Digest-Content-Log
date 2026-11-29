@@ -28,3 +28,6 @@
 {"at": "2026-11-29T10:23:05", "kind": "index", "collection": "podcasts", "items": 779, "missing": 9, "blocks": 182, "warnings": []}
 {"at": "2026-11-29T10:23:05", "kind": "index", "collection": "tech", "items": 260, "missing": 5, "blocks": 95, "warnings": []}
 {"at": "2026-11-29T10:23:05", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-11-29T10:26:30", "kind": "index", "collection": "newsletters", "items": 97, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-11-29T10:27:26", "kind": "index", "collection": "tech", "items": 260, "missing": 2, "blocks": 98, "warnings": []}
+{"at": "2026-11-29T10:27:55", "kind": "index", "collection": "tech", "items": 258, "missing": 0, "blocks": 98, "warnings": []}

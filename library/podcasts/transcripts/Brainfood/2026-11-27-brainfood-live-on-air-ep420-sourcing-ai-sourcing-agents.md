@@ -1,3 +1,34 @@
+<!--SUMMARY-->
+## Actionable summary
+**Host:** Hung Lee, host of Brainfood Live On Air, with co-host and sponsor Mark Chaffey, CEO of Archer (formerly hackajob), and sourcing practitioners from Adobe, Datadog and Jane plus trainer Alla Pavlova  ·  **Show:** Brainfood, 27 Nov 2026
+**Tags:** ai sourcing, ai agents, sourcing, outbound sourcing, building ai tools, context engineering, ai governance, rec tech, talent pools, in-person sourcing
+
+**When to use this:** You are deciding whether to buy an AI sourcing agent or build your own, and you need to know where the legal risk sits.
+
+**Big idea:** Sourcing work has moved from running searches to feeding agents context and judging what they return, and the safest place to use AI is before a person has applied.
+
+**Frameworks & plays:**
+- Keep a "taste file", as Datadog's senior sourcer does. Judge every batch of 10 profiles an agent returns, tell it what is good, what is bad and why, then carry that rules file into the next search.
+- Recalibrate deep into a search, because the same sourcer finds the hard requirements "tend to soften" by the 10th page of agent results.
+- Point an agent at the candidates already in your ATS before paying for new ones. Mark Chaffey calls this "the biggest untapped talent pool inside TA".
+- Source niche researchers from published papers by working through authors and co-authors, then their public social profiles, with a web-scraping agent.
+- Build an agent that writes iterative Boolean strings and review them as an engineer reviews code. Adobe's EMEA sourcing lead uses this to cover a small market "grid by grid" and tells the agent to use approved sites only and "cite every single point".
+- Check whether an obscure location is commutable by gathering 20 to 40 Reddit threads on that commute and asking an agent to summarise the sentiment.
+- Keep AI "pre-apply". Archer handles discovery and engagement, the candidate consents to go forward, and the agent does not touch how the employer treats the application in the ATS.
+
+**Data & benchmarks:**
+- These are Archer's own figures, stated by its CEO: 16,000 live jobs across the US, UK and India, candidates "5x more likely" to get an interview than by applying direct, and 54% of introductions at one top talent brand had never applied there before.
+- Across 10 years of selling a sourcing tool, Chaffey saw the same adoption in a team of 10: two logged in daily, two hated it and six never logged in.
+
+**Contrarian take:**
+- Alla Pavlova advises recruiters not to build their own sourcing agents, and says there is "a high demand for sourcing but very low demand for sourcers".
+- Adobe's sourcing lead warns that an agent which ranks a candidate without being asked creates EU AI Act exposure, because that ranking can surface in a GDPR data request.
+
+**Steal this (do tomorrow):**
+- Start a taste file on your next search and reuse it on the one after.
+- Ask your legal team which AI tools are approved before any agent scores or ranks people.
+<!--/SUMMARY-->
+
 # Brainfood Live On Air   Ep420   Sourcing & AI Sourcing Agents
 
 - **Podcast:** Brainfood

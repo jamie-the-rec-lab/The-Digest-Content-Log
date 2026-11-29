@@ -1,3 +1,29 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Anna Savage, CHRO at Form3, a remote-first real-time payments company that hires engineers worldwide and has built AI and fraud checks into each hiring stage  ·  **Show:** Recruiting Future, 24 Nov 2026
+**Tags:** candidate fraud, interview cheating, candidate ai tools, take-home assessments, interview design, candidate experience, interviewer training, engineering hiring, global hiring
+
+**When to use this:** Your take-home tasks and presentations all come back polished and you can no longer tell whose work is real, especially when hiring remotely.
+
+**Big idea:** Once AI can write the application and the assignment, the written work proves little, so the live conversation where a candidate is taken off script becomes the real assessment.
+
+**Frameworks & plays:**
+- Treat a submitted test or presentation as the start of the assessment, then make the candidate bring it to life live. For one head of business performance role Form3 received "four or five superb presentations", and one candidate "just couldn't do that at all" when asked to talk theirs through.
+- Give recruiters and hiring managers a set routine to "take them off script". At Form3 that means adding extra information verbally or face to face and watching how the candidate responds.
+- Redefine the recruiter as "a part recruiter" and "a part verifier", and teach the team the tells Savage lists: an inability to go off script, delayed responses, super polished CVs and slight changes in names.
+- Put a check at every stage and require at least one live conversation on top of normal background checks.
+- Train hiring managers after the talent team, enough to spot the key signs, and keep the real verifying expertise in talent acquisition.
+- In a tech test, judge how well the candidate uses AI, not whether they use it. Probe, ask them to diagnose problems aloud and add new information part way through.
+
+**Contrarian take:**
+- Savage says "don't just ban AI" in assessments. She also warns that becoming "too HR police" about fraud spoils the process for the majority of candidates, who are genuine.
+- Her rule for AI on the employer side is that "humans should actually own the decision and AI should support it".
+
+**Steal this (do tomorrow):**
+- Add a live follow-up to your next take-home task where the interviewer changes one piece of information and asks the candidate to rework their answer out loud.
+- Write down the tells your recruiters already look for and share the list with hiring managers before their next interview.
+<!--/SUMMARY-->
+
 # Ep 842: Why AI Is Making Hiring More Human
 
 - **Podcast:** Recruiting Future

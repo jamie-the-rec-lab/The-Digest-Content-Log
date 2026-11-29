@@ -1,0 +1,201 @@
+[
+  {
+    "path": "Brainfood/2026-11-27-brainfood-live-on-air-ep420-sourcing-ai-sourcing-agents.md",
+    "show": "Brainfood",
+    "title": "Sourcing & AI Sourcing Agents",
+    "date": "2026-11-27",
+    "url": "https://www.youtube.com/watch?v=nIEUOM7wE3I",
+    "guest": "Panel, no single guest. Host Hung Lee. Co-host and show sponsor Mark Chaffey, co-founder and CEO of Archer (formerly hackajob). Panellists: Jason Hughes, talent acquisition manager at Jane (Canadian healthcare software, Vancouver); Varun Reddy, senior technical sourcer at Datadog (AI research lab); Alla Pavlova, sourcing trainer and practitioner; Kish Lakani, who leads sourcing for Adobe EMEA. Roles are as each person stated them on air; the episode description names nobody, so spellings are from captions and unconfirmed.",
+    "key_points": [
+      {
+        "point": "Mark Chaffey's first of four shifts: sourcing agents now run the whole front end (outreach, qualifying, checking the person is real, then the introduction) rather than handing over a list of profiles. Vendor view, he sells one.",
+        "quote": "nobody should be using a sourcing tool where you are logging in and writing searches anymore",
+        "timecode": "5:38"
+      },
+      {
+        "point": "Rediscovering people already in the ATS is the most overlooked sourcing channel, and a good job for an agent rather than a human.",
+        "quote": "I still think the biggest untapped talent pool inside TA is candidates that already exist inside your ATS.",
+        "timecode": "6:38"
+      },
+      {
+        "point": "Datadog's senior sourcer builds his own web-scraping agents for AI researchers (papers, authors, co-authors) and judges every batch of 10, saving the rules as a reusable 'taste file' he moves from search to search.",
+        "quote": "I call it my taste file. So I can transfer that from one agent to another",
+        "timecode": "36:35"
+      },
+      {
+        "point": "Adobe's sourcing lead on why they cannot freely build: any AI used to assess goes through legal, and an agent that ranks a candidate unprompted creates EU AI Act exposure that a GDPR data request can surface.",
+        "quote": "let's say you haven't told your agent to do something, but it's still gone ahead and by deduction ranked a candidate. And let's say this candidate by chance does a GDPR pull for your data and sees this ranking. Automatically, you're landing in hot water.",
+        "timecode": "40:57"
+      },
+      {
+        "point": "Archer's answer to the ranking risk is to keep AI 'pre-apply': discovery and engagement only, the candidate consents to go forward, and the employer handles the application.",
+        "quote": "Once that candidate then lands inside the ATS, Archer is not touching how the company treats that application.",
+        "timecode": "44:52"
+      },
+      {
+        "point": "Alla Pavlova's read of the market for sourcers, alongside her advice not to build your own agents and to experiment with the ones on the market instead.",
+        "quote": "There's a high demand for sourcing but very low demand for sourcers.",
+        "timecode": "31:48"
+      }
+    ],
+    "flags": [
+      "Mark Chaffey is co-host, the show's sponsor (Hung thanks him 'for sponsoring the show') and CEO of Archer, the product discussed and promoted throughout, including a 30-day free trial plug. Every Archer figure is the vendor's own, unsourced claim: '12 billion tokens a day', 'about 16,000 jobs' across US, UK and India, candidates '5x more likely to get an interview', '54% of Archer's introductions had never applied to that company before' (one unnamed customer), customers 'Google, Sierra, Barclays', more candidate sign-ups since launch 'than the prior five years' combined.",
+      "Fundraise: Chaffey says 'a $10 million fund raise last week'; Hung then calls it '10 million quid'. Use dollars, as stated by the CEO, or leave the currency out.",
+      "Name spellings are from auto-captions and not confirmed by the description, which names nobody. Captions give 'Mark Chaffy' (used here as Chaffey), 'Hacker Job' (used here as hackajob), 'Jason Juice' once and 'Jason Hughes' three times, 'Vun Ready' / 'Verun' / 'Varun' (used here as Varun Reddy), 'Kish Lakani', 'Allah' / 'Ala' / 'Alla Pavlova', 'Data Dog' (Datadog), 'Adobe Imia' (taken as Adobe EMEA). Check each before printing a name. 'Archer' is the caption spelling of the product; not confirmed.",
+      "Jason's employer is given only as 'a company called Jane', a Canadian healthcare software company headquartered in Vancouver. Do not expand the name.",
+      "Legal claims are panellists' opinions, not advice: Chaffey says hiring is 'one of like the six core categories that the EU AI act is calling out', cites 'two big class action lawsuits in the US with work day and eightfold', and says of AI ranking applications 'the legislation is basically going to say that's illegal'. Hung argues scraping public data should be fine and invites GDPR experts to correct him. None of this is sourced.",
+      "Chaffey mentions an advert at JFK for 'Grockbot' ranking applications; the product name is a caption rendering and unclear. Kish credits 'Arena' with teaching him iterative sourcing; who that is cannot be confirmed from the transcript.",
+      "Captions mix 'FDE', 'FTEE' and 'FFTD' for forward deployed engineers. First 5 minutes are pre-show chat and sound checks. No speaker labels, so attribution is from context (each panellist is introduced by name before speaking).",
+      "The episode description is cut off mid-sentence and describes themes (response rates, 'who won, who lost') that the panel did not actually cover in any detail."
+    ],
+    "worth": "Useful and fairly practical for in-house sourcers, though a third of it is a sponsor pitch. Most useful takeaway: keep AI on the discovery side and out of ranking (Adobe's legal guardrail and Archer's 'pre-apply' stance agree), and keep a reusable 'taste file' of your verdicts so each agent search starts calibrated."
+  },
+  {
+    "path": "Recruiting Future/2026-11-24-ep-842-why-ai-is-making-hiring-more-human.md",
+    "show": "Recruiting Future",
+    "title": "Why AI Is Making Hiring More Human",
+    "date": "2026-11-24",
+    "url": "https://www.youtube.com/watch?v=GH7Avr4xRjM",
+    "guest": "Anna Savage, CHRO at Form3 (real-time payments, remote first). Host Matt Alder.",
+    "key_points": [
+      {
+        "point": "The screening question has changed from whether an application is good to whether a real person wrote it, because candidates can now apply in minutes with a CV drafted outside their own knowledge.",
+        "quote": "is it written by a real person",
+        "timecode": "3:44"
+      },
+      {
+        "point": "Worked example: for a head of business performance role, four or five slick presentations came in, and one candidate could not discuss their own once they met.",
+        "quote": "it was superb presentation but it was obviously so AIdriven that when we actually met and got them to sort of bring that to life, talk about it, the candidate just couldn't do that at all",
+        "timecode": "6:55"
+      },
+      {
+        "point": "Recruiters at Form3 are now expected to verify as well as recruit, watching for named tells: unable to go off script, delayed responses, super polished CVs, slight changes in names.",
+        "quote": "You are a part recruiter, but you're now a part verifier.",
+        "timecode": "8:52"
+      },
+      {
+        "point": "The process change: every presentation or exercise is followed by a live step where the recruiter or hiring manager takes the candidate off script and adds new information.",
+        "quote": "we basically say you have to take them off script. You have to give them extra information in the verbal or face to face piece to see how they respond to that.",
+        "timecode": "9:59"
+      },
+      {
+        "point": "The balance: most candidates are genuine, and a process built on suspicion damages the experience for them.",
+        "quote": "you have to be careful not to be suspicious of everybody",
+        "timecode": "9:59"
+      },
+      {
+        "point": "Her advice to other employers: know exactly how AI is used in your hiring, redesign assessments rather than banning AI, and train hiring managers as well as the TA team.",
+        "quote": "rethinking assessments and how you do your assessment process, but don't just ban AI",
+        "timecode": "14:40"
+      }
+    ],
+    "flags": [
+      "No hard numbers. Savage says Form3's suspected fraudulent applications are 'slightly higher than the known averages' but gives no figure and adds 'those figures are very difficult to quantify'. Do not attach a number.",
+      "The off-script process 'has got an acronym' which she does not name. Do not supply one.",
+      "Two sponsor reads in the body, not editorial: Pinpoint (ATS) at 0:00 and Pebble (global hiring) at 10:53. The only price in the episode, '$399 a month per employee', is from the Pebble advert.",
+      "Caption errors: 'Form 3' (description spells it Form3), 'Markx and Spencer' (her former employer, Marks and Spencer), 'going off pie' (off piste). Her background as stated: over 20 years in HR at Marks and Spencer, then six years at a fintech startup she does not name.",
+      "Short episode (19 minutes) with no speaker labels; the host's questions and her answers sometimes run together in one paragraph.",
+      "The episode description is cut off mid-sentence and its links are broken (about:invalid)."
+    ],
+    "worth": "Practical but light: a clear, copyable process change from an in-house CHRO, with one good worked example and no data. Most useful takeaway: never judge a take-home or presentation on the document alone; follow it with a live step where you add new information and take the candidate off script."
+  },
+  {
+    "path": "Recruiting Future/2026-11-27-ep-843-building-collective-ai-fluency.md",
+    "show": "Recruiting Future",
+    "title": "Building Collective AI Fluency",
+    "date": "2026-11-27",
+    "url": "https://www.youtube.com/watch?v=mO9UgJwF-Y4",
+    "guest": "Diane Sadowski-Joseph, Co-Founder of Clarinet, a firm that helps organisations adopt AI and get value from it. Host Matt Alder.",
+    "key_points": [
+      {
+        "point": "Her definition of AI skill worth hiring for is 'decision grade fluency': not knowing which buttons do what, but understanding tools well enough to decide how to use them, including avoiding AI slop, safe use and token costs.",
+        "quote": "It's also how do you understand the tools and their capabilities enough to make good decisions about them.",
+        "timecode": "8:07"
+      },
+      {
+        "point": "How to assess it in hiring: let candidates use AI on a take-home task, then have them walk through exactly how they used it and where they overruled it.",
+        "quote": "Feel free to use AI in the assignment, but I want to walk me through how you did it. Walk me through what you did, like what did you use? What did you prompt? What did you pull in? Where did you exert judgment?",
+        "timecode": "9:46"
+      },
+      {
+        "point": "Individual skill does not add up to team capability. Collective use needs agreed ways of working and shared, accurate data sources.",
+        "quote": "a bunch of people who are good at scoring does not make for a winning team because a winning team is about collective efficiency",
+        "timecode": "10:51"
+      },
+      {
+        "point": "Shadow AI is the main data leakage risk, and it comes from people who lack permission or feel unsafe, so psychological safety is a business requirement.",
+        "quote": "it's about the fact that you've got someone using it on their phone because they have not been given permission or they're scared",
+        "timecode": "15:06"
+      },
+      {
+        "point": "The '30% question' for every leader: make concrete what the team would do with freed capacity, so people can see what replaces the work AI takes.",
+        "quote": "if your team had 30% more capacity, what would you do with it?",
+        "timecode": "16:15"
+      },
+      {
+        "point": "Her priority for 2027 is fluency for leaders first, and where candidates lack it, hire for openness and fast learning.",
+        "quote": "So decision- grade fluency for your leaders in your organization, I think should be priority number one for 2027",
+        "timecode": "19:07"
+      }
+    ],
+    "flags": [
+      "The guest sells this: Clarinet is an AI adoption firm and she plugs its own 'AI fluency assessment' ('I will quickly plug') as an input clients use in hiring. 'Decision grade fluency' and 'the 30% question' are her firm's own terms.",
+      "The 30% in 'the 30% question' is a hypothetical prompt, not a measured productivity gain. Do not report it as a result.",
+      "Unsourced claims made in passing: that Anthropic 'would have had to be five times the size' five years ago to build what it has, and a description of how 'claude' builds its models with layers of agents. Neither is sourced; treat as her illustration, not fact.",
+      "Sponsor read at 0:00 is Ashby (captions: 'Ashb', 'ashbq.com'), not editorial.",
+      "Name: captions give 'Sidowski Joseph' and 'Saddowski Joseph'; the description spells it Diane Sadowski-Joseph, used here. Captions also write 'clawed enterprise' for Claude Enterprise and 'decisionra' for decision-grade.",
+      "No client is named and no figures are given for any client result. Her examples (a client whose engineering output raised the load on marketing and account management) are anonymous."
+    ],
+    "worth": "Moderately practical: more framing than method, from a consultant, but two things are directly usable by in-house talent teams. Most useful takeaway: assess AI skill by letting candidates use AI on a take-home task and then making them walk through what they prompted and where they overruled it."
+  },
+  {
+    "path": "The Debrief/2026-11-24-what-your-cfo-actually-wants-from-talent-the-debrief.md",
+    "show": "The Debrief",
+    "title": "What Your CFO Actually Wants From Talent",
+    "date": "2026-11-24",
+    "url": "https://www.youtube.com/watch?v=PhqO09TL9CA",
+    "guest": "No guest. Hosts Ben Sesser (former CFO of a Series B to D venture-backed company, now a CEO), Chris Abbass and Tracy St. Dic (talent leader at Zapier, reporting to its CFO/COO). The description gives first names only (Chris, Tracy, Ben); surnames are from captions and unconfirmed.",
+    "key_points": [
+      {
+        "point": "Finance already has the cost of each role; what it needs from talent is the context for why the role matters, before deciding whether it fits the budget.",
+        "quote": "They also need to understand from us why do roles matter? And they need to know that before they decide whether it fits into the budget.",
+        "timecode": "2:15"
+      },
+      {
+        "point": "The former CFO's view: if talent cannot explain why spend creates value or is essential, a good CFO defaults to efficiency and the money goes elsewhere.",
+        "quote": "if you're not doing a good job explaining why something is going to create the most value or be essential then the capital allocation decision you know, you know, no offense to hiring or whatever, it's going to flow away.",
+        "timecode": "4:47"
+      },
+      {
+        "point": "Zapier vets headcount requests with 'the four Bs': show the role cannot be automated, borrowed or built internally before asking to buy (hire) it.",
+        "quote": "what what we at Zapier call like the four Bs. It's like buy, build, borrow, or bought.",
+        "timecode": "7:24"
+      },
+      {
+        "point": "Worked example of bringing market intelligence to finance: forward deployed engineers. Tracy showed the CFO how hard and slow they are to hire, then the two took alternative pathways to the sales leaders together.",
+        "quote": "here's what the market is showing me about how long and how difficult it is to recruit a FDE and where we may and may not be competitive.",
+        "timecode": "10:17"
+      },
+      {
+        "point": "A TA leader without a seat at the table can still build context: sit in budget versus actuals meetings (or read the transcripts), run skip-level conversations, and feed QBRs and MBRs to an AI tool to learn what finance cares about.",
+        "quote": "Like I join BVA meetings with execs which are budget versus actuals.",
+        "timecode": "24:53"
+      },
+      {
+        "point": "AI on your own hiring data surfaces things you would not look for: one host pulled all interview data via the BrightHire MCP to work on a business challenge, and says an ATS CSV export works too.",
+        "quote": "I use the Bright Hire MCP to we had a a business uh challenge. I downloaded all the information from all the interviews that we had and analyzed that with AI and built a model.",
+        "timecode": "16:55"
+      }
+    ],
+    "flags": [
+      "The statistics in the episode description ('94% of CFOs say the relationship with their HR leader matters, while only 62% actually have a strong one') are never said in the episode and have no named source. Do not use them as something the hosts said.",
+      "BrightHire is praised as a tool ('we use Bright Hire. I use the Bright Hire MCP'). Ben Sesser is, to my knowledge, BrightHire's CEO and The Debrief is BrightHire's show; the transcript does not state this (it only refers to him 'as CEO'), so confirm before describing the relationship. The speaker of the BrightHire example is not labelled; from context it is probably Chris, not confirmed.",
+      "No speaker labels. Attribution is from context: Tracy is the one who says she is at Zapier and reports to the CFO/COO; Ben is the one who says he was a CFO; Chris asks most of the questions. Some paragraphs could be misattributed.",
+      "Host surnames: captions give 'Ben Sesser', 'Chris Abass' and 'Tracy St. Deek'; the description gives first names only. 'Abbass' and 'St. Dic' are the spellings I believe are right but could not confirm from the file. Tracy's exact job title is not stated.",
+      "'Four Bs' is captioned 'buy, build, borrow, or bought'; her next sentence ('They cannot automate this role') shows the fourth is 'bot'. 'FDEs for deployed engineers' is forward deployed engineers; Ben's 'FTE like financially destructive engagement model' is a joke on FDE, not a real term.",
+      "The '5x difference' in enterprise value between a top engineer and an average one is Ben's illustration, with no source. Likewise the pilot analogy (three decisions a day, compounded over 30 days). The book he cites is 'McKinsey on valuation' as spoken; exact title not given.",
+      "No company results or figures are shared. Two AI examples are deliberately vague ('another example I can't share publicly')."
+    ],
+    "worth": "Practical for heads of talent, less so for individual recruiters: mostly advice on positioning, but with a usable framework and a real Zapier example. Most useful takeaway: before a role goes to finance, vet it with the four Bs (can it be automated, borrowed or built internally) and bring market evidence on how hard it is to hire, so you argue what the role unlocks rather than what it costs."
+  }
+]

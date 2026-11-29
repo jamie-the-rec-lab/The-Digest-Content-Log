@@ -1,0 +1,398 @@
+{
+ "date": "2026-11-29",
+ "searched": {
+  "Ashby Community": {
+   "query": "from:community@news.ashbyhq.com newer_than:14d",
+   "found": 1,
+   "new": 1,
+   "note": "November issue, dated 26 November."
+  },
+  "Data Driven Recruiter": {
+   "query": "from:data-driven-recruiter@mail.beehiiv.com newer_than:14d",
+   "found": 1,
+   "new": 1,
+   "note": "DDR86. Canonical beehiiv post link was given in the plain text body."
+  },
+  "Full Stack Recruiter": {
+   "query": "from:fullstackrecruiter@substack.com newer_than:14d",
+   "found": 2,
+   "new": 2,
+   "note": "Two issues, 22 and 28 November."
+  },
+  "Gem Newsletter": {
+   "query": "from:hello@gem.com from:\"Gem Newsletter\" newer_than:14d",
+   "found": 0,
+   "new": 0,
+   "note": "Search ran and returned no threads. No monthly issue in the window."
+  },
+  "PromptMates Newsletter": {
+   "query": "from:news@mail.promptmates.ai newer_than:14d",
+   "found": 2,
+   "new": 1,
+   "note": "\"Recruiter demand is at a record high\" (16 November) was already saved."
+  },
+  "RecOps Collective": {
+   "query": "from:recops@substack.com newer_than:14d",
+   "found": 2,
+   "new": 1,
+   "note": "\"Week of November 16th, 2026\" was already saved. The new issue has no lead essay."
+  },
+  "Remade.md": {
+   "query": "from:remadebyleandro@substack.com newer_than:14d",
+   "found": 0,
+   "new": 0,
+   "note": "Search ran and returned no threads. Latest saved issue is 2026-09-18."
+  },
+  "TA Unboxed": {
+   "query": "from:taunboxed@substack.com newer_than:14d",
+   "found": 3,
+   "new": 2,
+   "note": "\"Is sourcing about to make a big comeback?\" (20 November) was already saved."
+  }
+ },
+ "issues": [
+  {
+   "path": "Ashby Community/2026-11-26-your-talent-insights-from-ashby-this-month.md",
+   "newsletter": "Ashby Community",
+   "subject": "Your Talent Insights from Ashby This Month",
+   "date": "2026-11-26",
+   "thread_id": "1a2182751990d008",
+   "public_url": null,
+   "author": "Ashby (signed Benji Encz; sender display name Benjamin Encz)",
+   "key_points": [
+    {
+     "point": "Ashby AI Interviewer is now available on all All-in-One plans; it runs structured spoken interviews in the browser and every interview needs human review.",
+     "quote": "Your team reviews the transcript, evaluation and supporting evidence in Ashby, and every interview needs human review."
+    },
+    {
+     "point": "Ashby data: technical roles average 17.6 interviews per hire, up 52% on 2021; business roles average 11.7, up 36%.",
+     "quote": "Technical roles are averaging 17.6 interviews per hire (a 52% increase from 2021), vs. business roles averaging 11.7 interviews per hire (a 36% increase from 2021)."
+    },
+    {
+     "point": "Built In surveyed 119 job seekers: 88% used AI in the past year to find or research employers; two-thirds of AI users applied somewhere new because of it and more than half decided against applying.",
+     "quote": "Two-thirds of AI users applied to a company they hadn't previously considered because of what AI told them, and more than half decided against applying for a job after consulting it."
+    },
+    {
+     "point": "CIPD autumn Labour Market Outlook (2,051 UK employers): only 58% of private-sector employers plan to hire in the next three months; about one in four employers using AI expect it to cut headcount, 5% expect it to add staff.",
+     "quote": "found that only 58% of private-sector employers plan to hire in the next three months, close to a historic low. About one in four employers using AI expect it to cut headcount over the next year, and only 5% expect it to increase staffing."
+    },
+    {
+     "point": "AI Notetaker gets a Transcript Only mode that keeps transcripts and AI notes without storing audio or video.",
+     "quote": "Capture interview transcripts and AI notes without storing audio or video in Ashby."
+    },
+    {
+     "point": "Offer Accepted episode 79: Moniepoint built rubrics per job family and trained interviewers before piloting an AI agent that sends interviewers private feedback in Slack.",
+     "quote": "the AI agent they’re piloting reviews each interview and sends the interviewer private feedback in Slack, and why the final hiring call stays with the person in the room."
+    }
+   ],
+   "flags": [
+    "vendor-authored marketing newsletter",
+    "vendor self-promotion: product updates, 22 integration listings, Ashby One 2027 tickets, own podcast",
+    "interview-load statistic is from Ashby's own EMEA Recruiter Productivity report (2026)",
+    "Built In survey is a small sample (119), which the newsletter itself notes",
+    "no per-issue public link",
+    "links stripped, so third-party sources carry names only"
+   ],
+   "worth": "Mostly a product and partner bulletin, but the interview-load data (17.6 interviews per technical hire, up 52% on 2021) and the Built In finding that candidates ask AI about employers before applying are usable; most useful takeaway: check what AI tools say about your company before candidates reach your careers page."
+  },
+  {
+   "path": "Data Driven Recruiter/2026-11-25-ddr86-why-are-we-still-ghosting-candidates.md",
+   "newsletter": "Data Driven Recruiter",
+   "subject": "DDR86 - Why are we still Ghosting Candidates?",
+   "date": "2026-11-25",
+   "thread_id": "1a212956a5d371d2",
+   "public_url": "https://data-driven-recruiter.beehiiv.com/p/ddr86-why-are-we-still-ghosting-candidates",
+   "author": "Luke Eaton (refers to himself as Luke in the body; sender display name is the newsletter)",
+   "key_points": [
+    {
+     "point": "Criteria's 2026 Candidate Experience Report: 53% of job seekers were ghosted by an employer in the past year, up from 48% in 2025 and 38% in 2024.",
+     "quote": "**53% of job seekers were ghosted by an employer in the past year.** That's from Criteria's 2026 Candidate Experience Report. It was 48% in 2025 and 38% in 2024."
+    },
+    {
+     "point": "PeopleScout's Inside the Candidate Experience 2026: only 11% rate their last application experience excellent, and post-application engagement scores 9 out of 100, down from 24 in 2023.",
+     "quote": "Post-application engagement scored 24 in 2023. It's now 9. Every other stage of the process scores better."
+    },
+    {
+     "point": "Ghosting is not just early-funnel: in Greenhouse's State of Job Hunting report it peaked after the first recruiter conversation and after the hiring manager interview, 47% each.",
+     "quote": "ghosting peaked after the first conversation with a recruiter (47%) and after the hiring manager interview (47%)."
+    },
+    {
+     "point": "LiveCareer (1,000+ US workers, April): 48% would not apply again after being ghosted, 42% would trust the company less, 39% would consider ghosting an employer themselves.",
+     "quote": "* 48% wouldn't apply to a company again after being ghosted"
+    },
+    {
+     "point": "Fix: within 24 hours of the screen send one email with the whole process, and end every conversation with a date, sending a no-update update if there is no news.",
+     "quote": "Within 24 hours of the screen, send one email with the whole process: every stage, who they'll meet, roughly how long each step takes, and when a decision will be made."
+    },
+    {
+     "point": "Fix: agree a feedback deadline with every interviewer at kickoff (24 hours for a screen, 48 for a final) and close every loop sized to the stage, up to a phone call after a final.",
+     "quote": "At the kickoff, agree a feedback deadline with every interviewer. 24 hours for a screen, 48 for a final is a sensible place to start. Chase on the deadline, not after it."
+    }
+   ],
+   "flags": [
+    "satirical fake sponsor block (\"TikTok Career Influencers\"), not a real sponsor; removed from the saved file",
+    "author self-promotion at the end: his own candidate experience platform, \"founding 25 customers\" at a 25% discount",
+    "statistics are third-party and named by report but not linked in the email; none checked against the original reports here",
+    "Survale CandE figure is the 2025 benchmark, not 2026",
+    "the launch date reads \"Monday 25th January\" with no year"
+   ],
+   "worth": "Very practical: a short evidence round-up followed by four fixes a recruiter can use this week; most useful takeaway: ghosting peaks after the recruiter screen and the hiring manager interview (47% each), so end every call with a date and agree interviewer feedback deadlines at kickoff."
+  },
+  {
+   "path": "Full Stack Recruiter/2026-11-22-linkedin-hoped-you-wouldnt-notice-download-your-data-now.md",
+   "newsletter": "Full Stack Recruiter",
+   "subject": "LinkedIn Hoped You Wouldn't Notice. Download Your Data Now!",
+   "date": "2026-11-22",
+   "thread_id": "1a20405233bb7ed9",
+   "public_url": "https://newsletter.fullstackrecruiter.net/p/linkedin-hoped-you-wouldnt-notice",
+   "author": "not stated in this email (unsigned; sender display name \"Full Stack Recruiter Newsletter\"; the 28 November issue from the same sender is signed \"Jan\")",
+   "key_points": [
+    {
+     "point": "LinkedIn's data export will stop including connections' email addresses, current companies and job titles from December 2026, announced only in a line under the Request archive button.",
+     "quote": "As of December 2026, your data download no longer includes your connections’ email addresses, current companies or job titles."
+    },
+    {
+     "point": "How to export: Settings & Privacy, Data Privacy, Get a copy of your data, larger archive; then keep it in a sheet, CRM or Notion with your own columns.",
+     "quote": "Add the columns LinkedIn never gives you: where you met each person, the last time you talked, and whether they were a candidate, a hiring manager or a referral."
+    },
+    {
+     "point": "LinkedIn now hides AI-generated comments under \"Most recent\"; its product chief Hari Srinivasan said on 15 November that views of low-quality comments fell more than 20% in tests.",
+     "quote": "More than 20%. That’s how much views of low-quality “slop” comments fell when LinkedIn tested new comment filters, according to its product chief, Hari Srinivasan, on November 15."
+    },
+    {
+     "point": "Collaborative Posts (since 23 July) let up to five people or Pages co-own one post, so a recruiter and hiring manager can post a role to both networks; a Company Page collaborator gets no engagement numbers.",
+     "quote": "Since July 23 you can invite up to five people or Pages onto one public post, and it shows up for each of their audiences. A recruiter and a hiring manager can post a role together and reach two networks at once."
+    },
+    {
+     "point": "Hiring Assistant 2 (announced 29 September, rolling out to English-language customers in November) adds memory of past searches; the author warns it could entrench a hiring manager's habits as bias, and says he has not fully tested it.",
+     "quote": "An agent that learns from past hires is going to get very good at repeating the habit."
+    },
+    {
+     "point": "LinkedIn says 115 million members have used verification and told TechCrunch verified members get 50% more post views; the author says he has already seen verified fake profiles.",
+     "quote": "I’ve already spotted a few fake profiles that were verified. Sadly, verification can be completed through company emails, which is the most common way agencies create fake profiles."
+    }
+   ],
+   "flags": [
+    "no sponsor",
+    "author not named in the email itself",
+    "several figures are LinkedIn's own or second-hand (TechCrunch, Analytics India Magazine, a LinkedIn survey: 64% of US TA professionals); not linked after stripping",
+    "includes an anonymised anecdote (\"Martina\") and the author's unverified claims about engagement pods",
+    "Hiring Assistant 2 critique is explicitly untested by the author",
+    "time-sensitive: the export change is dated December 2026",
+    "mentions GDPR responsibility for exported contacts; author says he is not a lawyer"
+   ],
+   "worth": "Practical and time-sensitive for anyone whose network lives in LinkedIn; most useful takeaway: request the larger data archive now, before December, while the Connections file still carries company and job title, and keep it in your own sheet or CRM."
+  },
+  {
+   "path": "Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md",
+   "newsletter": "Full Stack Recruiter",
+   "subject": "What Does LinkedIn Think About You and Me?",
+   "date": "2026-11-28",
+   "thread_id": "1a22238942ad9b26",
+   "public_url": "https://newsletter.fullstackrecruiter.net/p/what-linkedin-knows-about-you",
+   "author": "signed \"Jan\" (surname not given in the email; sender display name \"Full Stack Recruiter Newsletter\")",
+   "key_points": [
+    {
+     "point": "The author's LinkedIn export came back as 48 CSV files; Inferences_about_you.csv holds LinkedIn's guesses, in his case inferred gender and \"Human resources professional: No\" despite a recruiting headline.",
+     "quote": "My download came back as 48 CSV files with names like Votes.csv and Security_Challenges.csv, and not one word explaining what any of them contain."
+    },
+    {
+     "point": "Inferred_Credibility_Scores.csv scores you on knowledge topics (1 to 4), expertise per skill across five dimensions (1 to 4) and notability (0 to 5); he has 117 topics.",
+     "quote": "Expertise, scored per skill across five dimensions: Role and scope, Tenure and experience, Content and output, Education and credentials, and Validation and influence. Each runs 1 to 4."
+    },
+    {
+     "point": "A drop across dozens of unrelated scores on one date (around 7 September) most likely means LinkedIn changed its model, not that his standing fell.",
+     "quote": "When dozens of unrelated scores move on the same day, the likely explanation is that LinkedIn changed its model that day."
+    },
+    {
+     "point": "Ad_Targeting.csv shows old groups still describe you to advertisers; he was still in \"Jobs in Poland\" and \"Account Executive Jobs\" and left them.",
+     "quote": "Most people don’t know that group membership feeds into how LinkedIn describes them."
+    },
+    {
+     "point": "Keep SearchQueries.csv, Logins.csv and Security_Challenges.csv out of any AI tool: the search file lists every person you searched for, which for a recruiter is a list of candidates.",
+     "quote": "It also lists every person you searched for. For a recruiter, that’s a list of candidates’ names. Never share it!"
+    },
+    {
+     "point": "The issue gives a short prompt and a long prompt for analysing the credibility file; the long one asks about your goals first and computes with code.",
+     "quote": "Run the short prompt first and the long one only if the short one leaves you with questions."
+    }
+   ],
+   "flags": [
+    "no sponsor",
+    "author discloses he teaches on LinkedIn Learning",
+    "how the scores affect feed ranking is not published by LinkedIn; the author says so and labels his own explanations as guesses",
+    "name-to-gender error rates are from a 2018 study by Lucía Santamaría and Helena Mihaljević (link stripped)",
+    "more about personal brand on LinkedIn than about hiring",
+    "GDPR Article 16 mention is not legal advice"
+   ],
+   "worth": "Useful for recruiters who post on LinkedIn or care how the platform classifies them, less so for running a hiring process; most useful takeaway: open Inferred_Credibility_Scores.csv with the supplied prompt, and never upload SearchQueries.csv because it names every candidate you searched for."
+  },
+  {
+   "path": "PromptMates Newsletter/2026-11-23-anthropic-grew-revenue-86x-staff-grew-only-5x.md",
+   "newsletter": "PromptMates Newsletter",
+   "subject": "Anthropic grew revenue 86x. Staff grew only 5x",
+   "date": "2026-11-23",
+   "thread_id": "1a2089a2dda1406c",
+   "public_url": "https://promptmates.beehiiv.com/p/anthropic-public-staff-grew-5x",
+   "author": "PromptMates (no individual author named)",
+   "key_points": [
+    {
+     "point": "Anthropic listed on Nasdaq on 19 November; its prospectus puts headcount at about 5,300 in September, up from about 940 at the end of 2024, with regrettable attrition about 1%.",
+     "quote": "Its final prospectus puts headcount at about 5,300 in September, up from about 940 at the end of 2024, while quarterly revenue grew 86 times. Revenue per employee is over $6.6m, and regrettable attrition was about 1% over the past year."
+    },
+    {
+     "point": "HBS researchers (Alidaee, Khanna, Koning) found retention models scoring AUC 0.855 to 0.914 on their own firm fall to 0.473 to 0.514 at another firm, no better than chance.",
+     "quote": "Applied to another firm’s workers, all six cross-firm scores fall between 0.473 and 0.514, which is no better than chance."
+    },
+    {
+     "point": "Greenhouse survey of 512 UK and Ireland hiring managers and recruiters: 89% believe they have rejected real people because an application looked fake or AI-generated; 49% of those who changed process added another human interview.",
+     "quote": "89% believe they've rejected real people because an application looked fake or AI-generated. Of those who changed their process as a result, 49% added another human interview, on top of a 56.5-day average time to fill."
+    },
+    {
+     "point": "Courtney Wonders, who manages Talent Ops at EvenUp, built a candidate portal herself with no technical background: live interview timeline, interviewer prep, one-click scheduling, company context.",
+     "quote": "She couldn’t find anything on the market that gave candidates one clear view of their process, so she built EvenUp’s new Candidate Portal herself, with help from the company’s Legal and Security teams."
+    },
+    {
+     "point": "BSI poll of 1,287 business leaders in nine countries: 28% tie pay and promotion to AI adoption, yet 42% would be less likely to promote someone who sends them AI-generated content.",
+     "quote": "28% say their organisation ties pay and promotion to AI adoption, yet 42% would be less likely to promote someone who sends them AI-generated content."
+    },
+    {
+     "point": "Ashby's AI Interviewer is generally available: candidates are told it is AI and must consent, every interview needs human review, 200 free interviews per All-in-One customer.",
+     "quote": "Candidates are told it's AI and must consent, can ask for another format, and every interview needs human review, with 200 free interviews per All-in-One customer."
+    }
+   ],
+   "flags": [
+    "sponsored: Jack & Jill sponsor block near the top",
+    "mostly a curated roundup of third-party news with short summaries",
+    "promotes PromptMates' own events and private community",
+    "figures are second-hand (prospectus, BSI, Greenhouse, HBS paper); several source links were tracked and are stripped",
+    "one item credits the PromptMates community (self-referential)",
+    "the Anthropic item is about an AI company's own staffing, not recruiting practice"
+   ],
+   "worth": "A dense, well-sourced roundup; the HBS finding is the most practical for anyone buying AI screening: a retention model that works at one employer was no better than chance at another, so ask vendors for validation against your own hires."
+  },
+  {
+   "path": "RecOps Collective/2026-11-26-week-of-november-23rd-2026.md",
+   "newsletter": "RecOps Collective",
+   "subject": "Week of November 23rd, 2026",
+   "date": "2026-11-26",
+   "thread_id": "1a21832b0497368f",
+   "public_url": "https://recops.substack.com/p/week-of-november-23rd-2026",
+   "author": "RecOps Collective Team (sender display name; contributions go to Jeremy Lyons)",
+   "key_points": [
+    {
+     "point": "No lead essay this week: the top piece is a Thanksgiving thank-you to the TA, RecOps and TA Eng communities.",
+     "quote": "We want to take a moment to express our sincere gratitude and thankfulness to the TA/RecOps and TA Eng communities."
+    },
+    {
+     "point": "Awards nominations are still open and close on Friday 4 December.",
+     "quote": "Nominations close on Friday, December 4th."
+    },
+    {
+     "point": "Vendor updates listed: Findem new Boolean Search, HiPeople actions in Slack, Honeit texting, bulk import and IP location checks, iCIMS Workforce Report November 2026, Metaview Analyst Agent.",
+     "quote": "Import up to 5,000 contacts at once, Verify candidate location with IP Activity"
+    },
+    {
+     "point": "Reading list includes Karin Wagner's talent advisor memo for the CHRO, Talent Intelligence Collective on talent density and stack ranking, Viet Nguyen on build or buy sourcing agents, and Johnny Campbell on automated hiring.",
+     "quote": "The hiring process was fully automated. The new hires just stopped turning up."
+    },
+    {
+     "point": "Six RecOps jobs listed: Marriott International, New York Life, Yipitdata, Stanley Black & Decker and two at GitLab.",
+     "quote": "Senior TA Operations Specialist"
+    }
+   ],
+   "flags": [
+    "mostly-links roundup with no lead essay this week",
+    "all links stripped, so listed items carry titles and authors only",
+    "states it is sponsor-free",
+    "vendor product updates are relayed without comment",
+    "job locations not given in the email"
+   ],
+   "worth": "Thin this week: a thank-you note plus the usual lists, with no original argument; the only use is as a pointer to the listed pieces and vendor updates (Metaview Analyst Agent, Findem Boolean Search)."
+  },
+  {
+   "path": "TA Unboxed/2026-11-24-why-is-ta-is-the-home-of-the-workaround.md",
+   "newsletter": "TA Unboxed",
+   "subject": "Why is TA is the home of the workaround?",
+   "date": "2026-11-24",
+   "thread_id": "1a20ca0654ae1cba",
+   "public_url": "https://taunboxed.substack.com/p/why-is-ta-is-the-home-of-the-workaround",
+   "author": "Darren Bush",
+   "key_points": [
+    {
+     "point": "Workarounds are why TA reporting looks wrong: the decision sits in chat while the record says feedback is missing.",
+     "quote": "The report isn’t necessarily wrong. It just can’t see the work."
+    },
+    {
+     "point": "The ATS is often enforcing rules the team asked for; an approval with no owner is a process problem, not an interface problem.",
+     "quote": "If an approval has no clear owner, a nicer screen won’t make the decision happen."
+    },
+    {
+     "point": "When tools do not meet managers where they work (Teams, email), the recruiter carries information between systems by hand.",
+     "quote": "They become the integration, carrying information between systems that should be connected."
+    },
+    {
+     "point": "Exercise: have recruiters note every workaround for one week, pool the lists and look for patterns.",
+     "quote": "Ask your recruiters to spend one week noting every workaround they use or come across. What were they trying to do, and what did they do instead?"
+    },
+    {
+     "point": "Four questions per workaround: what are they trying to get done, why is the alternative easier, what information or visibility gets lost, who owns the next decision.",
+     "quote": "Then simplify what you can, connect the tools people already use and automate the repeatable work."
+    },
+    {
+     "point": "Automation and agents will not fix an unowned approval, and an agent on incomplete data gives confident wrong answers.",
+     "quote": "an agent working from incomplete data may just give you a confident answer based on the wrong picture."
+    }
+   ],
+   "flags": [
+    "sponsored by Pinpoint (opening block)",
+    "sponsor is also plugged inside the editorial body (\"Just look at what Pinpoint just launched with their tool: Pin\") and in the sign-off",
+    "opinion piece with no data or sources",
+    "subject line contains a typo (\"Why is TA is\"), which is the newsletter's own"
+   ],
+   "worth": "Practical for TA ops and recruiting leads; most useful takeaway: run a one-week workaround log across the team and ask four questions of each entry before buying or building more automation."
+  },
+  {
+   "path": "TA Unboxed/2026-11-27-what-did-you-improve-this-quarter.md",
+   "newsletter": "TA Unboxed",
+   "subject": "What did you improve this quarter?",
+   "date": "2026-11-27",
+   "thread_id": "1a21c12f8b6c846f",
+   "public_url": "https://taunboxed.substack.com/p/what-did-you-improve-this-quarter",
+   "author": "Darren Bush",
+   "key_points": [
+    {
+     "point": "Recruiters are measured on hires, speed and candidate experience, but not on whether they improved how hiring works.",
+     "quote": "Because doing your job well and improving how the job gets done are two different things."
+    },
+    {
+     "point": "Improvement should not be left to transformation teams; the people closest to the friction see it daily.",
+     "quote": "Continuous improvement shouldn’t be a department. It should be a behaviour."
+    },
+    {
+     "point": "A three-question lens: Simpler (stop, remove, reduce), Better (improve what works), Different (rethink or experiment).",
+     "quote": "Simpler: What can we stop, remove or reduce?"
+    },
+    {
+     "point": "Proposal: everyone involved in hiring picks one thing to improve each quarter.",
+     "quote": "What if everyone involved in hiring chose one thing to improve each quarter?"
+    },
+    {
+     "point": "Quarter-end review asks three questions and looks for evidence, such as fewer candidates chasing updates.",
+     "quote": "What should we keep, change or stop?"
+    },
+    {
+     "point": "Do not turn it into a KPI.",
+     "quote": "Please don’t turn this into another corporate KPI where people manufacture improvements to hit a target."
+    }
+   ],
+   "flags": [
+    "sponsored by Metaview (fillmore) in the opening block",
+    "the Ritz-Carlton $2,000 example is second-hand, from a 2021 Shep Hyken account via Johnny Campbell's Hiring Excellence podcast",
+    "opinion piece with no recruiting data",
+    "closing line promotes the author's other newsletter"
+   ],
+   "worth": "A light but usable team habit for TA leaders rather than new information; most useful takeaway: ask every person in hiring to pick one improvement a quarter using Simpler, Better, Different, and review it with three questions at quarter end."
+  }
+ ]
+}

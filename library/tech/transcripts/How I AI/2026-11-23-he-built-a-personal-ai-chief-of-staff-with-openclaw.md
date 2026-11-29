@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Ankit Maheshwari, CTO of Innovaccer, who runs a personal AI assistant called Jarvis on OpenClaw from a Mac Mini at home, interviewed by host Claire Vo  ·  **Show:** How I AI, 23 Nov 2026
+**Tags:** ai agents, ai, productivity, hiring, management, leadership, future of work
+
+**When to use this:** You are the approval bottleneck for hires, travel or spend and want an AI assistant to work the queue without letting it make the wrong calls by itself.
+
+**Big idea:** Start a personal agent on the one queue where you hold other people up, give each job its own narrowly scoped sub-agent, and write down what it must never do alone.
+
+**Frameworks & plays:**
+- Start with the approvals that make you the bottleneck. His first task was a scheduled check every four hours of the candidate resumes waiting at his stage, returned as one list he could question with follow-ups such as "Can you check their GitHub link".
+- Split the work into sub-agents under one orchestrator. He keeps a master "soul" file plus separate ones for food ordering, email triage and voice calls, because a single agent "would hallucinate a lot on what persona" to use.
+- Give routine choices a deadline default. The lunch agent asks him to confirm at 9:30 a.m. and orders by itself if he does not reply, because the office order closes at 10:00 a.m.
+- Use a voice agent to chase people. It phones colleagues who have not answered on Slack, collects the status and summarises it back to him.
+- Write the never-do list early. While he was on a flight the agent approved expiring travel requests by itself after checking budget and purpose. He was fine with those, but says you do not want that to happen "for a job role".
+
+**Data & benchmarks:**
+- Running the assistant costs him "$500 to $600 a month" on the Anthropic bill alone.
+- The open model he is testing, GLM 5.2 Flash with a 230k context window, handles summaries, digests and scheduled email checks well and fails when it has to operate a browser.
+
+**Tools & prompts:**
+- OpenClaw runs on a Mac Mini and he talks to it through WhatsApp and a terminal chat.
+- Voice calls first ran on ElevenLabs plus Twilio and now run on Bland.
+
+**Contrarian take:**
+- Maheshwari says that in a large company "There is going to be a threshold after which a frontier model at scale financially you won't be able to make sense", which is why his team leans on open models for smaller jobs.
+
+**Steal this (do tomorrow):**
+- List every approval that waits on you, such as candidates at your stage and offers, and schedule an assistant to send you one summary of them twice a day.
+- Write two lists for any assistant you use, what it may do alone and what it must never do alone, and put hiring decisions on the second.
+<!--/SUMMARY-->
+
 # He built a personal AI Chief of Staff with OpenClaw
 
 - **Podcast:** How I AI

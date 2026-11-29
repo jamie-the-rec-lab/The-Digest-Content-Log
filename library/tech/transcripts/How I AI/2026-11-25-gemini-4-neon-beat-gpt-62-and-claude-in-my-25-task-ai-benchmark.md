@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Host:** Claire Vo, host of How I AI and founder of ChatPRD, reporting her own blind benchmark of the late November 2026 models from Google, OpenAI and Anthropic  ·  **Show:** How I AI, 25 Nov 2026
+**Tags:** ai, ai coding, ai agents, ai product, machine learning, product design, pricing
+
+**When to use this:** You are choosing which AI model to pay for or standardise on and want a method for comparing them that goes beyond launch day reviews.
+
+**Big idea:** One person's blind test put Gemini 4 Neon first on output and cost, yet the model she actually uses most scored low, so how a model feels to work with matters as much as its scores.
+
+**Frameworks & plays:**
+- Run a blind taste test on your own work. She runs 25 tasks across writing, coding, personal assistant, creative, video and prototyping, scores the outputs without knowing the model, then blends her marks with "two LLM as a judge, one claude model and one GPT model".
+- Stop choosing on coding. She says "CTO's out there, pick the cheapest model that does a good job", because the best coding score, from GPT-6.2 Astra, was only "a 0.1 difference" ahead of Opus 5.5.
+- Build an annoyance score from your own history. She had Codex pull the agent sessions saved on her computer and classify every message she sent as handing back work the agent could have done, expressing frustration, or telling it to keep going.
+- Match the model to how you work. Gemini 4 Neon gave her the best outputs but she found "the synchronous experience of working with Neon very poor", so she uses it for background jobs.
+- Assign models by task. Her rule for Fable 5.2 is "Put Fable on video. Put Fable on crunching code. Do not put Fable on front end."
+
+**Data & benchmarks:**
+- Gemini 4 Neon topped her blended score and was, she thinks, the least expensive working model, because Gemini 4 Carbon failed her tasks.
+- Fable 5.2 is "over twice as expensive as most of the other models" and led before Neon was added.
+- GPT-6.2 Sol annoyed her most. The captions give the figure as 12.8 messages in every hundred, and the wording is garbled.
+- Opus 5.5 ranked low when scored blind and best on the annoyance score, and it is the model she uses most.
+
+**Contrarian take:**
+- Claire Vo says coding no longer separates the frontier models for everyday software work, and that finding tasks hard enough to tell them apart is now her main problem.
+
+**Steal this (do tomorrow):**
+- Pick three tasks you do every week, run them through two or three models, and score the outputs with the model names hidden.
+- Count how often you tell your AI tool to try again or keep going over a week, and treat that as a reason to switch.
+<!--/SUMMARY-->
+
 # Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark
 
 - **Podcast:** How I AI

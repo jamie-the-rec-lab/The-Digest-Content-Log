@@ -1,3 +1,30 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Diane Sadowski-Joseph, Co-Founder of Clarinet, a firm that helps mostly mid-market organisations adopt AI and see value from it  ·  **Show:** Recruiting Future, 27 Nov 2026
+**Tags:** ai upskilling, ai governance, human-ai collaboration, take-home assessments, interview design, ta leadership, recruiter productivity
+
+**When to use this:** Everyone on your team uses AI in their own way and you need a shared way of working, or you need to assess AI skill in candidates and leaders.
+
+**Big idea:** A group of people who are each good with AI is not a team that uses AI well together, which takes "decision grade fluency", agreed ways of working and shared sources of truth.
+
+**Frameworks & plays:**
+- Define AI skill as "decision grade fluency". That means understanding the tools well enough to make good decisions about them, which covers avoiding "AI slop", choosing what AI does and what people do, safe use, and not overspending on tokens.
+- Assess it in hiring by asking candidates to show their approach. Set a take-home task, allow AI, then ask what they used, what they prompted, what they pulled in, where they exerted judgement and where they overruled the AI.
+- When a strong candidate lacks that fluency, test for openness and fast learning with "Tell me the last few things you learned" and ask for examples they applied immediately.
+- Decide which AI uses move from "I do it my way, you do it your way" to "this is the way we do it", exactly as you would standardise meeting agendas.
+- Fix data readiness before scaling, which in practice means answering "what's the source of truth? Is it accurate?" so that people stop producing reports from different sources.
+- Ask every leader the "30% question", which is "if your team had 30% more capacity, what would you do with it?" A concrete answer shows staff what sits on the other side of AI efficiency and stops them hiding or sabotaging AI work.
+
+**Contrarian take:**
+- Sadowski-Joseph says shadow AI is the top data leakage risk, because the danger is someone using a tool on their phone "because they have not been given permission or they're scared", not the enterprise tool going rogue.
+- She rejects the comforting line that only people who know AI will replace people. If a job is entirely tasks AI can do faster and cheaper, she says, "that job is going to go away".
+- She predicts 2027 will be "the year of collective AI use" after a 2026 spent building agents.
+
+**Steal this (do tomorrow):**
+- Add a five-minute walkthrough to your next take-home exercise where the candidate explains where they overruled the AI.
+- Put the 30% question on the agenda of your next leadership meeting and write the answer down.
+<!--/SUMMARY-->
+
 # Ep 843: Building Collective AI Fluency
 
 - **Podcast:** Recruiting Future
