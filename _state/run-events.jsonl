@@ -1,60 +1,15 @@
-{"at": "2026-11-29T10:21:17", "kind": "fetch", "source": "10x Recruiting", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:21:22", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Brainfood/2026-11-27-brainfood-live-on-air-ep420-sourcing-ai-sourcing-agents.md"}
-{"at": "2026-11-29T10:21:24", "kind": "fetch", "source": "Brainfood", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:21:28", "kind": "fetch", "source": "Building the Talent Machine", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:21:33", "kind": "fetch", "source": "Offer Accepted", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:21:42", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-11-27-ai-interviewers-the-future-of-ats-benjamin-encz-ashby-ceo.md"}
-{"at": "2026-11-29T10:21:44", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md"}
-{"at": "2026-11-29T10:21:47", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-11-25-sourcing-agents-the-future-of-outreach-ishan-gupta-juicebox-cto.md"}
-{"at": "2026-11-29T10:21:51", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-11-22-how-deepl-runs-engineering-hiring-with-claude-skills.md"}
-{"at": "2026-11-29T10:21:53", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 4, "skipped": 6, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:02", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-11-26-ai-performance-reviews.md"}
-{"at": "2026-11-29T10:22:06", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 1, "skipped": 6, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:11", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-11-27-ep-843-building-collective-ai-fluency.md"}
-{"at": "2026-11-29T10:22:13", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-11-24-ep-842-why-ai-is-making-hiring-more-human.md"}
-{"at": "2026-11-29T10:22:15", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:19", "kind": "fetch", "source": "Recruiting Roadshow", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:26", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/The Debrief/2026-11-24-what-your-cfo-actually-wants-from-talent-the-debrief.md"}
-{"at": "2026-11-29T10:22:27", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:32", "kind": "fetch", "source": "AI & I", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:37", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-25-gemini-4-neon-beat-gpt-62-and-claude-in-my-25-task-ai-benchmark.md"}
-{"at": "2026-11-29T10:22:39", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-23-he-built-a-personal-ai-chief-of-staff-with-openclaw.md"}
-{"at": "2026-11-29T10:22:41", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-16-token-fraud-is-here-and-its-bad-heres-what-you-need-to-know.md"}
-{"at": "2026-11-29T10:22:43", "kind": "fetch", "source": "How I AI", "outcome": "ok", "saved": 3, "skipped": 7, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:48", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-11-22-why-everyone-becoming-a-builder-isnt-working.md"}
-{"at": "2026-11-29T10:22:50", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-10-25-how-to-find-product-market-fit-but-actually-rob-snyder-author-the-power-of-pull.md"}
-{"at": "2026-11-29T10:22:52", "kind": "fetch", "source": "Lenny's Podcast", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:22:56", "kind": "fetch", "source": "AI For Humans", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-11-29T10:23:05", "kind": "index", "collection": "podcasts", "items": 779, "missing": 9, "blocks": 182, "warnings": []}
-{"at": "2026-11-29T10:23:05", "kind": "index", "collection": "tech", "items": 260, "missing": 5, "blocks": 95, "warnings": []}
-{"at": "2026-11-29T10:23:05", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:26:30", "kind": "index", "collection": "newsletters", "items": 97, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:27:26", "kind": "index", "collection": "tech", "items": 260, "missing": 2, "blocks": 98, "warnings": []}
-{"at": "2026-11-29T10:27:55", "kind": "index", "collection": "tech", "items": 258, "missing": 0, "blocks": 98, "warnings": []}
-{"at": "2026-11-29T10:28:39", "kind": "index", "collection": "podcasts", "items": 779, "missing": 0, "blocks": 191, "warnings": []}
-{"at": "2026-11-29T10:31:12", "kind": "index", "collection": "reports", "items": 101, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-11-29T10:33:53", "kind": "index", "collection": "news", "items": 17, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-11-29T10:34:31", "kind": "index", "collection": "podcasts", "items": 779, "missing": 0, "blocks": 191, "warnings": []}
-{"at": "2026-11-29T10:34:31", "kind": "index", "collection": "tech", "items": 258, "missing": 0, "blocks": 98, "warnings": []}
-{"at": "2026-11-29T10:34:31", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:34:31", "kind": "index", "collection": "newsletters", "items": 97, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:34:31", "kind": "index", "collection": "reports", "items": 101, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-11-29T10:34:31", "kind": "index", "collection": "news", "items": 17, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-11-29T10:34:49", "kind": "index", "collection": "podcasts", "items": 779, "missing": 0, "blocks": 191, "warnings": []}
-{"at": "2026-11-29T10:34:49", "kind": "index", "collection": "tech", "items": 258, "missing": 0, "blocks": 98, "warnings": []}
-{"at": "2026-11-29T10:34:49", "kind": "index", "collection": "newsletters", "items": 97, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:34:49", "kind": "index", "collection": "reports", "items": 101, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-11-29T10:34:49", "kind": "index", "collection": "news", "items": 17, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-11-29T10:34:49", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:34:50", "kind": "index", "collection": "podcasts", "items": 779, "missing": 0, "blocks": 191, "warnings": []}
-{"at": "2026-11-29T10:34:50", "kind": "index", "collection": "tech", "items": 258, "missing": 0, "blocks": 98, "warnings": []}
-{"at": "2026-11-29T10:34:50", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:34:50", "kind": "index", "collection": "newsletters", "items": 97, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:34:50", "kind": "index", "collection": "reports", "items": 101, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-11-29T10:34:50", "kind": "index", "collection": "news", "items": 17, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-11-29T10:42:18", "kind": "index", "collection": "podcasts", "items": 779, "missing": 0, "blocks": 191, "warnings": []}
-{"at": "2026-11-29T10:42:18", "kind": "index", "collection": "tech", "items": 258, "missing": 0, "blocks": 98, "warnings": []}
-{"at": "2026-11-29T10:42:19", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:42:19", "kind": "index", "collection": "newsletters", "items": 97, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-11-29T10:42:19", "kind": "index", "collection": "reports", "items": 101, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-11-29T10:42:19", "kind": "index", "collection": "news", "items": 17, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-07T11:13:27", "kind": "fetch", "source": "10x Recruiting", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:13:36", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md"}
+{"at": "2026-12-07T11:13:39", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Brainfood/2026-12-02-brainfood-live-on-air-ep424-ai-agents-throughout-your-recruiting-ops-candidatefy.md"}
+{"at": "2026-12-07T11:13:40", "kind": "fetch", "source": "Brainfood", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:13:45", "kind": "fetch", "source": "Building the Talent Machine", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:13:54", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md"}
+{"at": "2026-12-07T11:13:56", "kind": "fetch", "source": "Offer Accepted", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:14:08", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-11-30-how-clays-founder-approves-hires-in-slack-ryan-ellis-recruiting-operations.md"}
+{"at": "2026-12-07T11:14:10", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:14:32", "kind": "transcript_failed", "source": "PromptMates", "title": "State of HR Tech 2026 Recap", "id": "-0MM0PwhsQI", "detail": "http_408: Request failed, please retry", "permanent": false}
+{"at": "2026-12-07T11:14:32", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 0, "skipped": 7, "failed": 1, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:14:38", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md"}
+{"at": "2026-12-07T11:14:39", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:14:43", "kind": "fetch", "source": "Recruiting Roadshow", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:14:48", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
