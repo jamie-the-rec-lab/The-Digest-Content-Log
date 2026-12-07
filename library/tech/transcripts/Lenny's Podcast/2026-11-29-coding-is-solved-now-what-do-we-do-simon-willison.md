@@ -1,3 +1,39 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Simon Willison, a software engineer paid to write code for 27 years and a board member of the Python Software Foundation, known for writing about working with AI coding agents. Recorded 16 November 2026 per the episode description. The captions garble some names, for example "Boris Journey".  ·  **Show:** Lenny's Podcast, 29 Nov 2026
+**Tags:** ai, ai coding, ai agents, engineering, future of work, careers, hiring, management, productivity, go-to-market
+
+**When to use this:** You need to explain to a hiring manager or an engineering leader what a software engineer's job now consists of, which skills still matter, and why experienced engineers say they are working harder.
+
+**Big idea:** Willison says typing out code is the only engineering responsibility that is fading, so expertise is amplified and what is left for the human is the hard decisions, which is tiring but not obsolescence.
+
+**Frameworks & plays:**
+- Set work up for an agent as a loop with an end goal and the tools to reach it. He says "If you can define the goal and provide the right tools and set it off in the right direction", the agent grinds until it gets there, and that setting this up still "takes an enormous amount of skill".
+- Treat management experience as a signal for who thrives with agents. He says "my friends who are having the best time with this stuff have had management experience at points in their career", and the people most at sea deliberately avoided that track.
+- Know which profile is exposed. In his words, "if the only thing you enjoy is somebody else giving you a spec and then you you sit down and you figure out how to turn that into code, that's the thing that's most at risk at the moment".
+- Expect a burst of overwork after each model release. He calls it AI mania, "because you have access to this technology, you can't put it down". He shipped six releases on one Sunday, was sleeping badly, and says the discipline has to be relearned after each model advance.
+- Start a newcomer on a game, because little can go wrong. His instruction is "use HTML and three .js to build a mobile friendly game", then iterate. HTML means nobody has to install anything.
+- Plan for distribution, because building is no longer a moat. He says engineers used to be asked to be the technical co-founder and "now the the tables have turned. I need a marketing co-founder."
+
+**Data & benchmarks:**
+- He says "98% of the code I've written in the past 6 months has been written for me", and claims a 50 times boost on some tasks.
+- He says 80 to 90% of the code researchers at OpenAI and Anthropic write to train new models is now written by agents (his figure, "80 90%").
+- Running models against his own software led to 13 security bug fixes in one release.
+- Host Lenny Rachitsky says his job market report found Python in about 20% of engineering job descriptions, now 30%, with Java declining and LLM rising to the number four term.
+
+**Tools & prompts:**
+- Claude Fable 5.2 and Claude Opus 5.5 in Claude Code. His whole prompt for improving a game was "this isn't fun. Make it really fun", left running for 12 hours overnight.
+- He uses the $200 a month Anthropic subscription and spends leftover allowance on the costly multi-agent mode the night before the weekly reset.
+
+**Contrarian take:**
+- Willison says he was "front of the queue saying this is an impossible problem to solve" about prompt injection, and now gives agents access to his email. He adds that small local models are still "very very easy to fool".
+- He wonders whether "it's the junior engineers that are having a harder time of it", reversing his earlier call that mid-career engineers were most exposed, and says he does not know.
+
+**Steal this (do tomorrow):**
+- Add an interview question on how the candidate defines a goal and tools for an agent, and what they do while it runs.
+- When screening engineers, ask about past team lead or management experience and how they use it to direct agents.
+<!--/SUMMARY-->
+
 # Coding is solved: Now what do we do? | Simon Willison
 
 - **Podcast:** Lenny's Podcast

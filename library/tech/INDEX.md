@@ -1205,10 +1205,16 @@ File: `transcripts/How I AI/2026-01-05-zapiers-ceo-shares-his-personal-ai-stack-
 
 ## Lenny's Podcast (65 episodes)
 
-### 2026-12-06 — [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
+### 2026-12-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
+Serval's Jack Gaul on what a forward deployed engineer does and how to hire one: three axes of communication, product sense and engineering, product sense the hardest to find, the split into deployment strategist, deployed software engineer and success engineer, no closers, saying no to customers, pilots as proof, and a 30k referral bonus with a paid week off; Lenny says FDE openings grew 400% in a year to about 1,500.
+Company: Serval (Jack Gaul, Lead Deployed Software Engineer); host Lenny Rachitsky
+Tags: hiring, careers, team building, engineering, product management, go-to-market, ai agents, ai product, future of work, scaling
 File: `transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md`
 
-### 2026-11-29 — [Coding is solved: Now what do we do? | Simon Willison](https://www.youtube.com/watch?v=izuAcwXLDso)
+### 2026-11-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=izuAcwXLDso)
+Simon Willison on what is left of software engineering once agents write the code: 98% of his code written for him, goal-and-tools loops, why management experience predicts who thrives with agents, AI mania and working harder, security bugs found by models, prompt injection possibly solved, engineers needing a marketing co-founder, and whether juniors now have it hardest; Lenny adds Python is in 30% of engineering job descriptions.
+Company: Simon Willison (Python Software Foundation board); host Lenny Rachitsky
+Tags: ai, ai coding, ai agents, engineering, future of work, careers, hiring, management, productivity, go-to-market
 File: `transcripts/Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md`
 
 ### 2026-11-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hRtmV1mCBSE)

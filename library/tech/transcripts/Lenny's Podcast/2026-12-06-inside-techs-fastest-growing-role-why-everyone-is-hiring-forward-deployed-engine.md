@@ -1,3 +1,37 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Jack Gaul, Lead Deployed Software Engineer at Serval (title per the episode description), employee number eight and one of its first three forward deployed engineers. Serval is an AI service management company with no product managers. Recorded 19 November 2026 per the description. Captions garble "forward deployed" as "for deployed" and Serval as "Cerval".  ·  **Show:** Lenny's Podcast, 6 Dec 2026
+**Tags:** hiring, careers, team building, engineering, product management, go-to-market, ai agents, ai product, future of work, scaling
+
+**When to use this:** You are briefed on a forward deployed engineer role, or a client wants to build a deployment team, and you need to know what the job is, who succeeds in it and how to tell it from a rebadged solutions engineer.
+
+**Big idea:** Because building is now fast, the scarce thing is knowing what to build, so companies put engineers and product people directly with customers and let them own the whole loop from request to shipped feature.
+
+**Frameworks & plays:**
+- Assess candidates on three axes: "their communication ability, their product sense, and engineering". Gaul says a spike on one axis can make up for a weakness on another, and "Really, what matters in some sense is the magnitude of the vector".
+- Expect product sense to be the hardest to hire for. He says it is "really hard to judge right away. So you basically have to look at their historical work that they've done" and ask whether it shows general problem solving or strength in one vertical only.
+- Split the function into three roles as it grows: deployment strategists who own the customer relationship in a pilot, deployed software engineers who build product, and deployed success engineers after go-live. Technical PMs and product engineers suit the engineer role, traditional PMs and some consultants suit the strategist role.
+- Do not ask for closers. He says "We don't need people to be closing deals. The moment contracts are involved or pricing is involved, I step back", so the technical adviser keeps the customer's trust.
+- Hire people customers like, because saying no depends on it. In his words "your favorite word kind of has to become no".
+- Check whether a role is real by asking if the person changes the product. He says "FDE is kind of becoming a buzzword. People are rebranding things like solutions engineers, implementation consultants as FDE".
+- Match the rigour to the work: a missing filter is built on the call, a change to an underlying data model goes to the pod lead who owns that part of the product.
+
+**Data & benchmarks:**
+- Host Lenny Rachitsky says forward deployed engineer openings grew 400% in the past year to "something like 1,500 open roles now globally", from maybe 40 to 50 a few years ago, nearly all at Palantir. He also says PM openings are the highest in four years.
+- Serval's deployment team is around 40 people in a company of around 200. Mid-market strategists run 30 pilots at once, and pilots run for 4 weeks or as a hackathon.
+- Other companies named as running the model are Sierra, Decagon, Ramp and Palantir.
+
+**Tools & prompts:**
+- Serval's engineer referral scheme pays the referrer and the new hire 30k each, and the joiner gets "their first week of work off and 10k to spend on a trip".
+
+**Contrarian take:**
+- Gaul says "I don't think PMs need to be worried", and that deployment is "a very attractive option for product managers", even at a company that has never hired one.
+
+**Steal this (do tomorrow):**
+- In an FDE intake, ask the hiring manager to rank the three axes and say who handles pricing conversations.
+- Source from technical PMs, product engineers and consultants, and screen on past work that shows product judgement.
+<!--/SUMMARY-->
+
 # Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers
 
 - **Podcast:** Lenny's Podcast
