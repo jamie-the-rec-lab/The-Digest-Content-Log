@@ -59,7 +59,13 @@ Company: Greenhouse
 Tags: product launch, ai agents, ats, integrations, automation, scheduling, human-ai collaboration, global
 File: `transcripts/Greenhouse/2026-10-22-greenhouse-in-claude.md`
 
-## Jack & Jill (1 episodes)
+## Jack & Jill (2 episodes)
+
+### 2026-11-30 — [Introducing the next generation of Jill](https://www.jackandjill.ai/blog/next-generation-of-jill)
+Jack & Jill rebuilt its hiring agent Jill (30 Nov 2026): wider ATS coverage, an upgraded Slack integration and new connectors such as Granola and Notion, Skills and scheduled Routines for a team's own playbooks (for example a Friday hiring update to Notion or Confluence), and search changes suggested from meeting notes; the 5x faster claim is the vendor's own with no baseline
+Company: Jack & Jill
+Tags: product launch, ai agents, ai sourcing, integrations, automation, ats, human-ai collaboration
+File: `transcripts/Jack & Jill/2026-11-30-next-generation-of-jill.md`
 
 ### 2026-09-15 — [<!--SUMMARY-->](https://www.jackandjill.ai/blog/series-a)
 Jack & Jill announced a $40M Series A led by Air Street Capital for its paired candidate (Jack) and employer (Jill) AI agents; company-reported usage of 380,000 professionals and 5,000+ hiring companies, press says 350,000 and 25,000 interviews arranged
@@ -67,7 +73,13 @@ Company: Jack & Jill
 Tags: funding, ai agents, ai sourcing, candidate experience, human-ai collaboration, uk, us
 File: `transcripts/Jack & Jill/2026-09-15-series-a-40m.md`
 
-## Metaview (2 episodes)
+## Metaview (3 episodes)
+
+### 2026-12-01 — [Introducing Referrals: Your team's network is now your talent pool.](https://content.metaview.ai/introducing-referrals/)
+Metaview launched Referrals (1 Dec 2026), an agent inside Metaview Sourcing that finds candidates who fit a role, shows which colleague is most likely to know each one and why, and asks that colleague for a yes or no recommendation through a private emailed link with no login; no LinkedIn connection upload; its 17x hire-rate figure is Metaview's own data with no sample; pricing and release stage not stated
+Company: Metaview
+Tags: product launch, ai agents, ai sourcing, ats, integrations, human-ai collaboration
+File: `transcripts/Metaview/2026-12-01-introducing-referrals.md`
 
 ### 2026-11-25 (page shows "25 Nov 2026"; page metadata article:published_time 2026-11-25T17:14:08.000Z) — [Meet your new recruiting Analyst Agent: Metaview Reports.](https://content.metaview.ai/reports-launch-recruiting-analyst-agent/)
 Metaview launched an Analyst Agent in Metaview Reports (25 Nov 2026): ask a hiring question in plain language and it builds a table, chart or dashboard from Metaview product data, interview recordings, transcripts and scorecards, and the connected ATS, with links to supporting quotes, counts beside percentages, saved reports that refresh automatically and scheduled updates by email or Slack; pricing, plans and release stage not stated

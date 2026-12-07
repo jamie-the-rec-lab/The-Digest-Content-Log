@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-07",
+ "build_file": "digest/builds/2026-12-07.html",
+ "edition": "Version 12 (7th December 2026)",
+ "notes": [
+  "The brief names only topics from the items below.",
+  "Metaview's 17x referral figure and Jack & Jill's 5x faster claim are deliberately not printed.",
+  "Guest lines come from each episode description in the library file.",
+  "Lenny's Podcast and Brainfood captions are auto-generated and garbled in places; names used are from the episode descriptions, and the Brainfood panellists are not named.",
+  "The AI news item's second source is the PromptMates Newsletter of 30 November (same file as that newsletter item)."
+ ],
+ "items": [
+  {
+   "section": "Recruiting Podcasts",
+   "source": "Recruiting Future",
+   "title": "What AI Is Really Doing In Recruiting",
+   "link": "https://www.youtube.com/watch?v=BsCE77MujvA",
+   "sources": [
+    "library/podcasts/transcripts/Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md"
+   ]
+  },
+  {
+   "section": "Recruiting Podcasts",
+   "source": "Brainfood",
+   "title": "Top of Funnel: Reviewing TA & EB in 2026",
+   "link": "https://www.youtube.com/watch?v=3ZMaFQ81ENA",
+   "sources": [
+    "library/podcasts/transcripts/Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md"
+   ]
+  },
+  {
+   "section": "Recruiting Podcasts",
+   "source": "PromptMates Live",
+   "title": "State of HR Tech 2026 Recap",
+   "link": "https://www.youtube.com/watch?v=-0MM0PwhsQI",
+   "sources": [
+    "library/podcasts/transcripts/PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md"
+   ]
+  },
+  {
+   "section": "Recruiting Podcasts",
+   "source": "Offer Accepted by Ashby",
+   "title": "Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring",
+   "link": "https://www.youtube.com/watch?v=IlSt1mnNF94",
+   "sources": [
+    "library/podcasts/transcripts/Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md"
+   ]
+  },
+  {
+   "section": "Recruiting Podcasts",
+   "source": "PromptMates Live",
+   "title": "How Clay's Founder Approves Hires in Slack",
+   "link": "https://www.youtube.com/watch?v=JtDI2LNtOzI",
+   "sources": [
+    "library/podcasts/transcripts/PromptMates/2026-11-30-how-clays-founder-approves-hires-in-slack-ryan-ellis-recruiting-operations.md"
+   ]
+  },
+  {
+   "section": "Recruiting Newsletters",
+   "source": "TA Unboxed",
+   "title": "Why is interview feedback still an afterthought?",
+   "link": "https://mail.google.com/mail/u/0/#all/1a2401f7c9cba474",
+   "sources": [
+    "library/newsletters/transcripts/TA Unboxed/2026-12-04-why-is-interview-feedback-still-an-afterthought.md"
+   ]
+  },
+  {
+   "section": "Recruiting Newsletters",
+   "source": "Data Driven Recruiter",
+   "title": "Is Upside Down Hiring Bullshit??",
+   "link": "https://mail.google.com/mail/u/0/#all/1a23be5f2dab2c83",
+   "sources": [
+    "library/newsletters/transcripts/Data Driven Recruiter/2026-12-03-ddr87-is-upside-down-hiring-bullshit.md"
+   ]
+  },
+  {
+   "section": "Recruiting Newsletters",
+   "source": "RecOps Roundup",
+   "title": "Week of November 30th, 2026",
+   "link": "https://mail.google.com/mail/u/0/#all/1a23e53d8acb80a3",
+   "sources": [
+    "library/newsletters/transcripts/RecOps Collective/2026-12-03-week-of-november-30th-2026.md"
+   ]
+  },
+  {
+   "section": "Recruiting Newsletters",
+   "source": "PromptMates Newsletter",
+   "title": "26% dropped out over an AI-led interview",
+   "link": "https://mail.google.com/mail/u/0/#all/1a22ca68e4a413b1",
+   "sources": [
+    "library/newsletters/transcripts/PromptMates Newsletter/2026-11-30-26-dropped-out-over-an-ai-led-interview.md"
+   ]
+  },
+  {
+   "section": "Recruiting reports, product updates, and more",
+   "source": "Bullhorn · report",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending 21 November 2026",
+   "link": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026",
+   "sources": [
+    "library/reports/transcripts/Bullhorn/2026-12-01-staffing-industry-indicator-week-ending-november-21.md"
+   ]
+  },
+  {
+   "section": "Recruiting reports, product updates, and more",
+   "source": "hackajob · report",
+   "title": "What Talent Wants 2027",
+   "link": "https://hackajob.com/employer/reports/what-talent-wants-2027",
+   "sources": [
+    "library/reports/transcripts/hackajob/2026-11-19-what-talent-wants-2027.md"
+   ]
+  },
+  {
+   "section": "Recruiting reports, product updates, and more",
+   "source": "Metaview · launch",
+   "title": "Introducing Referrals: Your team's network is now your talent pool",
+   "link": "https://content.metaview.ai/introducing-referrals/",
+   "sources": [
+    "library/news/transcripts/Metaview/2026-12-01-introducing-referrals.md",
+    "_state/evidence/launch-pages/Metaview-2026-12-01-introducing-referrals.md"
+   ]
+  },
+  {
+   "section": "Recruiting reports, product updates, and more",
+   "source": "Jack & Jill · launch",
+   "title": "Introducing the next generation of Jill",
+   "link": "https://www.jackandjill.ai/blog/next-generation-of-jill",
+   "sources": [
+    "library/news/transcripts/Jack & Jill/2026-11-30-next-generation-of-jill.md",
+    "_state/evidence/launch-pages/Jack & Jill-2026-11-30-next-generation-of-jill.md"
+   ]
+  },
+  {
+   "section": "AI & Tech Picks",
+   "source": "Lenny's Podcast",
+   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+   "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+   "sources": [
+    "library/tech/transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md"
+   ]
+  },
+  {
+   "section": "AI & Tech Picks",
+   "source": "AI & I by Every",
+   "title": "Is the SaaSpocalypse Real?",
+   "link": "https://www.youtube.com/watch?v=8EVMh017XPk",
+   "sources": [
+    "library/tech/transcripts/AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md"
+   ]
+  },
+  {
+   "section": "AI & Tech Picks",
+   "source": "Anthropic · news",
+   "title": "Working with AI",
+   "link": "https://www.anthropic.com/research/working-with-ai",
+   "sources": [
+    "library/news/transcripts/Anthropic/2026-11-23-working-with-ai.md"
+   ]
+  }
+ ],
+ "standouts": [
+  {
+   "slot": "Podcast",
+   "title": "Offer Accepted, Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring (Aaron Walker)",
+   "points_at": "Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring",
+   "sources": [
+    "library/podcasts/transcripts/Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md"
+   ]
+  },
+  {
+   "slot": "Newsletter",
+   "title": "TA Unboxed, Why is interview feedback still an afterthought?",
+   "points_at": "Why is interview feedback still an afterthought?",
+   "sources": [
+    "library/newsletters/transcripts/TA Unboxed/2026-12-04-why-is-interview-feedback-still-an-afterthought.md"
+   ]
+  },
+  {
+   "slot": "Report",
+   "title": "hackajob, What Talent Wants 2027",
+   "points_at": "What Talent Wants 2027",
+   "sources": [
+    "library/reports/transcripts/hackajob/2026-11-19-what-talent-wants-2027.md"
+   ]
+  },
+  {
+   "slot": "Launch",
+   "title": "Jack & Jill, Introducing the next generation of Jill",
+   "points_at": "Introducing the next generation of Jill",
+   "sources": [
+    "library/news/transcripts/Jack & Jill/2026-11-30-next-generation-of-jill.md",
+    "_state/evidence/launch-pages/Jack & Jill-2026-11-30-next-generation-of-jill.md"
+   ]
+  },
+  {
+   "slot": "AI pick",
+   "title": "Lenny's Podcast, Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers (Jack Gaul)",
+   "points_at": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+   "sources": [
+    "library/tech/transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md"
+   ]
+  }
+ ]
+}
