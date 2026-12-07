@@ -57,6 +57,20 @@
    "unique_opened": null,
    "unique_clicked": null,
    "top_links": []
+  },
+  {
+   "version": 12,
+   "edition_date": "7th December 2026",
+   "broadcast_id": "cc35561c-ccab-4ea4-8cbd-4b730a4ab9d1",
+   "sent_on": "2026-12-08",
+   "tracked": false,
+   "sent": null,
+   "delivered": null,
+   "bounced": null,
+   "unsubscribed": null,
+   "unique_opened": null,
+   "unique_clicked": null,
+   "top_links": []
   }
  ]
 }
