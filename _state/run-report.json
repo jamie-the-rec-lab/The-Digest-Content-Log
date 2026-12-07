@@ -1,0 +1,1127 @@
+{
+ "date": "2026-12-07",
+ "run_note": "Restart of the Sunday 6 December run, which died on a usage limit. Run date and window end: Monday 7 December 2026. Edition date: Monday 7th December 2026.",
+ "collections": {
+  "podcasts": {
+   "10x Recruiting": 0,
+   "Brainfood": 2,
+   "Building the Talent Machine": 0,
+   "Offer Accepted": 1,
+   "PromptMates": 2,
+   "Recruiting Future": 1,
+   "Recruiting Roadshow": 0,
+   "The Debrief": 0
+  },
+  "newsletters": {
+   "Ashby Community": 0,
+   "Data Driven Recruiter": 1,
+   "Full Stack Recruiter": 1,
+   "Gem Newsletter": 0,
+   "PromptMates Newsletter": 1,
+   "RecOps Collective": 1,
+   "Remade.md": 0,
+   "TA Unboxed": 1
+  },
+  "tech": {
+   "AI & I": 2,
+   "How I AI": 1,
+   "Lenny's Podcast": 2,
+   "AI For Humans": 1
+  },
+  "reports": {
+   "Bullhorn": 1,
+   "hackajob": 1
+  },
+  "news": {
+   "Anthropic": 1
+  }
+ },
+ "reports": [
+  {
+   "name": "SIA | Bullhorn Staffing Indicator, week ending November 21, 2026",
+   "extraction": "full",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026",
+   "path": "Bullhorn/2026-12-01-staffing-industry-indicator-week-ending-november-21.md",
+   "date": "2026-12-01"
+  },
+  {
+   "name": "What Talent Wants 2027",
+   "extraction": "full",
+   "url": "https://hackajob.com/employer/reports/what-talent-wants-2027",
+   "path": "hackajob/2026-11-19-what-talent-wants-2027.md",
+   "date": "2026-11-19"
+  }
+ ],
+ "to_grab": [
+  {
+   "name": "KPMG and REC, UK Report on Jobs, December 2026 edition (November data)",
+   "url": "https://www.rec.uk.com/our-view/news/press-releases",
+   "extraction": "not found",
+   "reason": "Not found by search or fetch on 7 December. Earlier editions were published on the 7th to 10th of the month, so it is probably due this week. Check next run."
+  },
+  {
+   "name": "Metaview, 'Referral Benchmark' report (listed in the RecOps Roundup of 3 December)",
+   "url": "https://www.metaview.ai/resources",
+   "extraction": "not found",
+   "reason": "The link in the newsletter was tracked and stripped; search did not find a report by that name. Title only."
+  }
+ ],
+ "index": {
+  "podcasts": {
+   "items": 785,
+   "missing": 0,
+   "blocks": 197,
+   "warnings": []
+  },
+  "tech": {
+   "items": 264,
+   "missing": 2,
+   "blocks": 102,
+   "warnings": []
+  },
+  "adhoc": {
+   "items": 2,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  },
+  "newsletters": {
+   "items": 102,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  },
+  "reports": {
+   "items": 103,
+   "missing": 0,
+   "blocks": 2,
+   "warnings": []
+  },
+  "news": {
+   "items": 18,
+   "missing": 0,
+   "blocks": 1,
+   "warnings": []
+  }
+ },
+ "zero_returns": [],
+ "sources_with_nothing_new": [
+  "10x Recruiting",
+  "Building the Talent Machine",
+  "Recruiting Roadshow",
+  "The Debrief",
+  "Ashby Community (only the already-saved 26 Nov issue)",
+  "Gem Newsletter (no threads)",
+  "Remade.md (no threads)"
+ ],
+ "launches_swept": true,
+ "launch_sweep": {
+  "ran": true,
+  "vendors_read": 14,
+  "vendors_read_names": [
+   "Ashby",
+   "Gem",
+   "Greenhouse",
+   "Jack & Jill",
+   "Juicebox",
+   "Metaview",
+   "Pin",
+   "Pinpoint",
+   "Teamtailor",
+   "iCIMS",
+   "Eightfold",
+   "hackajob",
+   "Workday",
+   "Workable"
+  ],
+  "vendors_unreadable": [
+   {
+    "vendor": "Lever",
+    "reason": "Release notes page returned HTTP 401. Not retried (permanent). Search found only the Winter 2026 release (January 2026); nothing dated in window."
+   },
+   {
+    "vendor": "SmartRecruiters",
+    "reason": "What's new page returned HTTP 403. Not retried (permanent). Search found nothing new."
+   },
+   {
+    "vendor": "First.cx",
+    "reason": "Substack feed returned HTTP 404. Search found nothing dated. (The RecOps Roundup of 3 December lists a First.cx article, 'Talent engineering for the rest of us', which is an article not a release.)"
+   },
+   {
+    "vendor": "Screenloop",
+    "reason": "Search-only vendor; search returned nothing about the company."
+   },
+   {
+    "vendor": "Nova",
+    "reason": "Search-only vendor (nova.dweet.com); search returned only unrelated products."
+   }
+  ],
+  "partly_read": [
+   {
+    "vendor": "Eightfold",
+    "note": "The product-updates feed URL now serves the blog page as HTML, not RSS. Post links were read from it but the posts carry no machine-readable date. Search dates the newest product item, AI Recruiting Teammate, to mid November (seen and left out on 16 Nov). TalentForge, AI Candidate Concierge, the Oracle hiring agent and the Salesforce agreement posts could not be dated from the source, so they are gaps, not candidates."
+   },
+   {
+    "vendor": "Workable",
+    "note": "Help page lists no entries (links out to a JavaScript-built updates page). Search found only the March 2026 Workable Agent and May 2026 MCP server."
+   },
+   {
+    "vendor": "iCIMS",
+    "note": "What's new page still shows the Fall 2026 release (featured 20 October). Release name unchanged, so no new signal."
+   }
+  ],
+  "material": [
+   {
+    "vendor": "Metaview",
+    "tier": "a",
+    "release": "Metaview Referrals",
+    "date": "2026-12-01",
+    "url": "https://content.metaview.ai/introducing-referrals/",
+    "line": "Metaview launched Referrals, an agent that finds candidates who fit a role, shows which colleague is likely to know each one and why, and asks that colleague for a yes or no recommendation through a private link, with no LinkedIn connection upload.",
+    "quote": "Our new Referrals agent finds strong candidates your team already knows, shows you who knows them and why, and gets their recommendation in one click",
+    "more_quotes": [
+     "So today, we're launching Referrals in Metaview.",
+     "From Metaview's data, referred candidates are hired at 17x the overall rate",
+     "referrals still only make up around one in six external hires",
+     "All of this is shared to their email, so there’s no login required or account to sign up for.",
+     "Candidates aren't contacted unless you decide to reach out"
+    ],
+    "why_material": "Tier A, dated inside the week (feed pubDate and page meta 2026-12-01T14:05:56Z). A net-new product inside Metaview's sourcing suite, not a tweak. The 17x and one in six figures are Metaview's own data with no sample stated.",
+    "saved_page": "_state/evidence/launch-pages/Metaview-2026-12-01-introducing-referrals.md",
+    "caution": "Metaview also sponsors two of this week's newsletters on the same feature (TA Unboxed 4 Dec sponsor block; Full Stack Recruiter 1 Dec is a declared paid collaboration). Avoid featuring the same launch twice. Metaview was also last week's featured launch (Reports Analyst Agent, 25 Nov)."
+   },
+   {
+    "vendor": "Jack & Jill",
+    "tier": "a",
+    "release": "The next generation of Jill",
+    "date": "2026-11-30",
+    "url": "https://www.jackandjill.ai/blog/next-generation-of-jill",
+    "line": "Jack & Jill rebuilt its hiring agent Jill: it now connects to more tools (wider ATS coverage, an upgraded Slack integration, connectors such as Granola and Notion), can be taught a team's own Skills and scheduled Routines, and updates searches from meeting notes.",
+    "quote": "We’ve rebuilt her from the ground up. She now connects to the tools your team already uses, learns your hiring playbooks and runs the recurring work on a schedule. She’s also 5x faster.",
+    "more_quotes": [
+     "Skills tell Jill how to do something. Routines tell her when to do it.",
+     "Every Friday, Jill writes your weekly hiring update to Notion or Confluence: progress on each role, what the debriefs said and open risks.",
+     "Jill picks this up from your meeting notes and suggests a change to your search.",
+     "understands candidates through almost half a million in-depth career conversations on Jack"
+    ],
+    "why_material": "Tier A, dated 30 November 2026 on the page and in page meta, the day after the last sweep. A ground-up rebuild with new capability (connectors, Skills, Routines), which reads as a major AI capability rather than a tweak. '5x faster' is the vendor's own claim with no baseline.",
+    "saved_page": "_state/evidence/launch-pages/Jack & Jill-2026-11-30-next-generation-of-jill.md"
+   }
+  ],
+  "not_taken": [
+   {
+    "vendor": "Greenhouse",
+    "release": "Release Notes: November 2026 (Candidate Insights: ask plain-language questions about one candidate; Voice AI invite management; analytics fields; delayed stage emails)",
+    "date": "2026-11 (article updated 2026-11-30)",
+    "url": "https://support.greenhouse.io/hc/en-us/articles/59061858959003-Release-Notes-November-2026",
+    "why": "New this sweep. Candidate Insights is the only AI item and is a question box over existing candidate data, an incremental feature. Borderline: Phase 2 may reconsider. Quote: 'Users can now ask plain-language questions about a single candidate and get an answer drawn from that candidate's existing Greenhouse data'."
+   },
+   {
+    "vendor": "Teamtailor",
+    "release": "Search in your own words (26 Nov), File custom field (26 Nov), upload your own fonts (3 Dec), lead page fields (1 Dec)",
+    "date": "2026-11-26 to 2026-12-03",
+    "url": "https://www.teamtailor.com/en/productnews/",
+    "why": "Minor features and tweaks. 'Search in your own words' entry was not opened, only its title and date were read."
+   },
+   {
+    "vendor": "Pin",
+    "release": "Pin's New Contacts Page",
+    "date": "2026-11-30",
+    "url": "https://www.pin.com/blog/pins-new-contacts-page/",
+    "why": "UI change. Pin's product updates now live at https://www.pin.com/blog/tag/product-updates/ (this answers the NEEDS A FIX note in sources.yaml; config not changed by this run). Autopilot (23 Oct) was already featured; Notetaker (18 Nov) seen before and not taken."
+   },
+   {
+    "vendor": "Ashby",
+    "release": "none new",
+    "date": "",
+    "url": "https://www.ashbyhq.com/product-updates",
+    "why": "Newest entry is still AI Interviewer (17 Nov, featured 22 Nov)."
+   },
+   {
+    "vendor": "Juicebox",
+    "release": "none new",
+    "date": "",
+    "url": "https://juicebox.ai/blog/product-updates",
+    "why": "Newest product update is still Blends in Juicebox Agents (19 Nov), seen before and not taken."
+   },
+   {
+    "vendor": "Gem",
+    "release": "none new",
+    "date": "",
+    "url": "https://www.gem.com/blog",
+    "why": "Blog leads with 'Introducing GeMCP', which the page dates 2026-08-04, well before this week."
+   },
+   {
+    "vendor": "Pinpoint",
+    "release": "API changelog entry titled 'November 2027'",
+    "date": "2026-11-19",
+    "url": "https://developers.pinpointhq.com/changelog/1029",
+    "why": "Developer API changelog, not a product launch, and before this week."
+   },
+   {
+    "vendor": "hackajob",
+    "release": "Archer (formerly hackajob) raised $10 million led by Volition Capital",
+    "date": "conflicting: sources give 20 November and 26 November 2026",
+    "url": "https://startuprise.co.uk/archer-raises-10mn/",
+    "why": "A funding round, not a product or acquisition, and the date could not be settled from search results, so it is a gap. Search also says a candidate agent is due in January and Archer OS in Q1 2027: not yet released."
+   },
+   {
+    "vendor": "Workday",
+    "release": "Talent Acquisition Agent (early access)",
+    "date": "not dated in search results",
+    "url": "https://blog.workday.com/en-us/talent-acquisition-agent.html",
+    "why": "Already featured on 17 October. Nothing new dated in window."
+   }
+  ]
+ },
+ "ai_news": {
+  "picked": true,
+  "title": "Working with AI",
+  "source": "Anthropic (The Anthropic Institute)",
+  "date": "2026-11-23",
+  "url": "https://www.anthropic.com/research/working-with-ai",
+  "path": "library/news/transcripts/Anthropic/2026-11-23-working-with-ai.md",
+  "second_source": "PromptMates Newsletter, 30 November 2026 (library/newsletters/transcripts/PromptMates Newsletter/2026-11-30-26-dropped-out-over-an-ai-led-interview.md), which read the same study independently and reports its chart figures.",
+  "why": "Two searches found nothing dated 30 November to 7 December that cleared the bar. This study is two weeks old but was missed by last week's scan and is the most recruiter-relevant AI item in the window: it says where AI shows up in headcount.",
+  "caveat": "Vendor research on its own customers: 66 interviews at 58 US companies, all Anthropic customers, not a representative sample. Say so in the copy.",
+  "key_points": [
+   {
+    "point": "People at two-thirds of the 58 companies reported reduced hiring due to AI.",
+    "quote": "People at two-thirds of the companies we spoke to reported reduced hiring due to AI: as one person put it, “We may not be firing, but we’re not hiring.”"
+   },
+   {
+    "point": "Most of that was hiring that never happened, not cuts: a third was attrition without backfill.",
+    "quote": "A third of these hiring declines were due to companies actively shrinking functions through attrition without backfilling the roles. But most were the result of companies forgoing hiring that, in the absence of AI, they would have needed to scale their businesses"
+   },
+   {
+    "point": "Job losses were rare: only two companies had seen AI fully eliminate a position, and 10 said they hired more because of AI.",
+    "quote": "only two had seen AI automation fully eliminate a position and lead to someone losing their job"
+   },
+   {
+    "point": "Method and limits, in Anthropic's own words.",
+    "quote": "we conducted 66 interviews with 58 of Anthropic’s enterprise customers"
+   },
+   {
+    "point": "A line that sums it up, from an engineering leader at a health management company.",
+    "quote": "We’ve added a lot of capacity by buying tokens instead of hiring people."
+   }
+  ],
+  "alternative_general_item": {
+   "what": "On 2 December 2026 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a short joint statement backing US government guidance (ONCD, NSA, CISA, same day) to move to the NIST post-quantum encryption standards, after Anthropic said it had found an algorithm theoretically able to break those standards. The advisory said there is no immediate and widespread threat. The statement sets no deadline.",
+   "status": "The biggest general AI story of the week, but not a recruiting story, so it was not picked. NOT saved to the library and NOT read in full: these facts come from search result summaries of several outlets, plus the hosts' retelling on AI For Humans (4 Dec). If Phase 2 wants it for the 'And in the world of AI' paragraph, a helper must first save one of the pages into library/news and confirm against a second.",
+   "sources": [
+    "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/",
+    "https://aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+    "https://www.bostonglobe.com/2026/12/03/business/us-tech-companies-upgrade-encryption/"
+   ]
+  },
+  "also_considered": [
+   "Google making Workspace MCP servers generally available, with agents required to use them from 1 February 2027 (via PromptMates; plumbing, not a recruiter story)",
+   "LinkedIn's data export losing connections' company and title from 20 December (covered by Full Stack Recruiter on 22 November)",
+   "HireWatch benchmark paper on unlawful interview questions (preprint, held second-hand only)"
+  ]
+ },
+ "key_points": {
+  "podcasts": [
+   {
+    "path": "PromptMates/2026-11-30-how-clays-founder-approves-hires-in-slack-ryan-ellis-recruiting-operations.md",
+    "show": "PromptMates",
+    "display": "PromptMates Live",
+    "title": "How Clay's Founder Approves Hires in Slack",
+    "date": "2026-11-30",
+    "url": "https://www.youtube.com/watch?v=JtDI2LNtOzI",
+    "guest": "Jen Ayala, Head of Recruiting at Clay, and Ryan Ellis, Recruiting Operations Manager at Clay (per the episode description). A 12 minute clip of the full PromptMates Live episode 'Recruiting at Clay: Scaling the Personal Touch' (https://www.youtube.com/watch?v=fPLzPKP75ts), which is already in the library, so check the featured log before using it.",
+    "key_points": [
+     {
+      "point": "Clay's co-founder Varun reviews each hire in Slack with three options, approve, deny or open a discussion channel, instead of interviewing every candidate.",
+      "quote": "he then is able to come back here and quickly make a decision to approve, deny, or jump into a discussion channel",
+      "timecode": "3:03"
+     },
+     {
+      "point": "He was still meeting every candidate for his organisation at around 215 employees. (The description says around 250; the transcript says 215.)",
+      "quote": "when we were around I think around 215 employees, Varun, our co-founder, was still meeting with all of the candidates who would end up being part of his organization",
+      "timecode": "0:27"
+     },
+     {
+      "point": "The hiring manager, not the recruiter, writes the hiring thesis, and may not use AI to write it.",
+      "quote": "recruiters do not fill out the the thesis scorecard. That is the hiring manager's job. They are the one who is making the case to hire this person onto their team.",
+      "timecode": "10:56"
+     },
+     {
+      "point": "The workflow runs on Ashby, Zapier, Clay, Slack and Notion, with a pause when the LinkedIn link is missing.",
+      "quote": "it actually pauses the workflow, slacks the recruiter, says hey like this is not going to continue until you give me the the LinkedIn link",
+      "timecode": "6:29"
+     },
+     {
+      "point": "Impact is anecdotal only: decisions feel faster. No measured figure.",
+      "quote": "I don't know this based on data, but anecdotally it feels like we hear back from him on decisions much faster, especially if there needs to be a discussion",
+      "timecode": "9:54"
+     }
+    ]
+   },
+   {
+    "path": "Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md",
+    "show": "Offer Accepted",
+    "brand": "by Ashby",
+    "title": "Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring",
+    "date": "2026-12-01",
+    "url": "https://www.youtube.com/watch?v=IlSt1mnNF94",
+    "guest": "Aaron Walker, Head of Talent Acquisition at Trainline (per the episode description). Host Shannon Ogborn. Walker is an Ashby customer on Ashby's own podcast and credits Ashby features throughout.",
+    "key_points": [
+     {
+      "point": "Trainline's candidate NPS went from about minus 11 or minus 12 to plus 55 over two years, against an Ashby benchmark of about plus 35 for EMEA customers.",
+      "quote": "the benchmark was around about like plus 35 for like EMEA based kind of customers. I think we were sitting prior to that at like minus 11 minus 12",
+      "timecode": "6:09",
+      "note": "The plus 55 over two years is stated by the host at 22:57 ('you went from a negative NPS to plus 55 over two years') and accepted by the guest."
+     },
+     {
+      "point": "Anyone who has spoken to a recruiter gets detailed rejection feedback, and chooses whether it comes by email or on a call.",
+      "quote": "I want to provide detailed feedback for you. Would you prefer that over email or a call?",
+      "timecode": "13:36"
+     },
+     {
+      "point": "Departments with low interviewer feedback completion were linked to probation fails and extensions, which he used to argue feedback affects hire quality. He describes a correlation, gives no figure.",
+      "quote": "it's not just a nice thing to do to kind of leave feedback. It's actually impacting the quality of like the quality of the hires",
+      "timecode": "20:13"
+     },
+     {
+      "point": "Recruiters are hired for empathy and resilience using scenarios, such as rejecting a finalist for the third time.",
+      "quote": "you're going to have to reject them and it's like the third time you've had to do it over like the last few years",
+      "timecode": "8:28"
+     },
+     {
+      "point": "Better rejections led to more previously rejected finalists being hired later. No number given.",
+      "quote": "We've seen a massive increase of you know, whether you want to call them silver medalists or whatever who've been been hired.",
+      "timecode": "23:17"
+     },
+     {
+      "point": "He cites, second-hand and from memory, a Virgin Media analysis putting the cost of poor candidate experience at about £5 million a year in churned customers.",
+      "quote": "it's probably costing them around about £5 million a year in churned customers",
+      "timecode": "3:24"
+     }
+    ]
+   },
+   {
+    "path": "Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md",
+    "show": "Recruiting Future",
+    "title": "What AI Is Really Doing In Recruiting",
+    "date": "2026-12-05",
+    "episode": "Ep 844 (stated on air)",
+    "url": "https://www.youtube.com/watch?v=BsCE77MujvA",
+    "guest": "Alfie Whattam, Co-Founder and CEO of Alfa AI (spelling per the episode description). Host Matt Alder. Whattam is the vendor: every figure is his own company's and he is selling throughout.",
+    "key_points": [
+     {
+      "point": "Alfa AI says candidates rate its optional AI screening call 4.7 out of 5 on average across hundreds of thousands of conversations. Vendor's own figure.",
+      "quote": "We average 4.7 out of five out of hundreds of thousands of conversations.",
+      "timecode": "22:33"
+     },
+     {
+      "point": "Most teams give up on an AI agent before it has had enough feedback to be useful; he says it has to be trained like a new hire.",
+      "quote": "they don't realize that it's just like hiring a person. You need to train them. You need to fine-tune the agents. You need to give it feedback.",
+      "timecode": "11:53"
+     },
+     {
+      "point": "His anecdote: of 10 sceptics he spoke to that week, five had reached the point where AI automated 70% of their old work. Not a study.",
+      "quote": "five of them have got to that point where they put enough reps in right now where the AI has automated 70% of what they used to do",
+      "timecode": "12:56"
+     },
+     {
+      "point": "He says AI should sort applications but never reject candidates; a human keeps the decision.",
+      "quote": "I don't believe the AI should be rejecting those candidates or telling them they haven't got the job. I think the human should always be in charge.",
+      "timecode": "8:02"
+     },
+     {
+      "point": "Matt Alder's counterpoint on bias: the attention on AI bias lets human recruiter bias off the hook.",
+      "quote": "My worry is that there's now such a focus on it, it lets the humans off the hook.",
+      "timecode": "17:08"
+     },
+     {
+      "point": "Recruiters who started out with AI are outperforming more senior colleagues, in his telling.",
+      "quote": "these junior people are running rings around them because the other people haven't adopted, they haven't innovated",
+      "timecode": "5:05"
+     }
+    ]
+   },
+   {
+    "path": "Brainfood/2026-12-02-brainfood-live-on-air-ep424-ai-agents-throughout-your-recruiting-ops-candidatefy.md",
+    "show": "Brainfood",
+    "title": "AI Agents Throughout Your Recruiting Ops: candidate.fyi Live Demo",
+    "date": "2026-12-02",
+    "episode": "Ep424",
+    "url": "https://www.youtube.com/watch?v=iW1Vafk31l4",
+    "guest": "Kyle Connors, co-founder and CEO of candidate.fyi (per the episode description). Host Hung Lee. A vendor live demo: all figures are candidate.fyi's own claims with no sample or baseline given.",
+    "key_points": [
+     {
+      "point": "candidate.fyi says one customer had 90% of its interviews in a recent run scheduled fully autonomously by the coordination agent, from Slack.",
+      "quote": "We've had a customer 90% of their interviews during this uh run were actually completely autonomously scheduled by the uh by the coordination agent",
+      "timecode": "51:36"
+     },
+     {
+      "point": "A large customer scheduled 4,000 interviews in two days after going live three weeks earlier.",
+      "quote": "We went live with uh you know a pretty large uh customer three weeks ago and within a matter of two days they scheduled uh 4,000 interviews through the system.",
+      "timecode": "11:53"
+     },
+     {
+      "point": "The agent can run in shadow mode (drafts, a person decides) or autonomous mode, with per-scenario skills such as candidate unresponsive or no availability found.",
+      "quote": "shadow means it will actually uh go ahead and draft up kind of what it wants to do, but it will leave it back to the responsible person to actually make that final decision",
+      "timecode": "35:32"
+     },
+     {
+      "point": "Pricing is by outcome: credits are consumed only when an interview is actually scheduled, and reschedules are not charged.",
+      "quote": "we don't charge for reschedules, right? So we're really aligned with when the interviews fully scheduled.",
+      "timecode": "55:19"
+     },
+     {
+      "point": "Connors rejects human-persona 'recruiter agents' in favour of agents named for one job.",
+      "quote": "We're not going to jump in and say, \"Here's, you know, your uh named persona agent that's then going to take away your, you know, recruiters.\"",
+      "timecode": "47:29"
+     },
+     {
+      "point": "Customers claim interviews are scheduled 50% faster. Vendor-reported, one data point.",
+      "quote": "we're actually scheduling interviews 50% faster um after implementing Canada FYI",
+      "timecode": "46:14"
+     }
+    ]
+   },
+   {
+    "path": "Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md",
+    "show": "Brainfood",
+    "title": "Top of Funnel: Reviewing TA and EB in 2026",
+    "date": "2026-12-04",
+    "episode": "Ep421",
+    "url": "https://www.youtube.com/watch?v=3ZMaFQ81ENA",
+    "guest": "Panel, no single guest. Host Hung Lee. Yaz Dalal, Chief Growth Officer at Joveo (show sponsor, demos Joveo's own Tandem agent for the first 15 minutes). Brian Cheney, employer brand consultant (People Nerd) and co-founder of People Brand Collective, formerly Indeed and Crunchyroll. The description names nobody, so spellings are from captions and unconfirmed.",
+    "key_points": [
+     {
+      "point": "Employer brand no longer controls the first impression: AI answers, reviews and the apply process get there before the career site.",
+      "quote": "The first impression now is the LLM or the AI. It's reviews, it's the apply process",
+      "timecode": "19:51"
+     },
+     {
+      "point": "Dalal quotes 91% of TA leaders saying AI shapes discovery but only 33% thinking it describes them accurately. Source not named on air.",
+      "quote": "91% of TA leaders say that AI is completely shaping discovery, but only 33% think that it actually describes them accurately",
+      "timecode": "20:37"
+     },
+     {
+      "point": "Offboarding is now part of attraction because AI models weight accounts from people who have left. He adds a client stat: 58% of white collar workers would consider posting their layoff story online (from an Adecco subsidiary).",
+      "quote": "the people who leave are the ones writing the reviews that the AI reads and stores and gives authority to. And so offboarding is now unfortunately or fortunately is part of the attraction strategy.",
+      "timecode": "34:07"
+     },
+     {
+      "point": "Canva's layoff package, as read out by Cheney, is held up as the model: six months' salary, 12 months' healthcare, a $10,000 grant, a year of LinkedIn job search support.",
+      "quote": "6 months salary continuation, 12 months healthcare, uh $10,000 grant for eligible departing employees who want to start something new. And then uh a year of you know job search support through a LinkedIn account.",
+      "timecode": "43:54",
+      "note": "Hung Lee was unsure of the size of the cut ('something like 12 to to 20%'); do not use a percentage."
+     },
+     {
+      "point": "Practical check for 2027: run one named and one unnamed search about your company on three or four AI models.",
+      "quote": "they need to go to three or four LLMs and do two searches, one aided, one unaided from a brand perspective",
+      "timecode": "1:05:16"
+     },
+     {
+      "point": "Cheney on AI search optimisation vendors.",
+      "quote": "any company that tells you that they have the AEO GEO game nailed down right now is probably lying",
+      "timecode": "59:49"
+     }
+    ]
+   },
+   {
+    "path": "PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md",
+    "show": "PromptMates",
+    "display": "PromptMates Live",
+    "title": "State of HR Tech 2026 Recap",
+    "date": "2026-12-03",
+    "guest": "Jessie Schofer (Founder, Stakkd) and Annika in der Beek (Chief People Officer, Statista), with hosts Jason Miller and Joe Atkinson (all per the episode description). Session sponsors Ashby and Shapes. Aired live on 2 December per the newsletter; the feed dates it 3 December. Saved on the end-of-run sweep after a first TranscriptAPI timeout.",
+    "key_points": [
+     {
+      "point": "Near-universal AI use but little return: in a study of over a thousand enterprises (not named on air), 91% of knowledge workers use AI weekly, 28% report strong positive ROI and 17% run agents end to end.",
+      "quote": "91% versus 28% is pretty pretty big gap. And then there's also obviously a massive gap between weekly use for individuals and agents running end-to-end workflows, 91 to 17.",
+      "timecode": "4:11"
+     },
+     {
+      "point": "Statista applicant data: 58% in the UK and 61% in the US say AI should be used in a way that is not recognisable as AI.",
+      "quote": "there are 58% of people in the UK and 61% in the US saying that they should use or that they're using AI in the process, but AI should be used in a way that it's not recognizable as AI",
+      "timecode": "11:39"
+     },
+     {
+      "point": "Agents in TA and HR: PromptMates' survey earlier in the year had 14% running agents against 81% with them on the roadmap; a similar study last month said about 17%.",
+      "quote": "It was around 14% and were actually running agents versus 81% had it on their roadmap.",
+      "timecode": "25:43"
+     },
+     {
+      "point": "Stakkd's database: AI recruiter and hiring agent tools went from a couple to almost 10% of products, the same share as HRIS. Stakkd covers small to medium enterprise tools, about 450 products.",
+      "quote": "This went from a couple tools to now being almost 10% of the products in the database, which is the same as like a HRIS",
+      "timecode": "36:38"
+     },
+     {
+      "point": "19% of products in Stakkd have an MCP server and 68% of those can write data, not just read it.",
+      "quote": "now it's jumped up to 19% of the products we've got in Stack that we looked at have an MCP server",
+      "timecode": "51:49"
+     },
+     {
+      "point": "Only 43% of products publish pricing, and usage-based pricing is rising.",
+      "quote": "It's only 43% actually published pricing, which I think is going to change.",
+      "timecode": "41:40"
+     },
+     {
+      "point": "Statista's CPO wants candidates to show their AI use, not hide it.",
+      "quote": "if I interview a candidate now for Statista, I want them to show me how they used AI because it really made a difference on how people think",
+      "timecode": "12:43"
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=-0MM0PwhsQI"
+   }
+  ],
+  "tech": [
+   {
+    "path": "AI & I/2026-12-02-how-openai-decides-what-to-ship.md",
+    "show": "AI & I",
+    "brand": "by Every",
+    "title": "How OpenAI Decides What to Ship",
+    "date": "2026-12-02",
+    "guest": "Andrew Ambrosino of OpenAI, who helped build Codex (per the episode description). Host Dan Shipper. Recorded live at Every's Thesis: 2027 event, sponsored by Lovable and Notion.",
+    "relevance": "Tech archive. Useful to recruiters only for the point about holding AI workflows loosely and the frontier team idea. One aside on OpenAI's recent hiring streak, no detail.",
+    "key_points": [
+     {
+      "point": "When models jump every three to six months, features built as workarounds have to be held loosely.",
+      "quote": "everything that we used to do with like you know polishing parts of the app and and and really locking in these things you just you have to hold them so much more loosely",
+      "timecode": "0:36"
+     },
+     {
+      "point": "Every runs a frontier team with no product responsibilities whose only job is testing new models, then telling the shippers what to change.",
+      "quote": "the frontier team's job is just like constantly be testing new things like all the time and they have no ongoing product responsibilities",
+      "timecode": "25:01"
+     },
+     {
+      "point": "OpenAI ships as soon as a product works for its own staff.",
+      "quote": "as soon as the product is interesting for us to use internally we give it to everybody like there's no lead there's There's no lead time whatsoever",
+      "timecode": "3:56"
+     },
+     {
+      "point": "Nobody at OpenAI approves every feature, which he says is why the app is cluttered.",
+      "quote": "there's no single person who is approving every feature that gets into this experience",
+      "timecode": "16:47"
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=k1HRgjZgCQk"
+   },
+   {
+    "path": "How I AI/2026-11-30-5-ai-video-workflows-i-actually-use.md",
+    "show": "How I AI",
+    "brand": "by Lenny's Podcast",
+    "title": "5 AI video workflows I actually use",
+    "date": "2026-11-30",
+    "guest": "Host-only. Claire Vo, host of How I AI and founder of ChatPRD. Sponsors WorkOS and Parallel (ad reads in the transcript).",
+    "relevance": "Tech archive. Recruiter angle is employer brand and employee-led video made cheaply. No hiring content.",
+    "key_points": [
+     {
+      "point": "One rough spoken prompt produced a finished vertical short after about 20 minutes of the model working.",
+      "quote": "Neon went away for truly 20 minutes and generated a short form trailer for me",
+      "timecode": "4:42"
+     },
+     {
+      "point": "Ask the agent to edit on the audio waveform rather than transcript timings.",
+      "quote": "I often ask it to edit via waveform, basically via the audio, so it knows when words end and begin",
+      "timecode": "5:53"
+     },
+     {
+      "point": "Her advice for people who feel awkward on camera, and why founder and employee led video matters.",
+      "quote": "There is so much alpha in distribution right now and I feel like founder led marketing, employee led marketing is so important",
+      "timecode": "6:52"
+     },
+     {
+      "point": "Save each working format as a skill so it is reusable.",
+      "quote": "every time I get something that I really like, like this bleeped out I'm going to go ahead and say, can you update the skill?",
+      "timecode": "9:35"
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=7DID1W1d7Pc"
+   },
+   {
+    "path": "AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+    "show": "AI For Humans",
+    "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+    "date": "2026-12-04",
+    "guest": "Host-only. Kevin Pereira and Gavin Purcell (per the episode description). A comedy-leaning news round-up; claims are the hosts' retelling of headlines and are not checked against the primary sources.",
+    "relevance": "Tech archive. General AI news for the week of 30 November. If any of it is used, confirm against a primary source first: nothing here was verified by this run.",
+    "key_points": [
+     {
+      "point": "Big tech companies jointly backed US government guidance to move to post-quantum cryptography, per the hosts.",
+      "quote": "a joint statement uh issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Open AI and Oracle",
+      "timecode": "3:21"
+     },
+     {
+      "point": "The hosts stress the Anthropic result is theoretical and not an immediate threat.",
+      "quote": "the thing that came out from Anthropic and all this other stuff is not an immediate threat",
+      "timecode": "9:13"
+     },
+     {
+      "point": "Anthropic's pause is six weeks of training, not a long halt.",
+      "quote": "It is a six week training pause. That is it.",
+      "timecode": "12:31"
+     },
+     {
+      "point": "Meta will restrict the reach of unlabelled realistic AI content, per the hosts.",
+      "quote": "Meta just announced that they're going to restrict uh the reach of realistic AI generated content that isn't properly labeled",
+      "timecode": "32:41"
+     },
+     {
+      "point": "Amazon released an open weights model called Ergo, 1.1 trillion parameters, per the hosts.",
+      "quote": "a 1.1 trillion parameter open source model",
+      "timecode": "16:35"
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=1M9YWUU-Bjo"
+   },
+   {
+    "path": "AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md",
+    "show": "AI & I",
+    "brand": "by Every",
+    "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+    "date": "2026-12-04",
+    "guest": "Jason Fried, 37signals co-founder and Basecamp CEO (per the episode description). Host Dan Shipper. Sponsored by Google Gemini (ad read in the transcript).",
+    "relevance": "Tech archive. Strong on build versus buy and on demo culture, both live questions for TA teams building their own tools; echoes the build versus buy debate in this week's PromptMates State of HR Tech show.",
+    "key_points": [
+     {
+      "point": "Pitches are being replaced by working demos at 37signals.",
+      "quote": "now it's like just go make it and then we can look at it together. Spend, you know, two days like make something.",
+      "timecode": "16:24"
+     },
+     {
+      "point": "Build versus buy turns on price: the incentive to build is strong at $12,000 a month and weak at $79.",
+      "quote": "If you're paying $79 a month for Basecamp, there's a lot less incentive.",
+      "timecode": "43:44"
+     },
+     {
+      "point": "Software for yourself is far easier than software a group relies on.",
+      "quote": "to make something for yourself is a thousand times easier than to make something for you and someone and someone and someone and someone",
+      "timecode": "49:46"
+     },
+     {
+      "point": "Agents now drown out people in Basecamp's activity view, a problem he says nobody has solved.",
+      "quote": "Now when I look at the activity screen, it's dominated by agents because their pace is their pace they're they're fast and they're prolific.",
+      "timecode": "23:59"
+     },
+     {
+      "point": "He doubts a new general business software company could be started today.",
+      "quote": "I'm not sure that like general purpose business software, which is what I built my career on, is a viable business anymore if you're starting it from scratch.",
+      "timecode": "48:43"
+     },
+     {
+      "point": "Hey is being rebuilt as six native apps at once in about 10 weeks.",
+      "quote": "now it's going to take you know 10 weeks basically from scratch to to rebuild these natively on all these other platforms",
+      "timecode": "11:25"
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=8EVMh017XPk"
+   }
+  ],
+  "newsletters": [
+   {
+    "path": "PromptMates Newsletter/2026-11-30-26-dropped-out-over-an-ai-led-interview.md",
+    "thread_id": "1a22ca68e4a413b1",
+    "newsletter": "PromptMates Newsletter",
+    "subject": "26% dropped out over an AI-led interview",
+    "date": "2026-11-30",
+    "public_url": "https://promptmates.beehiiv.com/p/26-dropped-out-over-an-ai-led-interview",
+    "sponsor": "Shapes (Workflows app block is sponsor copy)",
+    "key_points": [
+     {
+      "point": "hackajob surveyed 2,942 knowledge workers in the UK, US and India: 67% are uncomfortable with an AI first-round interview and 26% dropped out of a process in the last year because of an automated or AI-led interview. Second-hand: the newsletter is reporting hackajob's report 'What Talent Wants 2027' (https://hackajob.com/employer/reports/what-talent-wants-2027).",
+      "quote": "67% are uncomfortable with an AI first-round interview and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview"
+     },
+     {
+      "point": "Only 1.4% of the 82,891 job ads hackajob analysed say AI will screen applications.",
+      "quote": "Only 1.4% of the 82,891 job ads it analysed mention that AI will screen applications."
+     },
+     {
+      "point": "Anthropic interviewed 58 of its own enterprise customers: most AI applications added value through more output (55%) rather than cost cuts (19%); reduced hiring was 11%, lay-offs 2%. Self-reports from Anthropic's own customers, per the newsletter's caption.",
+      "quote": "Reduced hiring was 11% of all coded applications, against 2% for lay-offs and 6% for contractors cut, so in these interviews the effect showed up in requisitions rather than redundancies."
+     },
+     {
+      "point": "CBC's the fifth estate reports four programmers who did contract work on British Columbia's business registry from 2023 to 2025 were likely North Korean operatives, all placed through one IT staffing firm.",
+      "quote": "All came through one IT staffing firm, whose owner says B.C. made the final hiring call, and the red flags CBC found sit in contractor vetting, not the ATS."
+     },
+     {
+      "point": "HireWatch benchmark: a policy memo raised HR professionals' unlawful interview question picks from 1.2% to 11.6%; 18 AI models were tested against a bank audited by nine US employment lawyers.",
+      "quote": "HR professionals given a policy memo rose from 1.2% to 11.6%"
+     },
+     {
+      "point": "From 20 December LinkedIn's data download drops connections' email addresses, current companies and titles.",
+      "quote": "From 20 December, LinkedIn’s data download will no longer include your connections’ email addresses, current companies or titles, only their names, profile URLs and the date you connected."
+     },
+     {
+      "point": "Emily Paik at Kit rebuilt the tenure-based holiday gift process as a web app on a Google Sheet with Claude Code and Apps Script: 114 personal emails in one click, which she puts at 75% less time.",
+      "quote": "114 personal emails went out in one click, each linking to a gift picker with the options for that person’s tenure."
+     }
+    ]
+   },
+   {
+    "path": "TA Unboxed/2026-12-04-why-is-interview-feedback-still-an-afterthought.md",
+    "thread_id": "1a2401f7c9cba474",
+    "newsletter": "TA Unboxed",
+    "subject": "Why is interview feedback still an afterthought?",
+    "date": "2026-12-04",
+    "public_url": "https://taunboxed.substack.com/p/why-is-interview-feedback-still-an",
+    "sponsor": "Metaview (Referrals)",
+    "author": "Darren Bush",
+    "key_points": [
+     {
+      "point": "Late scorecards are a process design problem: the process assumes managers will act in the moment, like expense receipts.",
+      "quote": "We keep designing processes for the manager we wish we had, not the manager who actually has to use them."
+     },
+     {
+      "point": "His fix: book 55 minutes in the hiring manager's diary but tell the candidate 50, so five protected minutes go to the independent scorecard.",
+      "quote": "What if we booked 55 minutes in the hiring manager’s diary, but told the candidate the interview would last 50 minutes?"
+     },
+     {
+      "point": "An interview is three tasks (prepare, interview, assess) but only the conversation gets calendar time.",
+      "quote": "Usually, it’s the conversation. Preparation and feedback are expected to happen somewhere around it."
+     },
+     {
+      "point": "He cites the Behavioural Insights Team's structured interview guide, which recommends scoring each response immediately after the answer, and Radbruch and Schiprowski on contrast effects.",
+      "quote": "Radbruch and Schiprowski’s research found that interview assessments were affected by the quality of candidates seen immediately beforehand."
+     }
+    ]
+   },
+   {
+    "path": "RecOps Collective/2026-12-03-week-of-november-30th-2026.md",
+    "thread_id": "1a23e53d8acb80a3",
+    "newsletter": "RecOps Collective",
+    "display": "RecOps Roundup",
+    "subject": "Week of November 30th, 2026",
+    "date": "2026-12-03",
+    "public_url": "https://recops.substack.com/p/week-of-november-30th-2026",
+    "sponsor": "none (states it is sponsor-free)",
+    "key_points": [
+     {
+      "point": "Jeremy Lyons' quick thought: count changes to the job description or interview panel as product defects; the wrong hire is their outcome.",
+      "quote": "The mistaken hire is the outcome of those product defects versus the defect itself."
+     },
+     {
+      "point": "He suggests teams track micro-moments.",
+      "quote": "I think teams need to start looking at micro-moments, like how many times the job description or panel changed, since those are product alterations."
+     },
+     {
+      "point": "Vendor updates listed (titles only, no detail): Dover MCP and fraud detection, Jack & Jill 'Next generation of Jill', Metaview 'Referral Benchmark' report, Pin 'Autopilot', Brighthire Knowledge Base. It also lists Jamie Lyons' post '5 simple things that will make your AI recruiting builds cheaper and better'.",
+      "quote": "Pin (Recruiting Automation) - Product Release/Update: Autopilot"
+     }
+    ]
+   },
+   {
+    "path": "Data Driven Recruiter/2026-12-03-ddr87-is-upside-down-hiring-bullshit.md",
+    "thread_id": "1a23be5f2dab2c83",
+    "newsletter": "Data Driven Recruiter",
+    "subject": "DDR87 - Is Upside Down Hiring Bullshit??",
+    "date": "2026-12-03",
+    "public_url": "https://data-driven-recruiter.beehiiv.com/p/ddr8y-is-upside-down-hiring-bullshit",
+    "sponsor": "none (joke sponsor)",
+    "author": "Luke Eaton",
+    "key_points": [
+     {
+      "point": "a16z's 'Upside-down hiring' (Sarah Wang and Erik Torenberg, 2 December) says to hire the best people when they become available and find the job afterwards; Eaton notes a16z's own caveat that it suits hot companies that can attract elite talent.",
+      "quote": "\"Most companies can't attract top talent and most hard-to-fit-in-a-box talent is actually not that good\""
+     },
+     {
+      "point": "Evidence against, as he cites it: star analysts who changed firms performed worse for at least five years (Groysberg, Lee and Nanda, HBS 2008), and 33% of acqui-hired staff left in year one against 12% of normal hires (Daniel Kim, MIT Sloan).",
+      "quote": "33% of acqui-hired staff left in year one, vs 12% of normal hires with similar skills"
+     },
+     {
+      "point": "His practical answer: ring-fence a talent reserve of about 5 to 10% of the annual hiring plan, agreed with Finance.",
+      "quote": "Something like 5 to 10% of the annual hiring plan, agreed with Finance and counted against plan."
+     },
+     {
+      "point": "Every name needs a one-page value thesis, a five-day panel and a six-month review booked before the offer.",
+      "quote": "Which two or three problems will this person solve? What's observably different at 90 days and 6 months?"
+     },
+     {
+      "point": "His verdict.",
+      "quote": "Technically no, but if you dont do it perfectly, it will waste millions of dollars."
+     }
+    ]
+   },
+   {
+    "path": "Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+    "thread_id": "1a2322297539a3c0",
+    "newsletter": "Full Stack Recruiter",
+    "subject": "Your Coworkers Already Know Your Next Hire",
+    "date": "2026-12-01",
+    "public_url": "https://newsletter.fullstackrecruiter.net/p/coworkers-already-know-your-next-hire",
+    "sponsor": "Metaview. Declared paid collaboration: the whole issue is about Metaview Referrals.",
+    "key_points": [
+     {
+      "point": "Declared as paid by Metaview in the first line.",
+      "quote": "Note: This is a paid collaboration with Metaview about their new Referrals feature. I chose the angle and the stories, and I kept my doubts in, near the end."
+     },
+     {
+      "point": "Metaview Referrals shows, beside each sourced candidate, the colleague who most likely knows them and why, graded Strong or Likely, without anyone uploading contacts.",
+      "quote": "It finds people who fit, and next to each candidate it shows the colleague on your team who most likely knows them, along with the reason."
+     },
+     {
+      "point": "Why referrals matter more now: Gartner predicts one in four candidate profiles will be fake by 2028, and in its survey of 3,000 candidates 6% admitted taking part in interview fraud (Gartner press release, July 2025, as cited).",
+      "quote": "a survey of 3,000 job candidates, where 6% admitted to taking part in interview fraud"
+     },
+     {
+      "point": "A 2015 study of nine large firms found referred workers at a high-tech company were about 26% less likely to quit.",
+      "quote": "referred workers at a high-tech company were about 26% less likely to quit than workers hired without a referral"
+     },
+     {
+      "point": "His cautions: requests spend colleagues' goodwill, a yes may be a favour, and there are no numbers yet on how often a Likely becomes a yes.",
+      "quote": "I haven’t seen numbers yet on how often a “Likely” turns into an actual yes."
+     }
+    ]
+   }
+  ],
+  "reports": [
+   {
+    "path": "Bullhorn/2026-12-01-staffing-industry-indicator-week-ending-november-21.md",
+    "publisher": "Bullhorn (with Staffing Industry Analysts)",
+    "title": "SIA | Bullhorn Staffing Indicator, week ending November 21, 2026",
+    "date": "2026-12-01",
+    "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026",
+    "extraction": "full",
+    "market": "US",
+    "sample": "Weekly temporary staffing hours across a sample of US staffing firms on Bullhorn, weighted to BLS data. No count of firms published. Last four weeks are preliminary.",
+    "key_points": [
+     {
+      "point": "US staffing hours were up 11% year on year and 1.9% on the week in the week ending 21 November 2026, index 111, a new year-to-date high.",
+      "quote": "The US Staffing indexed value was 111 for the week ending November 21st (“last week measured”). US Staffing hours were up 11% compared to a year ago and up 1.9% on a week-over-week sequential basis."
+     },
+     {
+      "point": "Industrial hours up 19% year on year; SIA ties it to manufacturing, logistics and data centre construction.",
+      "quote": "The Industrial staffing indexed value was 102 for the same week, up 19% compared to a year ago and up 1.3% on a week-over-week sequential basis."
+     },
+     {
+      "point": "Office and clerical hours down 8% year on year, IT up 2%.",
+      "quote": "the Office/Clerical staffing indexed value was 63 for the same week, down 8% compared to a year ago, and up 2.6% on a week-over-week sequential basis"
+     },
+     {
+      "point": "Professional staffing index 130, up 9% year on year.",
+      "quote": "The Professional Staffing indexed value was 130 for the same week. Professional hours were up 9% compared to a year ago; and were up 2.5% on a week-over-week sequential basis."
+     }
+    ]
+   },
+   {
+    "path": "hackajob/2026-11-19-what-talent-wants-2027.md",
+    "publisher": "hackajob (sells Archer, the hiring agent the report promotes)",
+    "title": "What Talent Wants 2027",
+    "date": "2026-11-19",
+    "url": "https://hackajob.com/employer/reports/what-talent-wants-2027",
+    "extraction": "full",
+    "market": "UK, US and India",
+    "sample": "2,942 knowledge workers in the UK, US and India, plus 82,891 jobs posted on Archer in 2026. Fieldwork dates and sampling not captured.",
+    "note": "New publisher for the library. Also summarised second-hand in the PromptMates newsletter of 30 November, so do not feature the same figures twice.",
+    "key_points": [
+     {
+      "point": "67% are uncomfortable with an AI running a first-round interview (13% comfortable), and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview.",
+      "quote": "71% think a human recruiter would assess their application more fairly, against 7% who'd back AI, and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview."
+     },
+     {
+      "point": "UK candidates: 11% comfortable and 70% uncomfortable with an AI first-round interview; India 49% comfortable.",
+      "quote": "Comfortable with an AI first-round interview 11% 15% 49%",
+      "note": "Table row, columns are UK, US, India."
+     },
+     {
+      "point": "Only 1.4% of job ads on Archer say AI will screen applications.",
+      "quote": "Only 1.4% of jobs on Archer mention that AI will screen applications, and almost none mention an AI interview."
+     },
+     {
+      "point": "88% of knowledge workers have used AI to job hunt and 7% admit AI help during a live interview or assessment.",
+      "quote": "7% say they've had help from AI during a live interview or assessment."
+     },
+     {
+      "point": "Half of applicants heard back on fewer than 10% of applications; ghosting ended a live process for 51%.",
+      "quote": "Of the people who applied for jobs in the last year, half heard back on fewer than 10% of their applications."
+     },
+     {
+      "point": "61% are unlikely to apply without a salary range, yet only 31% of Archer jobs show one (48% US, 16% UK).",
+      "quote": "only 31% of jobs on Archer show a salary or a range. The figure is 48% in the US, where several states now require it, and 16% in the UK"
+     },
+     {
+      "point": "Job ads asking candidates to use AI tools rose from 6% in January 2026 to 19% in November.",
+      "quote": "In January 2026, 6% of jobs on Archer asked candidates to use AI tools. By November that had reached 19%"
+     },
+     {
+      "point": "47% would most like to be approached directly, 31% want a referral, 18% want to apply to ads.",
+      "quote": "47% said they want to be approached directly by the hiring company and 31% want a referral from someone they know. Applying to job ads came last of the routes we asked about, at 18%."
+     }
+    ]
+   }
+  ],
+  "launches": [
+   {
+    "vendor": "Metaview",
+    "tier": "a",
+    "release": "Metaview Referrals",
+    "date": "2026-12-01",
+    "url": "https://content.metaview.ai/introducing-referrals/",
+    "line": "Metaview launched Referrals, an agent that finds candidates who fit a role, shows which colleague is likely to know each one and why, and asks that colleague for a yes or no recommendation through a private link, with no LinkedIn connection upload.",
+    "quote": "Our new Referrals agent finds strong candidates your team already knows, shows you who knows them and why, and gets their recommendation in one click",
+    "more_quotes": [
+     "So today, we're launching Referrals in Metaview.",
+     "From Metaview's data, referred candidates are hired at 17x the overall rate",
+     "referrals still only make up around one in six external hires",
+     "All of this is shared to their email, so there’s no login required or account to sign up for.",
+     "Candidates aren't contacted unless you decide to reach out"
+    ],
+    "why_material": "Tier A, dated inside the week (feed pubDate and page meta 2026-12-01T14:05:56Z). A net-new product inside Metaview's sourcing suite, not a tweak. The 17x and one in six figures are Metaview's own data with no sample stated.",
+    "saved_page": "_state/evidence/launch-pages/Metaview-2026-12-01-introducing-referrals.md",
+    "caution": "Metaview also sponsors two of this week's newsletters on the same feature (TA Unboxed 4 Dec sponsor block; Full Stack Recruiter 1 Dec is a declared paid collaboration). Avoid featuring the same launch twice. Metaview was also last week's featured launch (Reports Analyst Agent, 25 Nov)."
+   },
+   {
+    "vendor": "Jack & Jill",
+    "tier": "a",
+    "release": "The next generation of Jill",
+    "date": "2026-11-30",
+    "url": "https://www.jackandjill.ai/blog/next-generation-of-jill",
+    "line": "Jack & Jill rebuilt its hiring agent Jill: it now connects to more tools (wider ATS coverage, an upgraded Slack integration, connectors such as Granola and Notion), can be taught a team's own Skills and scheduled Routines, and updates searches from meeting notes.",
+    "quote": "We’ve rebuilt her from the ground up. She now connects to the tools your team already uses, learns your hiring playbooks and runs the recurring work on a schedule. She’s also 5x faster.",
+    "more_quotes": [
+     "Skills tell Jill how to do something. Routines tell her when to do it.",
+     "Every Friday, Jill writes your weekly hiring update to Notion or Confluence: progress on each role, what the debriefs said and open risks.",
+     "Jill picks this up from your meeting notes and suggests a change to your search.",
+     "understands candidates through almost half a million in-depth career conversations on Jack"
+    ],
+    "why_material": "Tier A, dated 30 November 2026 on the page and in page meta, the day after the last sweep. A ground-up rebuild with new capability (connectors, Skills, Routines), which reads as a major AI capability rather than a tweak. '5x faster' is the vendor's own claim with no baseline.",
+    "saved_page": "_state/evidence/launch-pages/Jack & Jill-2026-11-30-next-generation-of-jill.md"
+   }
+  ],
+  "news": "see ai_news.key_points"
+ },
+ "tech_pending_summaries": [
+  "Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md",
+  "Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md"
+ ],
+ "tech_pending_note": "Saved with transcripts but no summary block, TSV line or key points. Counted in collections.tech. Do not feature them until a helper has summarised them from the transcript body.",
+ "evidence_files": [
+  "_state/evidence/podcasts.json",
+  "_state/evidence/tech.json",
+  "_state/evidence/newsletters.json",
+  "_state/evidence/reports.json",
+  "_state/evidence/launches.json",
+  "_state/evidence/launch-pages/Metaview-2026-12-01-introducing-referrals.md",
+  "_state/evidence/launch-pages/Jack & Jill-2026-11-30-next-generation-of-jill.md"
+ ],
+ "checks": {
+  "build_index": {
+   "podcasts": "Wrote INDEX.md with 785 episodes. 0 missing index lines. CHECK: clean",
+   "tech": "Wrote INDEX.md with 264 episodes. 2 missing index lines (the two unsummarised Lenny's Podcast episodes). CHECK: clean",
+   "newsletters": "102 episodes, 0 missing. CHECK: clean",
+   "reports": "103 episodes, 0 missing. CHECK: clean",
+   "news": "18 episodes, 0 missing. CHECK: clean",
+   "adhoc": "2 episodes, 0 missing. CHECK: clean"
+  },
+  "check_summaries": "exit 1: 299 of 1051 transcripts have a summary block; 27 blocks with problems, all older than this run (0 of the 10 blocks written today are flagged; 24 of the 27 are in podcasts).",
+  "run_check_pre": "2 things did not happen: 2 of 14 episodes saved this run have no summary block; tech index has 2 missing lines. Both are the same two Lenny's Podcast episodes.",
+  "quotes": "Every key point quote for newsletters, reports and the AI news item was checked by script against the saved file. Podcast and tech quotes were copied from the transcripts as read and not machine-checked."
+ },
+ "problems_already_in_run_log": true,
+ "problems_note": "Every row below was also appended to _state/RUN_LOG.tsv by Phase 1, as instructed. health_report.py appends 'problems' to RUN_LOG.tsv again unless run with --no-log, so either use --no-log or expect these rows twice.",
+ "problems": [
+  {
+   "phase": 1,
+   "source": "helpers",
+   "what": "No helper agents could be spawned in this session, so the whole refresh (transcripts, emails, reports, launch pages) was read in one helper context on Fable 5.2, one source at a time, each read once. The main thread saw none of it.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Lenny's Podcast",
+   "what": "Two transcripts were saved but NOT summarised, because this helper ran out of room to read them: 'Coding is solved: Now what do we do?' with Simon Willison (29 Nov) and 'Inside tech's fastest-growing role' on forward deployed engineers (6 Dec). They have no summary block, no TSV line and no key points, so build_index tech shows 2 missing and run_check --pre flags them. Nothing was written from the episode descriptions. A fresh helper should summarise them per SUMMARY_SPEC.md before the tech section is built, or they wait for next week.",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "tech duplicates",
+   "what": "Two retitled duplicates fetched again and removed (same video ids as files already held): How I AI 'Token fraud is here' (16 Nov, ZDpP7JXPlhc) and Lenny's Podcast Rob Snyder (25 Oct, 19qrLchbQEc). The fetcher dedupes by title, not video id; fifth week running for the Rob Snyder one.",
+   "severity": "degraded",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "PromptMates",
+   "what": "'State of HR Tech 2026 Recap' failed first time (TranscriptAPI http_408), was parked, and saved on the end-of-run sweep. Two streams are scheduled and not yet aired (8 and 9 December): normal.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Brainfood",
+   "what": "The feed listed Ep421 (4 Dec) and Ep424 (2 Dec) as new but no Ep422 or Ep423. Not chased: the feed is the only listing this job uses. Both saved episodes are sponsor-heavy (Ep424 is a candidate.fyi vendor demo; Ep421 opens with a 15 minute Joveo demo).",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "newsletters",
+   "what": "Gem Newsletter and Remade.md: searches ran and returned no threads in the last 15 days. Five new issues saved from the other senders. Full Stack Recruiter (1 Dec) is a declared paid collaboration with Metaview and TA Unboxed (4 Dec) carries a Metaview sponsor block, both about Metaview Referrals.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "launch sweep",
+   "what": "Ran. Could not be read: Lever (HTTP 401), SmartRecruiters (HTTP 403), First.cx (feed 404), Screenloop and Nova (search found nothing). Eightfold's feed address now serves the blog page, not RSS, and its posts carry no readable date, so four Eightfold posts are undated gaps. None retried (permanent refusals).",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "launch sweep",
+   "what": "Two material tier A releases found: Metaview Referrals (1 Dec) and Jack & Jill's next generation of Jill (30 Nov). Their pages are saved to _state/evidence/launch-pages/, not library/news, because REFRESH.md says a launch is filed in the library only once it is featured. Phase 2 moves whichever it features into library/news and adds the TSV line.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "launch sweep",
+   "what": "Metaview's launch post says 'From Metaview's data, referred candidates are hired at 17x the overall rate', while its own post of 2 October says its hiring-system source labels are 'too inconsistent to pick out referred candidates reliably'. Treat the 17x figure with care or leave it out.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "ai news",
+   "what": "Picked Anthropic's 'Working with AI' (published 23 November): 66 interviews at 58 of its own US customers, two-thirds reporting reduced hiring due to AI. It is two weeks old, but last week's scan missed it, nothing dated 30 November to 7 December cleared the bar in two searches, and it is the most recruiter-relevant AI item in the window. Saved in full to library/news with the PromptMates issue as an independent second reading. It is vendor research on its own customers and is flagged as such.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "reports",
+   "what": "Two reports ingested, both full: SIA and Bullhorn Staffing Indicator week ending 21 November, and hackajob What Talent Wants 2027 (new publisher, added to the watchlist; it is a vendor that sells the agent the report promotes, and its methodology text showed sample sizes only).",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "reports",
+   "what": "To keep usage down after yesterday's limit, the long list of target pages in SOURCES.md was not walked one by one; watchlist items due this week were checked by search instead. KPMG and REC December Report on Jobs, the iCIMS December Workforce Report and ManpowerGroup MEOS Q1 2027 were not found as published. WebSearch is US-centred, so UK discovery was thin.",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "summaries",
+   "what": "Several new summary blocks run to 550 to 670 words, over the spec's 250 to 450 guide, because the episodes were dense with figures; the spec allows longer for dense episodes. check_summaries passes on all of them.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "check_summaries",
+   "what": "check_summaries.py reports 24 older podcast summary blocks with problems (mostly 'figure not in the transcript'). None is from this run; they predate it and were not touched.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "state files",
+   "what": "Last week's evidence files in _state/evidence/parts/ (pod1, pod2, tech1) could not be removed: the delete was blocked by a safety check and was not worked round. They are stale (29 November) and are not listed in this week's run report. Remove them with git rm when convenient.",
+   "severity": "noted",
+   "resolved": "no"
+  }
+ ]
+}

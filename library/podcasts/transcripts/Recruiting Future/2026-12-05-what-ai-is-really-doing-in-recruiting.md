@@ -1,3 +1,39 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Alfie Whattam, co-founder and CEO of Alfa AI, an AI hiring platform sold to enterprise employers and staffing agencies. He is a former Hays recruiter and is describing and selling his own product, so every figure here is the vendor's own.  ·  **Show:** Recruiting Future, 05 Dec 2026
+**Tags:** ai agents, ai screening, ai interviewing, ai bias, human-ai collaboration, candidate experience, staffing and agencies, rec tech, ai sourcing, high-volume hiring
+
+**When to use this:** You are deciding which parts of the hiring workflow to hand to an AI agent, or your team tried one, saw it get things wrong and gave up.
+
+**Big idea:** Whattam argues an agent is "just like hiring a person", so it only becomes useful after sustained feedback and context, and most teams stop before that point.
+
+**Frameworks & plays:**
+- Treat every candidate the agent finds as a training moment. Say why you like or dislike them, for example poor tenure or the wrong previous employers, because the agent keeps that feedback and a human resourcer forgets it.
+- Offer the AI screening interview as an optional fast track, never a requirement. His wording to candidates is that they can wait a week for a person, or click to join a call now. He stresses "It's just a five-minute conversation".
+- Keep rejection with people. He says "I don't believe the AI should be rejecting those candidates or telling them they haven't got the job."
+- Split the workflow by who should lead. In his view job posting, market mapping, text and email outreach, CV review and first screening interviews go to AI. Phone outreach, selling the role and closing stay human. Shortlisting is shared.
+- Use the screen to buy longer human conversations. He describes customers watching 10 recorded AI interviews over coffee, picking three, and giving each a proper hour.
+- Ask a vendor which steps they would automate entirely and which need an agent working with a person, then monitor the evaluations together.
+
+**Data & benchmarks:**
+- Candidates rate the AI call 4.7 out of 5 on average across "hundreds of thousands of conversations", by Alfa AI's own count.
+- Of 10 people who told him that week that AI does not work in their specialist market, he says five had since put in enough work that the AI had automated 70% of what they used to do. This is his anecdote, not a study.
+- He says in-house teams buy to cut agency spend, while agencies buy to add "an extra deal each week".
+- He puts the window to start at six months to a year before laggards struggle to catch up. This is a sales argument and a prediction.
+
+**Tools & prompts:**
+- Lisa is Alfa AI's recruiting agent. It posts adverts to LinkedIn and Indeed, sources, sequences outreach, sorts applications and runs audio or video interviews in any language at any hour.
+- Alfa AI says it anonymises gender, age and race before shortlisting and publishes a trust centre with 40 tests.
+
+**Contrarian take:**
+- Host Matt Alder argues the focus on AI bias "lets the humans off the hook", as if human recruiters were a fair baseline.
+- Whattam says recruiters who started with AI are outperforming their managers, and compares those who have not adopted it to people still using fax machines.
+
+**Steal this (do tomorrow):**
+- Each time your sourcing or screening tool returns a candidate, write one sentence on why they are right or wrong and feed it back.
+- If you run AI screening calls, make them optional, keep them to about five minutes and ask every candidate for a score out of five afterwards.
+<!--/SUMMARY-->
+
 # What AI Is Really Doing In Recruiting
 
 - **Podcast:** Recruiting Future

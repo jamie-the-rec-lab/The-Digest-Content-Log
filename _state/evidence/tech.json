@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "path": "AI & I/2026-12-02-how-openai-decides-what-to-ship.md",
+   "show": "AI & I",
+   "brand": "by Every",
+   "title": "How OpenAI Decides What to Ship",
+   "date": "2026-12-02",
+   "guest": "Andrew Ambrosino of OpenAI, who helped build Codex (per the episode description). Host Dan Shipper. Recorded live at Every's Thesis: 2027 event, sponsored by Lovable and Notion.",
+   "relevance": "Tech archive. Useful to recruiters only for the point about holding AI workflows loosely and the frontier team idea. One aside on OpenAI's recent hiring streak, no detail.",
+   "key_points": [
+    {
+     "point": "When models jump every three to six months, features built as workarounds have to be held loosely.",
+     "quote": "everything that we used to do with like you know polishing parts of the app and and and really locking in these things you just you have to hold them so much more loosely",
+     "timecode": "0:36"
+    },
+    {
+     "point": "Every runs a frontier team with no product responsibilities whose only job is testing new models, then telling the shippers what to change.",
+     "quote": "the frontier team's job is just like constantly be testing new things like all the time and they have no ongoing product responsibilities",
+     "timecode": "25:01"
+    },
+    {
+     "point": "OpenAI ships as soon as a product works for its own staff.",
+     "quote": "as soon as the product is interesting for us to use internally we give it to everybody like there's no lead there's There's no lead time whatsoever",
+     "timecode": "3:56"
+    },
+    {
+     "point": "Nobody at OpenAI approves every feature, which he says is why the app is cluttered.",
+     "quote": "there's no single person who is approving every feature that gets into this experience",
+     "timecode": "16:47"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=k1HRgjZgCQk"
+  },
+  {
+   "path": "How I AI/2026-11-30-5-ai-video-workflows-i-actually-use.md",
+   "show": "How I AI",
+   "brand": "by Lenny's Podcast",
+   "title": "5 AI video workflows I actually use",
+   "date": "2026-11-30",
+   "guest": "Host-only. Claire Vo, host of How I AI and founder of ChatPRD. Sponsors WorkOS and Parallel (ad reads in the transcript).",
+   "relevance": "Tech archive. Recruiter angle is employer brand and employee-led video made cheaply. No hiring content.",
+   "key_points": [
+    {
+     "point": "One rough spoken prompt produced a finished vertical short after about 20 minutes of the model working.",
+     "quote": "Neon went away for truly 20 minutes and generated a short form trailer for me",
+     "timecode": "4:42"
+    },
+    {
+     "point": "Ask the agent to edit on the audio waveform rather than transcript timings.",
+     "quote": "I often ask it to edit via waveform, basically via the audio, so it knows when words end and begin",
+     "timecode": "5:53"
+    },
+    {
+     "point": "Her advice for people who feel awkward on camera, and why founder and employee led video matters.",
+     "quote": "There is so much alpha in distribution right now and I feel like founder led marketing, employee led marketing is so important",
+     "timecode": "6:52"
+    },
+    {
+     "point": "Save each working format as a skill so it is reusable.",
+     "quote": "every time I get something that I really like, like this bleeped out I'm going to go ahead and say, can you update the skill?",
+     "timecode": "9:35"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=7DID1W1d7Pc"
+  },
+  {
+   "path": "AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+   "show": "AI For Humans",
+   "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+   "date": "2026-12-04",
+   "guest": "Host-only. Kevin Pereira and Gavin Purcell (per the episode description). A comedy-leaning news round-up; claims are the hosts' retelling of headlines and are not checked against the primary sources.",
+   "relevance": "Tech archive. General AI news for the week of 30 November. If any of it is used, confirm against a primary source first: nothing here was verified by this run.",
+   "key_points": [
+    {
+     "point": "Big tech companies jointly backed US government guidance to move to post-quantum cryptography, per the hosts.",
+     "quote": "a joint statement uh issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Open AI and Oracle",
+     "timecode": "3:21"
+    },
+    {
+     "point": "The hosts stress the Anthropic result is theoretical and not an immediate threat.",
+     "quote": "the thing that came out from Anthropic and all this other stuff is not an immediate threat",
+     "timecode": "9:13"
+    },
+    {
+     "point": "Anthropic's pause is six weeks of training, not a long halt.",
+     "quote": "It is a six week training pause. That is it.",
+     "timecode": "12:31"
+    },
+    {
+     "point": "Meta will restrict the reach of unlabelled realistic AI content, per the hosts.",
+     "quote": "Meta just announced that they're going to restrict uh the reach of realistic AI generated content that isn't properly labeled",
+     "timecode": "32:41"
+    },
+    {
+     "point": "Amazon released an open weights model called Ergo, 1.1 trillion parameters, per the hosts.",
+     "quote": "a 1.1 trillion parameter open source model",
+     "timecode": "16:35"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=1M9YWUU-Bjo"
+  },
+  {
+   "path": "AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md",
+   "show": "AI & I",
+   "brand": "by Every",
+   "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+   "date": "2026-12-04",
+   "guest": "Jason Fried, 37signals co-founder and Basecamp CEO (per the episode description). Host Dan Shipper. Sponsored by Google Gemini (ad read in the transcript).",
+   "relevance": "Tech archive. Strong on build versus buy and on demo culture, both live questions for TA teams building their own tools; echoes the build versus buy debate in this week's PromptMates State of HR Tech show.",
+   "key_points": [
+    {
+     "point": "Pitches are being replaced by working demos at 37signals.",
+     "quote": "now it's like just go make it and then we can look at it together. Spend, you know, two days like make something.",
+     "timecode": "16:24"
+    },
+    {
+     "point": "Build versus buy turns on price: the incentive to build is strong at $12,000 a month and weak at $79.",
+     "quote": "If you're paying $79 a month for Basecamp, there's a lot less incentive.",
+     "timecode": "43:44"
+    },
+    {
+     "point": "Software for yourself is far easier than software a group relies on.",
+     "quote": "to make something for yourself is a thousand times easier than to make something for you and someone and someone and someone and someone",
+     "timecode": "49:46"
+    },
+    {
+     "point": "Agents now drown out people in Basecamp's activity view, a problem he says nobody has solved.",
+     "quote": "Now when I look at the activity screen, it's dominated by agents because their pace is their pace they're they're fast and they're prolific.",
+     "timecode": "23:59"
+    },
+    {
+     "point": "He doubts a new general business software company could be started today.",
+     "quote": "I'm not sure that like general purpose business software, which is what I built my career on, is a viable business anymore if you're starting it from scratch.",
+     "timecode": "48:43"
+    },
+    {
+     "point": "Hey is being rebuilt as six native apps at once in about 10 weeks.",
+     "quote": "now it's going to take you know 10 weeks basically from scratch to to rebuild these natively on all these other platforms",
+     "timecode": "11:25"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=8EVMh017XPk"
+  }
+ ]
+}

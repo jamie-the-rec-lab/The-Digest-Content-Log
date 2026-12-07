@@ -1,3 +1,40 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Aaron Walker, Head of Talent Acquisition at Trainline, a UK consumer brand whose candidates are very often its customers. He is an Ashby customer speaking on Ashby's own show, so the praise for Ashby features is not independent.  ·  **Show:** Offer Accepted, 01 Dec 2026
+**Tags:** candidate experience, rejections, candidate communication, recruiting metrics, interviewer training, quality of hire, talent pools, ta leadership, recruiter training, ai agents
+
+**When to use this:** Your candidate NPS is poor, rejected candidates complain about vague feedback, or you need a commercial argument for fixing candidate experience.
+
+**Big idea:** Candidate NPS moves when everyone who has spoken to a recruiter gets specific feedback on rejection, and that only scales when interviewers leave good notes and tooling pulls them together.
+
+**Frameworks & plays:**
+- Set the rule that anyone who has spoken to a recruiter or gone further gets real feedback when rejected. Walker's team emails first to say the news is not what they hoped for, then asks "Would you prefer that over email or a call?"
+- Debrief candidates between stages, not only at the end. Tell them what went well and "the development stuff you need to work on for the next round", which also shows whether they can take coaching.
+- Hire recruiters for empathy and resilience with scenarios rather than past examples. One scenario is rejecting a finalist for the third time in a few years. Another is a new starter who emails the week before to say they are not coming, after the hiring manager has told the whole team.
+- Train interviewers with role play. One person plays a recruiter passing on thin feedback such as "we hired a candidate with better experience" to someone who has done three rounds, so they feel how it lands.
+- Make candidate NPS and interviewer feedback completion percentage team and individual metrics, and show them to executives. Trainline reports NPS in its people team monthly and quarterly business reviews.
+- Link weak feedback to hire quality. Walker says departments with low feedback completion were the ones with more probation fails and extensions, which turned feedback from a nicety into a quality argument.
+- Fast track strong past finalists when a new role opens, skipping interview steps they have already passed.
+
+**Data & benchmarks:**
+- Trainline's candidate NPS went from about minus 11 or minus 12 to plus 55 over two years. The benchmark Ashby gave him for EMEA customers at the time was around plus 35.
+- Trainline has about 17 million active UK customers, roughly one in four of the population by his estimate, plus six or seven million in Europe.
+- Walker cites, from memory, a Virgin Media analysis that found poor candidate experience was costing it about £5 million a year in churned customers.
+- Trainline began tracking quality of hire five or six months before recording.
+
+**Tools & prompts:**
+- Ashby's AI feedback summary on the candidate page groups interviewer feedback across stages and cites where each point came from. Walker says preparing a feedback call now takes about 30 seconds.
+- Ashby's agents are used ad hoc to find departments or roles where interview feedback is thin. He wants to schedule this as a weekly report.
+
+**Contrarian take:**
+- Walker says he quite enjoys it when hiring managers feel some pain, for example when they ignore advice, make a lowball offer and lose the candidate.
+
+**Steal this (do tomorrow):**
+- Add one line to your rejection email offering detailed feedback by email or by call, and let the candidate choose.
+- Compare interviewer feedback completion by department against probation fails and extensions.
+- Start collecting quality of hire data now, before you have a full plan for using it.
+<!--/SUMMARY-->
+
 # Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring
 
 - **Podcast:** Offer Accepted

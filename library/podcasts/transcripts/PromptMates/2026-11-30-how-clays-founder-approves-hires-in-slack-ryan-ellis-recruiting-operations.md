@@ -1,3 +1,37 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Jen Ayala, Head of Recruiting at Clay, and Ryan Ellis, Recruiting Operations Manager at Clay, who built the workflow shown. This is a 12 minute clip from the longer PromptMates Live show on recruiting at Clay.  ·  **Show:** PromptMates, 30 Nov 2026
+**Tags:** recruiting operations, hiring manager alignment, stakeholder management, scorecards, building ai tools, recruiter workflow, startup hiring, talent density
+
+**When to use this:** A founder or senior leader wants a say on every hire but has become a bottleneck by sitting in every interview loop.
+
+**Big idea:** You can keep a founder in every hiring decision without keeping them in every interview, by sending them one structured case per candidate and three buttons.
+
+**Frameworks & plays:**
+- Replace the founder interview with an offer stage review in Slack. Clay's co-founder gets a notice with a link to a page on the candidate and chooses approve, deny or discuss.
+- Make each button finish the job. Approve and deny notify the recruiter and hiring manager automatically. Discuss opens a private channel with everyone on the hiring team, which is archived once a decision is made, so the conversation is kept rather than lost in direct messages.
+- Put the hiring manager's case at the top of the page. Clay uses a hiring thesis scorecard in Ashby, with all other interview feedback below it for anyone who wants detail.
+- Have the hiring manager write the thesis, never the recruiter. Ayala says committee packets elsewhere felt "performative" because the recruiter was the one advocating for the hire.
+- Ban AI for writing scorecards. Ayala says "they cannot use AI to submit their scorecards" because the point is the manager's own judgement, not how well it is written.
+- Build pauses for known failure points. If the LinkedIn link is missing, the workflow stops and messages the recruiter, then carries on once the link is supplied. Missing scorecards are flagged to the founder.
+- Design around the reviewer's experience first. Ellis warns against what he calls "the Wizard of Oz", an automation that looks clever but needs someone pressing the same button behind it.
+
+**Data & benchmarks:**
+- Clay's co-founder was still meeting every candidate for his organisation when Ayala joined, at around 215 employees by her account.
+- Ayala says decisions now come back faster, especially where a discussion is needed, but she is clear that this is anecdotal and not measured.
+
+**Tools & prompts:**
+- Ashby sends a report when a new scorecard is submitted. Because Ashby report notifications are not webhooks, the report goes to Slack, Zapier picks it up and passes it to a Clay workflow.
+- The Clay workflow reads the submission, pulls candidate data and all scorecards from Ashby, finds the application at offer stage, builds the Notion page and works out who belongs in the discussion channel.
+
+**Contrarian take:**
+- Ayala argues that everyone is using AI for sourcing, and that the bigger untapped opportunity is automating recruiting operations away from finding and contacting candidates.
+
+**Steal this (do tomorrow):**
+- Add a hiring thesis scorecard that only the hiring manager may complete, and put it first in any offer approval.
+- List every point where someone manually nudges your approval process, and automate or add a pause for each one.
+<!--/SUMMARY-->
+
 # How Clay's Founder Approves Hires in Slack | Ryan Ellis (Recruiting Operations)
 
 - **Podcast:** PromptMates

@@ -3,7 +3,19 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## AI & I (44 episodes)
+## AI & I (46 episodes)
+
+### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=8EVMh017XPk)
+Jason Fried on running Basecamp once building is cheap: pitches replaced by working demos, six-week bets cut to days, support staff shipping fixes, agents drowning out people in the product, and why a 79 dollar a month tool is safer from home-built replacements than a 12,000 dollar one; he thinks new general business software can no longer be launched as a paid product.
+Company: 37signals (Jason Fried, co-founder and Basecamp CEO)
+Tags: ai product, product strategy, product management, product design, pricing, startups, ai agents, ai coding, founder stories, future of work
+File: `transcripts/AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md`
+
+### 2026-12-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=k1HRgjZgCQk)
+Live at Thesis: 2027, OpenAI's Andrew Ambrosino on building products that the next model may make obsolete: hold features loosely, ship as soon as it works internally, why persistent agents shaped like a coworker reach people that task threads did not, the cost of a bottom-up culture where nobody approves every feature, and Every's separate frontier team for testing new models.
+Company: OpenAI (Andrew Ambrosino, helped build Codex)
+Tags: ai product, ai agents, product strategy, product management, product design, team building, future of work, ai coding
+File: `transcripts/AI & I/2026-12-02-how-openai-decides-what-to-ship.md`
 
 ### 2026-11-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PGWvMrF4XIA)
 Notion's CEO on what to vibe code and what to buy: sort tools into modify, buy and security-critical, treat your data and context as more durable than workflow logic or UI, keep agent work on a shared board so people still understand it, and his goal of an out-of-the-box context setup for a 50 person company.
@@ -269,7 +281,13 @@ Company: AI & I
 Tags: ai, ai agents
 File: `transcripts/AI & I/2026-01-07-ai-in-2026-reid-hoffmans-predictions-on-agents-work-and-creation.md`
 
-## AI For Humans (65 episodes)
+## AI For Humans (66 episodes)
+
+### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1M9YWUU-Bjo)
+Weekly AI news round-up: Anthropic's theoretical attack on post-quantum encryption and the joint call by big tech and the NSA to upgrade security now, Anthropic's six week training pause and OpenAI's call for limits, Amazon's open Ergo model on its own chips, a rumoured Claude Opus 5.6, Meta restricting unlabelled realistic AI content, and the first AI Val Kilmer film clip.
+Company: AI For Humans (hosts Kevin Pereira and Gavin Purcell)
+Tags: ai, machine learning, ai product, ai agents, ai coding, engineering, general
+File: `transcripts/AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md`
 
 ### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NfpqdDnK_kQ)
 Host-only news roundup: hands-on tests find OpenAI's GPT 6.2 Astra strong on tightly specified and computer use tasks but weak at writing and open briefs, Gemini 4 Neon surprisingly good at creative work, a $3 versus almost $20 cost gap against Fable 5.2 on one build, and both hosts still pick Anthropic if you pay for one.
@@ -661,7 +679,13 @@ Company: AI For Humans
 Tags: ai, ai agents, ai coding
 File: `transcripts/AI For Humans/2026-01-09-the-ai-robot-uprising-has-begun-and-its-weirder-than-you-think.md`
 
-## How I AI (86 episodes)
+## How I AI (87 episodes)
+
+### 2026-11-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=7DID1W1d7Pc)
+Host-only walkthrough of five AI video workflows: cutting a long recording into a punch-in vertical short with Gemini 4 Neon, a changelog turned into a pop-punk product video with Claude, Suno and HyperFrames, handwritten blog posts turned into an animated weekly podcast with cloned voices, a phonics explainer for her child, and a custom face retouch filter; save every working format as a reusable skill.
+Company: How I AI (host Claire Vo)
+Tags: ai, ai agents, ai product, productivity, growth, go-to-market, founder stories, product design
+File: `transcripts/How I AI/2026-11-30-5-ai-video-workflows-i-actually-use.md`
 
 ### 2026-11-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=HnUtw3IWT3k)
 Host-only model comparison: Claire Vo's 25-task blind benchmark puts Gemini 4 Neon first ahead of Fable 5.2, finds coding no longer separates the frontier models, shows Opus 5.5 scoring low blind yet being the model she uses most, and explains how to build an annoyance score from your own agent session logs.
@@ -1179,7 +1203,13 @@ Company: Wade Foster
 Tags: ai, ai agents, startups, founder stories, hiring
 File: `transcripts/How I AI/2026-01-05-zapiers-ceo-shares-his-personal-ai-stack-wade-foster.md`
 
-## Lenny's Podcast (63 episodes)
+## Lenny's Podcast (65 episodes)
+
+### 2026-12-06 — [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
+File: `transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md`
+
+### 2026-11-29 — [Coding is solved: Now what do we do? | Simon Willison](https://www.youtube.com/watch?v=izuAcwXLDso)
+File: `transcripts/Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md`
 
 ### 2026-11-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hRtmV1mCBSE)
 Atlassian's Head of AI and Product Craft on why its all-builder squads went back to traditional roles within about a month, why Atlassian is hiring more juniors than seniors, the interview questions he uses to spot how candidates work with AI and which type of PM they are, plus Lenny's early job market figures on PM, design and user research openings.

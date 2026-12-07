@@ -1,412 +1,137 @@
 {
- "date": "2026-11-29",
+ "date": "2026-12-07",
  "pages_checked": [
-  "https://hiringlab.indeed.com/uk/feed/ and /uk/wp-json/wp/v2/posts (Indeed Hiring Lab UK)",
-  "https://hiringlab.indeed.com/feed/ (Indeed Hiring Lab US)",
-  "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-november-24-2026",
-  "https://www.bullhorn.com/resources/staffing-industry-indicator/",
-  "https://www.ashbyhq.com/talent-trends-report",
-  "https://www.greenhouse.com/guidance",
-  "https://www.lever.co/resources",
-  "https://www.icims.com/company/corporate-newsroom/research/",
-  "https://www.icims.com/talent-class-yearbook/",
-  "https://www.shrm.org/topics-tools/research",
-  "https://joshbersin.com/research/",
-  "https://www.metaview.ai/resources",
-  "https://www.hirevue.com/resources",
-  "https://www.robertwalters.co.uk/our-services/salary-survey.html",
-  "https://www.roberthalf.com/gb/en/insights/salary-guide (plus six field pages, perks page, press page)",
-  "https://www.hrdive.com/news/employers-should-prepare-for-a-labor-market-shake-up-in-2027-report-finds/875221/",
-  "https://www.staffingindustry.com/news/global-daily-news/uk-employers-stretch-budgets-to-land-workers-with-specialist-skills",
-  "discovery searches: talent acquisition report November 2026; 2027 recruiting trends survey; LinkedIn/Greenhouse/Gem/Ashby new report; UK hiring report and salary guides 2027; candidate experience and state of hiring 2027; PwC Hopes and Fears 2026; Indeed/Glassdoor 2027 trends; REC Labour Market Tracker and JobsOutlook November 2026; Bullhorn indicator week ending 14 November; iCIMS Talent Transformation Yearbook; Robert Half 2027 UK Salary Guide"
+  "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026 (read in full)",
+  "https://www.bullhorn.com/resources/staffing-industry-indicator/ (fetched, not re-read)",
+  "https://hackajob.com/employer/reports/what-talent-wants-2027 (read in full)",
+  "https://www.anthropic.com/research/working-with-ai (read in full; filed under news as the AI item)",
+  "https://content.metaview.ai/do-referred-candidates-interview-better/ (read; not primary research)",
+  "https://www.rec.uk.com/our-view/news/press-releases (list is built by JavaScript; no dated entries readable)",
+  "https://www.gem.com/blog, https://www.metaview.ai/resources/rss, https://www.ashbyhq.com/product-updates (read for the launch sweep; no new report seen)",
+  "searches: KPMG REC Report on Jobs December 2026; SIA Bullhorn Staffing Indicator November 2026; iCIMS December Workforce Report and ManpowerGroup MEOS Q1 2027; recruiting or hiring report December 2026; 2027 hiring trends reports; Metaview Referral Benchmark"
  ],
- "not_checked_this_run": "Target pages not opened this run: Workday, Beamery, GBD Talent, Lighthouse, Employ, Deloitte, Phenom, NACE, CIPD, ISE, ONS (next release 2026-12-15), Hays, Reed, Mercer, ManpowerGroup, WEF. All but Workday, Beamery, GBD Talent, Lighthouse and Reed were covered last week or are not due; they were covered only by the discovery searches this week.",
+ "not_checked_this_run": "To keep usage down after yesterday's limit, the long list of target pages in SOURCES.md was not walked one by one this week (LinkedIn, Greenhouse guidance, Lever, SHRM, Korn Ferry, Bersin, Workday, Beamery, HireVue, GBD, Lighthouse, Employ, Deloitte, Phenom, NACE, CIPD, APSCo, ISE, ONS, Hays, Robert Walters, Reed). The watchlist items due this week were checked by search instead. ONS (next release 15 December) and Indeed UK (late December) are not due.",
  "unreachable": [
   {
-   "source": "Gem",
-   "url": "https://www.gem.com/resource-library",
-   "reason": "HTTP 404 on the SOURCES.md address; not retried at another address"
-  },
-  {
-   "source": "APSCo",
-   "url": "https://www.apsco.org/insights",
-   "reason": "HTTP 404 on the SOURCES.md address"
-  },
-  {
    "source": "REC",
-   "url": "https://www.rec.uk.com/our-view/news/press-releases",
-   "reason": "page loads (HTTP 200) but the press release list is empty without scripts; a search found no November 2026 Labour Market Tracker or JobsOutlook release"
-  },
-  {
-   "source": "Korn Ferry",
-   "url": "https://www.kornferry.com/insights",
-   "reason": "page loads but lists no items ('No items found')"
-  },
-  {
-   "source": "LinkedIn",
-   "url": "https://business.linkedin.com/talent-solutions/resources",
-   "reason": "page loads but lists no report titles or dates; a search found no new Future of Recruiting edition"
-  },
-  {
-   "source": "Indeed Hiring Lab (US posts API)",
-   "url": "https://hiringlab.indeed.com/wp-json/wp/v2/posts",
-   "reason": "HTTP 403 (Cloudflare block page); not retried. The site's public RSS feed was readable and carried the full posts, so nothing was lost."
+   "reason": "Press release list renders by JavaScript; the December Report on Jobs could not be found by fetch or search."
   }
  ],
  "reports": [
   {
-   "path": "library/reports/transcripts/Indeed/2026-11-24-uk-labour-market-snapshot-november-2026.md",
-   "publisher": "Indeed Hiring Lab",
-   "name": "UK Labour Market Snapshot, November 2026",
-   "publish_date": "2026-11-24",
-   "url": "https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/",
+   "path": "Bullhorn/2026-12-01-staffing-industry-indicator-week-ending-november-21.md",
+   "publisher": "Bullhorn (with Staffing Industry Analysts)",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending November 21, 2026",
+   "date": "2026-12-01",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026",
    "extraction": "full",
-   "method_and_sample": "Indeed Job Postings Index (seasonally adjusted, seven-day trailing average, 1 February 2020 = 100), Indeed Wage Tracker (advertised wages, controlling for job titles) and the share of postings mentioning AI terms, with ONS unemployment, vacancy and redundancy data; UK-wide with regional and city breakdowns (49 sectors, 58 cities and large towns), data to 13 November 2026. Platform data, so no survey sample.",
-   "key_figures": [
+   "market": "US",
+   "sample": "Weekly temporary staffing hours across a sample of US staffing firms on Bullhorn, weighted to BLS data. No count of firms published. Last four weeks are preliminary.",
+   "key_points": [
     {
-     "figure": "UK job postings on Indeed, four weeks to 13 November 2026",
-     "quote": "UK job postings on Indeed rose 4.1% in the four weeks to 13 November, led by retail and construction, though remain 28% below their pre-pandemic baseline and 5.8% lower than a year earlier."
+     "point": "US staffing hours were up 11% year on year and 1.9% on the week in the week ending 21 November 2026, index 111, a new year-to-date high.",
+     "quote": "The US Staffing indexed value was 111 for the week ending November 21st (“last week measured”). US Staffing hours were up 11% compared to a year ago and up 1.9% on a week-over-week sequential basis."
     },
     {
-     "figure": "UK Job Postings Index level",
-     "quote": "It remains well below pre-pandemic levels, at 72 as of 13 November."
+     "point": "Industrial hours up 19% year on year; SIA ties it to manufacturing, logistics and data centre construction.",
+     "quote": "The Industrial staffing indexed value was 102 for the same week, up 19% compared to a year ago and up 1.3% on a week-over-week sequential basis."
     },
     {
-     "figure": "UK year-over-year change in postings",
-     "quote": "the year-over-year decline narrowed to -5.8%, from -7.5% in mid-October"
+     "point": "Office and clerical hours down 8% year on year, IT up 2%.",
+     "quote": "the Office/Clerical staffing indexed value was 63 for the same week, down 8% compared to a year ago, and up 2.6% on a week-over-week sequential basis"
     },
     {
-     "figure": "UK new postings (7 days or fewer)",
-     "quote": "rose to 90 in mid-October from 84 a month earlier, but has since eased to 85, 15% below its pre-pandemic baseline"
-    },
-    {
-     "figure": "UK sectors rising over the month",
-     "quote": "with 35 of 49 sectors up in the four weeks to 13 November"
-    },
-    {
-     "figure": "UK sectors above pre-pandemic baseline",
-     "quote": "Of the 49 categories we track, 7 are above their pre-pandemic baseline."
-    },
-    {
-     "figure": "UK posted wage growth against inflation",
-     "quote": "Posted wage growth was 3.6% over the year to October 2026, down from about 4% through the spring and summer."
-    },
-    {
-     "figure": "UK unemployment and vacancies per unemployed worker (ONS data)",
-     "quote": "having fallen to 4.6% in the three months to September. With vacancies and unemployment both falling, the vacancy-to-unemployment ratio was stable at 0.4, about one job vacancy for every 2.4 unemployed workers."
-    },
-    {
-     "figure": "UK youth unemployment",
-     "quote": "The youth unemployment rate fell again to 15.1% in the three months to September"
-    },
-    {
-     "figure": "UK job-to-job switching",
-     "quote": "Rates of job-to-job switching dropped to 2.0% in Q3, from 2.3% in the Q2"
-    },
-    {
-     "figure": "UK redundancy notifications",
-     "quote": "Notifications fell to 26,945 in October from 50,904 in September, the highest month since October 2020."
-    },
-    {
-     "figure": "UK share of postings mentioning AI",
-     "quote": "AI-related postings have climbed to 10.6%, up from 5.7% a year ago"
-    },
-    {
-     "figure": "UK regions",
-     "quote": "Northern Ireland (122) has the highest JPI of any region analysed. The North East (104) has moved above its pre-pandemic baseline, and Scotland (100) has edged back up to it. The South East (59) and London (67) have the lowest JPI levels."
-    },
-    {
-     "figure": "UK GDP context",
-     "quote": "with GDP up 0.7% in the third quarter"
+     "point": "Professional staffing index 130, up 9% year on year.",
+     "quote": "The Professional Staffing indexed value was 130 for the same week. Professional hours were up 9% compared to a year ago; and were up 2.5% on a week-over-week sequential basis."
     }
-   ],
-   "flags": [
-    "UK only",
-    "job board platform data, not a survey: reflects postings on Indeed, not all UK vacancies",
-    "unemployment, vacancy and redundancy figures are ONS and government data restated by Indeed",
-    "charts captured as text descriptions only"
-   ],
-   "worth": "A free, dated monthly read on UK hiring demand with quotable numbers by sector, region and city; this edition shows the first clear rise in UK postings since spring."
+   ]
   },
   {
-   "path": "library/reports/transcripts/Bullhorn/2026-11-24-staffing-industry-indicator-week-ending-november-14.md",
-   "publisher": "Bullhorn",
-   "name": "SIA | Bullhorn Staffing Indicator, week ending November 14, 2026",
-   "publish_date": "2026-11-24",
-   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-november-24-2026",
+   "path": "hackajob/2026-11-19-what-talent-wants-2027.md",
+   "publisher": "hackajob (sells Archer, the hiring agent the report promotes)",
+   "title": "What Talent Wants 2027",
+   "date": "2026-11-19",
+   "url": "https://hackajob.com/employer/reports/what-talent-wants-2027",
    "extraction": "full",
-   "method_and_sample": "Weekly hours worked by temporary workers across a sample of US staffing companies that use Bullhorn technology, weighted and benchmarked against US Bureau of Labor Statistics data; indexed to the week ending 13 January 2019. No count of firms is published.",
-   "key_figures": [
+   "market": "UK, US and India",
+   "sample": "2,942 knowledge workers in the UK, US and India, plus 82,891 jobs posted on Archer in 2026. Fieldwork dates and sampling not captured.",
+   "note": "New publisher for the library. Also summarised second-hand in the PromptMates newsletter of 30 November, so do not feature the same figures twice.",
+   "key_points": [
     {
-     "figure": "US staffing hours, week ending 14 November 2026",
-     "quote": "The US Staffing indexed value was 109 for the week ending November 14th (“last week measured”). US Staffing hours were up 12% compared to a year ago and stable (0.3%) on a week-over-week sequential basis."
+     "point": "67% are uncomfortable with an AI running a first-round interview (13% comfortable), and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview.",
+     "quote": "71% think a human recruiter would assess their application more fairly, against 7% who'd back AI, and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview."
     },
     {
-     "figure": "US commercial staffing",
-     "quote": "The Commercial Staffing indexed value was 90 for the same week. Commercial hours were up 14% compared to a year ago; and were up slightly (0.6%) on a week-over-week sequential basis."
+     "point": "UK candidates: 11% comfortable and 70% uncomfortable with an AI first-round interview; India 49% comfortable.",
+     "quote": "Comfortable with an AI first-round interview 11% 15% 49%",
+     "note": "Table row, columns are UK, US, India."
     },
     {
-     "figure": "US professional staffing",
-     "quote": "The Professional Staffing indexed value was 127 for the same week. Professional hours were up 10% compared to a year ago; and were stable (-0.2%) on a week-over-week sequential basis."
+     "point": "Only 1.4% of job ads on Archer say AI will screen applications.",
+     "quote": "Only 1.4% of jobs on Archer mention that AI will screen applications, and almost none mention an AI interview."
     },
     {
-     "figure": "US industrial staffing",
-     "quote": "The Industrial staffing indexed value was 101 for the same week, up 19% compared to a year ago and up 1.0% on a week-over-week sequential basis."
+     "point": "88% of knowledge workers have used AI to job hunt and 7% admit AI help during a live interview or assessment.",
+     "quote": "7% say they've had help from AI during a live interview or assessment."
     },
     {
-     "figure": "US IT staffing (text says index 118; the table prints 115)",
-     "quote": "The IT staffing indexed value was 118 for the week ending November 14th, up 4% compared to a year ago and down -1.9% on a week-over-week sequential basis"
+     "point": "Half of applicants heard back on fewer than 10% of applications; ghosting ended a live process for 51%.",
+     "quote": "Of the people who applied for jobs in the last year, half heard back on fewer than 10% of their applications."
     },
     {
-     "figure": "US office/clerical staffing",
-     "quote": "the Office/Clerical staffing indexed value was 62 for the same week, down 9% compared to a year ago, and down 1.4% on a week-over-week sequential basis"
+     "point": "61% are unlikely to apply without a salary range, yet only 31% of Archer jobs show one (48% US, 16% UK).",
+     "quote": "only 31% of jobs on Archer show a salary or a range. The figure is 48% in the US, where several states now require it, and 16% in the UK"
     },
     {
-     "figure": "US average weekly hours per temporary worker",
-     "quote": "The average weekly hours worked per worker was 35.0 hours during the week ending November 14th, up 1.0% y/y."
+     "point": "Job ads asking candidates to use AI tools rose from 6% in January 2026 to 19% in November.",
+     "quote": "In January 2026, 6% of jobs on Archer asked candidates to use AI tools. By November that had reached 19%"
     },
     {
-     "figure": "Bullhorn on US commercial hours",
-     "quote": "Commercial hours hit their highest level of 2026 and are outperforming 2025 by 14%, the biggest gap since July."
-    },
-    {
-     "figure": "Bullhorn on US light industrial hours",
-     "quote": "outpacing the same week last year by 19%, the best year-over-year performance since the summer"
-    },
-    {
-     "figure": "US temporary help employment (BLS, cited by SIA)",
-     "quote": "temporary help services employment levels (up 74,600 jobs year-to-date.)"
+     "point": "47% would most like to be approached directly, 31% want a referral, 18% want to apply to ads.",
+     "quote": "47% said they want to be approached directly by the hiring company and 31% want a referral from someone they know. Applying to job ads came last of the routes we asked about, at 18%."
     }
-   ],
-   "flags": [
-    "US only",
-    "temporary staffing hours only, from firms using Bullhorn software; no count of firms published",
-    "vendor data, produced jointly with Staffing Industry Analysts",
-    "source inconsistency: IT Staffing index is 115 in the table and 118 in the text",
-    "last four weeks preliminary and subject to revision",
-    "Bullhorn page still shows a data-review hold banner",
-    "weekly series; supersedes the week ending 7 November edition"
-   ],
-   "worth": "A weekly pulse on US temp staffing demand: useful to agency readers and as a leading indicator, of limited use to an in-house recruiter beyond one quotable line."
-  },
-  {
-   "path": "library/reports/transcripts/Indeed/2026-11-18-us-hiring-and-worklife-trends-report-2027.md",
-   "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
-   "name": "Indeed & Glassdoor's 2027 U.S. Hiring and Worklife Trends Report",
-   "publish_date": "2026-11-18",
-   "url": "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoor-2027-us-hiring-and-worklife-trends-report/",
-   "extraction": "full",
-   "method_and_sample": "Indeed and Glassdoor platform data with US public statistics: Indeed Job Postings Index for 385 US metro and micropolitan areas (levels at 30 September 2026), Indeed Wage Tracker and AI Tracker (to September 2026), postings by seniority; Glassdoor reviews from US employees (about 600,000 reviewers in the turnover analysis, 4.9 million career opportunities ratings from 2019 to 12 September 2026); and the Indeed Workforce Insights Survey run by YouGov, n=10,353 US adults, May and June 2026, margin of error ±1%. Bureau of Labor Statistics data used throughout.",
-   "key_figures": [
-    {
-     "figure": "US quits against worker dissatisfaction (Glassdoor reviews and BLS quits)",
-     "quote": "the quits rate should be 0.22 percentage points higher than it is, which corresponds to 349,000 more quits on a monthly basis"
-    },
-    {
-     "figure": "US workers dissatisfied with career opportunities (Glassdoor)",
-     "quote": "stood at 21% in September 2026, up from 17% in April 2022"
-    },
-    {
-     "figure": "US quits rate (BLS)",
-     "quote": "the quits rate peaked at 3.3% in April 2022, according to the Bureau of Labor Statistics, but has since declined sharply to 2.1%"
-    },
-    {
-     "figure": "US long-term unemployment",
-     "quote": "More than a quarter (27.6%) of unemployed workers have been out of work for 27 weeks or more"
-    },
-    {
-     "figure": "US metros with year-over-year growth in postings",
-     "quote": "Only 1-in-10 US metros had more postings at the beginning of 2026 than at the start of 2025, but that climbed to almost half (49%) by the end of September, the broadest hiring growth since late 2022."
-    },
-    {
-     "figure": "US postings by city against February 2020",
-     "quote": "Job postings sit 12% to 15% above pre-pandemic levels in Dallas, Austin and Houston, but roughly 30% below in Seattle and San Francisco."
-    },
-    {
-     "figure": "US Gen Z share of labour force and managers",
-     "quote": "Gen Z makes up 24% of the labor force and 12% of managers, and are projected to outnumber Baby Boomers in management in 2027."
-    },
-    {
-     "figure": "US Gen Z and mentoring (YouGov survey for Indeed)",
-     "quote": "A majority (58%) of them indicate that they want a mentor at work, but only 25% report that their employer provides them one."
-    },
-    {
-     "figure": "US share of Indeed postings mentioning AI",
-     "quote": "rising from 3.6% in September 2025 to 7.2% in September 2026"
-    },
-    {
-     "figure": "US workers using AI weekly (YouGov survey for Indeed)",
-     "quote": "up from 44% a year ago, while regular use at work rose from 36% to 42%"
-    },
-    {
-     "figure": "US sentiment on AI in Glassdoor reviews",
-     "quote": "By 2026, only 45% of AI mentions in reviews were positive and a slim majority (51%) of reviews now mention AI only in the “cons” section."
-    },
-    {
-     "figure": "US postings by seniority",
-     "quote": "By September 2026, senior-level postings were 19.2% above their January 2025 levels, while entry- and mid-level postings were each down around 4%."
-    },
-    {
-     "figure": "US graduate underemployment (Indeed profiles; directional)",
-     "quote": "the share of graduates that were underemployed one year after graduation rose to 50.4% for the class of 2025"
-    },
-    {
-     "figure": "US advertised pay growth against inflation",
-     "quote": "Advertised wages are growing 2.5% a year while prices rise 3.7%, and employers’ health insurance costs are up 25% in four years."
-    },
-    {
-     "figure": "US survey sample",
-     "quote": "with a total of n=10,353 interviews"
-    }
-   ],
-   "flags": [
-    "US only",
-    "platform data from Indeed and Glassdoor, so it reflects their users and postings",
-    "Glassdoor review data is self-selected",
-    "graduate underemployment measure is described by the authors as directional, not a population estimate",
-    "forward-looking claims about 2027 are the authors' forecast",
-    "two small inconsistencies between the overview and the chapters (81% vs 82%)",
-    "PDF version not fetched; web chapters read in full"
-   ],
-   "worth": "The strongest new item this week for US readers: a free, well-documented annual outlook with a quotable retention warning (349,000 missing quits a month) and hard numbers on entry-level hiring, AI sentiment and pay."
-  },
-  {
-   "path": "library/reports/transcripts/Robert Half/2026-10-15-uk-salary-guide-2027.md",
-   "publisher": "Robert Half",
-   "name": "2027 UK Salary Guide",
-   "publish_date": "2026-10-15",
-   "url": "https://www.roberthalf.com/gb/en/insights/salary-guide",
-   "extraction": "full",
-   "method_and_sample": "Salary benchmarks from compensation data for professionals Robert Half has placed across the UK, validated against 365k third-party job postings from Textkernel (210 roles, 24 UK cities); non-salary findings from online surveys of 1,500 UK respondents (500 hiring managers and 1,000 workers in finance and accounting, IT and technology, administrative and office support, marketing and creative, and legal) run by an independent research firm, commissioned by Robert Half. Fieldwork dates are not stated.",
-   "key_figures": [
-    {
-     "figure": "UK hiring managers going over budget on starting salaries",
-     "quote": "40% of managers say they are going over budget for new base salaries, with 72% citing specialised skills as a key reason."
-    },
-    {
-     "figure": "UK pay premium for AI skills",
-     "quote": "32% are increasing pay for professionals with relevant AI skills"
-    },
-    {
-     "figure": "UK compensation budgets",
-     "quote": "53% of UK hiring managers expect compensation budgets to increase next year to help attract and retain top talent, despite other cost pressures."
-    },
-    {
-     "figure": "UK pay transparency in job adverts",
-     "quote": "78% of hiring managers either already include or plan to include salary ranges in job descriptions"
-    },
-    {
-     "figure": "UK reported effects of publishing salary ranges",
-     "quote": "Attracting a higher-quality candidate pool — 42% More efficient salary negotiations — 41% Reduced time-to-hire — 22%"
-    },
-    {
-     "figure": "UK salary parity reviews and benchmarking",
-     "quote": "82% of companies reviewing or planning to review salaries for parity. A further 73% of employers are using or planning to use external data to benchmark compensation"
-    },
-    {
-     "figure": "UK Talent Acquisition Partner projected starting salary growth (highest listed in HR)",
-     "quote": "+4.1% Talent Acquisition Partner"
-    },
-    {
-     "figure": "UK average projected salary growth for HR roles",
-     "quote": "Salary growth above the 1.5% average for human resources roles is expected"
-    },
-    {
-     "figure": "UK talent acquisition starting salaries (25th / 50th / 75th percentile, before a city is entered)",
-     "quote": "| Talent Acquisition Partner | 41,750 | 51,000 | 65,500 |"
-    },
-    {
-     "figure": "UK Head of Talent starting salary (25th / 50th / 75th percentile)",
-     "quote": "| Head of Talent | 66,250 | 77,500 | 88,500 |"
-    },
-    {
-     "figure": "UK average projected salary growth for IT and technology roles",
-     "quote": "Salary growth above the 2.1% average for IT and technology roles is expected"
-    },
-    {
-     "figure": "UK flexibility in offers",
-     "quote": "58% of hiring managers report being likely to negotiate flexibility-related perks and benefits"
-    },
-    {
-     "figure": "UK family benefits as a reason to move",
-     "quote": "30% of professionals cite family and caregiving benefits as the top incentive that would motivate them to move jobs."
-    },
-    {
-     "figure": "Survey sample",
-     "quote": "Robert Half commissioned research amongst 1,500 respondents using an online data collection methodology. The respondents represent 500 hiring managers and 1,000 workers"
-    }
-   ],
-   "flags": [
-    "UK only",
-    "vendor-commissioned survey (recruitment firm), fieldwork dates not stated",
-    "survey covers five professional fields and does not list HR among respondent fields",
-    "salary ranges are projected starting salaries built from Robert Half placements, validated against job posting data",
-    "salary figures printed without a currency symbol; tables are the default view before a city is chosen",
-    "publish date 2026-10-15 from Robert Half press page; trade coverage dated 14 October",
-    "in window but six weeks old: missed by earlier runs because Robert Half was not on the source list"
-   ],
-   "worth": "Free UK salary tables with no form, including talent acquisition roles, plus quotable numbers on pay transparency and over-budget offers; useful for UK offer and benchmarking conversations."
+   ]
   }
  ],
  "to_grab": [
   {
-   "name": "iCIMS and Kyle & Co., 2026 Talent Transformation Yearbook: AI Progress Report",
-   "url": "https://www.icims.com/talent-class-yearbook/",
-   "extraction": "blocked",
-   "reason": "Report is behind an email form. The public page (first published 2026-10-27) shows only five headline figures and the 500 HR and talent leader sample, and the main findings are already held second-hand in the iCIMS November Workforce Report, so nothing new was stored."
+   "name": "KPMG and REC, UK Report on Jobs, December 2026 edition (November data)",
+   "url": "https://www.rec.uk.com/our-view/news/press-releases",
+   "extraction": "not found",
+   "reason": "Not found by search or fetch on 7 December. Earlier editions were published on the 7th to 10th of the month, so it is probably due this week. Check next run."
   },
   {
-   "name": "Robert Walters, Salary Survey UK 2027",
-   "url": "https://www.robertwalters.co.uk/our-services/salary-survey.html",
-   "extraction": "blocked",
-   "reason": "Unchanged from last week: behind a form, no publish date or stated sample on the page, headline numbers load only as animated counters."
+   "name": "Metaview, 'Referral Benchmark' report (listed in the RecOps Roundup of 3 December)",
+   "url": "https://www.metaview.ai/resources",
+   "extraction": "not found",
+   "reason": "The link in the newsletter was tracked and stripped; search did not find a report by that name. Title only."
   }
  ],
  "considered_not_taken": [
   {
-   "name": "Indeed Hiring Lab, US Labor Market Snapshot, November 2026",
-   "url": "https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/",
-   "why": "Readable and in window, but the US monthly series is not on the watchlist and the same week's Indeed and Glassdoor 2027 US trends report covers the same US ground in more depth. Could be added as a recurring item if wanted."
+   "title": "Metaview, 'Do referred candidates actually interview better?' (2 October 2026)",
+   "url": "https://content.metaview.ai/do-referred-candidates-interview-better/",
+   "why": "A review of other people's studies, not primary research, and it says Metaview's own data cannot pick out referred candidates reliably ('the source labels that come over from hiring systems are too inconsistent to pick out referred candidates reliably'). Phase 2 should note this sits awkwardly beside the launch post's claim that 'From Metaview's data, referred candidates are hired at 17x the overall rate'."
   },
   {
-   "name": "Indeed Hiring Lab, European Labour Market Snapshot, November 2026",
-   "url": "https://hiringlab.indeed.com/uk/blog/2026/11/24/european-labour-market-snapshot-november-2026/",
-   "why": "Not on the watchlist; the UK edition is the one tracked. Not read."
+   "title": "Korn Ferry 2027 outlook (1,300 talent and senior leaders, 75 countries)",
+   "url": "https://kornferry.com/insights/featured-topics/talent-recruitment/ai-in-recruitment-trends",
+   "why": "Search result with no date. Korn Ferry Talent Trends 2027 (22 October) is already held; this looks like the same work. Not re-read."
   },
   {
-   "name": "Indeed Hiring Lab UK, UK Employment Figures, November 2026: Stable, But Still Not Hiring",
-   "url": "https://hiringlab.indeed.com/uk/blog/2026/11/17/uk-employment-figures-november-2026-stable-but-still-not-hiring/",
-   "why": "Commentary on the ONS release already held, not primary research."
+   "title": "iCIMS December Workforce Report; ManpowerGroup Employment Outlook Survey Q1 2027",
+   "url": "",
+   "why": "Neither found as published on 7 December. Check next run."
   },
   {
-   "name": "PwC, Global Workforce Hopes and Fears Survey 2026",
-   "url": "https://www.pwc.com/gx/en/1/issues/workforce/hopes-and-fears.html",
-   "why": "Country pages date the global release to 29 September 2026, before the 8 week window opened on 2026-10-04. Not held in the library (only the 2024 edition is); flagged here in case a human wants it."
+   "title": "HireWatch benchmark paper (arXiv 2611.24970), via PromptMates",
+   "url": "https://arxiv.org/html/2611.24970",
+   "why": "Academic preprint on AI models and HR staff picking unlawful interview questions. Not fetched this run; held second-hand in the PromptMates issue. Worth a look next week if still in window."
   },
   {
-   "name": "Ashby Talent Trends: Quality of Hire; EMEA Recruiter Productivity; The Rise of AI in Job Postings",
-   "url": "https://www.ashbyhq.com/talent-trends-report",
-   "why": "Not held in the library, but outside the window: the first two carry a page date of 2026-09-09 and the third is dated 9 July 2026. No October or November 2026 Ashby report was found."
-  },
-  {
-   "name": "iCIMS, The New Reality of Frontline Hiring in 2026 (Lighthouse Research)",
-   "url": "https://www.icims.com/2026-lighthouse-research-report/",
-   "why": "Page published 2026-08-18, outside the window."
-  },
-  {
-   "name": "HireVue, The Early Careers Hiring Global Benchmark Report 2026",
-   "url": "https://www.hirevue.com/resources/report/the-early-careers-hiring-global-benchmark-report-2026",
-   "why": "Page published 2026-03-19, outside the window."
-  },
-  {
-   "name": "Josh Bersin Company posts, November 2026 (Galileo for Workday; CodeSignal)",
-   "url": "https://joshbersin.com/research/",
-   "why": "Product and partnership posts, not research with a method and sample."
-  },
-  {
-   "name": "Criteria 2026 Candidate Experience Report; PeopleScout Inside the Candidate Experience 2026; Employ 2026 Job Seeker Nation Report; GoodTime 2026 Hiring Insights",
-   "url": "https://www.criteriacorp.com/research/2026-candidate-experience-report",
-   "why": "Surfaced by discovery searches with no evidence of publication inside the window (PeopleScout assets are dated July 2026; the others carry no date in the results). Not opened."
+   "title": "Anthropic, Working with AI (23 November 2026)",
+   "url": "https://www.anthropic.com/research/working-with-ai",
+   "why": "Taken as the AI news item and saved under library/news, not as a recruiting report."
   }
  ]
 }

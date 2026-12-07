@@ -67,3 +67,11 @@ line once it has been captured full.
 - Nothing new was ingested as partial this week: all four reports added on 2026-11-29 (Indeed UK snapshot November, Bullhorn week ending 14 November, Indeed and Glassdoor 2027 US trends report, Robert Half 2027 UK Salary Guide) were read in full from free public pages.
 - Resolved: Indeed Hiring Lab UK Labour Market Snapshot for November 2026 (published 2026-11-24) captured in full.
 - Not yet published at run time: KPMG and REC UK Report on Jobs December edition, iCIMS December Workforce Report, ONS Labour market overview December (scheduled 2026-12-15), ManpowerGroup Employment Outlook Survey Q1 2027 (the Q4 edition came out in the second week of September, so the next is expected in the second week of December). Check next run.
+
+## Flagged 2026-12-07
+
+- Nothing new was ingested as partial this week: both reports added on 2026-12-07 (SIA and Bullhorn Staffing Indicator week ending 21 November, hackajob What Talent Wants 2027) were read in full from free public pages. hackajob's methodology section showed only the sample sizes, so fieldwork dates are not held.
+- Metaview, "Referral Benchmark" report: listed by title in the RecOps Roundup of 3 December, but the link was a tracked redirect and a search did not find it. Title only. If it exists as a report, drop the PDF or the link into _inbox/.
+- Not yet published or not found at run time: KPMG and REC UK Report on Jobs December edition (earlier editions came out on the 7th to 10th), iCIMS December Workforce Report, ManpowerGroup Employment Outlook Survey Q1 2027, ONS Labour market overview December (scheduled 2026-12-15). Check next run.
+- Still outstanding from earlier weeks, unchanged: iCIMS and Kyle & Co. Talent Transformation Yearbook (form), Robert Walters Salary Survey UK 2027 (form, undated), Hays 2027 guide PDFs, NACE Job Outlook 2027 PDF, Employ Recruiter Nation PDF. None was retried this run.
+

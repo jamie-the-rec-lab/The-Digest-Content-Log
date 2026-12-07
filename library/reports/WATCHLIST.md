@@ -43,8 +43,9 @@ library; update it when a newer one is ingested.
 | Mercer | Global Talent Trends | annual | 2026 |
 | ONS | Labour market overview, UK | monthly | 2026-11 (published 2026-11-17; next release 2026-12-15) |
 | Indeed Hiring Lab | UK Labour Market Snapshot | monthly | 2026-11 (published 2026-11-24, full; next edition due late December 2026) |
-| Bullhorn | Staffing Industry Indicator (SIA) | weekly | 2026-11 (week ending 14 Nov, published 2026-11-24, full; w/e 17 Oct not held; Bullhorn page still showed a data-review hold banner on 2026-11-29) |
+| Bullhorn | Staffing Industry Indicator (SIA) | weekly | 2026-12 (week ending 21 Nov, published 2026-12-01, full; w/e 17 Oct not held) |
 | Indeed Hiring Lab / Glassdoor | U.S. Hiring and Worklife Trends Report | annual (November) | 2027 edition (published 2026-11-18, full) |
 | Robert Half | UK Salary Guide | annual (October) | 2027 edition (published 2026-10-15, full; free web guide at roberthalf.com/gb/en/insights/salary-guide) |
+| hackajob | What Talent Wants | annual (November) | 2027 edition (published 2026-11-19, full web report; vendor, sells Archer) |
 
 Add new recurring sources here as they are discovered.

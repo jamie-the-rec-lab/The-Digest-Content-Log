@@ -3,6 +3,14 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
+## Anthropic (1 episodes)
+
+### 2026-11-23 — [Working with AI](https://www.anthropic.com/research/working-with-ai)
+Anthropic interviewed 58 of its own US enterprise customers (66 interviews, published 23 Nov 2026): two-thirds reported hiring less because of AI, mostly by not adding roles they would otherwise have needed, while only two had seen a job fully eliminated; most AI value was described as more output not lower cost; firms that broadened roles and redeployed people got the most from it; vendor research on its own customers, not a representative sample
+Company: Anthropic
+Tags: market news, human-ai collaboration, automation, ai agents, us
+File: `transcripts/Anthropic/2026-11-23-working-with-ai.md`
+
 ## Ashby (1 episodes)
 
 ### 2026-09-09 — [Ashby One London product keynote: Scheduled Agents, WhatsApp, MCP and more](https://www.ashbyhq.com/ashby-one/2026/london/product-keynote)

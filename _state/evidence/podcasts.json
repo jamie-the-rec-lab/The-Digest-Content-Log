@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "path": "PromptMates/2026-11-30-how-clays-founder-approves-hires-in-slack-ryan-ellis-recruiting-operations.md",
+   "show": "PromptMates",
+   "display": "PromptMates Live",
+   "title": "How Clay's Founder Approves Hires in Slack",
+   "date": "2026-11-30",
+   "url": "https://www.youtube.com/watch?v=JtDI2LNtOzI",
+   "guest": "Jen Ayala, Head of Recruiting at Clay, and Ryan Ellis, Recruiting Operations Manager at Clay (per the episode description). A 12 minute clip of the full PromptMates Live episode 'Recruiting at Clay: Scaling the Personal Touch' (https://www.youtube.com/watch?v=fPLzPKP75ts), which is already in the library, so check the featured log before using it.",
+   "key_points": [
+    {
+     "point": "Clay's co-founder Varun reviews each hire in Slack with three options, approve, deny or open a discussion channel, instead of interviewing every candidate.",
+     "quote": "he then is able to come back here and quickly make a decision to approve, deny, or jump into a discussion channel",
+     "timecode": "3:03"
+    },
+    {
+     "point": "He was still meeting every candidate for his organisation at around 215 employees. (The description says around 250; the transcript says 215.)",
+     "quote": "when we were around I think around 215 employees, Varun, our co-founder, was still meeting with all of the candidates who would end up being part of his organization",
+     "timecode": "0:27"
+    },
+    {
+     "point": "The hiring manager, not the recruiter, writes the hiring thesis, and may not use AI to write it.",
+     "quote": "recruiters do not fill out the the thesis scorecard. That is the hiring manager's job. They are the one who is making the case to hire this person onto their team.",
+     "timecode": "10:56"
+    },
+    {
+     "point": "The workflow runs on Ashby, Zapier, Clay, Slack and Notion, with a pause when the LinkedIn link is missing.",
+     "quote": "it actually pauses the workflow, slacks the recruiter, says hey like this is not going to continue until you give me the the LinkedIn link",
+     "timecode": "6:29"
+    },
+    {
+     "point": "Impact is anecdotal only: decisions feel faster. No measured figure.",
+     "quote": "I don't know this based on data, but anecdotally it feels like we hear back from him on decisions much faster, especially if there needs to be a discussion",
+     "timecode": "9:54"
+    }
+   ]
+  },
+  {
+   "path": "Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md",
+   "show": "Offer Accepted",
+   "brand": "by Ashby",
+   "title": "Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring",
+   "date": "2026-12-01",
+   "url": "https://www.youtube.com/watch?v=IlSt1mnNF94",
+   "guest": "Aaron Walker, Head of Talent Acquisition at Trainline (per the episode description). Host Shannon Ogborn. Walker is an Ashby customer on Ashby's own podcast and credits Ashby features throughout.",
+   "key_points": [
+    {
+     "point": "Trainline's candidate NPS went from about minus 11 or minus 12 to plus 55 over two years, against an Ashby benchmark of about plus 35 for EMEA customers.",
+     "quote": "the benchmark was around about like plus 35 for like EMEA based kind of customers. I think we were sitting prior to that at like minus 11 minus 12",
+     "timecode": "6:09",
+     "note": "The plus 55 over two years is stated by the host at 22:57 ('you went from a negative NPS to plus 55 over two years') and accepted by the guest."
+    },
+    {
+     "point": "Anyone who has spoken to a recruiter gets detailed rejection feedback, and chooses whether it comes by email or on a call.",
+     "quote": "I want to provide detailed feedback for you. Would you prefer that over email or a call?",
+     "timecode": "13:36"
+    },
+    {
+     "point": "Departments with low interviewer feedback completion were linked to probation fails and extensions, which he used to argue feedback affects hire quality. He describes a correlation, gives no figure.",
+     "quote": "it's not just a nice thing to do to kind of leave feedback. It's actually impacting the quality of like the quality of the hires",
+     "timecode": "20:13"
+    },
+    {
+     "point": "Recruiters are hired for empathy and resilience using scenarios, such as rejecting a finalist for the third time.",
+     "quote": "you're going to have to reject them and it's like the third time you've had to do it over like the last few years",
+     "timecode": "8:28"
+    },
+    {
+     "point": "Better rejections led to more previously rejected finalists being hired later. No number given.",
+     "quote": "We've seen a massive increase of you know, whether you want to call them silver medalists or whatever who've been been hired.",
+     "timecode": "23:17"
+    },
+    {
+     "point": "He cites, second-hand and from memory, a Virgin Media analysis putting the cost of poor candidate experience at about £5 million a year in churned customers.",
+     "quote": "it's probably costing them around about £5 million a year in churned customers",
+     "timecode": "3:24"
+    }
+   ]
+  },
+  {
+   "path": "Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md",
+   "show": "Recruiting Future",
+   "title": "What AI Is Really Doing In Recruiting",
+   "date": "2026-12-05",
+   "episode": "Ep 844 (stated on air)",
+   "url": "https://www.youtube.com/watch?v=BsCE77MujvA",
+   "guest": "Alfie Whattam, Co-Founder and CEO of Alfa AI (spelling per the episode description). Host Matt Alder. Whattam is the vendor: every figure is his own company's and he is selling throughout.",
+   "key_points": [
+    {
+     "point": "Alfa AI says candidates rate its optional AI screening call 4.7 out of 5 on average across hundreds of thousands of conversations. Vendor's own figure.",
+     "quote": "We average 4.7 out of five out of hundreds of thousands of conversations.",
+     "timecode": "22:33"
+    },
+    {
+     "point": "Most teams give up on an AI agent before it has had enough feedback to be useful; he says it has to be trained like a new hire.",
+     "quote": "they don't realize that it's just like hiring a person. You need to train them. You need to fine-tune the agents. You need to give it feedback.",
+     "timecode": "11:53"
+    },
+    {
+     "point": "His anecdote: of 10 sceptics he spoke to that week, five had reached the point where AI automated 70% of their old work. Not a study.",
+     "quote": "five of them have got to that point where they put enough reps in right now where the AI has automated 70% of what they used to do",
+     "timecode": "12:56"
+    },
+    {
+     "point": "He says AI should sort applications but never reject candidates; a human keeps the decision.",
+     "quote": "I don't believe the AI should be rejecting those candidates or telling them they haven't got the job. I think the human should always be in charge.",
+     "timecode": "8:02"
+    },
+    {
+     "point": "Matt Alder's counterpoint on bias: the attention on AI bias lets human recruiter bias off the hook.",
+     "quote": "My worry is that there's now such a focus on it, it lets the humans off the hook.",
+     "timecode": "17:08"
+    },
+    {
+     "point": "Recruiters who started out with AI are outperforming more senior colleagues, in his telling.",
+     "quote": "these junior people are running rings around them because the other people haven't adopted, they haven't innovated",
+     "timecode": "5:05"
+    }
+   ]
+  },
+  {
+   "path": "Brainfood/2026-12-02-brainfood-live-on-air-ep424-ai-agents-throughout-your-recruiting-ops-candidatefy.md",
+   "show": "Brainfood",
+   "title": "AI Agents Throughout Your Recruiting Ops: candidate.fyi Live Demo",
+   "date": "2026-12-02",
+   "episode": "Ep424",
+   "url": "https://www.youtube.com/watch?v=iW1Vafk31l4",
+   "guest": "Kyle Connors, co-founder and CEO of candidate.fyi (per the episode description). Host Hung Lee. A vendor live demo: all figures are candidate.fyi's own claims with no sample or baseline given.",
+   "key_points": [
+    {
+     "point": "candidate.fyi says one customer had 90% of its interviews in a recent run scheduled fully autonomously by the coordination agent, from Slack.",
+     "quote": "We've had a customer 90% of their interviews during this uh run were actually completely autonomously scheduled by the uh by the coordination agent",
+     "timecode": "51:36"
+    },
+    {
+     "point": "A large customer scheduled 4,000 interviews in two days after going live three weeks earlier.",
+     "quote": "We went live with uh you know a pretty large uh customer three weeks ago and within a matter of two days they scheduled uh 4,000 interviews through the system.",
+     "timecode": "11:53"
+    },
+    {
+     "point": "The agent can run in shadow mode (drafts, a person decides) or autonomous mode, with per-scenario skills such as candidate unresponsive or no availability found.",
+     "quote": "shadow means it will actually uh go ahead and draft up kind of what it wants to do, but it will leave it back to the responsible person to actually make that final decision",
+     "timecode": "35:32"
+    },
+    {
+     "point": "Pricing is by outcome: credits are consumed only when an interview is actually scheduled, and reschedules are not charged.",
+     "quote": "we don't charge for reschedules, right? So we're really aligned with when the interviews fully scheduled.",
+     "timecode": "55:19"
+    },
+    {
+     "point": "Connors rejects human-persona 'recruiter agents' in favour of agents named for one job.",
+     "quote": "We're not going to jump in and say, \"Here's, you know, your uh named persona agent that's then going to take away your, you know, recruiters.\"",
+     "timecode": "47:29"
+    },
+    {
+     "point": "Customers claim interviews are scheduled 50% faster. Vendor-reported, one data point.",
+     "quote": "we're actually scheduling interviews 50% faster um after implementing Canada FYI",
+     "timecode": "46:14"
+    }
+   ]
+  },
+  {
+   "path": "Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md",
+   "show": "Brainfood",
+   "title": "Top of Funnel: Reviewing TA and EB in 2026",
+   "date": "2026-12-04",
+   "episode": "Ep421",
+   "url": "https://www.youtube.com/watch?v=3ZMaFQ81ENA",
+   "guest": "Panel, no single guest. Host Hung Lee. Yaz Dalal, Chief Growth Officer at Joveo (show sponsor, demos Joveo's own Tandem agent for the first 15 minutes). Brian Cheney, employer brand consultant (People Nerd) and co-founder of People Brand Collective, formerly Indeed and Crunchyroll. The description names nobody, so spellings are from captions and unconfirmed.",
+   "key_points": [
+    {
+     "point": "Employer brand no longer controls the first impression: AI answers, reviews and the apply process get there before the career site.",
+     "quote": "The first impression now is the LLM or the AI. It's reviews, it's the apply process",
+     "timecode": "19:51"
+    },
+    {
+     "point": "Dalal quotes 91% of TA leaders saying AI shapes discovery but only 33% thinking it describes them accurately. Source not named on air.",
+     "quote": "91% of TA leaders say that AI is completely shaping discovery, but only 33% think that it actually describes them accurately",
+     "timecode": "20:37"
+    },
+    {
+     "point": "Offboarding is now part of attraction because AI models weight accounts from people who have left. He adds a client stat: 58% of white collar workers would consider posting their layoff story online (from an Adecco subsidiary).",
+     "quote": "the people who leave are the ones writing the reviews that the AI reads and stores and gives authority to. And so offboarding is now unfortunately or fortunately is part of the attraction strategy.",
+     "timecode": "34:07"
+    },
+    {
+     "point": "Canva's layoff package, as read out by Cheney, is held up as the model: six months' salary, 12 months' healthcare, a $10,000 grant, a year of LinkedIn job search support.",
+     "quote": "6 months salary continuation, 12 months healthcare, uh $10,000 grant for eligible departing employees who want to start something new. And then uh a year of you know job search support through a LinkedIn account.",
+     "timecode": "43:54",
+     "note": "Hung Lee was unsure of the size of the cut ('something like 12 to to 20%'); do not use a percentage."
+    },
+    {
+     "point": "Practical check for 2027: run one named and one unnamed search about your company on three or four AI models.",
+     "quote": "they need to go to three or four LLMs and do two searches, one aided, one unaided from a brand perspective",
+     "timecode": "1:05:16"
+    },
+    {
+     "point": "Cheney on AI search optimisation vendors.",
+     "quote": "any company that tells you that they have the AEO GEO game nailed down right now is probably lying",
+     "timecode": "59:49"
+    }
+   ]
+  },
+  {
+   "path": "PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md",
+   "show": "PromptMates",
+   "display": "PromptMates Live",
+   "title": "State of HR Tech 2026 Recap",
+   "date": "2026-12-03",
+   "guest": "Jessie Schofer (Founder, Stakkd) and Annika in der Beek (Chief People Officer, Statista), with hosts Jason Miller and Joe Atkinson (all per the episode description). Session sponsors Ashby and Shapes. Aired live on 2 December per the newsletter; the feed dates it 3 December. Saved on the end-of-run sweep after a first TranscriptAPI timeout.",
+   "key_points": [
+    {
+     "point": "Near-universal AI use but little return: in a study of over a thousand enterprises (not named on air), 91% of knowledge workers use AI weekly, 28% report strong positive ROI and 17% run agents end to end.",
+     "quote": "91% versus 28% is pretty pretty big gap. And then there's also obviously a massive gap between weekly use for individuals and agents running end-to-end workflows, 91 to 17.",
+     "timecode": "4:11"
+    },
+    {
+     "point": "Statista applicant data: 58% in the UK and 61% in the US say AI should be used in a way that is not recognisable as AI.",
+     "quote": "there are 58% of people in the UK and 61% in the US saying that they should use or that they're using AI in the process, but AI should be used in a way that it's not recognizable as AI",
+     "timecode": "11:39"
+    },
+    {
+     "point": "Agents in TA and HR: PromptMates' survey earlier in the year had 14% running agents against 81% with them on the roadmap; a similar study last month said about 17%.",
+     "quote": "It was around 14% and were actually running agents versus 81% had it on their roadmap.",
+     "timecode": "25:43"
+    },
+    {
+     "point": "Stakkd's database: AI recruiter and hiring agent tools went from a couple to almost 10% of products, the same share as HRIS. Stakkd covers small to medium enterprise tools, about 450 products.",
+     "quote": "This went from a couple tools to now being almost 10% of the products in the database, which is the same as like a HRIS",
+     "timecode": "36:38"
+    },
+    {
+     "point": "19% of products in Stakkd have an MCP server and 68% of those can write data, not just read it.",
+     "quote": "now it's jumped up to 19% of the products we've got in Stack that we looked at have an MCP server",
+     "timecode": "51:49"
+    },
+    {
+     "point": "Only 43% of products publish pricing, and usage-based pricing is rising.",
+     "quote": "It's only 43% actually published pricing, which I think is going to change.",
+     "timecode": "41:40"
+    },
+    {
+     "point": "Statista's CPO wants candidates to show their AI use, not hide it.",
+     "quote": "if I interview a candidate now for Statista, I want them to show me how they used AI because it really made a difference on how people think",
+     "timecode": "12:43"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=-0MM0PwhsQI"
+  }
+ ]
+}

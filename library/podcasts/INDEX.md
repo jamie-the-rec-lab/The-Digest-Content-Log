@@ -329,7 +329,19 @@ Company: Metaview
 Tags: ta leadership, ai strategy
 File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podcast.md`
 
-## Brainfood (164 episodes)
+## Brainfood (166 episodes)
+
+### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3ZMaFQ81ENA)
+Hung Lee's year-in-review on talent attraction and employer brand: AI answers and Reddit now make the first impression, leavers' accounts carry weight so offboarding is part of attraction, Canva's layoff package as the model, and target advertising narrowly; opens with a Joveo demo of its Tandem recruiting agent. Joveo sponsors and sells in this space.
+Company: Joveo and People Brand Collective (Yaz Dalal, Chief Growth Officer at Joveo and show sponsor; Brian Cheney, employer brand consultant)
+Tags: employer branding, evp, recruitment marketing, job advertising, candidate experience, ai agents, ai sourcing, candidate ai tools, rec tech, candidate communication
+File: `transcripts/Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md`
+
+### 2026-12-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=iW1Vafk31l4)
+Vendor live demo: candidate.fyi's co-founder shows its coordination agent scheduling interviews autonomously across candidate email and interviewer Slack, with per-profile skills, shadow or autonomous modes and pricing only on a completed booking; claims one customer had 90% of interviews scheduled autonomously and another booked 4,000 interviews in two days.
+Company: candidate.fyi (Kyle Connors, co-founder and CEO; vendor live demo)
+Tags: ai agents, recruiting operations, candidate experience, rec tech, human-ai collaboration, recruiter productivity, high-volume hiring, candidate communication, ai interview notes, ai governance
+File: `transcripts/Brainfood/2026-12-02-brainfood-live-on-air-ep424-ai-agents-throughout-your-recruiting-ops-candidatefy.md`
 
 ### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=nIEUOM7wE3I)
 Hung Lee's year-in-review panel on AI sourcing agents: Archer's CEO on agents that run outreach end to end and stay pre-apply for EU AI Act reasons, a Datadog sourcer's reusable 'taste file', Adobe's guardrails on ranking, and why sourcers now spend their time on context and judgement.
@@ -1629,7 +1641,13 @@ Company: Eric Friedman
 Tags: startup hiring, executive search, reference checks, quality of hire, ta leadership, employer storytelling, rec tech, ai strategy
 File: `transcripts/Building the Talent Machine/2025-08-08-pilot-building-the-talent-machine-w-eric-friedman.md`
 
-## Offer Accepted (88 episodes)
+## Offer Accepted (89 episodes)
+
+### 2026-12-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IlSt1mnNF94)
+Trainline's head of TA on taking candidate NPS from about minus 11 to plus 55 in two years: hiring recruiters for empathy and resilience with scenarios, offering every interviewed reject detailed feedback by email or call, tying low interviewer feedback completion to probation fails, and rehiring more silver medallists; Ashby customer on Ashby's show.
+Company: Trainline (Aaron Walker, Head of Talent Acquisition; Ashby customer on Ashby's own show)
+Tags: candidate experience, rejections, candidate communication, recruiting metrics, interviewer training, quality of hire, talent pools, ta leadership, recruiter training, ai agents
+File: `transcripts/Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md`
 
 ### 2026-11-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RJYJriNIuZs)
 Moniepoint's Perpetual Ibe on piloting an interviewer quality agent after building rubrics and a license to hire programme: it scores question quality, talk time, candidate experience and skill coverage out of 10 and sends it privately in Slack; some interviewers talked 70% of the time against a target of the candidate talking 60%; no impact numbers yet.
@@ -2159,7 +2177,19 @@ Company: Growth by Design
 Tags: stakeholder management, recruiting metrics, ta leadership, hiring manager alignment, market mapping, talent density
 File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-service-providers-to-trusted-advisors-with-adam.md`
 
-## PromptMates (76 episodes)
+## PromptMates (78 episodes)
+
+### 2026-12-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-0MM0PwhsQI)
+Second State of HR Tech show with Stakkd and Statista: 91% of knowledge workers use AI weekly but only 28% of enterprises report strong ROI and 17% run agents end to end; Statista data on candidates hiding AI use; Stakkd's count of 450 plus HR tech products, where AI recruiter tools are almost 10%, 19% have an MCP server and under half publish pricing; 2027 predictions; Ashby and Shapes sponsored.
+Company: Stakkd and Statista (Jessie Schofer, Founder; Annika in der Beek, Chief People Officer; sponsors Ashby and Shapes)
+Tags: rec tech, ai agents, ai upskilling, ai governance, candidate ai tools, talent market data, building ai tools, ai interviewing, candidate fraud, recruiting operations
+File: `transcripts/PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md`
+
+### 2026-11-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=JtDI2LNtOzI)
+Clip from the PromptMates Live Clay show: how Clay's co-founder still reviews every hire through a Slack approve, deny or discuss flow fed by a hiring manager's thesis scorecard, built on Ashby, Zapier, Clay and Notion; hiring managers write the thesis, not recruiters, and may not use AI to write it.
+Company: Clay (Jen Ayala, Head of Recruiting; Ryan Ellis, Recruiting Operations Manager)
+Tags: recruiting operations, hiring manager alignment, stakeholder management, scorecards, building ai tools, recruiter workflow, startup hiring, talent density
+File: `transcripts/PromptMates/2026-11-30-how-clays-founder-approves-hires-in-slack-ryan-ellis-recruiting-operations.md`
 
 ### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=SCXYrEKSXjU)
 Clip from the 19 Nov 2026 San Francisco live show: Ashby's CEO on its new AI Interviewer, run opt-in with a second look path for runner-up and previously rejected candidates that produced hires, 92.9% positive candidate responses by Ashby's own count, and why he stays frustratingly patient when hiring.
@@ -2617,7 +2647,13 @@ Company: SDI Scout
 Tags: building ai tools, custom gpts, ai sourcing, ai market research, sourcing, talent mapping, recruiter workflow, talent intelligence
 File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.md`
 
-## Recruiting Future (313 episodes)
+## Recruiting Future (314 episodes)
+
+### 2026-12-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BsCE77MujvA)
+Alfa AI's co-founder, a former Hays recruiter, on what recruiting agents already do from job posting to screening interviews, why most teams give up before the agent is trained, and anonymised shortlists with a human deciding; cites his own 4.7 out of 5 candidate rating for optional five-minute AI interviews. Vendor view throughout.
+Company: Alfa AI (Alfie Whattam, co-founder and CEO; vendor discussing own product)
+Tags: ai agents, ai screening, ai interviewing, ai bias, human-ai collaboration, candidate experience, staffing and agencies, rec tech, ai sourcing, high-volume hiring
+File: `transcripts/Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md`
 
 ### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mO9UgJwF-Y4)
 Clarinet co-founder Diane Sadowski-Joseph on moving a team from individual AI use to collective use: 'decision-grade fluency', assessing it in hiring by having candidates walk through how they used AI, tackling shadow AI with psychological safety, and the 30% capacity question for leaders.

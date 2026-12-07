@@ -111,7 +111,13 @@ Company: Ashby
 Tags: applications per hire, hiring volume, funnel conversion, employer branding, by function, us data, trends / predictions
 File: `transcripts/Ashby/2023-05-30-applications-per-job.md`
 
-## Bullhorn (11 episodes)
+## Bullhorn (12 episodes)
+
+### 2026-12-01 — [SIA | Bullhorn Staffing Indicator, week ending November 21, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026)
+US staffing hours up 11% YoY and 1.9% on the week for the week ending November 21 (index 111), a new year-to-date high before Thanksgiving; Commercial +13%, Professional +9% (index 130), Industrial +19%, IT +2% YoY, Office/Clerical -8%; average weekly hours 35.5.
+Company: Bullhorn
+Tags: hiring volume, us data, product data study, by industry, by function, trends / predictions
+File: `transcripts/Bullhorn/2026-12-01-staffing-industry-indicator-week-ending-november-21.md`
 
 ### 2026-11-24 — [SIA | Bullhorn Staffing Indicator, week ending November 14, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-november-24-2026)
 US staffing hours up 12% YoY and 0.3% on the week for the week ending November 14 (index 109); Commercial +14% (a 2026 high), Professional +10% (index 127), Industrial +19% and at a year-to-date high, IT +4% YoY but down 1.9% on the week, Office/Clerical -9%; average weekly hours 35.0.
@@ -634,6 +640,14 @@ WEF's survey of 803 firms employing 11.3M: 23% of jobs will change by 2027 (69M 
 Company: WEF
 Tags: workforce planning, ai adoption, skills-based hiring, hiring volume, attrition & retention, global data, trends / predictions
 File: `transcripts/WEF/2023-04-30-future-of-jobs-report-2023.md`
+
+## hackajob (1 episodes)
+
+### 2026-11-19 — [What Talent Wants 2027](https://hackajob.com/employer/reports/what-talent-wants-2027)
+hackajob's survey of 2,942 knowledge workers in the UK, US and India plus 82,891 Archer job ads: 67% are uncomfortable with an AI first-round interview and 26% dropped out over one, 88% use AI to job hunt and 7% admit AI help in a live interview, only 1.4% of ads disclose AI screening and 31% show a salary, half of applicants hear back on under 10% of applications.
+Company: hackajob
+Tags: ai interviewing, ai screening, candidate experience, candidate ghosting, compensation benchmarks, ai adoption, return to office / remote, survey, uk data, us data
+File: `transcripts/hackajob/2026-11-19-what-talent-wants-2027.md`
 
 ## iCIMS (8 episodes)
 

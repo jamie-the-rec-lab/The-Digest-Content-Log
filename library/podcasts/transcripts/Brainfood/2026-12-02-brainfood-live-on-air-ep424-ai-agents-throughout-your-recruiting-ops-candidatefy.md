@@ -1,3 +1,43 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Kyle Connors, co-founder and CEO of candidate.fyi, an interview coordination platform for enterprise in-house teams. This is a live product demo by the vendor, hosted by Hung Lee, so every performance figure is the vendor's own and unverified.  ·  **Show:** Brainfood, 02 Dec 2026
+**Tags:** ai agents, recruiting operations, candidate experience, rec tech, human-ai collaboration, recruiter productivity, high-volume hiring, candidate communication, ai interview notes, ai governance
+
+**When to use this:** You are evaluating agentic interview scheduling, or deciding how much autonomy to give an agent that talks to candidates and interviewers.
+
+**Big idea:** Scheduling resisted rules-based automation because it depends on people changing their minds, and Connors argues agents can now reason through those cases while people design the experience and handle exceptions.
+
+**Frameworks & plays:**
+- Set autonomy per role type rather than once. The demo shows separate agent profiles, for example entry level and executive, each with its own rules.
+- Start in shadow mode. The agent drafts what it wants to do and leaves the decision to the responsible person, before you switch it to autonomous. A lighter option is a mode that only nudges participants.
+- Write a rule for each awkward scenario. The demo's skills cover a candidate asking to reschedule, a candidate going quiet and no availability being found, and you choose whether the agent goes to the interviewer, back to the candidate or to a person.
+- Give the agent a target number of days to interview, which governs how hard it chases.
+- Redeploy coordinators instead of cutting them. Connors says some customers have "completely redesigned their coordination team and aligned it around a candidate experience team".
+- Ask vendors what triggers a charge. Here credits are used only when an interview is booked, and reschedules are free.
+- Prefer agents named for a job over agents with a human persona. Connors says "we're trying to uh personify these agents too much" and that his are built for specific jobs, not to replace a recruiter.
+
+**Data & benchmarks:**
+- Connors says more than 50% of interviews scheduled in the product over the past two years were supported by its earlier agents.
+- One large customer went live three weeks before recording and scheduled 4,000 interviews in two days.
+- One customer had 90% of its interviews in a recent run scheduled fully autonomously, working from Slack.
+- Some customers report scheduling interviews 50% faster. No sample or baseline was given for any of these.
+- His example manual process takes 12 steps across five tools to schedule one interview.
+- The new agent platform had been live about five weeks at recording.
+
+**Tools & prompts:**
+- The coordination agent emails the candidate for availability, checks the time zone, then messages interviewers on Slack when the slot does not work.
+- The operator, called FYI, works in Slack and in the platform. When a requisition opens in the ATS it can join a new Slack channel and set up interviews from a briefing document dropped into it.
+- The platform is reachable over MCP and API. Supported ATSs named were Workday, Greenhouse, iCIMS, UKG and Lever. It does not work without an ATS.
+- An application review agent and an AI interviewer agent were announced as coming.
+
+**Contrarian take:**
+- Hung Lee predicts that within 18 months he would be "hugely surprised if these things aren't running around every enterprise". This is a prediction made on a vendor demo.
+
+**Steal this (do tomorrow):**
+- Map your own steps and tools for scheduling one interview and count them.
+- Decide in writing what should happen when a candidate goes quiet or no slot is found, before any agent is switched on.
+<!--/SUMMARY-->
+
 # Brainfood Live On Air   Ep424   AI Agents Throughout Your Recruiting Ops - candidate.fyi Live Demo
 
 - **Podcast:** Brainfood

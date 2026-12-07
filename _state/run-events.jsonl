@@ -13,3 +13,37 @@
 {"at": "2026-12-07T11:14:39", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
 {"at": "2026-12-07T11:14:43", "kind": "fetch", "source": "Recruiting Roadshow", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
 {"at": "2026-12-07T11:14:48", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:14:59", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md"}
+{"at": "2026-12-07T11:15:02", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI & I/2026-12-02-how-openai-decides-what-to-ship.md"}
+{"at": "2026-12-07T11:15:03", "kind": "fetch", "source": "AI & I", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:15:08", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-30-5-ai-video-workflows-i-actually-use.md"}
+{"at": "2026-12-07T11:15:10", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-16-token-fraud-is-here-and-its-bad-heres-what-you-need-to-know.md"}
+{"at": "2026-12-07T11:15:12", "kind": "fetch", "source": "How I AI", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:15:17", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md"}
+{"at": "2026-12-07T11:15:19", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md"}
+{"at": "2026-12-07T11:15:21", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-10-25-how-to-find-product-market-fit-but-actually-rob-snyder-author-the-power-of-pull.md"}
+{"at": "2026-12-07T11:15:23", "kind": "fetch", "source": "Lenny's Podcast", "outcome": "ok", "saved": 3, "skipped": 7, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:15:27", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md"}
+{"at": "2026-12-07T11:15:29", "kind": "fetch", "source": "AI For Humans", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:15:40", "kind": "index", "collection": "podcasts", "items": 784, "missing": 5, "blocks": 191, "warnings": []}
+{"at": "2026-12-07T11:15:40", "kind": "index", "collection": "tech", "items": 266, "missing": 8, "blocks": 98, "warnings": []}
+{"at": "2026-12-07T11:15:40", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:19:53", "kind": "index", "collection": "podcasts", "items": 784, "missing": 0, "blocks": 196, "warnings": []}
+{"at": "2026-12-07T11:22:12", "kind": "index", "collection": "newsletters", "items": 102, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:27:31", "kind": "index", "collection": "reports", "items": 103, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-07T11:28:28", "kind": "index", "collection": "news", "items": 18, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-07T11:29:48", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md"}
+{"at": "2026-12-07T11:30:02", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 1, "skipped": 7, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-07T11:30:42", "kind": "index", "collection": "podcasts", "items": 785, "missing": 0, "blocks": 197, "warnings": []}
+{"at": "2026-12-07T11:34:42", "kind": "index", "collection": "podcasts", "items": 785, "missing": 0, "blocks": 197, "warnings": []}
+{"at": "2026-12-07T11:34:42", "kind": "index", "collection": "tech", "items": 264, "missing": 2, "blocks": 102, "warnings": []}
+{"at": "2026-12-07T11:34:42", "kind": "index", "collection": "newsletters", "items": 102, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:34:42", "kind": "index", "collection": "reports", "items": 103, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-07T11:34:42", "kind": "index", "collection": "news", "items": 18, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-07T11:34:42", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:34:43", "kind": "index", "collection": "podcasts", "items": 785, "missing": 0, "blocks": 197, "warnings": []}
+{"at": "2026-12-07T11:34:43", "kind": "index", "collection": "tech", "items": 264, "missing": 2, "blocks": 102, "warnings": []}
+{"at": "2026-12-07T11:34:43", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:34:43", "kind": "index", "collection": "newsletters", "items": 102, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:34:43", "kind": "index", "collection": "reports", "items": 103, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-07T11:34:43", "kind": "index", "collection": "news", "items": 18, "missing": 0, "blocks": 1, "warnings": []}

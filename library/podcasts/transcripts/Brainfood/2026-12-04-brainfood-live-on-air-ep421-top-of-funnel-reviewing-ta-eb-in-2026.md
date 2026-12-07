@@ -1,3 +1,40 @@
+<!--SUMMARY-->
+## Actionable summary
+**Host:** Hung Lee, Brainfood Live On Air, with Yaz Dalal, Chief Growth Officer at Joveo, who sponsors the show and demos his own product, and Brian Cheney, an employer brand consultant and co-founder of People Brand Collective. Name spellings are from captions and are unconfirmed.  ·  **Show:** Brainfood, 04 Dec 2026
+**Tags:** employer branding, evp, recruitment marketing, job advertising, candidate experience, ai agents, ai sourcing, candidate ai tools, rec tech, candidate communication
+
+**When to use this:** You are planning employer brand or talent attraction spend for next year, or preparing for a layoff and worried about what candidates will read afterwards.
+
+**Big idea:** The first impression of an employer is now made by an AI answer built largely from reviews and Reddit, so reputation is set by decisions such as how people are let go, not by campaigns.
+
+**Frameworks & plays:**
+- Check how AI describes you. Dalal's advice is to go to three or four AI models and run two searches, one naming your company (what is it like to work there) and one not (who are the best employers in this field and location).
+- Treat offboarding as part of attraction. Dalal says AI models give weight to accounts written in the past tense by people who left, were laid off or were dismissed.
+- In a layoff, spend the brand protection budget on the leavers. Cheney's advice to a chief people officer cutting almost half a company was to put the money, benefits and time into "making the experience suck less", then tell remaining staff what was done.
+- Use Canva's package as the reference. Cheney read it out as six months of salary continuation, 12 months of healthcare, a $10,000 grant for those starting something new and a year of job search support through LinkedIn.
+- Aim advertising small. Cheney says candidates now ask for "the best employer for working parents as an engineer in Montana", which lets you target a persona rather than broadcast.
+- Stop spreading brand spend evenly. Dalal calls it peanut butter spending and says to fund only hard to fill roles, future pipelines and places where nobody knows you.
+- Use the employer value proposition as the rule for hard decisions, including cuts. Cheney says culture is "what you reinforce, it's what you support, it's what you tolerate".
+
+**Data & benchmarks:**
+- Dalal quotes a figure that 91% of TA leaders say AI is shaping how candidates discover employers but only 33% think it describes them accurately. He did not name the source.
+- He also quotes 58% of white collar workers as willing to consider posting their layoff story online, from a client that is an Adecco subsidiary.
+- Cheney says companies running rolling cuts mostly keep each round well under a thousand people to stay below notification rules and headlines.
+- Hung Lee cites Dutch research by a researcher the captions render as Bas van der Harten, in which a chatbot of any kind was present on fewer than about 20% of corporate career sites. He quoted this from memory.
+
+**Tools & prompts:**
+- Joveo's Tandem is a recruiting agent run from a prompt. In the demo it drafted the advert, screening and AI interview questions, returned scored candidates and drafted outreach, with the recruiter approving each step.
+- Joveo also listed a GEO advisor showing how employers appear in AI models, an AI interviewer, AI scheduling and AI sourcing launched four days earlier. This is the vendor describing its own releases.
+
+**Contrarian take:**
+- Cheney says any company claiming to have AI search visibility "nailed down right now is probably lying".
+- Cheney predicts influencer spending will shift to genuine experts in 2027. Hung Lee disagrees and expects charisma to keep winning.
+
+**Steal this (do tomorrow):**
+- Run the two searches on three AI models and note where the answer comes from.
+- Apply to one of your own jobs and count how many status updates you receive.
+<!--/SUMMARY-->
+
 # Brainfood Live On Air   Ep421   Top of Funnel   Reviewing TA & EB in 2026
 
 - **Podcast:** Brainfood

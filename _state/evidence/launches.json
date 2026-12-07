@@ -1,37 +1,35 @@
 {
- "date": "2026-11-29",
+ "date": "2026-12-07",
  "ran": true,
+ "window_note": "Looked for releases dated after the last sweep (29 November) up to 7 December. Feeds and pages were fetched with curl; no browser.",
  "vendors_read": [
   "Ashby",
-  "Greenhouse",
-  "Metaview",
-  "Teamtailor",
   "Gem",
-  "Pinpoint",
-  "Juicebox",
-  "Pin",
+  "Greenhouse",
   "Jack & Jill",
-  "Eightfold",
+  "Juicebox",
+  "Metaview",
+  "Pin",
+  "Pinpoint",
+  "Teamtailor",
   "iCIMS",
+  "Eightfold",
   "hackajob",
-  "Workday"
+  "Workday",
+  "Workable"
  ],
  "vendors_unreadable": [
   {
    "vendor": "Lever",
-   "reason": "Release notes page returned HTTP 401. Not retried (permanent). Search found nothing dated in window."
+   "reason": "Release notes page returned HTTP 401. Not retried (permanent). Search found only the Winter 2026 release (January 2026); nothing dated in window."
   },
   {
    "vendor": "SmartRecruiters",
-   "reason": "What's new page returned HTTP 403. Not retried (permanent). Search found only an undated 2026 product preview."
-  },
-  {
-   "vendor": "Workable",
-   "reason": "Help page lists no entries and workable.com/recent-updates is JavaScript-built (empty). Search found nothing."
+   "reason": "What's new page returned HTTP 403. Not retried (permanent). Search found nothing new."
   },
   {
    "vendor": "First.cx",
-   "reason": "Substack feed and backup both returned HTTP 404 (previously a JavaScript shell). Search found nothing dated."
+   "reason": "Substack feed returned HTTP 404. Search found nothing dated. (The RecOps Roundup of 3 December lists a First.cx article, 'Talent engineering for the rest of us', which is an article not a release.)"
   },
   {
    "vendor": "Screenloop",
@@ -42,209 +40,126 @@
    "reason": "Search-only vendor (nova.dweet.com); search returned only unrelated products."
   }
  ],
+ "partly_read": [
+  {
+   "vendor": "Eightfold",
+   "note": "The product-updates feed URL now serves the blog page as HTML, not RSS. Post links were read from it but the posts carry no machine-readable date. Search dates the newest product item, AI Recruiting Teammate, to mid November (seen and left out on 16 Nov). TalentForge, AI Candidate Concierge, the Oracle hiring agent and the Salesforce agreement posts could not be dated from the source, so they are gaps, not candidates."
+  },
+  {
+   "vendor": "Workable",
+   "note": "Help page lists no entries (links out to a JavaScript-built updates page). Search found only the March 2026 Workable Agent and May 2026 MCP server."
+  },
+  {
+   "vendor": "iCIMS",
+   "note": "What's new page still shows the Fall 2026 release (featured 20 October). Release name unchanged, so no new signal."
+  }
+ ],
  "material": [
   {
    "vendor": "Metaview",
    "tier": "a",
-   "release": "Metaview Reports: Analyst Agent",
-   "date": "2026-11-25",
-   "url": "https://content.metaview.ai/reports-launch-recruiting-analyst-agent/",
-   "alt_url": "https://www.metaview.ai/resources/blog/reports-launch-recruiting-analyst-agent",
-   "line": "Metaview added an Analyst Agent to Metaview Reports that answers plain-language hiring questions by pulling from Metaview products, interview recordings and scorecards, and a connected ATS, and builds a table, chart or dashboard that can be saved, shared and refreshed automatically.",
-   "quote": "Metaview Reports is now your personal recruiting analyst. Ask your question, and the new Analyst Agent finds the data, analyzes it, and builds a table, chart, or complete dashboard to your specifications.",
+   "release": "Metaview Referrals",
+   "date": "2026-12-01",
+   "url": "https://content.metaview.ai/introducing-referrals/",
+   "line": "Metaview launched Referrals, an agent that finds candidates who fit a role, shows which colleague is likely to know each one and why, and asks that colleague for a yes or no recommendation through a private link, with no LinkedIn connection upload.",
+   "quote": "Our new Referrals agent finds strong candidates your team already knows, shows you who knows them and why, and gets their recommendation in one click",
    "more_quotes": [
-    "Reports can analyze data from across your entire recruiting process.",
-    "Your connected ATS: Jobs, applications, hiring stages, candidate sources, offers, and hires. This includes candidates who never made it to an interview.",
-    "The important part: you don't need to tell the Analyst Agent where to find the answer.",
-    "Connect Metaview to your ATS in under 10 minutes."
+    "So today, we're launching Referrals in Metaview.",
+    "From Metaview's data, referred candidates are hired at 17x the overall rate",
+    "referrals still only make up around one in six external hires",
+    "All of this is shared to their email, so there’s no login required or account to sign up for.",
+    "Candidates aren't contacted unless you decide to reach out"
    ],
-   "why_material": "Tier A, dated inside the week (feed pubDate and page meta 2026-11-25T17:14:08Z). A net-new AI agent, filed by Metaview under Product updates, not an integration or UI tweak. The post gives no pricing, plan or availability limits and no customer results: do not state any."
+   "why_material": "Tier A, dated inside the week (feed pubDate and page meta 2026-12-01T14:05:56Z). A net-new product inside Metaview's sourcing suite, not a tweak. The 17x and one in six figures are Metaview's own data with no sample stated.",
+   "saved_page": "_state/evidence/launch-pages/Metaview-2026-12-01-introducing-referrals.md",
+   "caution": "Metaview also sponsors two of this week's newsletters on the same feature (TA Unboxed 4 Dec sponsor block; Full Stack Recruiter 1 Dec is a declared paid collaboration). Avoid featuring the same launch twice. Metaview was also last week's featured launch (Reports Analyst Agent, 25 Nov)."
+  },
+  {
+   "vendor": "Jack & Jill",
+   "tier": "a",
+   "release": "The next generation of Jill",
+   "date": "2026-11-30",
+   "url": "https://www.jackandjill.ai/blog/next-generation-of-jill",
+   "line": "Jack & Jill rebuilt its hiring agent Jill: it now connects to more tools (wider ATS coverage, an upgraded Slack integration, connectors such as Granola and Notion), can be taught a team's own Skills and scheduled Routines, and updates searches from meeting notes.",
+   "quote": "We’ve rebuilt her from the ground up. She now connects to the tools your team already uses, learns your hiring playbooks and runs the recurring work on a schedule. She’s also 5x faster.",
+   "more_quotes": [
+    "Skills tell Jill how to do something. Routines tell her when to do it.",
+    "Every Friday, Jill writes your weekly hiring update to Notion or Confluence: progress on each role, what the debriefs said and open risks.",
+    "Jill picks this up from your meeting notes and suggests a change to your search.",
+    "understands candidates through almost half a million in-depth career conversations on Jack"
+   ],
+   "why_material": "Tier A, dated 30 November 2026 on the page and in page meta, the day after the last sweep. A ground-up rebuild with new capability (connectors, Skills, Routines), which reads as a major AI capability rather than a tweak. '5x faster' is the vendor's own claim with no baseline.",
+   "saved_page": "_state/evidence/launch-pages/Jack & Jill-2026-11-30-next-generation-of-jill.md"
   }
  ],
  "not_taken": [
   {
-   "vendor": "Pin",
-   "release": "Meet Pin's Notetaker",
-   "date": "2026-11-18",
-   "url": "https://www.pin.com/blog/meet-pins-notetaker/",
-   "why": "Seen last week and not taken. Never featured, so still eligible, but older than this week. Post not re-read this run, no quote held."
-  },
-  {
-   "vendor": "Juicebox",
-   "release": "Blends in Juicebox Agents",
-   "date": "2026-11-19",
-   "url": "https://juicebox.ai/blog/introducing-blends-in-juicebox-agents",
-   "why": "Seen last week and not taken. Never featured, so still eligible, but older than this week. Post not re-read this run, no quote held."
-  },
-  {
-   "vendor": "Juicebox",
-   "release": "Juicebox for Mobile",
-   "date": "2026-11-12",
-   "url": "https://juicebox.ai/blog/introducing-juicebox-for-mobile",
-   "why": "Left out on 16 Nov; a mobile app, not a major capability."
-  },
-  {
-   "vendor": "Juicebox",
-   "release": "Smarter Sequences",
-   "date": "2026-10-13",
-   "url": "https://juicebox.ai/blog/introducing-smarter-sequences",
-   "why": "Left out on 17 Oct; feature improvement."
-  },
-  {
-   "vendor": "Eightfold",
-   "release": "AI Recruiting Teammate (product preview)",
-   "date": "2026-11-12",
-   "url": "https://eightfold.ai/blog/meet-ai-recruiting-teammate/",
-   "why": "Tier B, older than this week, left out on 16 Nov. Source says: 'AI Recruiting Teammate is currently in product preview and is not generally available.'"
-  },
-  {
-   "vendor": "Ashby",
-   "release": "Audit Logs",
-   "date": "2026-10-20",
-   "url": "https://www.ashbyhq.com/product-updates/audit-logs",
-   "why": "Admin feature, not material. Nothing newer on the page than AI Interviewer (17 Nov, featured 22 Nov)."
-  },
-  {
    "vendor": "Greenhouse",
-   "release": "Release notes: October 2026 (Notetaker consent and recording options, partner integrations)",
-   "date": "2026-10 (last updated 2026-10-30)",
-   "url": "https://support.greenhouse.io/hc/en-us/articles/57772545835675-Release-notes-October-2026",
-   "why": "Settings change and integrations only. No November 2026 release notes article exists yet."
+   "release": "Release Notes: November 2026 (Candidate Insights: ask plain-language questions about one candidate; Voice AI invite management; analytics fields; delayed stage emails)",
+   "date": "2026-11 (article updated 2026-11-30)",
+   "url": "https://support.greenhouse.io/hc/en-us/articles/59061858959003-Release-Notes-November-2026",
+   "why": "New this sweep. Candidate Insights is the only AI item and is a question box over existing candidate data, an incremental feature. Borderline: Phase 2 may reconsider. Quote: 'Users can now ask plain-language questions about a single candidate and get an answer drawn from that candidate's existing Greenhouse data'."
   },
   {
    "vendor": "Teamtailor",
-   "release": "Decide how candidates reschedule their interviews (newest entry), plus 12 to 16 Nov entries",
-   "date": "2026-11-18",
-   "url": "https://www.teamtailor.com/en/productnews/decide-how-candidates-reschedule-their-interviews/",
-   "why": "Minor tweaks. Nothing dated 22 to 29 Nov."
-  },
-  {
-   "vendor": "Jack & Jill",
-   "release": "Company Insights",
-   "date": "2026-11-04",
-   "url": "https://www.jackandjill.ai/blog/company-insights",
-   "why": "A feature inside Jill, not a net-new product; older than this week. Nothing product-related since."
+   "release": "Search in your own words (26 Nov), File custom field (26 Nov), upload your own fonts (3 Dec), lead page fields (1 Dec)",
+   "date": "2026-11-26 to 2026-12-03",
+   "url": "https://www.teamtailor.com/en/productnews/",
+   "why": "Minor features and tweaks. 'Search in your own words' entry was not opened, only its title and date were read."
   },
   {
    "vendor": "Pin",
-   "release": "Pin's New Navigation",
-   "date": "2026-11-03",
-   "url": "https://www.pin.com/blog/pins-new-navigation/",
-   "why": "UI change."
+   "release": "Pin's New Contacts Page",
+   "date": "2026-11-30",
+   "url": "https://www.pin.com/blog/pins-new-contacts-page/",
+   "why": "UI change. Pin's product updates now live at https://www.pin.com/blog/tag/product-updates/ (this answers the NEEDS A FIX note in sources.yaml; config not changed by this run). Autopilot (23 Oct) was already featured; Notetaker (18 Nov) seen before and not taken."
   },
   {
-   "vendor": "Pinpoint",
-   "release": "API changelog entry (titled 'November 2027' in the feed, pubDate 19 Nov 2026)",
-   "date": "2026-11-19",
-   "url": "https://developers.pinpointhq.com/changelog/1029",
-   "why": "Developer API endpoints only."
+   "vendor": "Ashby",
+   "release": "none new",
+   "date": "",
+   "url": "https://www.ashbyhq.com/product-updates",
+   "why": "Newest entry is still AI Interviewer (17 Nov, featured 22 Nov)."
   },
   {
-   "vendor": "iCIMS",
-   "release": "Fall Release 2026 (Hiring Agent for Microsoft Teams, fraud detection)",
-   "date": null,
-   "url": "https://www.icims.com/en-gb/products/whats-new/",
-   "why": "Release name unchanged since it was considered and dropped on 4 Nov; the page shows no date, so it is a gap."
+   "vendor": "Juicebox",
+   "release": "none new",
+   "date": "",
+   "url": "https://juicebox.ai/blog/product-updates",
+   "why": "Newest product update is still Blends in Juicebox Agents (19 Nov), seen before and not taken."
   },
   {
    "vendor": "Gem",
-   "release": "none in window",
-   "date": null,
+   "release": "none new",
+   "date": "",
    "url": "https://www.gem.com/blog",
-   "why": "Blog shows no dates; search found nothing dated November 2026 (GeMCP already featured 16 Sep)."
+   "why": "Blog leads with 'Introducing GeMCP', which the page dates 2026-08-04, well before this week."
+  },
+  {
+   "vendor": "Pinpoint",
+   "release": "API changelog entry titled 'November 2027'",
+   "date": "2026-11-19",
+   "url": "https://developers.pinpointhq.com/changelog/1029",
+   "why": "Developer API changelog, not a product launch, and before this week."
   },
   {
    "vendor": "hackajob",
-   "release": "none in window",
-   "date": null,
-   "url": null,
-   "why": "Search found only the February 2026 Archer release."
+   "release": "Archer (formerly hackajob) raised $10 million led by Volition Capital",
+   "date": "conflicting: sources give 20 November and 26 November 2026",
+   "url": "https://startuprise.co.uk/archer-raises-10mn/",
+   "why": "A funding round, not a product or acquisition, and the date could not be settled from search results, so it is a gap. Search also says a candidate agent is due in January and Archer OS in Q1 2027: not yet released."
   },
   {
    "vendor": "Workday",
-   "release": "none in window",
-   "date": null,
-   "url": null,
-   "why": "Search found no recruiting release dated in window (Talent Acquisition Agent already covered 17 Oct)."
+   "release": "Talent Acquisition Agent (early access)",
+   "date": "not dated in search results",
+   "url": "https://blog.workday.com/en-us/talent-acquisition-agent.html",
+   "why": "Already featured on 17 October. Nothing new dated in window."
   }
  ],
- "ai_news": {
-  "candidates": [
-   {
-    "headline": "Workday asks a federal judge to break up the AI hiring bias case (Mobley v. Workday)",
-    "source": "Startup Fortune; Seeking Alpha via TradingView",
-    "date": "2026-11-10 (filing); article 2026-11-12",
-    "url": "https://startupfortune.com/workday-asks-a-federal-judge-to-break-up-the-ai-hiring-bias-case-against-it/",
-    "second_source_url": "https://www.tradingview.com/news/seekingalpha:64c8c5db9094b:0-workday-moves-to-limit-ai-hiring-discrimination-lawsuit/",
-    "facts": [
-     {
-      "fact": "Workday filed on 10 November 2026 in federal court in San Francisco.",
-      "quote": "On November 10, Workday filed papers in federal court in San Francisco."
-     },
-     {
-      "fact": "It asked Judge Rita Lin to decertify the age-discrimination collective, which has more than 15,000 opt-ins.",
-      "quote": "covers more than 15,000 people who opted in"
-     },
-     {
-      "fact": "Second source confirms the judge and size.",
-      "quote": "US District Judge Rita Lin ... more than 15,000 individuals"
-     },
-     {
-      "fact": "A class-certification hearing is set for March 2027; no ruling yet.",
-      "quote": "A class-certification hearing in San Francisco is set for March 2027."
-     },
-     {
-      "fact": "Workday argues the named plaintiffs have not shown it makes hiring decisions for its customers.",
-      "quote": "had failed to establish that Workday made hiring decisions on behalf of its employer clients"
-     }
-    ],
-    "why_it_matters_to_recruiters": "US. The lead test case on whether an ATS vendor is liable for AI screening outcomes; Workday's defence is that the employer, not the software, makes the decision, which puts the responsibility back on TA teams.",
-    "caveats": "Outside the 22 to 29 Nov week (filed 10 Nov). The second source shows no publication date and says only 'late on Tuesday' and 'March'; the 10 Nov date and '2027' rest on the first source alone. Quotes came through the fetch tool's short extracts; re-read before use."
-   },
-   {
-    "headline": "Satya Nadella says new-graduate hiring has slowed while companies rebuild teams around AI",
-    "source": "Windows Latest; The Pragmatic Engineer",
-    "date": "2026-11-27 (article); interview published 2026-11-16",
-    "url": "https://windowslatest.com/2026/11/27/lets-add-the-next-human-satya-nadella-admits-new-grad-hiring-slowed-as-companies-rebuild-around-ai-and-says-every-company-will-add-its-next-person-after-it-burns-through-its-ai-budget",
-    "second_source_url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
-    "facts": [
-     {
-      "fact": "Nadella spoke on The Pragmatic Engineer podcast (episode page dated 16 Nov 2026, 'Software engineering after code becomes cheap with Satya Nadella').",
-      "quote": "What is an AI native company? They start with a token budget and a human, right?"
-     },
-     {
-      "fact": "He described the hiring pause as possibly temporary.",
-      "quote": "a slowdown to get those, quote unquote, new factories"
-     },
-     {
-      "fact": "The episode page summarises that he expects junior hiring to return.",
-      "quote": "junior recruitment will pick back up"
-     }
-    ],
-    "why_it_matters_to_recruiters": "Early-careers hiring signal from a large employer's CEO, but it is commentary, not a development, and it is 13 days old.",
-    "caveats": "The original interview predates the week. Headcount and other figures in the Windows Latest piece were not checked against a second source; do not use them."
-   },
-   {
-    "headline": "Greenhouse 2026 Future of Hiring Employer Report: 90% of US employers think they may have rejected real candidates whose applications looked fake or AI-generated",
-    "source": "HR Dive; PR Newswire",
-    "date": "2026-11-19",
-    "url": "https://www.hrdive.com/news/job-candidates-ai-usage-is-obscuring-their-viability-report-finds/875232/",
-    "second_source_url": "https://www.prnewswire.com/news-releases/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications-302947413.html",
-    "facts": [
-     {
-      "fact": "Published 19 Nov 2026; nearly 1,350 recruiters and hiring managers in the US, UK, Ireland, Germany and Australia; the 90% figure is US employers only.",
-      "quote": "Published Nov. 19, 2026"
-     },
-     {
-      "fact": "52% already use AI interviews; 73% use or plan to within a year (per HR Dive extract).",
-      "quote": null
-     }
-    ],
-    "why_it_matters_to_recruiters": "Quotable numbers on AI-written applications, but it is a recruiting report (Section 3 material), not AI news, and it predates the week.",
-    "caveats": "PR Newswire page was seen in search results only, not fetched. Figures are from the fetch tool's summary of HR Dive, not verbatim quotes. Offered to the main job as a possible report, not as the AI news item."
-   }
-  ],
-  "recommended": null,
-  "note": "Nothing dated 22 to 29 Nov 2026 cleared the bar: five searches found no new regulation, ruling or major AI development for recruiters inside the week (it was US Thanksgiving week). Recommendation is to run no AI news item rather than force one. If the main job wants one anyway, candidate 0 (Workday, filed 10 Nov, never featured, two sources) is the strongest, with the caveats recorded on it. An unverified Kyodo headline (24 Nov, 20% of firms to cut new graduate clerical hires, Japan) was seen in a roundup only and left out."
- }
+ "seen_in_newsletters_not_tracked_vendors": [
+  "Dover MCP and fraud detection, Brighthire Knowledge Base (RecOps Roundup 3 Dec; untracked vendors, titles only)",
+  "candidate.fyi agent platform (Brainfood Ep424; untracked vendor)",
+  "Joveo Tandem and AI sourcing (Brainfood Ep421; untracked vendor)"
+ ]
 }
