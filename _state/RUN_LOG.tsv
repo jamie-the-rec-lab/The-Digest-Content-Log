@@ -603,3 +603,4 @@
 2026-12-07	2	propose	digest-review was pushed as a normal fast-forward on top of the latest site main (last week's branch was already merged into main), so no force push was needed. Site PR #56 opened; Vercel preview built and shows Version 12 (7th December 2026).	noted	yes
 2026-12-07	2	featured log	16 featured rows dated the run date (7 December), which this week is also the edition Monday.	noted	yes
 2026-12-07	4	email figures	Version 11 delivery figures read from Resend with get-email-metrics only (read-only, one call): sent 138, delivered 135, bounced 3, unsubscribed 0. No other Resend tool was called.	noted	yes
+2026-12-07	4	report	Health report sent to Slack (three messages, because of the length limit) and by email to jamie@thereclab.ai. Run with --no-log so today's rows are not written twice. A line on the five unreadable launch vendors was added by hand, since the script does not print it.	noted	yes
