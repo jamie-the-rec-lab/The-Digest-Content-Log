@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TheRecLab Weekly Digest — 7 Dec 2026</title>
+<meta name="description" content="I got sick of hunting for all my fav recruiting content, so I built a bunch of agents that find it all for me and save it into my 'recruiting brain'. Check out this week's version to stay up to date with the latest.">
+<meta property="og:title" content="TheRecLab Weekly Digest">
+<meta property="og:description" content="I got sick of hunting for all my fav recruiting content, so I built a bunch of agents that find it all for me and save it into my 'recruiting brain'. Check out this week's version to stay up to date with the latest.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.thereclab.ai/digest">
+<meta property="og:url" content="https://www.thereclab.ai/digest">
+<meta property="og:image" content="https://www.thereclab.ai/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TheRecLab Weekly Digest">
+<meta name="twitter:description" content="I got sick of hunting for all my fav recruiting content, so I built a bunch of agents that find it all for me and save it into my 'recruiting brain'. Check out this week's version to stay up to date with the latest.">
+<meta name="twitter:image" content="https://www.thereclab.ai/assets/og-image.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=4">
+<link rel="icon" type="image/png" sizes="256x256" href="/favicon.png?v=4">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#efe9df;color:#33302b;line-height:1.6;margin:0}
+  .digest{max-width:820px;margin:0 auto 44px;background:#fbfaf7;border-radius:18px;box-shadow:0 12px 44px rgba(60,48,30,0.16);padding:56px 56px 52px}
+  header{border-bottom:2px solid #1a1a1a;padding-bottom:14px;margin-bottom:24px}
+  .htop{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .kicker{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:30px;font-weight:700;color:#1a1a1a;letter-spacing:-.5px;line-height:1.1;margin:0}
+  .date{color:#9a8f80;font-size:13px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;flex-shrink:0}
+  .subtitle{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-style:italic;font-size:14px;color:#8a7f70;margin:16px 0 0;line-height:1.5}
+  .subtitle a{color:inherit;text-decoration:none}
+  .subtitle a:hover{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  .summary{margin-bottom:30px}
+  .summary h2{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-style:italic;font-size:16px;color:#8a7f70;margin:0 0 4px;font-weight:400}
+  .summary h2 strong{color:#1a1a1a;font-style:normal}
+  .summary ul{margin:0;padding-left:0;list-style:none}
+  .summary li{display:flex;gap:14px;align-items:flex-start;font-size:14.5px;color:#5c544a;line-height:1.5;border-top:1px solid #eee5d8;padding-top:12px;margin-bottom:12px;cursor:pointer}
+  .summary li::before{content:none}
+  .summary li:last-child{margin-bottom:0}
+  .summary .theme{font-size:13px;color:#8a7f70;margin:0 0 16px;font-style:italic;line-height:1.5}
+  .summary .brief-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#1a1a1a;margin:0 0 6px}
+  .summary .brief-text{font-size:14px;color:#4a453d;margin:0 0 20px;line-height:1.55}
+  .summary .brief-text + .brief-text{margin-top:-10px}
+  .summary h2.sh{font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#b3411f;margin:0 0 12px}
+  .summary .pick{flex:0 0 88px;white-space:nowrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#b3411f}
+  .summary .body a{color:#1a1a1a;font-weight:700;text-decoration:none;display:block}
+  .summary .body .why{display:block;margin-top:3px;color:#5c544a;font-weight:400}
+  .summary li:hover .body a{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  section{margin-bottom:16px}
+  details{margin:32px 0 0}
+  summary.sec{font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#f3ede2;font-weight:600;background:#242b38;border-radius:10px;padding:10px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none}
+  summary.sec::-webkit-details-marker{display:none}
+  summary.sec .lbl{flex:1}
+  .cnt{font-family:-apple-system,sans-serif;font-size:11px;font-weight:600;letter-spacing:.02em;color:#9aa2b1}
+  .chev{color:#9aa2b1;font-size:15px;line-height:1;transition:transform .15s ease;transform:rotate(90deg)}
+  details[open] .chev{transform:rotate(-90deg)}
+  .sbody{padding-top:16px}
+  .item{padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid #e7e1d6}
+  .item.last{border-bottom:none;margin-bottom:0}
+  .chead{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+  .src{font-family:-apple-system,sans-serif;font-size:12px;font-weight:700;letter-spacing:.02em;color:#b3411f;flex:1}
+  .src .brand{color:#9a8f80;font-weight:400}
+  a.ttl{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:19px;font-weight:700;color:#1a1a1a;line-height:1.25;text-decoration:none;display:block;margin-top:3px}
+  a.ttl:hover{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  .cdate{color:#b0a695;font-size:12px;white-space:nowrap;flex-shrink:0}
+  .guest{color:#8a7f70;font-size:13.5px;font-style:italic;margin:5px 0 0}
+  .pts{margin:10px 0 0;padding-left:0;list-style:none;color:#4a453d;font-size:14px}
+  .pts li{margin-bottom:6px;line-height:1.5;padding-left:16px;position:relative}
+  .pts li::before{content:"•";position:absolute;left:2px;top:0;color:#b3411f;font-size:15px;line-height:1.35}
+  .pts li:last-child{margin-bottom:0}
+  .vgroup-title{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:19px;font-weight:700;color:#1a1a1a;line-height:1.25;margin-top:3px}
+  .pts a{color:#4a453d;text-decoration:none}
+  .pts a .rt{color:#1a1a1a;font-weight:700}
+  .pts a:hover .rt{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  .empty{color:#9a8f80;font-size:13.5px;font-style:italic;padding:2px 0 4px}
+  .foot{color:#b0a695;font-size:12px;border-top:2px solid #1a1a1a;padding-top:16px;margin-top:30px;line-height:1.55}
+  .signup{border:1px solid #e7e1d6;background:#fff;border-radius:14px;padding:22px 24px;margin:0 auto 44px;max-width:820px}
+  .signup h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;font-weight:700;color:#1a1a1a;margin:0 0 4px}
+  .signup .intro{color:#5c544a;font-size:14px;margin:0}
+  .signup form{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .signup input[type=email]{flex:1;min-width:200px;font:inherit;font-size:14px;padding:10px 12px;border:1px solid #d9d2c6;border-radius:8px;color:#33302b;background:#fbfaf7}
+  .signup input[type=email]:focus{outline:none;border-color:#b3411f}
+  .signup button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:#b3411f;border:none;border-radius:8px;padding:10px 18px;cursor:pointer}
+  .signup button:hover{background:#93341a}
+  .signup button:disabled{opacity:.6;cursor:default}
+  .signup .msg{font-size:13px;margin:10px 0 0;min-height:1em}
+  .signup .msg.ok{color:#3f7d3f}
+  .signup .msg.err{color:#b3411f}
+  .signup .note{color:#9a8f80;font-size:12px;margin:8px 0 0}
+  .fine{color:#9a8f80;font-size:12px;line-height:1.5;margin:8px 0 0;flex-basis:100%}
+  .fine a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .fine a:hover{color:#b3411f}
+  .topsub{margin:20px 0 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .topsub form{display:flex;gap:8px;flex:1;min-width:240px}
+  .topsub input[type=email]{flex:1;min-width:0;font:inherit;font-size:13px;padding:7px 10px;border:1px solid #d9d2c6;border-radius:8px;color:#33302b;background:#fff}
+  .topsub input[type=email]:focus{outline:none;border-color:#b3411f}
+  .topsub button{font:inherit;font-size:13px;font-weight:700;color:#fff;background:#b3411f;border:none;border-radius:8px;padding:7px 14px;cursor:pointer}
+  .topsub button:hover{background:#93341a}
+  .topsub button:disabled{opacity:.6;cursor:default}
+  .topsub .msg{flex-basis:100%;font-size:12.5px;margin:2px 0 0;min-height:0}
+  .topsub .msg:empty,.signup .msg:empty{display:none}
+  .topsub .fine{margin-top:0}
+  .topsub .msg.ok{color:#3f7d3f}
+  .topsub .msg.err{color:#b3411f}
+  .foot .sources-link{color:#b3411f;font-weight:600;cursor:pointer;text-decoration:none}
+  .foot .sources-link:hover{text-decoration:underline;text-underline-offset:2px}
+  .signoff{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
+  .signoff-img{width:68px;height:68px;border-radius:18px;object-fit:cover;object-position:center top;flex:none;display:block}
+  .signoff-name{font-size:15px;font-weight:700;color:#1a1a1a;line-height:1.35;margin-bottom:4px}
+  .signoff-role{font-size:13px;color:#8a7f70;line-height:1.35;margin-bottom:4px}
+  .signoff-link{font-size:13.5px;font-weight:700;color:#b3411f;text-decoration:none;line-height:1.35}
+  .signoff-link:hover{text-decoration:underline;text-underline-offset:2px}
+  .overlay{position:fixed;inset:0;background:rgba(26,26,26,.55);display:none;align-items:flex-start;justify-content:center;padding:40px 16px;z-index:50;overflow:auto}
+  .overlay.open{display:flex}
+  .noscroll{overflow:hidden}
+  .overlay-card{background:#fbfaf7;border-radius:16px;max-width:640px;width:100%;padding:28px 30px 30px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+  .overlay-card h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:20px;font-weight:700;color:#1a1a1a;margin:0 0 4px}
+  .overlay-card .osub{color:#8a7f70;font-size:13.5px;margin:0 0 18px}
+  .overlay-close{position:absolute;top:14px;right:16px;background:none;border:none;font-size:24px;line-height:1;color:#9a8f80;cursor:pointer;padding:4px}
+  .overlay-close:hover{color:#b3411f}
+  .src-group{margin:0 0 18px}
+  .src-group h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#a99e8d;font-weight:700;margin:0 0 8px}
+  .src-group ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 0}
+  .src-group li{font-size:14px}
+  .src-group a{color:#33302b;text-decoration:none}
+  .src-group a:hover{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  .src-group li:not(:last-child)::after{content:"|";margin:0 12px;color:#cfc7b8}
+  .src-brand{color:#a99e8d;font-size:12.5px}
+  .page{position:relative;max-width:820px;margin:0 auto;padding-top:48px}
+  .backlink{position:absolute;top:48px;left:0;transform:translateX(-100%);margin-left:-60px;display:inline-block;font-family:-apple-system,sans-serif;font-size:13px;font-weight:600;letter-spacing:.01em;color:#242b38;text-decoration:none;white-space:nowrap}
+  .backlink:hover{color:#b3411f;text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:1340px){.page{padding-top:0}.backlink{position:static;transform:none;margin:32px 0 12px 6px}}
+  @media(max-width:600px){.summary li{flex-direction:column;gap:3px;align-items:flex-start}.summary .pick{flex-basis:auto}.htop{flex-direction:column;align-items:flex-start;gap:8px}body{background:#fbfaf7}.digest{background:none;box-shadow:none;border-radius:0;padding:36px 20px 30px;margin:0}.kicker{font-size:23px}header{padding-bottom:12px;margin-bottom:20px}.date{font-size:11px}.backlink{margin:16px 0 6px 20px}a.ttl{font-size:17px}.cdate{font-size:11px}.signup{border-radius:0;border-left:none;border-right:none;margin:0}}
+</style>
+<!-- Vercel Web Analytics: cookieless page view counts, nothing stored per person. See the privacy page. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<div class="page">
+  <a class="backlink" href="https://thereclab.ai">Go back to TheRecLab</a>
+  <div class="digest">
+  <header>
+    <div class="htop">
+      <h1 class="kicker">TheRecLab Weekly Digest</h1>
+      <div class="date">Version 12 (7th December 2026)</div>
+    </div>
+    <p class="subtitle">A weekly digest of high quality recruiting content, built so you can quickly skim what's been going on in recruiting, then making it easy to double click on the content that resonates each week. The sources carefully selected by <a href="https://www.linkedin.com/in/jamiejaylyons/" target="_blank" rel="noopener">Jamie Jay Lyons</a></p>
+    <!-- TOP SIGNUP: keep this block as-is on every weekly rebuild. Shares /api/subscribe (Resend). -->
+    <div class="topsub">
+      <form class="subform" novalidate>
+        <input type="email" placeholder="Enter your email to subscribe and receive the digest in your inbox weekly" autocomplete="email" required aria-label="Email address">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="msg" role="status" aria-live="polite"></p>
+      <p class="fine">By subscribing you agree to receive the weekly digest by email from TheRecLab. Unsubscribe any time. <a href="/privacy">Privacy policy</a></p>
+    </div>
+  </header>
+
+  <div class="summary">
+    <p class="brief-label">This week in the world of recruiting</p>
+    <!-- WEEKLY BRIEF: two paragraphs every week. First the recruiting news; then a separate <p class="brief-text"> that starts "And in the world of AI," for the AI news. Never merge them into one paragraph. -->
+    <p class="brief-text">67% of knowledge workers in a hackajob survey are uncomfortable with an AI first-round interview, while Trainline took candidate NPS from around minus 11 to plus 55. Darren Bush suggests protecting five minutes of every interview slot for the scorecard, and Clay's co-founder now approves hires in Slack. Metaview launches a referrals agent, Jack &amp; Jill rebuilds its hiring agent Jill, and two-thirds of the US companies Anthropic interviewed report hiring less because of AI.</p>
+    <p class="brief-text">And in the world of AI, Basecamp's Jason Fried says pitches at 37signals are giving way to working demos, and that building software for yourself is far easier than for a team.</p>
+    <h2 class="sh">Standout content from this week</h2>
+    <ul>
+      <li><span class="pick">Podcast</span><span class="body"><a href="https://www.youtube.com/watch?v=IlSt1mnNF94" target="_blank" rel="noopener">Offer Accepted, Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring (Aaron Walker)</a><span class="why">Trainline's candidate NPS went from around minus 11 to plus 55 over two years. Worth copying: candidates who have spoken to a recruiter choose whether detailed rejection feedback comes by email or on a call.</span></span></li>
+      <li><span class="pick">Newsletter</span><span class="body"><a href="https://taunboxed.substack.com/p/why-is-interview-feedback-still-an" target="_blank" rel="noopener">TA Unboxed, Why is interview feedback still an afterthought?</a><span class="why">Book 55 minutes in the hiring manager's diary but tell the candidate the interview will last 50. Darren Bush's fix for late scorecards protects five minutes for the interviewer to score independently, and you could trial it on your next req.</span></span></li>
+      <li><span class="pick">Report</span><span class="body"><a href="https://hackajob.com/employer/reports/what-talent-wants-2027" target="_blank" rel="noopener">hackajob, What Talent Wants 2027</a><span class="why">In hackajob's survey of 2,942 knowledge workers in the UK, US and India, 67% are uncomfortable with an AI first-round interview and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview. hackajob sells a hiring agent, so it is a vendor's survey. Free to read.</span></span></li>
+      <li><span class="pick">Launch</span><span class="body"><a href="https://www.jackandjill.ai/blog/next-generation-of-jill" target="_blank" rel="noopener">Jack &amp; Jill, Introducing the next generation of Jill</a><span class="why">Jack &amp; Jill's hiring agent Jill can now be taught your team's own playbooks as Skills and run them on a schedule, such as writing the weekly hiring update to Notion or Confluence every Friday.</span></span></li>
+      <li><span class="pick">AI pick</span><span class="body"><a href="https://www.youtube.com/watch?v=Xa6rrKzNTIg" target="_blank" rel="noopener">Lenny's Podcast, Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers (Jack Gaul)</a><span class="why">Forward deployed engineer roles grew 400% in the past year to something like 1,500 open roles globally, according to host Lenny Rachitsky. Jack Gaul of Serval names what he assesses: communication ability, product sense and engineering.</span></span></li>
+    </ul>
+  </div>
+  <section>
+    <details open>
+    <summary class="sec"><span class="lbl">Recruiting Podcasts</span><span class="cnt">5</span><span class="chev" aria-hidden="true">›</span></summary>
+    <div class="sbody">
+    <article class="item">
+      <div class="chead"><span class="src">Recruiting Future</span><span class="cdate">05 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=BsCE77MujvA" target="_blank" rel="noopener">What AI Is Really Doing In Recruiting</a>
+      <div class="guest">Alfie Whattam · Co-Founder and CEO @ Alfa AI</div>
+      <ul class="pts"><li>Most teams give up on an AI agent before giving it enough feedback, says Alfie Whattam, who sells an AI hiring platform and compares training an agent to training a new hire.</li><li>AI should sort applications but never reject a candidate or tell them they have not got the job, in Whattam's view, because a human should always be in charge.</li><li>Matt Alder's worry about bias in AI hiring tools is that there is now such a focus on it that it lets the humans off the hook.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">Brainfood</span><span class="cdate">04 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=3ZMaFQ81ENA" target="_blank" rel="noopener">Top of Funnel: Reviewing TA &amp; EB in 2026</a>
+      <ul class="pts"><li>One Brainfood panellist argued that a candidate's first impression of an employer now comes from AI answers, reviews and the apply process, which employer brand teams no longer control.</li><li>Offboarding is now part of the attraction strategy, one panellist argued, because the people who leave write the reviews that AI models read and give authority to.</li><li>One practical check from the Brainfood panel is to run two searches on three or four AI models, one that names your company and one that does not.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">PromptMates Live</span><span class="cdate">03 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=-0MM0PwhsQI" target="_blank" rel="noopener">State of HR Tech 2026 Recap</a>
+      <div class="guest">Jessie Schofer · Founder @ Stakkd, and Annika in der Beek · Chief People Officer @ Statista</div>
+      <ul class="pts"><li>19% of the HR tech products in Stakkd's database now have an MCP server, with 68% of those able to write data as well as read it.</li><li>Around 14% of respondents to PromptMates' survey earlier this year were running AI agents, against 81% who had agents on their roadmap.</li><li>Statista's Chief People Officer Annika in der Beek wants candidates to show her how they used AI, because it makes a difference to how people think.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">Offer Accepted <span class="brand">by Ashby</span></span><span class="cdate">01 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=IlSt1mnNF94" target="_blank" rel="noopener">Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring</a>
+      <div class="guest">Aaron Walker · Head of Talent Acquisition @ Trainline</div>
+      <ul class="pts"><li>Trainline's candidate NPS rose from around minus 11 to plus 55 over two years, against an Ashby benchmark of about plus 35 for EMEA customers.</li><li>Every candidate who has spoken to a Trainline recruiter is offered detailed rejection feedback, with the choice of receiving it by email or on a call.</li><li>Aaron Walker linked departments with low interviewer feedback completion to probation fails and extensions, then used that link to argue feedback affects the quality of hires.</li></ul>
+    </article>
+    <article class="item last">
+      <div class="chead"><span class="src">PromptMates Live</span><span class="cdate">30 Nov 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=JtDI2LNtOzI" target="_blank" rel="noopener">How Clay's Founder Approves Hires in Slack</a>
+      <div class="guest">Jen Ayala · Head of Recruiting @ Clay, and Ryan Ellis · Recruiting Operations Manager @ Clay</div>
+      <ul class="pts"><li>Clay's co-founder Varun now reviews every hire in Slack, choosing to approve, deny or open a discussion channel instead of sitting in every interview.</li><li>Hiring managers at Clay write the hiring thesis for each candidate themselves, because they are the ones making the case to hire the person onto their team.</li><li>Built on Ashby, Zapier and Clay, the approval workflow pauses and messages the recruiter in Slack when a candidate's LinkedIn link is missing.</li></ul>
+    </article>
+  </div>
+    </details>
+  </section>
+  <section>
+    <details open>
+    <summary class="sec"><span class="lbl">Recruiting Newsletters</span><span class="cnt">4</span><span class="chev" aria-hidden="true">›</span></summary>
+    <div class="sbody">
+    <article class="item">
+      <div class="chead"><span class="src">TA Unboxed</span><span class="cdate">04 Dec 2026</span></div>
+      <a class="ttl" href="https://taunboxed.substack.com/p/why-is-interview-feedback-still-an" target="_blank" rel="noopener">Why is interview feedback still an afterthought?</a>
+      <ul class="pts"><li>Book 55 minutes in the hiring manager's diary but tell the candidate the interview will last 50, Darren Bush suggests, so five protected minutes go to the scorecard.</li><li>Late scorecards are a process design problem for Darren Bush, who writes that teams keep designing processes for the manager they wish they had.</li><li>Radbruch and Schiprowski's research, cited by Bush, found that interview assessments were affected by the quality of the candidates seen immediately beforehand.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">Data Driven Recruiter</span><span class="cdate">03 Dec 2026</span></div>
+      <a class="ttl" href="https://www.lukeeaton.com" target="_blank" rel="noopener">Is Upside Down Hiring Bullshit??</a>
+      <ul class="pts"><li>'Upside-down hiring', an a16z essay published on 2 December, says to hire the best people when they become available and find the job for them afterwards.</li><li>33% of acqui-hired staff left in year one against 12% of normal hires with similar skills, in research Luke Eaton cites as evidence against the idea.</li><li>One of Luke Eaton's practical answers is a ring-fenced talent reserve of about 5 to 10% of the annual hiring plan, agreed with Finance and counted against plan.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">RecOps Roundup</span><span class="cdate">03 Dec 2026</span></div>
+      <a class="ttl" href="https://recops.substack.com/p/week-of-november-30th-2026" target="_blank" rel="noopener">Week of November 30th, 2026</a>
+      <ul class="pts"><li>Jeremy Lyons argues a mistaken hire is the outcome of earlier product defects, so teams should count how often the job description or interview panel changed.</li><li>The vendor updates listed this week include Dover's MCP and fraud detection, a Brighthire Knowledge Base and CandorIQ's changes to headcount approvals.</li></ul>
+    </article>
+    <article class="item last">
+      <div class="chead"><span class="src">PromptMates Newsletter</span><span class="cdate">30 Nov 2026</span></div>
+      <a class="ttl" href="https://promptmates.beehiiv.com/p/26-dropped-out-over-an-ai-led-interview" target="_blank" rel="noopener">26% dropped out over an AI-led interview</a>
+      <ul class="pts"><li>Unlawful interview question picks by HR professionals rose from 1.2% to 11.6% once they were given a policy memo, in the HireWatch benchmark of 18 AI models.</li><li>Four programmers who did contract work on British Columbia's business registry from 2023 to 2025 were likely North Korean operatives, CBC reports, all placed through one IT staffing firm.</li><li>Emily Paik at Kit rebuilt the company's tenure-based holiday gift process as a small web app on a Google Sheet with Claude Code, which she puts at 75% less time.</li></ul>
+    </article>
+  </div>
+    </details>
+  </section>
+  <section>
+    <details open>
+    <summary class="sec"><span class="lbl">Recruiting reports, product updates, and more</span><span class="cnt">4</span><span class="chev" aria-hidden="true">›</span></summary>
+    <div class="sbody">
+    <article class="item">
+      <div class="chead"><span class="src">Bullhorn · report</span><span class="cdate">01 Dec 2026</span></div>
+      <a class="ttl" href="https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026" target="_blank" rel="noopener">SIA | Bullhorn Staffing Indicator, week ending 21 November 2026</a>
+      <ul class="pts"><li>US staffing hours were up 11% on a year ago and 1.9% on the previous week in the week ending 21 November, a new high for the year to date.</li><li>US industrial staffing hours were up 19% on a year ago in the week ending 21 November, while office and clerical hours were down 8%.</li><li>US professional staffing hours were up 9% on a year ago in the week ending 21 November, with IT staffing hours up 2%.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">hackajob · report</span><span class="cdate">19 Nov 2026</span></div>
+      <a class="ttl" href="https://hackajob.com/employer/reports/what-talent-wants-2027" target="_blank" rel="noopener">What Talent Wants 2027</a>
+      <ul class="pts"><li>hackajob sells the hiring agent Archer, and its own survey of 2,942 knowledge workers in the UK, US and India found 67% uncomfortable with AI running a first-round interview.</li><li>61% of candidates in hackajob's UK, US and India survey are unlikely to apply for a role with no salary range, yet only 31% of jobs on its Archer platform show one.</li><li>47% of hackajob's UK, US and India respondents want to be approached directly by the hiring company, while applying to job ads came last at 18%.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">Metaview · launch</span><span class="cdate">01 Dec 2026</span></div>
+      <a class="ttl" href="https://content.metaview.ai/introducing-referrals/" target="_blank" rel="noopener">Introducing Referrals: Your team's network is now your talent pool</a>
+      <ul class="pts"><li>Metaview's new Referrals agent finds candidates who fit a role, then shows which colleague is most likely to know each one and explains the relationship.</li><li>Metaview Referrals needs no upload of LinkedIn connections, because it builds a roster of your colleagues itself and looks for overlaps in work and education history.</li><li>Colleagues asked for a referral through Metaview get a private link by email and answer yes or no with their reasons, with no login required.</li></ul>
+    </article>
+    <article class="item last">
+      <div class="chead"><span class="src">Jack &amp; Jill · launch</span><span class="cdate">30 Nov 2026</span></div>
+      <a class="ttl" href="https://www.jackandjill.ai/blog/next-generation-of-jill" target="_blank" rel="noopener">Introducing the next generation of Jill</a>
+      <ul class="pts"><li>Jack &amp; Jill has rebuilt its hiring agent Jill to connect to more of a talent team's tools, with wider ATS coverage, an upgraded Slack integration and new connectors including Granola and Notion.</li><li>Teams can now teach Jill their own hiring playbooks as Skills, then set Routines for when each one runs, such as a weekly hiring update written to Notion or Confluence every Friday.</li><li>When what a hiring manager needs changes during a search, Jill picks the change up from meeting notes and suggests an update to the search for approval.</li></ul>
+    </article>
+  </div>
+    </details>
+  </section>
+  <section>
+    <details open>
+    <summary class="sec"><span class="lbl">AI &amp; Tech Picks</span><span class="cnt">3</span><span class="chev" aria-hidden="true">›</span></summary>
+    <div class="sbody">
+    <article class="item">
+      <div class="chead"><span class="src">Lenny's Podcast</span><span class="cdate">06 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=Xa6rrKzNTIg" target="_blank" rel="noopener">Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers</a>
+      <div class="guest">Jack Gaul · Lead Deployed Software Engineer @ Serval</div>
+      <ul class="pts"><li>Forward deployed engineer roles grew 400% in the past year to something like 1,500 open roles globally, according to host Lenny Rachitsky.</li><li>Jack Gaul assesses forward deployed engineers on communication ability, product sense and engineering, with product sense judged from a candidate's past work because it is hard to judge right away.</li><li>Part of the growth in forward deployed engineer roles is relabelling, Gaul says, with solutions engineers and implementation consultants being rebranded as FDEs.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">AI &amp; I <span class="brand">by Every</span></span><span class="cdate">04 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=8EVMh017XPk" target="_blank" rel="noopener">Is the SaaSpocalypse Real?</a>
+      <div class="guest">Jason Fried · CEO @ Basecamp</div>
+      <ul class="pts"><li>Build versus buy turns on price for Jason Fried, who sees far more incentive to build your own tool at $12,000 a month than at $79 a month for Basecamp.</li><li>Software made for yourself is a thousand times easier to build than software made for you and several other people, Basecamp's Jason Fried warns.</li><li>Pitches at 37signals are giving way to working demos, with staff told to spend two days making something the team can then look at together.</li></ul>
+    </article>
+    <article class="item last">
+      <div class="chead"><span class="src">Anthropic · news</span><span class="cdate">23 Nov 2026</span></div>
+      <a class="ttl" href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener">Working with AI</a>
+      <ul class="pts"><li>People at two-thirds of the 58 US companies Anthropic interviewed, all of them its own enterprise customers, reported reduced hiring due to AI.</li><li>Most of the hiring declines at the US companies Anthropic interviewed came from forgoing hiring they would otherwise have needed, while a third came from attrition without backfilling roles.</li><li>Only two of the 58 US companies in Anthropic's interviews had seen AI fully eliminate a position and cost someone their job, against 10 that reported hiring more due to AI.</li></ul>
+    </article>
+  </div>
+    </details>
+  </section>
+  <p class="foot">While sources are carefully selected by Jamie Jay Lyons, descriptions are generated by Claude. Please feel free to give me feedback or highlight any sources you think we should add. <a class="sources-link" id="sources-open" role="button" tabindex="0">View the full list of sources</a></p>
+  <div class="signoff">
+    <img src="https://thereclab.ai/images/founder-jamie.jpg" width="68" height="68" alt="Jamie Jay Lyons" class="signoff-img">
+    <div>
+      <div class="signoff-name">Jamie Jay Lyons</div>
+      <div class="signoff-role">Founder &amp; AI Talent Ops @ TheRecLab</div>
+      <a class="signoff-link" href="https://www.linkedin.com/in/jamiejaylyons/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="#b3411f" aria-hidden="true" style="vertical-align:-2px;margin-right:6px"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Message me on LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+  <!-- SIGNUP FORM: keep this block and its script as-is on every weekly rebuild. Posts to /api/subscribe (Resend). -->
+  <div class="signup">
+    <h3>Get the digest in your inbox</h3>
+    <p class="intro">One email a week with the best of recruiting, no hunting required.</p>
+    <form id="signup-form" class="subform" novalidate>
+      <input type="email" id="signup-email" name="email" placeholder="Enter your email to subscribe and receive the digest in your inbox weekly" autocomplete="email" required aria-label="Email address">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <button type="submit" id="signup-btn">Subscribe</button>
+    </form>
+    <p class="msg" id="signup-msg" role="status" aria-live="polite"></p>
+    <p class="fine">By subscribing you agree to receive the weekly digest by email from TheRecLab. Unsubscribe any time. <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Terms</a></p>
+  </div>
+</div>
+  <!-- SOURCES OVERLAY: keep this block and its wiring as-is on every weekly rebuild. -->
+  <div class="overlay" id="sources-overlay" aria-hidden="true">
+    <div class="overlay-card" role="dialog" aria-modal="true" aria-label="Full list of sources">
+      <button class="overlay-close" id="sources-close" aria-label="Close">&times;</button>
+      <h3>Our sources</h3>
+      <p class="osub">The recurring shows, newsletters and research this digest draws from.</p>
+      <div class="src-group">
+        <h4>Recruiting podcasts</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@10x_Recruiting_pod" target="_blank" rel="noopener">10x Recruiting</a> <span class="src-brand">by Metaview</span></li>
+          <li><a href="https://www.youtube.com/channel/UCNJ1ECjprHORfyAbE5qyqcg" target="_blank" rel="noopener">Brainfood</a></li>
+          <li><a href="https://www.youtube.com/playlist?list=PLrd3ZPgPqLzmHvhgRKY0IH_5-1TuiDLDM" target="_blank" rel="noopener">Offer Accepted</a> <span class="src-brand">by Ashby</span></li>
+          <li><a href="https://www.youtube.com/user/mattalder1" target="_blank" rel="noopener">Recruiting Future</a></li>
+          <li><a href="https://www.youtube.com/@buildingthetalentmachine" target="_blank" rel="noopener">Building the Talent Machine</a></li>
+          <li><a href="https://www.youtube.com/playlist?list=PLGaFEEU4PKYwIQnkoGFLf3goOyeSudypy" target="_blank" rel="noopener">Recruiting Roadshow</a> <span class="src-brand">by Greenhouse</span></li>
+          <li><a href="https://www.youtube.com/@thedebriefTApodcast" target="_blank" rel="noopener">The Debrief</a></li>
+          <li><a href="https://www.youtube.com/channel/UCBK-L-lWoLkSZw93S3f5VhQ" target="_blank" rel="noopener">PromptMates Live</a></li>
+        </ul>
+      </div>
+      <div class="src-group">
+        <h4>AI &amp; tech podcasts</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@LennysPodcast" target="_blank" rel="noopener">Lenny's Podcast</a></li>
+          <li><a href="https://www.youtube.com/@howiaipodcast" target="_blank" rel="noopener">How I AI</a> <span class="src-brand">by Lenny’s Podcast</span></li>
+          <li><a href="https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL" target="_blank" rel="noopener">AI &amp; I</a> <span class="src-brand">by Every</span></li>
+        </ul>
+      </div>
+      <div class="src-group">
+        <h4>Recruiting newsletters</h4>
+        <ul>
+          <li><a href="https://newsletter.fullstackrecruiter.net" target="_blank" rel="noopener">Full Stack Recruiter</a></li>
+          <li><a href="https://taunboxed.substack.com" target="_blank" rel="noopener">TA Unboxed</a></li>
+          <li><a href="https://promptmates.beehiiv.com" target="_blank" rel="noopener">PromptMates Newsletter</a></li>
+          <li><a href="https://www.lukeeaton.com" target="_blank" rel="noopener">Data Driven Recruiter</a></li>
+          <li><a href="https://recops.substack.com" target="_blank" rel="noopener">RecOps Roundup</a></li>
+          <li><a href="https://remadebyleandro.substack.com" target="_blank" rel="noopener">Remade.md</a></li>
+          <li><a href="https://try.ashbyhq.com/talent-trends-newsletter/" target="_blank" rel="noopener">Ashby Community</a></li>
+        </ul>
+      </div>
+      <div class="src-group">
+        <h4>Recruiting reports, product updates, and more</h4>
+        <ul>
+          <li><a href="https://www.rec.uk.com" target="_blank" rel="noopener">REC / KPMG</a></li>
+          <li><a href="https://www.cipd.org" target="_blank" rel="noopener">CIPD</a></li>
+          <li><a href="https://www.apsco.org" target="_blank" rel="noopener">APSCo</a></li>
+          <li><a href="https://ise.org.uk" target="_blank" rel="noopener">ISE</a></li>
+          <li><a href="https://www.ons.gov.uk" target="_blank" rel="noopener">ONS</a></li>
+          <li><a href="https://www.hays.co.uk" target="_blank" rel="noopener">Hays</a></li>
+          <li><a href="https://www.robertwalters.co.uk" target="_blank" rel="noopener">Robert Walters</a></li>
+          <li><a href="https://www.reed.co.uk" target="_blank" rel="noopener">Reed</a></li>
+          <li><a href="https://www.ashbyhq.com/talent-trends-report" target="_blank" rel="noopener">Ashby</a></li>
+          <li><a href="https://www.gem.com" target="_blank" rel="noopener">Gem</a></li>
+          <li><a href="https://www.greenhouse.com" target="_blank" rel="noopener">Greenhouse</a></li>
+          <li><a href="https://business.linkedin.com/talent-solutions" target="_blank" rel="noopener">LinkedIn Talent Solutions</a></li>
+          <li><a href="https://www.icims.com" target="_blank" rel="noopener">iCIMS</a></li>
+          <li><a href="https://www.employinc.com" target="_blank" rel="noopener">Employ</a></li>
+          <li><a href="https://www.shrm.org" target="_blank" rel="noopener">SHRM</a></li>
+          <li><a href="https://www.kornferry.com" target="_blank" rel="noopener">Korn Ferry</a></li>
+          <li><a href="https://joshbersin.com" target="_blank" rel="noopener">Josh Bersin</a></li>
+          <li><a href="https://www.deloitte.com/insights" target="_blank" rel="noopener">Deloitte</a></li>
+          <li><a href="https://www.mercer.com" target="_blank" rel="noopener">Mercer</a></li>
+          <li><a href="https://www.hirevue.com" target="_blank" rel="noopener">HireVue</a></li>
+          <li><a href="https://www.phenom.com" target="_blank" rel="noopener">Phenom</a></li>
+          <li><a href="https://www.metaview.ai" target="_blank" rel="noopener">Metaview</a></li>
+          <li><a href="https://www.bullhorn.com" target="_blank" rel="noopener">Bullhorn</a></li>
+          <li><a href="https://www.naceweb.org" target="_blank" rel="noopener">NACE</a></li>
+          <li><a href="https://www.manpowergroup.com" target="_blank" rel="noopener">ManpowerGroup</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <!-- WELCOME OVERLAY: shown after every successful sign-up. The wording is true for a new, an existing and a returning subscriber alike, because the server gives all three the same reply. -->
+  <div class="overlay" id="welcome-overlay" aria-hidden="true">
+    <div class="overlay-card" role="dialog" aria-modal="true" aria-label="Thank you" style="max-width:470px;padding:34px 36px 28px">
+      <button class="overlay-close" id="welcome-close" aria-label="Close">&times;</button>
+      <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#b3411f;font-weight:700;margin-bottom:10px">Thank you</div>
+      <h3 style="font-size:29px;font-weight:700;color:#1a1a1a;letter-spacing:-.5px;line-height:1.05;margin:0 0 14px">Check your inbox.</h3>
+      <div style="border-top:2px solid #1a1a1a;padding-top:16px">
+        <p style="font-size:15px;color:#33302b;line-height:1.55;margin:0 0 12px">Every week, the sharpest recruiting content will land in your inbox, in a single email so you don't have to go hunting for it.</p>
+        <p style="font-size:14px;color:#4a453d;line-height:1.55;margin:0 0 14px">We've sent you an email. If it's our first one to you, give it a quick check that it hasn't landed in spam or promotions, and drag it to your main inbox so you never miss out on the industry's latest. Already on the list? Then you're all set.</p>
+        <p style="font-size:15px;color:#1a1a1a;line-height:1.55;margin:0;font-weight:700">Welcome to the weekly digest.</p>
+      </div>
+      <div style="margin-top:24px;text-align:right">
+        <button type="button" id="welcome-done" style="font:inherit;font-size:14px;font-weight:700;color:#fff;background:#b3411f;border:none;border-radius:8px;padding:10px 20px;cursor:pointer">Done</button>
+      </div>
+    </div>
+  </div>
+<script>
+(function(){
+  var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  function wire(form){
+    var email=form.querySelector('input[type=email]');
+    var btn=form.querySelector('button');
+    var trap=form.querySelector('input[name=website]');
+    var msg=form.parentNode.querySelector('.msg');
+    function show(text,ok){if(msg){msg.textContent=text;msg.className='msg '+(ok?'ok':'err');}}
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var val=(email.value||'').trim();
+      if(!re.test(val)){show('Please enter a valid email address.',false);return;}
+      var hp=trap?trap.value:'';
+      var prev=btn.textContent;btn.disabled=true;btn.textContent='Subscribing...';show('',true);
+      fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:val,website:hp})})
+        .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+        .then(function(res){
+          if(res.ok&&res.d&&res.d.ok){form.reset();if(res.d.welcome){show('',true);openWelcome();}else{show(res.d.message||'Thanks, you are on the weekly list!',true);}}
+          else{show((res.d&&res.d.error)||'Something went wrong. Please try again.',false);}
+        })
+        .catch(function(){show('Something went wrong. Please try again.',false);})
+        .finally(function(){btn.disabled=false;btn.textContent=prev;});
+    });
+  }
+  var forms=document.querySelectorAll('form.subform');
+  var topInput=document.querySelector('.topsub input[type=email]');
+  if(topInput){var longPh=topInput.getAttribute('placeholder');var shortPh='Enter your email to subscribe';var setPh=function(){topInput.setAttribute('placeholder',window.innerWidth<=600?shortPh:longPh);};setPh();window.addEventListener('resize',setPh);}
+  for(var i=0;i<forms.length;i++)wire(forms[i]);
+  var ov=document.getElementById('sources-overlay');
+  var openBtn=document.getElementById('sources-open');
+  var closeBtn=document.getElementById('sources-close');
+  function openOv(){if(ov){ov.classList.add('open');ov.setAttribute('aria-hidden','false');document.documentElement.classList.add('noscroll');}}
+  function closeOv(){if(ov){ov.classList.remove('open');ov.setAttribute('aria-hidden','true');document.documentElement.classList.remove('noscroll');}}
+  if(openBtn){openBtn.addEventListener('click',openOv);openBtn.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openOv();}});}
+  if(closeBtn)closeBtn.addEventListener('click',closeOv);
+  if(ov)ov.addEventListener('click',function(e){if(e.target===ov)closeOv();});
+  var wov=document.getElementById('welcome-overlay');
+  function openWelcome(){if(wov){wov.classList.add('open');wov.setAttribute('aria-hidden','false');document.documentElement.classList.add('noscroll');}}
+  function closeWelcome(){if(wov){wov.classList.remove('open');wov.setAttribute('aria-hidden','true');document.documentElement.classList.remove('noscroll');}}
+  var wClose=document.getElementById('welcome-close');var wDone=document.getElementById('welcome-done');
+  if(wClose)wClose.addEventListener('click',closeWelcome);
+  if(wDone)wDone.addEventListener('click',closeWelcome);
+  if(wov)wov.addEventListener('click',function(e){if(e.target===wov)closeWelcome();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeOv();closeWelcome();}});
+})();
+</script>
+</body>
+</html>

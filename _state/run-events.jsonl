@@ -73,3 +73,9 @@
 {"at": "2026-12-07T11:46:34", "kind": "index", "collection": "newsletters", "items": 102, "missing": 0, "blocks": 0, "warnings": []}
 {"at": "2026-12-07T11:46:34", "kind": "index", "collection": "reports", "items": 103, "missing": 0, "blocks": 2, "warnings": []}
 {"at": "2026-12-07T11:46:34", "kind": "index", "collection": "news", "items": 20, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-07T11:56:05", "kind": "index", "collection": "podcasts", "items": 785, "missing": 0, "blocks": 197, "warnings": []}
+{"at": "2026-12-07T11:56:05", "kind": "index", "collection": "tech", "items": 264, "missing": 0, "blocks": 104, "warnings": []}
+{"at": "2026-12-07T11:56:05", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:56:05", "kind": "index", "collection": "newsletters", "items": 102, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-07T11:56:05", "kind": "index", "collection": "reports", "items": 103, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-07T11:56:05", "kind": "index", "collection": "news", "items": 20, "missing": 0, "blocks": 1, "warnings": []}

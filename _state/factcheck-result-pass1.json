@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-07",
+ "pass": 1,
+ "build_file": "digest/builds/2026-12-07.html",
+ "result": "mismatches",
+ "overall": "fail",
+ "items_checked": 16,
+ "standouts_checked": 5,
+ "claims_checked": 185,
+ "claims_checked_note": "Approximate tally of discrete numbers, names, job titles, companies, product names, dates, quotes, titles and links across 47 bullets, 5 standouts, the two-paragraph brief, 6 guest lines and the edition line.",
+ "mismatches": [
+  {
+   "item": "hackajob, What Talent Wants 2027",
+   "where": "standout",
+   "digest_line": "67% of 2,942 knowledge workers in the UK, US and India are uncomfortable with an AI first-round interview, and 26% dropped out of a process in the last year over one.",
+   "source_says": "Two problems. (a) The 26% is not about a first-round AI interview specifically: \"26% dropped out of a hiring process in the last year because of an automated or AI-led interview.\" (b) The report never states that 67% is a share of all 2,942; its FAQ reads \"Mostly not, in the UK and US. 67% are uncomfortable with an AI running their first-round interview and 13% are comfortable. In India, 49% are comfortable.\" and the country table gives uncomfortable UK 70%, US 63%, India 21%. The base for the 67% is ambiguous, so '67% of 2,942' asserts more than the source.",
+   "source_file": "library/reports/transcripts/hackajob/2026-11-19-what-talent-wants-2027.md",
+   "severity": "minor (overstated / ambiguous base)",
+   "suggested_fix": "In hackajob's survey of 2,942 knowledge workers in the UK, US and India, 67% are uncomfortable with an AI first-round interview and 26% dropped out of a hiring process in the last year because of an automated or AI-led interview. hackajob sells a hiring agent, so it is a vendor's survey. Free to read."
+  },
+  {
+   "item": "Lenny's Podcast, Inside tech's fastest-growing role: Why everyone is hiring forward deployed engineers",
+   "where": "standout",
+   "digest_line": "Forward deployed engineer roles grew 400% in the past year to something like 1,500 open roles globally, by Lenny Rachitsky's count.",
+   "source_says": "The host quotes the figures without a source and does not claim to have counted them: \"just in the past year it grew 400% and there's something like 1,500 open roles now globally\" (3:31). The episode description says \"job postings up 400% in the past year\". 'By his count' is the digest's addition. The item bullet's wording ('according to host Lenny Rachitsky') is accurate.",
+   "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md",
+   "severity": "minor (attribution)",
+   "suggested_fix": "Forward deployed engineer roles grew 400% in the past year to something like 1,500 open roles globally, according to host Lenny Rachitsky. Jack Gaul of Serval names what he assesses: communication ability, product sense and engineering."
+  },
+  {
+   "item": "Data Driven Recruiter, Is Upside Down Hiring Bullshit??",
+   "where": "bullet 3",
+   "digest_line": "Luke Eaton's practical answer is a ring-fenced talent reserve of about 5 to 10% of the annual hiring plan, agreed with Finance and counted against plan.",
+   "source_says": "The talent reserve is the fourth of eight steps under \"4. How to Rec-Jitsu Derek\" (agree and rename it, ask for the map, a one-page value thesis, \"Ring-fence a talent reserve. Something like 5 to 10% of the annual hiring plan, agreed with Finance and counted against plan.\", a 5-day panel, plan the landing, book the 6-month review, widen the list). It is not presented as the answer.",
+   "source_file": "library/newsletters/transcripts/Data Driven Recruiter/2026-12-03-ddr87-is-upside-down-hiring-bullshit.md",
+   "severity": "minor (overstated)",
+   "suggested_fix": "One of Luke Eaton's practical answers is a ring-fenced talent reserve of about 5 to 10% of the annual hiring plan, agreed with Finance and counted against plan."
+  },
+  {
+   "item": "Brainfood, Top of Funnel: Reviewing TA & EB in 2026",
+   "where": "bullet 1",
+   "digest_line": "The Brainfood panel argued that a candidate's first impression of an employer now comes from AI answers, reviews and the apply process, which employer brand teams no longer control.",
+   "source_says": "One speaker says this, in the first person, at 19:51: \"I think employer brand is still very important, but I think it currently has given up control of an employer's first impression. The first impression now is the LLM or the AI. It's reviews, it's the apply process\". The transcript does not show the panel as a whole arguing it. Bullets 2 and 3 already attribute correctly ('one panellist', 'from the Brainfood panel').",
+   "source_file": "library/podcasts/transcripts/Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md",
+   "severity": "minor (attribution)",
+   "suggested_fix": "One Brainfood panellist argued that a candidate's first impression of an employer now comes from AI answers, reviews and the apply process, which employer brand teams no longer control."
+  }
+ ],
+ "style_flags": [
+  {
+   "item": "PromptMates Live, State of HR Tech 2026 Recap",
+   "digest_line": "19% of the HR tech products in Stakkd's database now have an MCP server, with 68% of those able to write data, not just read it.",
+   "flag": "Borderline 'not X, but Y' seesaw (banned tic). The source does frame it this way (\"not only read the data, but write data\"), so it is a judgement call. Plainer: '...with 68% of those able to write data as well as read it.'"
+  }
+ ],
+ "style_clean": "No banned words (delve, leverage, harness, landscape, dive deep, seamless, unlock, empower, robust, crucial, pivotal, realm, tapestry, testament, navigate, foster, 'it's worth noting'), no other banned tics, no vague attribution, importance claiming or closing summary sentences found in the brief, standouts or bullets. No em or en dashes in the body text. The one three-item list ('communication ability, product sense and engineering') is the guest's own three axes, not a rule-of-three flourish.",
+ "unconfirmable": [
+  "Lenny's Podcast: '1,500 open roles' appears once, in auto captions only (3:31); the 400% is corroborated by the episode description. Captions carry no speaker labels, so attribution of that line to the host rests on context (he is introducing the episode).",
+  "Data Driven Recruiter: '33% vs 12%' is in the source verbatim, but its attribution to MIT Sloan is inferred from the order of the source list (\"Groysberg, Lee & Nanda (HBS, 2008). Daniel Kim (MIT Sloan). ...\"), which the newsletter does not tie to individual findings. Plausible, not explicit.",
+  "Clay: 'reviews every hire in Slack' is from the episode description (\"still reviews every hire in Slack, with approve, deny or discuss\"). In the transcript Jen Ayala says he had been meeting \"all of the candidates who would end up being part of his organization\". Not contradicted.",
+  "Offer Accepted: the starting NPS is spoken as \"minus 11 minus 12\"; 'over two years' is the host's phrase (22:57), not contradicted by Walker; the plus 35 EMEA benchmark was \"at the time\" Trainline moved to Ashby. The probation sentence is garbled in captions (\"been doing a the areas of the departments maybe that had low completion rate on their feedback to things like probation fails or probation extensions\") but the meaning is confirmed at 23:17.",
+  "State of HR Tech: no speaker labels. The 'show me how they used AI' line is tied to Annika in der Beek by \"if I interview a candidate now for Statista\". 'Stakkd's database' is the digest's phrase for \"the products we've got in Stack that we looked at\" (captions garble Stakkd).",
+  "Recruiting Future: captions render the guest as 'Alfie Watam' of 'Alpha AI'; the episode description confirms Alfie Whattam, Co-Founder and CEO of Alfa AI.",
+  "hackajob: 'Free to read' is not stated in the source file; the extraction note says the whole public web report was read without a gate.",
+  "TA Unboxed (brief): 'wants five minutes of every interview slot protected' firms up what Bush poses as a question (\"What if we booked 55 minutes...\") and a thing to try (\"Book protected feedback time as part of the interview slot\"). Fair reading, not a mismatch."
+ ],
+ "notes": [
+  "All 18 source files in _state/factcheck-sources.json exist and were opened. Newsletters, the Bullhorn, hackajob, Metaview and Jack & Jill files were read in full; the long podcast transcripts and the Anthropic article were checked claim by claim against the transcript or article body (not the summary block) with surrounding context.",
+  "The two saved launch pages in _state/evidence/launch-pages/ match the library copies apart from the header note.",
+  "Edition line reads 'Version 12 (7th December 2026)'. Page title is 'TheRecLab Weekly Digest — 7 Dec 2026' (the dash is in the template title, not the body).",
+  "All 16 item dates match the source file headers and fall inside 12 October to 7 December 2026 (oldest: hackajob, 19 November).",
+  "Links: all 12 non-newsletter links match the URL in the source file header. All 4 Gmail permalinks match thread ids in _state/evidence/newsletters.json (TA Unboxed 1a2401f7c9cba474, DDR 1a23be5f2dab2c83, RecOps 1a23e53d8acb80a3, PromptMates 1a22ca68e4a413b1).",
+  "Brief: every topic named is covered by an item (hackajob, Offer Accepted/Trainline, TA Unboxed, Clay, Metaview, Jack & Jill, Anthropic; Jason Fried in the AI paragraph). All brief figures verified.",
+  "Vendor attribution holds: hackajob flagged as a vendor's own survey, Whattam as selling an AI hiring platform, Anthropic's sample as its own enterprise customers, Bullhorn figures under the SIA | Bullhorn title. Metaview's 17x and Jack & Jill's 5x claims are not printed.",
+  "All Bullhorn, Anthropic, Metaview, Jack & Jill, TA Unboxed, RecOps, PromptMates Newsletter, Recruiting Future, Offer Accepted, Clay and AI & I lines verified with no mismatch.",
+  "Guest lines verified against episode descriptions: Alfie Whattam (Co-Founder and CEO, Alfa AI), Jessie Schofer (Founder, Stakkd), Annika in der Beek (Chief People Officer, Statista), Aaron Walker (Head of Talent Acquisition, Trainline), Jen Ayala (Head of Recruiting, Clay), Ryan Ellis (Recruiting Operations Manager, Clay), Jack Gaul (Lead Deployed Software Engineer, Serval), Jason Fried (CEO, Basecamp)."
+ ]
+}
