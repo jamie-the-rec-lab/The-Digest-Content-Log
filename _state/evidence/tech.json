@@ -142,6 +142,98 @@
     }
    ],
    "url": "https://www.youtube.com/watch?v=8EVMh017XPk"
+  },
+  {
+   "path": "Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md",
+   "show": "Lenny's Podcast",
+   "title": "Coding is solved: Now what do we do? | Simon Willison",
+   "date": "2026-11-29",
+   "guest": "Simon Willison, software engineer for 27 years and Python Software Foundation board member (board role stated in the transcript). Host Lenny Rachitsky. Recorded 16 November 2026 per the episode description. Sponsors WorkOS and DX (ad reads in the transcript). Auto captions: 'Boris Journey' and some model names are garbled.",
+   "relevance": "Tech archive. Recruiter angle is what an engineering job now consists of, management experience as a signal for who thrives with agents, a tentative view that junior engineers now have it hardest, and Lenny's job description figure for Python. Model names and industry events are Willison's retelling and were not checked against primary sources.",
+   "key_points": [
+    {
+     "point": "Willison says 98% of the code he has written in the past 6 months was written for him by AI.",
+     "quote": "I think 98% of the code I've written in the past 6 months has been written for me",
+     "timecode": "3:42"
+    },
+    {
+     "point": "The engineers doing best with agents have management experience; those who avoided that track are most at sea.",
+     "quote": "I've noticed my friends who are having the best time with this stuff have had management experience at points in their career",
+     "timecode": "38:44"
+    },
+    {
+     "point": "The profile most at risk is the engineer who only enjoys turning someone else's spec into code.",
+     "quote": "if the only thing you enjoy is somebody else giving you a spec and then you you sit down and you figure out how to turn that into code, that's the thing that's most at risk at the moment",
+     "timecode": "5:54"
+    },
+    {
+     "point": "He wonders, without claiming to know, whether junior engineers are now having the hardest time, because layoffs have left many experienced engineers available.",
+     "quote": "I wonder if actually today it's the junior engineers that are having a harder time of it",
+     "timecode": "1:08:28"
+    },
+    {
+     "point": "With the easy work automated, he says the job is harder and more tiring, not easier.",
+     "quote": "I've never felt so challenged intellectually",
+     "timecode": "34:16"
+    },
+    {
+     "point": "Host Lenny Rachitsky says his tech job market report found Python in about 20% of engineering job descriptions before and 30% now.",
+     "quote": "so it was like 20% of job descriptions mentioned Python, and now it's almost Now it's 30%",
+     "timecode": "1:12:37"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
+  },
+  {
+   "path": "Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md",
+   "show": "Lenny's Podcast",
+   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+   "date": "2026-12-06",
+   "guest": "Jack Gaul, Lead Deployed Software Engineer at Serval (name and title per the episode description), eighth employee and one of its first three forward deployed engineers. Host Lenny Rachitsky. Recorded 19 November 2026 per the description. Sponsors WorkOS and DX (ad reads in the transcript). Captions write 'forward deployed' as 'for deployed' or 'four deployed' and Serval as 'Cerval'. Gaul is describing his own employer and says it is hiring.",
+   "relevance": "Tech archive, but directly about hiring: what a forward deployed engineer is, the three things to assess, which backgrounds fit, and how fast the role is growing. The 400% and 1,500 figures are Lenny's, from his own job market report, not verified by this run.",
+   "key_points": [
+    {
+     "point": "Lenny Rachitsky says forward deployed engineer roles grew 400% in the past year to something like 1,500 open roles globally.",
+     "quote": "just in the past year it grew 400% and there's something like 1,500 open roles now globally",
+     "timecode": "3:31"
+    },
+    {
+     "point": "A few years ago there were maybe 40 to 50 such roles open globally, nearly all at Palantir (Lenny's figure).",
+     "quote": "A few years ago there were maybe like 40 50 globally open four deployed engineer roles, basically all at Palantir",
+     "timecode": "2:56"
+    },
+    {
+     "point": "Gaul assesses people on three axes: communication ability, product sense and engineering.",
+     "quote": "along three axes, that being their communication ability, their product sense, and engineering",
+     "timecode": "17:42"
+    },
+    {
+     "point": "Product sense is the hardest of the three to hire for, and is judged from past work.",
+     "quote": "that's really hard to judge right away. So you basically have to look at their historical work that they've done",
+     "timecode": "1:06:16"
+    },
+    {
+     "point": "Part of the growth is relabelling: solutions engineers and implementation consultants are being renamed FDEs.",
+     "quote": "FDE is kind of becoming a buzzword. People are rebranding things like solutions engineers, implementation consultants as FDE",
+     "timecode": "0:45"
+    },
+    {
+     "point": "Serval's deployment team is around 40 of around 200 people, and the company has never hired a product manager.",
+     "quote": "our deployment team now is around 40 people and the company's around 200 people",
+     "timecode": "19:07"
+    },
+    {
+     "point": "Serval's engineer referral scheme: referrer and new hire each get 30k, and the joiner gets the first week off and 10k for a trip.",
+     "quote": "the referrer and the referee get 30k and the the referee who's joining gets their first week of work off and 10k to spend on a trip anywhere that they want",
+     "timecode": "1:30:29"
+    },
+    {
+     "point": "Lenny says PM openings are the highest in four years; Gaul says engineer hiring is slowing.",
+     "quote": "PM openings are actually the highest they've been in four years of all product roles",
+     "timecode": "34:05"
+    }
+   ],
+   "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg"
   }
  ]
 }
