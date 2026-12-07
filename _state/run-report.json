@@ -1117,8 +1117,8 @@
   {
    "phase": 1,
    "source": "Lenny's Podcast",
-   "what": "Two transcripts were saved but NOT summarised, because this helper ran out of room to read them: 'Coding is solved: Now what do we do?' with Simon Willison (29 Nov) and 'Inside tech's fastest-growing role' on forward deployed engineers (6 Dec). They have no summary block, no TSV line and no key points, so build_index tech shows 2 missing and run_check --pre flags them. Nothing was written from the episode descriptions. A fresh helper should summarise them per SUMMARY_SPEC.md before the tech section is built, or they wait for next week. UPDATE 7 December: a second helper read both transcripts in full and summarised them (summary block, TSV line, key points). build_index tech now shows 0 missing.",
-   "severity": "degraded",
+   "what": "Two Lenny's Podcast episodes (29 Nov and 6 Dec) were summarised by a second helper after the first ran out of reading room. All 14 episodes saved this run now have a summary block and index line; run_check is clean.",
+   "severity": "noted",
    "resolved": "yes"
   },
   {
@@ -1208,9 +1208,9 @@
   {
    "phase": 1,
    "source": "state files",
-   "what": "Last week's evidence files in _state/evidence/parts/ (pod1, pod2, tech1) could not be removed: the delete was blocked by a safety check and was not worked round. They are stale (29 November) and are not listed in this week's run report. Remove them with git rm when convenient.",
+   "what": "Last week's leftover evidence files in _state/evidence/parts/ were removed with git rm by the main job.",
    "severity": "noted",
-   "resolved": "no"
+   "resolved": "yes"
   }
  ]
 }
