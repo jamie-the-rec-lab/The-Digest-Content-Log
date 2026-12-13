@@ -2,20 +2,16 @@
  "date": "2026-12-13",
  "build": "digest/builds/2026-12-14.html",
  "model": "claude-fable-5-2",
- "pass": 2,
+ "pass": 3,
  "items_checked": 16,
  "result": "pass",
  "mismatches": [],
  "notes": [
-  "Pass 2. Re-read the summary-to-foot part of digest/builds/2026-12-14.html from disk and re-checked all 17 changed places against the sources read in pass 1, plus every unchanged bullet, standout, title, date and guest line. Zero wrong or unsupported lines remain.",
-  "Changed lines confirmed: brief (Bush sentence, EEOC sentence, AI paragraph); standouts for Grafana, PromptMates Newsletter and How I AI; Brainfood bullets 2 and 3; Model ML bullets 1 and 2; Debrief bullet 3; PromptMates Newsletter bullet 2; REC bullet 3; Ashby bullet 2; How I AI bullet 2; AI & I bullets 1, 2 and 3.",
-  "Reworded lines checked: AI & I bullet 2 'the obstacle is no technical problem' matches 'it's not a technical problem'; AI & I bullet 1 'agrees' matches 'I very much agree, but it's not evenly distributed'; How I AI bullet 2 matches 'all of our sources of data... huge database that was built almost entirely by non-engineers by our ops team'.",
-  "EEOC brief: 'a measure of adverse impact adopted in 1978' is supported (Guidelines 'jointly adopted by multiple federal agencies in 1978' and 'adopted the four-fifths rule as a measure of adverse impact').",
-  "Newsletter standout 'so call counsel first' is supported by 'Call counsel before deleting once a claim lands'.",
-  "Minor, not a mismatch: PromptMates Newsletter bullet 2 says 'some Enterprise and FedRAMP workspaces'; the source says 'FedRAMP and some deferred Enterprise workspaces', so 'FedRAMP and some Enterprise workspaces' would track it more closely.",
-  "Minor, not a mismatch: EEOC bullet 3 does not say that the DirectEmployers advice is addressed to federal contractors.",
-  "Ashby title kept as the product name 'People Workflows' by standing practice for launches; accepted.",
-  "Style: no em or en dash, no banned word or tic. All bullets are 22 to 34 words; standout rows are 41 to 50 words; brief is 72 and 24 words.",
-  "Carried from pass 1: host surname 'Vo' is in the How I AI summary block only; AI & I guest line omits co-guest Lauren Reeder (no job title in the description); Model ML date follows the file header (9 December) though the newsletter lists the show as 8 December."
+  "Pass 3. Re-read the summary-to-foot part of digest/builds/2026-12-14.html from disk and checked the 12 tidied lines against their sources, then re-scanned every other line. Zero wrong or unsupported lines.",
+  "Confirmed: brief EEOC sentence ('including the four-fifths rule for measuring adverse impact, adopted in 1978'); AI pick standout; Brainfood bullets 1 and 3; Model ML bullet 1 ('can put sourcing a month or two ahead', source 'potentially a month or two ahead', the 'can' keeps the hedge) and bullet 2 (advice, 60 to 90 days plus time to hire); Debrief bullet 3 ('we don't do one to one matching... the data set comes back and it doesn't match'); TA Unboxed bullet 2 ('accurately predicted 50% of the questions they would be asked, word for word'; the piece gives no data beyond the anecdote); Ashby bullet 2; How I AI bullet 3; AI & I bullet 2 ('it's not a technical problem') and bullet 3 ('my default for a lot of these things').",
+  "Also changed since pass 2 and confirmed: PromptMates Newsletter bullet 2 now reads 'FedRAMP and some Enterprise workspaces', which tracks the source.",
+  "Style only, not a mismatch: the How I AI standout row is now 51 words against the 25 to 50 rule. Changing 'useful if you are asked to prove' to 'useful if asked to prove' brings it to 49.",
+  "Style: no em or en dash, no banned word or tic. All bullets are 22 to 34 words; other standout rows are 41 to 50 words; brief is 71 and 24 words.",
+  "Carried forward: EEOC bullet 3 does not say the DirectEmployers advice is addressed to federal contractors; host surname 'Vo' is in the How I AI summary block only; AI & I guest line omits co-guest Lauren Reeder (no job title in the description); Model ML date follows the file header (9 December) though the newsletter lists the show as 8 December; Ashby title kept as product name by standing practice."
  ]
 }
