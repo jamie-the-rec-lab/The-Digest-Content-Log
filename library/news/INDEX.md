@@ -45,7 +45,7 @@ File: `transcripts/EDPB/2026-11-11-coordinated-enforcement-2027-automated-decisi
 
 ## EEOC (1 episodes)
 
-### 2026-12-08 (press release dated "12-08-2026"; "today voted 2-1") — [EEOC approves final rule rescinding the Uniform Guidelines on Employee Selection Procedures]()
+### 2026-12-08 — [EEOC approves final rule rescinding the Uniform Guidelines on Employee Selection Procedures](https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures)
 The US employment regulator (EEOC) voted 2-1 on 8 Dec 2026 to approve a final rule rescinding the selection standards in the 1978 Uniform Guidelines on Employee Selection Procedures, including the four-fifths rule for adverse impact and the validation requirements for tests and assessments; not yet in effect (30 days after Federal Register publication, no date given); disparate-impact liability under Title VII, recordkeeping and state and city bias-audit rules are unchanged; US only, and the link to AI hiring tools is a compliance body's reading, not the EEOC's
 Company: EEOC
 Tags: regulation, legal, assessment, ai screening, ai governance, us

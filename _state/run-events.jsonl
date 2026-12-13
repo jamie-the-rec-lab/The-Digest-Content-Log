@@ -40,3 +40,5 @@
 {"at": "2026-12-13T10:24:34", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
 {"at": "2026-12-13T10:24:40", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
 {"at": "2026-12-13T10:24:42", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-13T10:24:44", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-13T10:24:45", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}

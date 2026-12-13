@@ -1,8 +1,8 @@
 # EEOC approves final rule rescinding the Uniform Guidelines on Employee Selection Procedures
 
 - **Source:** U.S. Equal Employment Opportunity Commission (EEOC), the US federal employment discrimination regulator. Press release.
-- **Date:** 2026-12-08 (press release dated "12-08-2026"; "today voted 2-1")
-- **URL (primary, the regulator's own announcement):** https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures
+- **Date:** 2026-12-08
+- **URL:** https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures
 - **Second source (independent, DirectEmployers Association compliance news, 9 December 2026; date, 2-1 vote, scope and effective date checked and matching):** https://directemployers.org/2026/12/09/eeoc-rescinds-ugesp-final-rule/
 - **Third source (independent, law firm Littler, 9 December 2026, by Jim Paretti, Chris Gokturk and David Goldstein; confirms the vote and notes the rule text is not yet public):** https://www.littler.com/news-analysis/asap/eeoc-rescinds-eeo-reporting-requirements
 - **Fetched:** 2026-12-13

@@ -165,7 +165,13 @@ Company: Full Stack Recruiter
 Tags: recruitment marketing, employer branding, employer storytelling, recruiter workflow, building ai tools, prompt engineering, recruiter productivity
 File: `transcripts/Full Stack Recruiter/2026-07-14-the-linkedin-posts-you-remember-are-lying-to-you.md`
 
-## PromptMates Newsletter (25 episodes)
+## PromptMates Newsletter (26 episodes)
+
+### 2026-12-07 — [Can a ChatGPT chat be a hiring record?]()
+David Weinstock on ChatGPT chats comparing candidates being requestable in a discrimination claim; Databricks' People team unifying 20+ HR systems with an agent per People function; a16z's Upside Down Hiring with Luke Eaton's guardrails; custom GPTs retiring 11 December; BLS reporting 6,000 US jobs cut in November; a Pisa simulation where one AI CV rewrite displaced 55% to 71% of the top five; Juicebox sponsored.
+Company: PromptMates Newsletter
+Tags: ai bias, ai agents, custom gpts, ai screening, talent market data, talent density, building ai tools, rec tech, engineering hiring
+File: `transcripts/PromptMates Newsletter/2026-12-07-can-a-chatgpt-chat-be-a-hiring-record.md`
 
 ### 2026-11-30 — [26% dropped out over an AI-led interview]()
 hackajob's survey of 2,942 knowledge workers (67% uncomfortable with an AI first-round interview, 26% dropped out over one); CBC on four likely North Korean programmers placed through one staffing firm; Anthropic's study of 58 customers where reduced hiring was 11% of AI applications; HireWatch on memos pushing unlawful interview questions; Google Workspace MCP; LinkedIn's export change from 20 December; Shapes sponsored.
@@ -317,7 +323,13 @@ Company: PromptMates
 Tags: ai agents, building ai tools, claude code, recruiter workflow, ai bias, outbound sourcing, ai screening, context engineering, candidate fraud, deepfake candidates
 File: `transcripts/PromptMates Newsletter/2026-06-16-rebuilding-your-talent-team-around-ai.md`
 
-## RecOps Collective (21 episodes)
+## RecOps Collective (22 episodes)
+
+### 2026-12-11 — [Week of December 7th, 2026]()
+The 2026 ROCA award winners (Elyssa Lakin, Jennifer Ukwenya, Stephanie Baysinger, Amy Jensen, Jayda Adams) with vendor-presented categories; the weekly list of articles, a paper on recruiters and older workers and a 2027 systems admin survey; vendor updates (Brainner Talent Rediscovery, Humanly Pipeline, Jill Connectors, Pinpoint integrations, JuiceboxCon); events to mid January and five recops jobs.
+Company: RecOps Collective
+Tags: recruiting operations, rec tech, ai agents, ai screening, headcount planning, recruiter career growth, talent market data, recruiting enablement
+File: `transcripts/RecOps Collective/2026-12-11-week-of-december-7th-2026.md`
 
 ### 2026-12-03 — [Week of November 30th, 2026]()
 Jeremy Lyons' quick thought on treating changes to a job description or interview panel as product defects that precede a bad hire; awards nominations close 4 December; the weekly list of articles and podcasts, vendor updates (Brighthire, Dover MCP, Jack & Jill's next generation of Jill, Metaview Referral Benchmark, Pin Autopilot), events to mid December and six recops jobs.
@@ -459,7 +471,19 @@ Company: Remade.md
 Tags: ai agents, ai sourcing, context engineering, building ai tools, ai upskilling, ai strategy, recruiting operations, talent intelligence, recruiter workflow
 File: `transcripts/Remade.md/2026-07-20-stop-tokenmaxxing-start-roi-maxxing.md`
 
-## TA Unboxed (28 episodes)
+## TA Unboxed (30 episodes)
+
+### 2026-12-11 — [How candidates can game your hiring system]()
+Darren Bush reads Laszlo Bock's Apply Within playbook for candidates from the employer's side: if CV formulas, job description language, referrals, rehearsed answers and rapport improve a candidate's odds, and both sides use ChatGPT and Claude for interview questions, the process may reward preparation and likeability over ability; he asks for evidence tied to the job instead of 'I liked them'; Metaview Referrals sponsored.
+Company: TA Unboxed
+Tags: interview design, structured interviewing, candidate ai tools, candidate calibration, quality of hire, hiring manager alignment, interviewer training
+File: `transcripts/TA Unboxed/2026-12-11-how-candidates-can-game-your-hiring-system.md`
+
+### 2026-12-08 — [Not all referrals are equal]()
+Darren Bush argues the ATS label 'employee referral' hides three different things (a social introduction, professional awareness of someone's work, a first-hand vouch) and gives a question for each, plus a note beside the source field on what the referrer can speak to; he would measure how many referrals become Standout candidates, not just hires; Metaview Referrals sponsored and praised in the essay.
+Company: TA Unboxed
+Tags: sourcing, talent pools, recruiting metrics, recruiting operations, quality of hire, rec tech, hiring manager alignment, recruiter workflow
+File: `transcripts/TA Unboxed/2026-12-08-not-all-referrals-are-equal.md`
 
 ### 2026-12-04 — [Why is interview feedback still an afterthought?]()
 Darren Bush argues late scorecards are a design fault, not a manager fault: book 55 minutes in the interviewer's diary for a 50 minute interview, open the scorecard from the start, score each answer after it and submit independently before any panel discussion; cites the Behavioural Insights Team guide and contrast-effect research; Metaview Referrals sponsored.
