@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-13",
+  "picked": true,
+  "title": "EEOC Approves Final Rule Rescinding Uniform Guidelines on Employee Selection Procedures",
+  "source": "EEOC (U.S. Equal Employment Opportunity Commission)",
+  "date_published": "2026-12-08",
+  "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+  "path": "library/news/transcripts/EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md",
+  "second_source": {
+    "name": "DirectEmployers Association, DE Compliance News, 9 December 2026",
+    "url": "https://directemployers.org/2026/12/09/eeoc-rescinds-ugesp-final-rule/",
+    "confirms": "The date (8 December 2026), the 2-1 vote, the scope (selection standards including the four-fifths rule and validation requirements removed; recordkeeping kept), and the effective date (30 days after Federal Register publication, none announced). A third source, Littler (9 December 2026, https://www.littler.com/news-analysis/asap/eeoc-rescinds-eeo-reporting-requirements), confirms the vote and adds that the rule text is not yet public. Both are saved in full in the same file."
+  },
+  "why": "The biggest thing a US recruiter needs to know this week: the federal rulebook for judging whether a hiring test, assessment or screening step has adverse impact (the four-fifths rule and validation standards, in place since 1978) is being withdrawn. Those are the standards employers and vendors have leaned on to defend assessments and AI screening tools. The practical line: nothing has to change yet, the liability has not gone away, keep your records and validation evidence, and state and city bias-audit rules (New York City, Colorado, Illinois, California) still apply. No general AI release of the week came close for this reader.",
+  "caveat": "US only. It is a hiring regulation story, not an AI-specific one: the EEOC release never mentions AI, and the AI hiring tools link is DirectEmployers' advice, so attribute it. Approved but not in effect: 30 days after Federal Register publication, no date given, and per Littler the rule text was not public on 9 December. Do not say the four-fifths rule is 'abolished' or that disparate impact is gone: Title VII liability, recordkeeping and state and city rules are unchanged. The dissenting commissioner is not named in the saved pages for this vote (a search summary named Kalpana Kotagal; not verified in the file, so do not print it). The EEOC also voted the same day to end EEO-1 reporting (in the Littler and DirectEmployers text) which is a separate rule.",
+  "key_points": [
+    {
+      "point": "EEOC voted 2-1 on 8 December 2026 to approve a final rule rescinding the selection standards in the Uniform Guidelines (29 C.F.R. Part 1607)",
+      "quote": "The U.S. Equal Employment Opportunity Commission (EEOC) today voted 2-1 to approve a final rule rescinding the selection standards contained in the Uniform Guidelines on Employee Selection Procedures (Uniform Guidelines), codified by the EEOC at 29 C.F.R. Part 1607."
+    },
+    {
+      "point": "What goes: the four-fifths rule for adverse impact and the validation requirements, in place since 1978",
+      "quote": "Among other things, the Guidelines adopted the “four-fifths rule” as a measure of adverse impact and prescribed extensive validation requirements for employment tests and selection procedures."
+    },
+    {
+      "point": "Not yet in effect: effective 30 days after Federal Register publication; no publication date announced as of 9 December 2026",
+      "quote": "The final rule will become effective 30 days after publication in the Federal Register."
+    },
+    {
+      "point": "No publication date (DirectEmployers, 9 December 2026)",
+      "quote": "It takes effect 30 days after publication in the Federal Register, and no publication date has been announced yet."
+    },
+    {
+      "point": "What does not change: disparate-impact liability under Title VII, and employers need not drop existing procedures or validation studies",
+      "quote": "The final rule does not eliminate disparate-impact liability under Title VII."
+    },
+    {
+      "point": "The AI angle is DirectEmployers' advice, not the EEOC's: keep validation evidence for AI-enabled hiring tools",
+      "quote": "Hold on to your validation studies. Business-necessity evidence still matters, especially for assessments, screening questions, and AI-enabled hiring tools."
+    },
+    {
+      "point": "State and city rules untouched: California, Illinois, Colorado, Massachusetts, New Jersey, Minnesota and New York City",
+      "quote": "California, Illinois, Colorado, Massachusetts, New Jersey, Minnesota and New York City each have their own demographic-data or bias-audit requirements, and this federal rule doesn’t change any of them."
+    }
+  ],
+  "also_considered": [
+    {
+      "what": "Runner-up general AI story: ARC Prize 2026 results. Four teams passed 85% on the private ARC-AGI-2 test, earning the first grand prize (reported via The Neuron digest of 7 December 2026; primary page not fetched by this helper, figures unverified).",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "why_not": "A benchmark milestone, no change to how a recruiter works. Usable only as a general 'in the world of AI' line, and only after the primary page is read."
+    },
+    {
+      "what": "Runner-up general AI story: OpenAI says one of its models disproved the smooth four-dimensional generalized Poincare conjecture; results still need independent review (Nature news, via The Neuron digest of 7 December 2026; primary page not fetched, unverified).",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "why_not": "A research claim awaiting review, not relevant to hiring. General AI line at most, with the 'claims' and 'not yet reviewed' wording kept."
+    },
+    {
+      "what": "Australia: the Privacy Act duty to disclose automated decision-making in privacy policies (APP 1.7 to 1.9) started on 10 December 2026, and commentary flags recruitment screening and candidate ranking tools as in scope (date and scope from search summaries of OAIC and law firm pages; OAIC page returned 403, not read).",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
+      "why_not": "Genuinely about AI in hiring, but Australia is outside the readership (UK, US, English-speaking Europe) and the regulator's page could not be fetched, so it is unverified."
+    },
+    {
+      "what": "OECD, The Employment Impact of AI: 2026 surveys of more than 8,000 employers and 22,000 workers, released 1 December 2026 (per People Matters, 2 December 2026).",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+      "why_not": "Published the week before (1 December), close in theme to last week's Anthropic pick, and a research report, which the reports helper owns. Worth a look by the editor if reports are thin; nothing from it was verified against the OECD page here."
+    },
+    {
+      "what": "The Neuron daily digest, 8 December 2026: Cohere Transcribe 2, ElevenLabs Flows video editing, WPP ad forecast and similar.",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+      "why_not": "No major model or product release this week that a recruiter would actually use."
+    }
+  ],
+  "index_line": "EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md|||The US employment regulator (EEOC) voted 2-1 on 8 Dec 2026 to approve a final rule rescinding the selection standards in the 1978 Uniform Guidelines on Employee Selection Procedures, including the four-fifths rule for adverse impact and the validation requirements for tests and assessments; not yet in effect (30 days after Federal Register publication, no date given); disparate-impact liability under Title VII, recordkeeping and state and city bias-audit rules are unchanged; US only, and the link to AI hiring tools is a compliance body's reading, not the EEOC's|||EEOC|||regulation, legal, assessment, ai screening, ai governance, us",
+  "problems": [
+    {
+      "phase": 1,
+      "source": "MarketingProfs AI Update 11 December 2026",
+      "what": "Weekly AI roundup returned 403; not retried, other roundups used instead.",
+      "severity": "noted",
+      "resolved": "yes"
+    },
+    {
+      "phase": 1,
+      "source": "OAIC",
+      "what": "Media release on the Australian automated decision-making transparency rule returned 403; the item is listed in also_considered as unverified and was not picked.",
+      "severity": "noted",
+      "resolved": "yes"
+    },
+    {
+      "phase": 1,
+      "source": "EEOC",
+      "what": "The page fetcher summarised instead of returning full text, so the three pages were downloaded directly and the text extracted from the HTML. The final rule text itself is not public yet (per Littler), so only the announcement was read.",
+      "severity": "noted",
+      "resolved": "yes"
+    },
+    {
+      "phase": 1,
+      "source": "AI news scan",
+      "what": "Picked a US hiring regulation item (EEOC withdrawing the four-fifths rule and validation standards) as the AI news item although the EEOC release does not mention AI; the AI hiring tools link is from the second source. Chosen because it is the week's most consequential development for anyone using assessments or AI screening in the US and no general AI release cleared the bar. The editor may prefer to place it as regulation news rather than under an AI label.",
+      "severity": "decision",
+      "resolved": "yes"
+    }
+  ]
+}

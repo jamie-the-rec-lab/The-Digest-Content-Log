@@ -3,7 +3,10 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## AI & I (46 episodes)
+## AI & I (47 episodes)
+
+### 2026-12-09 — [Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In](https://www.youtube.com/watch?v=qnMXWDf4_lQ)
+File: `transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md`
 
 ### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=8EVMh017XPk)
 Jason Fried on running Basecamp once building is cheap: pitches replaced by working demos, six-week bets cut to days, support staff shipping fixes, agents drowning out people in the product, and why a 79 dollar a month tool is safer from home-built replacements than a 12,000 dollar one; he thinks new general business software can no longer be launched as a paid product.
@@ -281,7 +284,10 @@ Company: AI & I
 Tags: ai, ai agents
 File: `transcripts/AI & I/2026-01-07-ai-in-2026-reid-hoffmans-predictions-on-agents-work-and-creation.md`
 
-## AI For Humans (66 episodes)
+## AI For Humans (67 episodes)
+
+### 2026-12-11 — [We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.](https://www.youtube.com/watch?v=DeUr_uC4fEo)
+File: `transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md`
 
 ### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1M9YWUU-Bjo)
 Weekly AI news round-up: Anthropic's theoretical attack on post-quantum encryption and the joint call by big tech and the NSA to upgrade security now, Anthropic's six week training pause and OpenAI's call for limits, Amazon's open Ergo model on its own chips, a rumoured Claude Opus 5.6, Meta restricting unlabelled realistic AI content, and the first AI Val Kilmer film clip.
@@ -679,7 +685,16 @@ Company: AI For Humans
 Tags: ai, ai agents, ai coding
 File: `transcripts/AI For Humans/2026-01-09-the-ai-robot-uprising-has-begun-and-its-weirder-than-you-think.md`
 
-## How I AI (87 episodes)
+## How I AI (90 episodes)
+
+### 2026-12-11 — [I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.youtube.com/watch?v=L5Hz5RimWWY)
+File: `transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md`
+
+### 2026-12-09 — [Who’s actually using AI at work? Ask Claude Code](https://www.youtube.com/watch?v=keqwPfcIDgU)
+File: `transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md`
+
+### 2026-12-07 — [We built an AI basketball coach with Claude Code](https://www.youtube.com/watch?v=Bg-lonhuqQ8)
+File: `transcripts/How I AI/2026-12-07-we-built-an-ai-basketball-coach-with-claude-code.md`
 
 ### 2026-11-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=7DID1W1d7Pc)
 Host-only walkthrough of five AI video workflows: cutting a long recording into a punch-in vertical short with Gemini 4 Neon, a changelog turned into a pop-punk product video with Claude, Suno and HyperFrames, handwritten blog posts turned into an animated weekly podcast with cloned voices, a phonics explainer for her child, and a custom face retouch filter; save every working format as a reusable skill.

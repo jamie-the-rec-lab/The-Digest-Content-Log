@@ -1,3 +1,37 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Nick Mayhew, Member of Product Staff at Metaview, which builds AI agents for recruiters, interviewed by host Claire Vo. He is an engineer describing his own employer's internal tooling, and Metaview sells AI to recruiting teams, so treat it as a vendor's account of itself. Captions write Opus 5.5 as "Opus 55".  ·  **Show:** How I AI, 09 Dec 2026
+**Tags:** ai, ai agents, ai coding, data and analytics, future of work, productivity, team building, leadership, engineering, scaling
+
+**When to use this:** You have bought AI licences for a team and cannot say who is using which tool, for what, or at what cost.
+
+**Big idea:** Mayhew says adoption moves when usage data sits in one database anyone can question in plain English, because then you can find the people getting value and go and learn from them.
+
+**Frameworks & plays:**
+- Measure adoption by person, team and tool, not by licences bought. Metaview pulls usage from its AI providers' admin data into its own database automatically, so it can split Claude use into chat, Cowork and Claude Code.
+- Let the people who know the data build the warehouse. Metaview's ops team and head of finance moved the company off one master spreadsheet into a database using Claude Code, with engineers consulting and guard rails so they are looped in when needed.
+- Put a thin connector on top, not a heavy semantic layer. Theirs is an MCP that can write whatever SQL it needs, plus skill files that tell it where the data lives so it does not relearn the database each time.
+- Ask the follow-up question a dashboard cannot answer. Mayhew's query showed Claude Code in use among SDRs, so he asked which SDRs, in order to "Get in touch and learn from them."
+- Put the agent where people already work. Their internal coding agent Rook lives in Slack and runs in the cloud, so adoption only needed someone to tag it, and work continues when the laptop is closed.
+- Drive adoption first and optimise cost second. Mayhew says "people are making the mistake of trying to jump to the optimized version before you go through the frontier journey".
+
+**Data & benchmarks:**
+- Vo says Metaview went from under 20% AI adoption at the start of 2026 to nearly 90%. The live query showed 88% of staff used at least one AI tool in the last week, with engineering at 93%.
+- Over 50% of the company was using Claude chat by about April and May. The steep rise came in October and November, which both link to the Opus 5.5 release.
+- Rook shows over 3,500 sessions for Mayhew and 1,600 merged pull requests in about a year. He also admits to a day in November when he accidentally spent $6,000 on models.
+- Vo says teams with runaway token bills often turn out to be sending 40 to 50% of usage to the most expensive model.
+
+**Tools & prompts:**
+- His live prompt was "can you tell us about AI adoption in each team at MetaView across departments and per AI tool". He followed it with a request for week by week adoption by department, built as a Claude dashboard.
+
+**Contrarian take:**
+- Mayhew argues for building your own internal agent even though buying is easier: "building Rook has been the key to us building agents for customers". Vo adds that executives who have never built an agent cannot imagine the next generation of products.
+- Mayhew predicts "2027 will be the year of optimization of agents", with companies routing requests to cheaper models by default.
+
+**Steal this (do tomorrow):**
+- Export last month's usage from your AI tool's admin console and break it down by person and by tool for the talent team.
+- Find the two heaviest users outside engineering and ask them to show the team what they are doing.
+<!--/SUMMARY-->
 # Who’s actually using AI at work? Ask Claude Code
 
 - **Podcast:** How I AI

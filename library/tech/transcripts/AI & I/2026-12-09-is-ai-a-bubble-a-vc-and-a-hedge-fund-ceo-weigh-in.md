@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Lauren Reeder, partner at Sequoia Capital investing at seed and early stage, and Will England, CEO and chief investment officer of Walleye Capital, an $18 billion hedge fund, interviewed on stage at Every's Thesis conference by Every's Natalia Quintero. Captions garble several names, so names here follow the episode description.  ·  **Show:** AI & I, 09 Dec 2026
+**Tags:** ai, ai agents, ai product, fundraising, startups, go-to-market, future of work, scaling
+
+**When to use this:** A leader or client asks whether AI is a bubble, and you need a balanced way to separate what is working now from what is hype before committing budget or headcount plans to it.
+
+**Big idea:** England, speaking as a public markets investor, says the direction of AI is right but the timelines are probably longer than the hype suggests, while Reeder argues that coding ability is how AI reaches work outside software.
+
+**Frameworks & plays:**
+- Think in a distribution of outcomes, not a single forecast. England's version is "we are almost certainly in a bubble. I very much agree, but it's not evenly distributed", so the work is sorting what is real from what is not, case by case.
+- Do not extend a win in a closed system to an open one. England says maths and code have right or wrong answers, while markets, biology and the physical world are messy, so a result in coding does not automatically transfer.
+- Separate what is technically possible from what will be adopted. England's wife and mother are radiologists, and he says "people have been talking about radiologists going away for I'm not kidding like 30 years and they're not going away", which he puts down to institutional resistance, not a technical limit.
+- Build from the customer back to close the gap between what models can do and what people use. Reeder describes application companies fitting models to one market's workflow, which she compares to building a glove each customer finds intuitive.
+- Back people with lived depth in the problem. Reeder looks for a founder who has lived in a problem and holds a different opinion grounded in experience, because an investor has to trust them through a 10-year journey.
+
+**Data & benchmarks:**
+- England puts projected US spending on the AI buildout at about 3 and a half percent of GDP over the next 5 years, which he says is larger than the internet, highways, electricity and canals, most of them combined.
+- England says rented compute is marked up as it passes between hands: "you get about five, six times inflation by the time you get to the end of the day".
+- Reeder says a robotics team that needed about six months to set up a robotic arm's control stack a couple of years ago did it in two weeks at their new startup, with models filling in the code.
+- England expects compute to stay constrained through next year and probably 2028. Walleye has about 500 people.
+
+**Contrarian take:**
+- England, who runs an AI-forward firm, says a conference audience is not the real world: "most people have used chat dbt or clot a little bit and they're like, ah, I don't really know", and corporate buyers remain worried about cyber security and sending their IP to someone else.
+- Reeder says the tools in her portfolio companies are "used to help people do their jobs, not replace jobs". She is an investor in those companies, so weigh that accordingly.
+
+**Steal this (do tomorrow):**
+- When someone predicts a recruiting task will be automated, ask whether it has a checkable right answer or depends on people and institutions, and set the timeline longer for the second kind.
+- Before assuming colleagues or hiring managers use AI as much as you do, ask a few of them what they have used it for this month.
+<!--/SUMMARY-->
 # Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In
 
 - **Podcast:** AI & I
