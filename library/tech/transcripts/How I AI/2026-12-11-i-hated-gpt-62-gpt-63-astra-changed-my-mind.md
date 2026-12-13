@@ -1,3 +1,39 @@
+<!--SUMMARY-->
+## Actionable summary
+**Host:** Claire Vo, host of How I AI and founder of ChatPRD, reviewing a new OpenAI model solo after being given early access by OpenAI. Auto captions drop the decimal points in model names and garble some product names, so names here follow the episode description.  ·  **Show:** How I AI, 11 Dec 2026
+**Tags:** ai, ai agents, ai coding, ai product, engineering, productivity, product design, founder stories
+
+**When to use this:** You are deciding which jobs are worth handing to a long running agent overnight, and which ones waste money or go off course when you do.
+
+**Big idea:** Vo says GPT-6.3 Astra with the new persistent mode in Codex is an exceptional engineer for long, checkable jobs, and that it "is a terrible product manager and a thinker" because it loses context when the task needs judgement.
+
+**Frameworks & plays:**
+- Give a persistent agent a big clean-up job with verification built in. Her instruction was to remove code and simplify, while making sure the tests still pass and the app still works in the browser.
+- Send the result to a different model for an adversarial review, then to a person. She passed the diff to Gemini Neon, which only had minor comments, and her co-founder reviewed it as nine pull requests before merging.
+- Leave persistent mode on for grinding work such as reproducing a bug, reviewing code or checking a video frame by frame, and turn it off for quick or exploratory tasks. She left it on while making a multiplication worksheet and came back to a whole workbook with an answer key and a teaching key.
+- Use a side chat during a long run so a request such as saving a good result as a skill is not lost when the main thread compacts.
+- Pair persistent mode with computer use for front-end testing. The agent spent 22 minutes clicking through one pull request's use cases on a preview build, then a further hour and 25 minutes, and reported a couple of bugs.
+- For any long delegated task, in her words, "ask it to give you the evidence that it did a good job".
+
+**Data & benchmarks:**
+- She says she removed almost a quarter of a million lines of code across three repositories. One run lasted about 12 hours, used 70 subagents, and removed 117 thousand lines while adding 64 thousand.
+- The agent said that diff would take about 10 minutes to review, which she says was wrong.
+- The clean-up found the same 21 questions defined in three places and kept about 8,000 tests passing.
+- She says the new model costs the same as GPT-6.2.
+
+**Tools & prompts:**
+- Codex desktop app with persistent mode, Blender driven by code for animated shorts, and Granola transcripts as research input.
+- She also had the model close her November books and accept a vendor's early payment discount offer, and says it did both well.
+
+**Contrarian take:**
+- Vo argues the limit is now ambition, not capability: "people just don't have enough big ideas, so they can't take advantage of compute".
+- She says its creative defaults are predictable, with stories that open on the word "every" and images full of lighthouses and octopuses, which she calls the visual equivalent of an em dash.
+- When she asked it to build a product idea from its own research, it built something different by turning one specific example into the whole product.
+
+**Steal this (do tomorrow):**
+- Pick one large, dull, checkable job, such as deduplicating a template library or testing every step of your careers site application flow, and give it to an agent with explicit pass or fail checks.
+- Ask the agent to show its evidence, then have a second model and a person review before anything goes live.
+<!--/SUMMARY-->
 # I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.
 
 - **Podcast:** How I AI
