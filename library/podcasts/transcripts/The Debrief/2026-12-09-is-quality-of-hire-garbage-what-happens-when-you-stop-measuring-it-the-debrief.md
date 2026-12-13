@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Jeff Moore of Toast, who leads talent acquisition, talent operations, people analytics, people technology and workplace, and previously worked at Google. He debates the show's three regular hosts, Tracy St. Dic of Zapier, Chris Abbass and Ben Sesser, who speaks here as someone building a product in this space.  ·  **Show:** The Debrief, 09 Dec 2026
+**Tags:** quality of hire, recruiting metrics, onboarding, interviewer training, structured interviewing, hiring manager alignment, ta leadership, recruiting operations
+
+**When to use this:** You have been asked to prove quality of hire and need to decide what is worth measuring and what the data can honestly support.
+
+**Big idea:** The panel lands on measuring quality of process and the first months of a hire's experience instead of a single score, with Moore arguing the unmeasured factors can be "fatal to the measurement".
+
+**Frameworks & plays:**
+- Drop the single number. St. Dic says nobody makes a better decision because a score moved "from a 3.4 to a 3.6", and treats quality of hire as a suite of signals across hiring, onboarding and manager support.
+- Match new hire and manager surveys one to one. Moore found his data unreliable because surveys went to all new hires and all managers separately, so a report of regular one on ones could not be checked against the other side.
+- Measure outcomes at 30, 90 and 180 days to test the process. St. Dic describes a weighted model across performance, retention and engagement at Zapier.
+- Carry coachable gaps from the interview into onboarding. Zapier's study found gaps that hiring managers had pledged to coach were never coached and reappeared at each checkpoint, which pointed to manager enablement, not the hiring process.
+- Give extra support to managers who are new to the company. Zapier saw their direct reports perform lower early on, even when the manager was good.
+- Start where you hire the same role many times. Sesser argues that gives enough sample size and role clarity to learn from.
+- If quality of hire feels too big, narrow it. Abbass focuses on ramp and onboarding in the first four to six weeks.
+
+**Data & benchmarks:**
+- St. Dic cites Leadership IQ research that 46% of new hires fail within 18 months and 89% of those failures come down to attitude.
+- St. Dic's introduction states that structured interviews predict job performance twice as accurately as unstructured ones, and that 80% of organisations had hiring fraud in the past year. She gives no source for either.
+- Sesser says 97% of his conversations on the topic end at "we don't really have a way to measure it". This is a figure of speech.
+
+**Contrarian take:**
+- Moore compares quality of hire to Bigfoot, saying "there's a lot of guys in suits walking around in the forest" making fake videos.
+- Moore asks whether someone who takes 12 months to ramp is a bad hire if they match a fast starter by month 13. St. Dic says yes, the faster hire is better, because roles now change roughly every three months.
+
+**Steal this (do tomorrow):**
+- Write the coachable gaps from your last three hires' interviews into their onboarding plans and check them at 30 days.
+- Track interviewer quality and role clarity first. Moore names these as the two inputs he would tighten.
+<!--/SUMMARY-->
+
 # Is Quality of Hire Garbage? What Happens When You Stop Measuring It | The Debrief
 
 - **Podcast:** The Debrief

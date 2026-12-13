@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-13",
+ "counts": {
+  "10x Recruiting": 0,
+  "Brainfood": 1,
+  "Building the Talent Machine": 1,
+  "Offer Accepted": 0,
+  "PromptMates": 3,
+  "Recruiting Future": 3,
+  "Recruiting Roadshow": 0,
+  "The Debrief": 1
+ },
+ "zero_returns": [],
+ "index_line": "Wrote INDEX.md with 794 episodes. 0 missing index lines.\nSummary blocks: 206/794 (25%). 588 transcripts still need one.\nCHECK: clean (tags valid, no duplicate/orphan TSV lines, no near-dup folders).",
+ "problems": [
+  {
+   "phase": 1,
+   "source": "Recruiting Future",
+   "what": "The fetcher saved 'EP 844 What AI Is Really Doing In Recruiting' (video sFua-mYgnFo, dated 2026-12-04) as new. It is a second upload of the episode already held and summarised as Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md (video BsCE77MujvA): different video id, same 32:50 duration, 96% of five-word sequences shared. Removed the new file as a true duplicate, so the fetcher logged 4 saved for this show and 3 are kept. Because the fetcher dedupes by title, it will fetch this upload again next week unless the fetcher is changed.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "PromptMates",
+   "what": "'2027 Hiring Predictions & AI Agents | Dan McCarthy' is a clip of the 19 Nov 2026 San Francisco live show already held as PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md. Kept and summarised as a clip, following the two earlier clips from the same show; flagged in the item notes.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Brainfood",
+   "what": "Ep422's saved episode description is cut off and names no guests. Panellist names and employers were taken from spoken introductions in auto-captions, so spellings (for example Casey's employer, captioned 'Communda') are unverified. Jamie Lyons is himself one of the panellists.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "Building the Talent Machine",
+   "what": "The new episode's YouTube title is only 'Brandon Jeffs Matt Texeira Building the Talent Machine', with no episode number or topic. The clean title is recorded as the two names; a headline needs writing by the editor.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "check_summaries.py",
+   "what": "Two of this run's nine new blocks were first flagged 'plays are generic' (Model ML, Building the Talent Machine); both were tightened with verbatim quotes and now pass. The check still reports 28 older blocks with problems across the library, none from this run.",
+   "severity": "noted",
+   "resolved": "yes"
+  }
+ ],
+ "unsummarised": [],
+ "items": [
+  {
+   "path": "Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md",
+   "show": "Brainfood",
+   "display": null,
+   "brand": null,
+   "title": "Talent Ops & Workflow Automation: Reviewing",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=H_VzQCoiVlQ",
+   "guest": "GAP: the saved episode description names no guests (it is cut off mid-list). From the transcript's spoken introductions, auto-captioned so spellings are unconfirmed: Jeremy Lyons, co-founder of RecOps Collective; Casey (host says 'Casey Fiary'), leads talent operations at a company captioned as 'Communda', previously Zapier; Diane (host says 'Diane Roscher'), recruiter at PhantomBuster; Will (captioned 'Will Doce'), recruiting operations, placed at ElevenLabs by another panellist; Jamie Lyons, AI transformation project at Hyper Exponential. Host Hung Lee.",
+   "notes": "PANEL. Jamie Lyons, the digest's own curator, is one of the panellists, so featuring this is featuring himself: editor's call. Title on YouTube is cut off after 'Reviewing' (the description says it reviews 2026). Sponsor GoodTime (interview scheduling) is named in the poll and the sign-off. Episode number 422 although Ep424 was already published on 2 Dec. Guest surnames and Casey's employer come from auto-captions and are not verified; do not print them without checking. The Binance '6.3 billion dollar heist' figure is Hung Lee's on-air recollection with no source: do not use as fact.",
+   "key_points": [
+    {
+     "point": "Jamie Lyons (Hyper Exponential) says changing behaviour is 'borderline impossible', so he stopped asking people to visit Notion pages and instead pushes interview briefing packs and weekly pipeline reports into Slack or Teams.",
+     "quote": "Complete no go, like waste of time. If a build takes that, like it can really put me off building that because I think you're just going to end up wasting time. So instead, it's like constantly just putting messages in their slack or in their teams",
+     "timecode": "11:48"
+    },
+    {
+     "point": "Jamie Lyons: keep AI output for hiring managers to two high impact bullet points, because long documents never get read.",
+     "quote": "You're better off having like two high impact bullet points versus like seven low impact bullet points and another seven high impact bullet points because they're never going to get read and they're never going to get used.",
+     "timecode": "11:06"
+    },
+    {
+     "point": "Casey (talent operations lead, ex-Zapier) says her team now assumes nobody will log into any tool and instead sets up each person's Claude or other LLM to surface what they need that day.",
+     "quote": "We're going to assume that no one is going to go into any of our tools",
+     "timecode": "30:42"
+    },
+    {
+     "point": "Will (recruiting operations) on where a human must stay in the loop: job approvals and offers get human review, but not every sourcing message can.",
+     "quote": "What we can't do is build like a human way to review every sourcing message that goes out as an example.",
+     "timecode": "36:55"
+    },
+    {
+     "point": "Jeremy Lyons (RecOps Collective) warns fraud detection flags careful candidates: recruiters called a candidate fraud before speaking to them because a voice over IP number and a new email address pinged.",
+     "quote": "And I said, well, why? And they said, well, because like the voice over IP thing pinged and the email thing pinged.",
+     "timecode": "56:06"
+    },
+    {
+     "point": "Casey's 2027 forecast: the excitement about vibe coding your own ATS flattens and teams go back to basics such as getting more scorecards submitted.",
+     "quote": "I think we might go back to like some of the basics of like what can we actually do to make the recruiting function better versus like I'm going to build the shiniest thing you've ever seen that's not going to work in three weeks.",
+     "timecode": "1:05:10"
+    }
+   ]
+  },
+  {
+   "path": "Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md",
+   "show": "Building the Talent Machine",
+   "display": null,
+   "brand": null,
+   "title": "Brandon Jeffs & Matt Texeira",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=G6YU5GGFiM0",
+   "guest": "Matt Texeira, Senior Director of Global Talent Acquisition at Komodo Health (from the episode description; confirmed in the host's spoken introduction, where captions misspell the company). Host Brandon Jeffs.",
+   "notes": "The YouTube title is only the two names and the show name, with no episode number or topic: the editor will need a descriptive headline (subject is 'not every recruiter needs to be an AI builder' and the 'efficiency tax' of building your own tools). The conversation was recorded earlier than the publish date (he mentions mid-year planning and a fall hiring sprint). Texeira is a Greenhouse customer who has taken part in Greenhouse product builds and beta tests, and praises Greenhouse: flag if quoted on vendors. NPS is stated by him as percentages (82% against a typical target of about 70%), his own team's figure. Captions spell the company Commodo/Comodo/Kamodo; the description gives Komodo Health.",
+   "key_points": [
+    {
+     "point": "Texeira: not every recruiter needs to be an AI builder, despite online pressure that those who do not build are being left behind.",
+     "quote": "not every recruiter needs to be an AI builder. I think this is somewhat of a hot take uh to an extent",
+     "timecode": "3:37"
+    },
+    {
+     "point": "He tells his team explicitly that the priority track right now is delivery, not building tools; buildathons wait for when the team has bandwidth.",
+     "quote": "And the hot thing for me right now is delivery. Sure, we're going to leverage AI tools to enhance delivery and our ability to do that, but I don't need my team spending time building tools right now.",
+     "timecode": "10:47"
+    },
+    {
+     "point": "An app he built about a year ago got low adherence from recruiters because it pulled them out of their workflows.",
+     "quote": "the adherence from the recruiting team was low. And the reality was that it pulled them out of their workflows and made them feel like they were doing something that wasn't natural to them.",
+     "timecode": "6:27"
+    },
+    {
+     "point": "Build versus buy: maintaining and debugging a vibe coded tool is an 'efficiency tax', so he mostly opts to buy.",
+     "quote": "support, debugging and and maintenance of a tool that you vibe coded together, that is an entire efficiency tax that a lot of people don't like to talk out loud about.",
+     "timecode": "37:34"
+    },
+    {
+     "point": "Komodo Health's candidate NPS came in at 82% against a typical target of around 70% (his own team's figure).",
+     "quote": "typical target is around 70%, uh which is like a good NPS. We just came in at 82% year over year.",
+     "timecode": "28:53"
+    },
+    {
+     "point": "They widened the candidate survey from offer stage only to everyone who reaches the panel interview, because offer-only surveying skewed the data.",
+     "quote": "And we said the only way we're going to get a real full capture on this is that anyone that gets to the panel stage gets a survey.",
+     "timecode": "30:21"
+    }
+   ]
+  },
+  {
+   "path": "PromptMates/2026-12-07-2027-hiring-predictions-ai-agents-dan-mccarthy-zapier-senior-talent-engineer.md",
+   "show": "PromptMates",
+   "display": "PromptMates Live",
+   "brand": null,
+   "title": "2027 Hiring Predictions & AI Agents | Dan McCarthy (Zapier Senior Talent Engineer)",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=UJJG7lRYA28",
+   "guest": "Dan McCarthy, Senior Talent Engineer at Zapier, with PromptMates Co-Founders Joe Atkinson and Jason Miller (from the episode description).",
+   "notes": "CLIP OF AN EPISODE ALREADY HELD: this is the closing segment of the 19 Nov 2026 live show, held as PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md (the same passages appear in that transcript). If the full show or its other clips were already featured, this repeats it. All content is prediction and opinion, not data. Captions carry no speaker names; attribution of lines to McCarthy, Atkinson and Miller is inferred from context (Miller says he will 'blame Joe' for the question, Atkinson refers to London, McCarthy refers to his own cold applications to Shopify and Zapier). The sign-off thanks Juicebox and Ashby for supporting the show.",
+   "key_points": [
+    {
+     "point": "Dan McCarthy (Zapier) models the talent engineer on the sales engineer and suggests a ratio of one talent engineer for every 10 or 20 recruiters.",
+     "quote": "hey, I have one talent engineer for every 10 or 20 recruiters that we have.",
+     "timecode": "7:36"
+    },
+    {
+     "point": "McCarthy rejects the claim that AI levels the playing field; he expects a huge gap between strong AI users and people afraid of it.",
+     "quote": "I think it's the opposite. I think AI is making people that are genuinely curious and like want to go after things. It's like this hockey stick for them now and people that are like hesitant, it's going to drop off",
+     "timecode": "2:41"
+    },
+    {
+     "point": "McCarthy predicts a junior recruiter next year will be five years ahead of a junior recruiter of a decade ago if they are good with AI tools.",
+     "quote": "I think a junior recruiter next year will be five years ahead of a junior recruiter 10 years ago",
+     "timecode": "2:41"
+    },
+    {
+     "point": "McCarthy on why automation exists: to free recruiters for conversations, not to find more to automate.",
+     "quote": "We're not trying to automate so we can just find more to automate.",
+     "timecode": "5:53"
+    },
+    {
+     "point": "McCarthy expects personal agents to get their own inbox, read recruiter outreach and only involve the person once there is a match.",
+     "quote": "And I won't even be involved in the process until it matches me with a company that actually thinks something's good for me.",
+     "timecode": "15:49"
+    },
+    {
+     "point": "Joe Atkinson predicts top-performing account executives will be hardest to hire in 2027, saying quotas at AI companies have gone from 200 to 300 thousand to four to five million (his own rough maths).",
+     "quote": "So basic maths not exactly right, but like before, you know, an AE might carry 200 300 k, they're now carrying like four five million.",
+     "timecode": "19:06"
+    }
+   ]
+  },
+  {
+   "path": "PromptMates/2026-12-09-ai-for-recruiter-enablement.md",
+   "show": "PromptMates",
+   "display": "PromptMates Live",
+   "brand": null,
+   "title": "AI for Recruiter Enablement",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=K-UvNCEiQlM",
+   "guest": "Shane Hicks, VP Global Talent Acquisition, Grafana Labs, with hosts Jason Miller and Joe Atkinson; David Paffenholz, Co-Founder & CEO, Juicebox, opens with a sponsor demo (all from the episode description).",
+   "notes": "Live show, the last PromptMates Live of 2026. SPONSOR/VENDOR: the first 10 minutes are Juicebox's CEO demoing his own product (Juicebox Blends) and promoting its JuiceCon conference; Juicebox is the session sponsor, so nothing from that segment is independent. Hicks is a practitioner showing in-house builds, partly on example data ('It's not real data'). The attrition predictor's accuracy is his own description with no figure. He names vendors he buys from (Greenhouse, BrightHire, Guide, Noon AI) and criticises Greenhouse reporting. Company figures (about 1,800 employees, about 700 million ARR, 40 to 50% growth, about 400,000 applications this year) are his own statements on air.",
+   "key_points": [
+    {
+     "point": "Hicks: the single biggest AI uplift for talent acquisition is making hiring managers better interviewers, using note-taker data such as Metaview or BrightHire.",
+     "quote": "I think the single biggest uplift to what we do in talent acquisition, as in make amazing hires and bring incredible talent into an organization, is making our hiring managers better interviewers.",
+     "timecode": "26:41"
+    },
+    {
+     "point": "His consistent finding from analysing interviews: hiring managers ask too many questions and do not probe, so Grafana is reducing the number of questions.",
+     "quote": "hiring managers generally ask too many questions and don't probe the answers.",
+     "timecode": "26:41"
+    },
+    {
+     "point": "A Slack agent flags any scorecard that comes back with less than 20 words, and another flags pasted BrightHire transcripts.",
+     "quote": "The other Slack agent I've got set up is for any scorecard that comes back with less than 20 words.",
+     "timecode": "23:29"
+    },
+    {
+     "point": "An attrition predictor for account executives scores signals (new manager, missed quota, two years without promotion); a 6.0 threshold alerts the sourcing team to build a confidential nurture campaign.",
+     "quote": "we have a 6.0 threshold which won't mean anything but trust me that's kind of starting to get us nervous. That then slacks our sourcing team who will start building a confidential nurture campaign for that account executive.",
+     "timecode": "40:55"
+    },
+    {
+     "point": "Recruiters are scored quarterly on eight areas, with candidate quality weighted highest at 30 points, feeding a coaching report.",
+     "quote": "but my my candidate quality score is is the highest at 30 points of the available points.",
+     "timecode": "37:19"
+    },
+    {
+     "point": "Hicks says it took about a month to build all of it, and warns it is heavy on token usage.",
+     "quote": "Honestly, not long, you know, it took about a month to build all of that stuff.",
+     "timecode": "54:45"
+    }
+   ]
+  },
+  {
+   "path": "PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md",
+   "show": "PromptMates",
+   "display": "PromptMates Live",
+   "brand": null,
+   "title": "How Model ML Hires with AI Agents",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=803MaEktkVI",
+   "guest": "Tom Russell-Hughes, Talent, Model ML; Joe Leggat, Founding Talent Operator, Jack & Jill; host Joe Atkinson, Co-Founder & AI Advisor, PromptMates (all from the episode description).",
+   "notes": "VENDOR PARTNERSHIP: the description says 'bonus show from PromptMates and Jack & Jill' and 'In partnership with Jack & Jill'. Co-host Joe Leggat works for Jack & Jill; guest Tom Russell-Hughes is a Jack & Jill customer who praises its agent Jill (he calls it 'a shameless jack and jill plug'). The State of Startup Hiring 2026 report is Jack & Jill's own, built from conversations on its own platform; Leggat cites both 400,000 and 450,000 candidates in the same passage, so the base number is inconsistent on air. The Cursor '20 to 250 people' line is Atkinson reading from an Andreessen Horowitz article, credited via Luke Eaton's newsletter. Model ML's '250 million series B' is stated by the host with no currency. Captions garble Cursor as 'cast'/'cars' and Airwallex as 'our wall ex'/'OLX'.",
+   "key_points": [
+    {
+     "point": "Jack & Jill's report (its own platform data, from about 450,000 candidates by Leggat's account): big tech loses close to seven people to smaller growing startups for each one going the other way.",
+     "quote": "big tech now are losing like close to seven people um to smaller growing startups um and only like one are going the other way.",
+     "timecode": "10:50"
+    },
+    {
+     "point": "Russell-Hughes (Model ML) has Jill reading requisitions rather than live jobs so sourcing starts up to a month or two early.",
+     "quote": "We have Jill reading requisitions rather than new jobs.",
+     "timecode": "26:01"
+    },
+    {
+     "point": "Model ML moved job intake away from form filling to agentic tools that read the org design and job levelling frameworks.",
+     "quote": "we've moved away from form filling um and have agentic tools that read uh the org design, job leveling frameworks, etc.",
+     "timecode": "24:51"
+    },
+    {
+     "point": "To beat UK notice periods, reverse engineer from the in-seat date by 60 to 90 days plus time to hire.",
+     "quote": "Reverse engineer it reverse engineer that by 60 90 days, whatever it might be plus your your time to hire",
+     "timecode": "15:48"
+    },
+    {
+     "point": "Russell-Hughes would hire a recruiter who can build over one with a big network, because sourcing has become table stakes; host Joe Atkinson disagreed that network matters less.",
+     "quote": "So sourcing has kind of become table stakes.",
+     "timecode": "37:08"
+    },
+    {
+     "point": "On the a16z 'upside down recruiting model' (hire the person, define the job later), Russell-Hughes called it a probationary nightmare while agreeing speed is brand.",
+     "quote": "Well, I was laughing because I just think it feels like a probationary nightmare.",
+     "timecode": "6:46"
+    }
+   ]
+  },
+  {
+   "path": "Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md",
+   "show": "Recruiting Future",
+   "display": null,
+   "brand": null,
+   "title": "Is AI Driving Bad Hiring Decisions?",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=3fQadCs5woE",
+   "guest": "Charles Handler, President and Founder of Rocket-Hire (from the episode description). Host Matt Alder.",
+   "notes": "SPONSOR: the episode opens with a paid read for Maki (captions write 'Matti', then spell it 'm a k i'), an AI interview and screening vendor, which is the very category the episode scrutinises. Handler is a consultant who sells assessment and vendor-selection advice and runs his own vendor database, so 'you need science' is also his commercial position; he acknowledges 'I might be, you know, a little biased here'. All figures are his own: database count is said as 575 and later 'there's 570'; 'only like 20%' of his high risk category using science is approximate and from his own classification; 'five, maybe six' vendors at HR Tech is his anecdote. Captions carry no speaker names.",
+   "key_points": [
+    {
+     "point": "Handler: the core risk of an AI hiring tool is hiring the wrong person, ahead of governance and social issues.",
+     "quote": "Ultimately, the risk is not hiring the right person for the job.",
+     "timecode": "14:09"
+    },
+    {
+     "point": "His vendor database now holds 575 vendors, and he treats anything that collects a signal from an applicant as an assessment.",
+     "quote": "there's my database has 575 you know, vendors now. And one of the other big changes is, you know, anything that's used to collect a signal from an applicant is an assessment.",
+     "timecode": "5:47"
+    },
+    {
+     "point": "Risk rises at the threshold where AI moves from building or delivering content to judging, ranking and scoring candidates.",
+     "quote": "So the big threshold where the risk increases is when you move into the AI is making a judgment. It's ranking someone.",
+     "timecode": "11:42"
+    },
+    {
+     "point": "Passing a bias ratio is not proof a tool works; validity is being left out of the conversation.",
+     "quote": "The ratio does not tell you everything. If you just go off of that, you're checking a box and you're on a little bit of shaky footing in my opinion.",
+     "timecode": "16:46"
+    },
+    {
+     "point": "At HR Tech this year, five or six vendors with ranking and matching tools told him they use AI as their scientist, a first.",
+     "quote": "And for the first time ever, there were five, maybe six vendors that said, well, we just use an AI as our scientist.",
+     "timecode": "22:56"
+    },
+    {
+     "point": "In his database's high risk category, he says only about 20% are using science (his own classification, approximate).",
+     "quote": "I think only if you look at the high risk category, only like 20% are using science, right?",
+     "timecode": "23:55"
+    }
+   ]
+  },
+  {
+   "path": "Recruiting Future/2026-12-10-round-up-november-2026.md",
+   "show": "Recruiting Future",
+   "display": null,
+   "brand": null,
+   "title": "Round Up November 2026",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=JfzDOtREKLo",
+   "guest": "Matt Buckland, described as 'Global TA Leader' in the episode description; host Matt Alder. In the transcript Buckland says he has been a recruiter and TA leader for about 25 years and is currently writing a book; no current employer is given.",
+   "notes": "ROUND UP of episodes already held in the library (Ep 834, 839, 840, 842, 843), recorded live on LinkedIn: it is commentary on other episodes, so most substance repeats items that may already have been featured. Claims about the original guests are second-hand. Names of the original guests come from auto-captions here and are unreliable (for example 'Vic O'Cosley', 'Andrew Marrett', 'Clarinette'): take spellings from the original episode files, not this one. The '90% of the time it's a worse outcome' figure is Buckland's uncertain recollection of Ep 839 ('Was it 90%'): do not use without checking that episode. No sponsor read in this recording.",
+   "key_points": [
+    {
+     "point": "Buckland's fix for AI-polished take-home tests: extend the test by asking the candidate to open Claude or whatever they used and show the prompts.",
+     "quote": "Then as an extension to the test, you ask them bring up Claude or whatever it was that you've used, and I want to see the prompts that you've used.",
+     "timecode": "20:16"
+    },
+    {
+     "point": "Buckland on what happens to TA capacity freed by AI: more work or redundancy.",
+     "quote": "One, you get given more work or two, you get given the door.",
+     "timecode": "6:50"
+    },
+    {
+     "point": "Alder says leaders cannot define the 'high value work' their team will do with freed time.",
+     "quote": "Um, we'll we'll focus on more high value work. What is that?",
+     "timecode": "26:37"
+    },
+    {
+     "point": "Buckland warns against assuming applicants are fraudulent, because direct application is the highest-intent source.",
+     "quote": "if we start to think everyone is fraudulent, you start to look negatively on the source of application, which is like the highest intent that people want to come and work for your company.",
+     "timecode": "17:10"
+    },
+    {
+     "point": "Alder, recounting Bradley Clark (Article) in Ep 840: candidates trust their own use of AI but not the way employers use it.",
+     "quote": "So candidates are sort of trusting AI that they'll use it, but what they what they're not doing is they're not trusting the way employers use AI.",
+     "timecode": "11:52"
+    },
+    {
+     "point": "Buckland says TA teams can no longer outsource trust on compliance to their vendors.",
+     "quote": "You can't as a TA team outsource your trust to the vendor in a way perhaps we had in the past.",
+     "timecode": "14:18"
+    }
+   ]
+  },
+  {
+   "path": "Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+   "show": "Recruiting Future",
+   "display": null,
+   "brand": null,
+   "title": "Are You Getting Real Value From AI?",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=1XPQcbVAYb4",
+   "guest": "Johannes Sundlo, an AI advisor and the author of the FullStack HR newsletter, who helps organisations put AI to work after fifteen years leading HR teams (from the episode description). Host Matt Alder.",
+   "notes": "Sundlo is a paid AI adoption advisor, so 'most blockers are solvable' and 'buy the best models' are also his commercial position. The episode is HR and general business focused, with little that is specific to recruiting; Alder makes the talent acquisition points himself. Almost no hard data: the security incidents claim is a second-hand anecdote from an unnamed CEO, '1.0% of the capability' is a figure of speech, and '3 to 5 years' is his self-described educated guess. Client examples are unnamed. No sponsor read in this recording. Captions misspell his name.",
+   "key_points": [
+    {
+     "point": "Sundlo: the organisations truly in front have worked out why AI matters to them, and some clients have a stated goal of a 30 hour week instead of 40.",
+     "quote": "They have clients that have a clearly stated goal of let's just be able to work 30 hours a week instead of 40.",
+     "timecode": "4:02"
+    },
+    {
+     "point": "Worked example: a sales-driven client closes deals only in the customer's office, so they built an app for salespeople to dictate admin between meetings in the car, aiming for two more meetings a week.",
+     "quote": "So what we did was that we created an app where they could dictate between meetings in the car.",
+     "timecode": "11:47"
+    },
+    {
+     "point": "He says finding where value is created has little to do with AI and a lot to do with knowing your processes.",
+     "quote": "they're good at looking inwards and it has very little to do with AI in all honesty",
+     "timecode": "9:52"
+    },
+    {
+     "point": "He names lack of knowledge and competence as one of the main barriers to adoption, and says most blockers are solvable with conscious effort.",
+     "quote": "I think one of the main barriers is is uh lack of knowledge, lack of competence as well in the organization",
+     "timecode": "6:15"
+    },
+    {
+     "point": "On jobs: he sees no mass layoffs, but fewer job opportunities going out to the market.",
+     "quote": "But what I'm seeing is that there's no mass layoffs, but it's somewhat lurking in the in the shadows that there's not that many job opportunities going out to the market any longer.",
+     "timecode": "15:28"
+    },
+    {
+     "point": "His advice: if your employer does not provide the best models, pay for them yourself; a month costs about 20 dollars.",
+     "quote": "And I mean a month is good enough to start with. It's uh 20 bucks.",
+     "timecode": "31:09"
+    }
+   ]
+  },
+  {
+   "path": "The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md",
+   "show": "The Debrief",
+   "display": null,
+   "brand": null,
+   "title": "Is Quality of Hire Garbage? What Happens When You Stop Measuring It",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=I-WNrZuhGDY",
+   "guest": "Jeff Moore (Toast), with hosts Tracy St.Dic, Chris Abbass and Ben Sesser (from the episode description, which gives no job title for Moore). In the transcript Moore says he leads talent acquisition, talent operations, people analytics, people technology and global workplace and real estate at Toast.",
+   "notes": "PANEL format (sources.yaml marks The Debrief as panel). The title overstates it: Moore says on air he does not remember saying he scrapped his quality of hire work, and ends by calling it real but unproven. Moore makes what he calls a 'shameless' BrightHire plug as a customer, and Ben Sesser speaks as someone 'building a product' in this space, so treat his 'AI makes this more doable' as an interested view. Statistics in St. Dic's introduction (structured interviews twice as predictive; 80% of organisations had hiring fraud) are unsourced on air: do not use as fact. The 46% and 89% figures are attributed on air to a Leadership IQ study (captions render its name as 'hiring for altitude'); they are the study's, not Zapier's. Zapier findings are St. Dic's description of an internal study with no numbers given. Captions carry no speaker names; attribution inferred from context (Zapier references are St. Dic, Toast and Google are Moore, UFO book is Sesser, recruitment agency anecdote is Abbass).",
+   "key_points": [
+    {
+     "point": "Tracy St. Dic (Zapier): a single quality of hire score does not improve decisions.",
+     "quote": "no one makes a better hiring decision because you can say like my quality of hire score went from a 3.4 to a 3.6",
+     "timecode": "4:31"
+    },
+    {
+     "point": "Zapier's internal study found coachable gaps surfaced in hiring were never woven into onboarding and showed up again at 30, 90 and 180 days.",
+     "quote": "They never actually got coached and then at 30 days, 90 days, and 180 days saw those same things crop up.",
+     "timecode": "21:57"
+    },
+    {
+     "point": "Jeff Moore (Toast) says unmatched surveys undermine the data: new hires and managers are surveyed separately and the results do not line up.",
+     "quote": "So we send the survey to all the new hires and we send the survey to all the managers. And the data set comes back and it doesn't match.",
+     "timecode": "3:21"
+    },
+    {
+     "point": "Zapier found that managers new to the company tend to have direct reports with lower early performance, which led to extra support for new managers.",
+     "quote": "newer managers at Zapier um tend to still have direct reports that have lower performance earlier on.",
+     "timecode": "25:03"
+    },
+    {
+     "point": "St. Dic cites Leadership IQ: 46% of new hires fail within 18 months, and 89% of those failures come down to attitude.",
+     "quote": "from Leadership IQ that 46% of new hires fail within 18 months. And 89% of those failures come down to attitude",
+     "timecode": "33:32"
+    },
+    {
+     "point": "Moore's closing take: quality of hire is like Bigfoot, real but surrounded by fake evidence.",
+     "quote": "But I think today there's a lot of guys in suits walking around in the forest making making fake fake videos.",
+     "timecode": "34:37"
+    }
+   ]
+  }
+ ]
+}

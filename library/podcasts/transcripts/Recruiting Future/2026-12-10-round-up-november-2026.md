@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Matt Buckland, a recruiter and TA leader for about 25 years with time at Facebook and Bloomberg, now writing a book on hiring that went wrong. He co-hosts this live monthly review with Matt Alder, covering five recent Recruiting Future episodes, so most claims are second-hand summaries of those guests.  ·  **Show:** Recruiting Future, 10 Dec 2026
+**Tags:** take-home assessments, work trials, interview cheating, candidate fraud, ai governance, candidate ai tools, recruiter productivity, candidate experience, hiring manager alignment, ai upskilling
+
+**When to use this:** You want a quick route into the month's Recruiting Future episodes, or you need an answer to what your team will do with the time AI frees up.
+
+**Big idea:** Alder and Buckland keep returning to one unanswered question, which is what a TA team does with capacity freed by AI, because a team that cannot answer it loses the headcount.
+
+**Frameworks & plays:**
+- Extend the take-home test with a review of how it was made. Buckland's version is to ask the candidate to open Claude or whatever they used: "I want to see the prompts that you've used". He says the judgement and taste in what they kept and cut now matter more than the finished artefact.
+- Tell candidates explicitly which uses of AI are allowed in each interview. Alder recounts a maker of candidate AI software arguing the onus is on employers to say so, since live hints are becoming a default.
+- Publish a single source of truth on your website about how you do and do not use AI in hiring. Alder credits this to Bradley Clark of Article, who heard candidates blame AI for rejections when his team was not using it.
+- Define the higher value work before you automate. Alder says leaders answer "more high value work" and then have no reply to "What is that?" Buckland suggests testing whether it could be responding to every unsuccessful candidate.
+- Do not treat every applicant as a fraud suspect. Buckland warns it sours you on direct applications, which he calls "the highest intent" source you have.
+
+**Data & benchmarks:**
+- Buckland recalls a guest's figure that hiring manager overrides lead to a worse outcome about 90% of the time. He phrases it as a question and Alder answers "Something like that", so check episode 839 before using it.
+- Alder uses 30% of a team's time freed by automation as a worked example. It is a hypothetical.
+
+**Contrarian take:**
+- Buckland says the finance team is the only one with an answer on freed capacity: "One, you get given more work or two, you get given the door."
+- Buckland doubts hiring is becoming more human. He describes candidates building "AI cannons" for applications while employers build AI walls, and says TA leaders increasingly do not look at applications at all.
+- Buckland says a TA team can no longer outsource trust to its vendors on compliance.
+
+**Steal this (do tomorrow):**
+- Add one line to every interview invitation stating what AI use is and is not acceptable at that stage.
+- Write down the specific work your team will do with time saved, in terms a finance colleague would accept.
+<!--/SUMMARY-->
+
 # Round Up November 2026
 
 - **Podcast:** Recruiting Future

@@ -1,3 +1,39 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Shane Hicks, VP Global Talent Acquisition at Grafana Labs, an open source observability company he describes as about 1,800 employees growing 40, 50% a year. He built the dashboards and tools shown here himself with Claude. David Paffenholz, Co-Founder and CEO of Juicebox and the session sponsor, opens with a demo of his own product.  ·  **Show:** PromptMates, 09 Dec 2026
+**Tags:** recruiting enablement, interviewer training, recruiting metrics, building ai tools, claude code, scorecards, hiring manager alignment, talent intelligence, ai interview notes, recruiting operations
+
+**When to use this:** You have an ATS and an interview note taker connected to an AI assistant and want to know what to build first for recruiters and hiring managers.
+
+**Big idea:** Hicks puts his effort into enablement instead of replacing recruiters, and says the single biggest uplift AI gives talent acquisition is "making our hiring managers better interviewers".
+
+**Frameworks & plays:**
+- Coach interviewers one to one from their own transcripts. A recruiter brings a manager's last 12 interviews and names three things to change. Hicks scores only probing skill, the mix of behavioural and situational questions, and pacing.
+- Start with managers who interview at volume with low quality. His consistent finding is that managers "ask too many questions and don't probe the answers".
+- Check interviews against the ideal candidate profile. He counts how often each attribute is raised and how often it is proven, which showed whether anyone was probing technical fluency for account executives.
+- Flag weak scorecards automatically. Slack agents flag any scorecard under 20 words and any that is a pasted transcript.
+- Run an outlier report that compares the last three months with the previous nine across KPIs such as pass-through rates, reschedules and offer declines.
+- Score recruiters each quarter on eight weighted areas, with candidate quality the largest at 30 points, and generate a coaching report from it.
+- Give each function one shared live dashboard of its requisitions, seen by 30 or 40 people, to remove status questions.
+
+**Data & benchmarks:**
+- Grafana Labs expects about 400,000 applications this year, by Hicks's count.
+- An attrition predictor for account executives weights signals such as a new manager in the last three months, missed quota and two years without promotion. A score of 6.0 alerts sourcers to start a confidential pipeline. Hicks calls it "surprisingly accurate" and gives no accuracy figure.
+- Hicks says the whole set took about a month to build and is heavy on tokens.
+
+**Tools & prompts:**
+- The stack is Greenhouse, BrightHire for interview notes, Guide for scheduling, Noon AI and LinkedIn Recruiter for sourcing, joined through MCP connections and Claude Code.
+- A recruiter portal builds competitor battle cards from Glassdoor, RepVue and Reddit, then drafts a talk track from the candidate's LinkedIn history.
+- Juicebox Blends, demonstrated by its own CEO, searched colleagues' networks and drafted intro requests for 80 strong ties from 2,800 profiles. This is a vendor demo.
+
+**Contrarian take:**
+- Hicks says of AI replacing recruiters and making hiring decisions "that's not it for me", and warns that pushing only for strong yes scorecards means "recruiters stop taking risks".
+
+**Steal this (do tomorrow):**
+- Pull one hiring manager's recent interview transcripts and count questions asked against follow-up probes.
+- Set an alert for any scorecard under 20 words.
+<!--/SUMMARY-->
+
 # AI for Recruiter Enablement
 
 - **Podcast:** PromptMates

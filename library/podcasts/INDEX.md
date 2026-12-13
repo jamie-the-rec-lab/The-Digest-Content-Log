@@ -331,7 +331,10 @@ File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podc
 
 ## Brainfood (167 episodes)
 
-### 2026-12-11 — [Brainfood Live On Air   Ep422   Talent Ops & Workflow Automation   Reviewing](https://www.youtube.com/watch?v=H_VzQCoiVlQ)
+### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=H_VzQCoiVlQ)
+Hung Lee's year-in-review panel on talent operations: build for hiring managers and push briefings into Slack instead of asking people to open a tool, centralise the AI skills that carry risk, set up each person's assistant to surface the day's urgent item, talent ops versus talent engineering, security and fraud signals that punish careful candidates, and 2027 forecasts of headless tools and a return to basics. GoodTime sponsored.
+Company: RecOps Collective, Hyper Exponential, PhantomBuster and others (panel: Jeremy Lyons, Jamie Lyons, Casey, Diane, Will; sponsor GoodTime)
+Tags: recruiting operations, building ai tools, context engineering, human-ai collaboration, ai governance, candidate fraud, hiring manager alignment, recruiter workflow, rec tech
 File: `transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md`
 
 ### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3ZMaFQ81ENA)
@@ -1332,7 +1335,10 @@ File: `transcripts/Brainfood/2024-01-05-brainfood-live-on-air-ep239-forecasting-
 
 ## Building the Talent Machine (53 episodes)
 
-### 2026-12-08 — [Brandon Jeffs Matt Texeira Building the Talent Machine](https://www.youtube.com/watch?v=G6YU5GGFiM0)
+### 2026-12-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=G6YU5GGFiM0)
+Komodo Health's TA leader argues not every recruiter needs to be an AI builder: name the career tracks (talent engineering, delivery, operations) and say which one the business needs now, why an internal app got low adherence, the efficiency tax and liability of vibe coded tools versus buying, surveying every candidate who reaches panel stage (candidate NPS 82% against a 70% target), and a 60 day new hire impact check instead of quality of hire.
+Company: Komodo Health (Matt Texeira, Senior Director of Global Talent Acquisition)
+Tags: ta leadership, building ai tools, recruiter career growth, candidate experience, recruiting metrics, hiring manager alignment, rec tech, ai governance, recruiting operations
 File: `transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md`
 
 ### 2026-10-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xY2OLbPRskw)
@@ -2185,13 +2191,22 @@ File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-se
 
 ## PromptMates (81 episodes)
 
-### 2026-12-09 — [How Model ML Hires with AI Agents](https://www.youtube.com/watch?v=803MaEktkVI)
-File: `transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md`
-
-### 2026-12-09 — [AI for Recruiter Enablement](https://www.youtube.com/watch?v=K-UvNCEiQlM)
+### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=K-UvNCEiQlM)
+Grafana Labs' VP of TA demos the tools he built with Claude on Greenhouse and BrightHire data: coaching hiring managers one to one from their last 12 interviews, checking interviews against the ideal candidate profile, Slack agents that flag scorecards under 20 words, an eight-area recruiter score with coaching report, an attrition predictor that triggers confidential sourcing, and a recruiter portal with competitor battle cards. Opens with a Juicebox Blends demo; Juicebox sponsored.
+Company: Grafana Labs (Shane Hicks, VP Global Talent Acquisition; sponsor demo by David Paffenholz, Juicebox)
+Tags: recruiting enablement, interviewer training, recruiting metrics, building ai tools, claude code, scorecards, hiring manager alignment, talent intelligence, ai interview notes, recruiting operations
 File: `transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md`
 
-### 2026-12-07 — [2027 Hiring Predictions & AI Agents | Dan McCarthy (Zapier Senior Talent Engineer)](https://www.youtube.com/watch?v=UJJG7lRYA28)
+### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=803MaEktkVI)
+Bonus show co-hosted with Jack & Jill: Model ML's talent lead on agentic job intake, pointing a sourcing agent at requisitions before jobs open, mapping employee networks for referrals at scale, planning backwards from UK notice periods, and why he would hire a recruiter who can build over one with a big network; plus Jack & Jill's own startup hiring report (big tech losing close to seven people to startups for each one back) and the a16z upside down recruiting article. Vendor partnered.
+Company: Model ML and Jack & Jill (Tom Russell-Hughes, Talent, Model ML; Joe Leggat, Founding Talent Operator, Jack & Jill, co-host and partner)
+Tags: ai agents, ai sourcing, startup hiring, talent market data, building ai tools, human-ai collaboration, rec tech, recruiting operations, talent mapping
+File: `transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md`
+
+### 2026-12-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=UJJG7lRYA28)
+Clip from the 19 Nov 2026 San Francisco live show: Zapier's Dan McCarthy and the PromptMates co-founders give 2027 predictions on junior recruiters, a ratio of one talent engineer for every 10 or 20 recruiters, inbound getting worse and friction as the response, candidate agents with their own inbox, and the hardest roles to hire (top account executives, and roles that do not exist yet).
+Company: Zapier (Dan McCarthy, Senior Talent Engineer; hosts Joe Atkinson and Jason Miller)
+Tags: ai strategy, ai agents, candidate ai tools, inbound recruiting, candidate fraud, early career talent, gtm hiring, building ai tools, recruiter career growth, human-ai collaboration
 File: `transcripts/PromptMates/2026-12-07-2027-hiring-predictions-ai-agents-dan-mccarthy-zapier-senior-talent-engineer.md`
 
 ### 2026-12-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-0MM0PwhsQI)
@@ -2664,13 +2679,22 @@ File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.m
 
 ## Recruiting Future (317 episodes)
 
-### 2026-12-11 — [EP 846: Are You Getting Real Value From AI?](https://www.youtube.com/watch?v=1XPQcbVAYb4)
+### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1XPQcbVAYb4)
+AI advisor and former HR leader Johannes Sundlo on what the few organisations ahead on AI do differently: state the why (one client's goal is a 30 hour week), find where value is created and remove what slows it (a sales team dictating CRM admin in the car to gain two more meetings a week), offer two or three approved models, and treat lack of knowledge as the main barrier; plus his warning that HR will be bypassed unless it learns the tools.
+Company: FullStack HR (Johannes Sundlo, AI advisor and newsletter author)
+Tags: ai strategy, ai upskilling, ai governance, human-ai collaboration, building ai tools, ta leadership, rec tech
 File: `transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md`
 
-### 2026-12-10 — [Round Up November 2026](https://www.youtube.com/watch?v=JfzDOtREKLo)
+### 2026-12-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=JfzDOtREKLo)
+Matt Alder and TA leader Matt Buckland review five November episodes: live exercises and asking candidates to show the prompts behind a take-home test, why telling candidates which AI use is allowed beats banning it, trust in hiring and a single public statement of how you use AI, not treating every applicant as a fraud suspect, and the unanswered question of what TA teams do with time AI frees up before finance takes the headcount.
+Company: Recruiting Future (host Matt Alder; co-host Matt Buckland, TA leader)
+Tags: take-home assessments, work trials, interview cheating, candidate fraud, ai governance, candidate ai tools, recruiter productivity, candidate experience, hiring manager alignment, ai upskilling
 File: `transcripts/Recruiting Future/2026-12-10-round-up-november-2026.md`
 
-### 2026-12-09 — [Ep 845: Is AI Driving Bad Hiring Decisions?](https://www.youtube.com/watch?v=3fQadCs5woE)
+### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3fQadCs5woE)
+Assessment psychologist Charles Handler argues the first risk of unvalidated AI hiring tools is hiring the wrong person, not only bias: his five categories of vendor AI use with risk rising once the AI scores or ranks, three pillars (job related, measured well, fair), the documentation and explainability questions to ask vendors, his 575 vendor database rebuilt with Claude, and vendors using AI as their scientist. Sponsored by Maki, an AI interview vendor.
+Company: Rocket-Hire (Charles Handler, President and Founder; sponsor Maki)
+Tags: ai governance, ai bias, ai screening, ai interviewing, rec tech, quality of hire, ai agents, building ai tools
 File: `transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md`
 
 ### 2026-12-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BsCE77MujvA)
@@ -4687,7 +4711,10 @@ File: `transcripts/Recruiting Roadshow/2026-04-02-what-great-recruiters-do-diffe
 
 ## The Debrief (12 episodes)
 
-### 2026-12-09 — [Is Quality of Hire Garbage? What Happens When You Stop Measuring It | The Debrief](https://www.youtube.com/watch?v=I-WNrZuhGDY)
+### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=I-WNrZuhGDY)
+Toast's Jeff Moore debates the three hosts on whether quality of hire can be measured: why a single score is useless, unmatched new hire and manager surveys, Zapier's weighted model checked at 30, 90 and 180 days, coachable gaps from interviews that never reached onboarding, new managers' reports performing lower early on, and starting with interviewer quality and role clarity. Cites Leadership IQ (46% of new hires fail within 18 months).
+Company: Toast (Jeff Moore; panel hosts Tracy St. Dic of Zapier, Chris Abbass, Ben Sesser)
+Tags: quality of hire, recruiting metrics, onboarding, interviewer training, structured interviewing, hiring manager alignment, ta leadership, recruiting operations
 File: `transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md`
 
 ### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PhqO09TL9CA)

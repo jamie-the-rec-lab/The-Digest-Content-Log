@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Tom Russell-Hughes, who leads talent at Model ML, a YC backed AI business for financial services, and previously built Airwallex's EMEA team. He is joined by Joe Leggat, Founding Talent Operator at Jack & Jill and formerly at Klarna. The show is co-hosted with Jack & Jill, whose agent Jill is the product Russell-Hughes uses and praises, so treat product claims as vendor and customer views.  ·  **Show:** PromptMates, 09 Dec 2026
+**Tags:** ai agents, ai sourcing, startup hiring, talent market data, building ai tools, human-ai collaboration, rec tech, recruiting operations, talent mapping
+
+**When to use this:** You are building a recruiting function at a fast-growing startup and deciding where agents fit, and whether your next recruiter should be a builder or a networker.
+
+**Big idea:** Russell-Hughes argues agents only speed up a function that already has sound basics, because with bad context and bad data you are "just going to be fast in the wrong direction".
+
+**Frameworks & plays:**
+- Replace the intake form with an agent that reads the org design and job levelling framework and drafts the brief. Russell-Hughes says "we've moved away from form filling". Spend the meeting on why the role serves a growth objective or pain point, then have agents build rubrics around competency, craft, culture and conviction.
+- Point the sourcing agent at requisitions before jobs open, so sourcing starts a month or two ahead. His wording is "We have Jill reading requisitions rather than new jobs".
+- Map employees' academic and professional networks to find who can reach a target person or company. He calls it "referrals on mass" and says it works best for similar profiles from target schools, investment banks and consulting firms.
+- Beat long UK notice periods by planning backwards. Take the date the person must be in seat and reverse it by 60 to 90 days plus your time to hire.
+- Use agents to create space. The best advice he was given was "You've got to stop, you've got to create space", and he now directs agents at whatever stops him doing more of what he does well.
+- Judge recruiters on tactics and technologies as well as sourcing, screening, systems and stakeholder management.
+
+**Data & benchmarks:**
+- Jack & Jill's State of Startup Hiring 2026 report draws on conversations with what Leggat variously calls 400,000 and 450,000 candidates on its own platform. He says big tech loses close to seven people to startups for each one going the other way. This is the vendor's own data.
+- The same report found growth, learning and ownership ahead of pay as the reason to move, as summarised by host Joe Atkinson.
+- Atkinson quoted an Andreessen Horowitz article on how Cursor scaled from 20 to 250 people by swarming named individuals instead of opening roles.
+- Leggat says a startup that once took about six years to scale can now do it in 18 months.
+
+**Contrarian take:**
+- Russell-Hughes wrote in the prep notes that he would hire "a recruiter who can build over a recruiter with a big network", because "sourcing has kind of become table stakes". Atkinson disagreed, saying building can be taught but years of relationships cannot, and Russell-Hughes partly conceded.
+- Russell-Hughes called the hire first, define the job later model "a probationary nightmare". He also said a Jack & Jill engineer asked him "Why do you need an ATS?"
+
+**Steal this (do tomorrow):**
+- For your next senior UK hire, work back from the start date by notice period plus time to hire and open sourcing on that day.
+- List the people you could message tomorrow and get a reply from. Leggat's test is that this, not follower count, is your network.
+<!--/SUMMARY-->
+
 # How Model ML Hires with AI Agents
 
 - **Podcast:** PromptMates

@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-13",
+ "build": "digest/builds/2026-12-14.html",
+ "sources": {
+  "Brainfood, Talent Ops & Workflow Automation": "library/podcasts/transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md",
+  "PromptMates Live, AI for Recruiter Enablement": "library/podcasts/transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md",
+  "PromptMates Live, How Model ML Hires with AI Agents": "library/podcasts/transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md",
+  "Recruiting Future, Is AI Driving Bad Hiring Decisions?": "library/podcasts/transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md",
+  "The Debrief, Is Quality of Hire Garbage?": "library/podcasts/transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md",
+  "Building the Talent Machine, Brandon Jeffs and Matt Texeira": "library/podcasts/transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md",
+  "TA Unboxed, How candidates can game your hiring system": "library/newsletters/transcripts/TA Unboxed/2026-12-11-how-candidates-can-game-your-hiring-system.md",
+  "RecOps Roundup, Week of December 7th, 2026": "library/newsletters/transcripts/RecOps Collective/2026-12-11-week-of-december-7th-2026.md",
+  "PromptMates Newsletter, Can a ChatGPT chat be a hiring record?": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-07-can-a-chatgpt-chat-be-a-hiring-record.md",
+  "REC, KPMG and REC UK Report on Jobs, December 2026": "library/reports/transcripts/REC/2026-12-07-report-on-jobs-december-2026.md",
+  "ManpowerGroup, Employment Outlook Survey, Q1 2027": "library/reports/transcripts/ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md",
+  "Greenhouse, 2026 Future of Hiring Employer Report": "library/reports/transcripts/Greenhouse/2026-11-19-future-of-hiring-employer-report-2026.md",
+  "Ashby, People Workflows": "library/news/transcripts/Ashby/2026-12-08-people-workflows.md",
+  "How I AI, Who's actually using AI at work? Ask Claude Code": "library/tech/transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md",
+  "AI & I, Is AI a Bubble?": "library/tech/transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md",
+  "EEOC, final rule": "library/news/transcripts/EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md"
+ }
+}

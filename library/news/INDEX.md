@@ -11,7 +11,13 @@ Company: Anthropic
 Tags: market news, human-ai collaboration, automation, ai agents, us
 File: `transcripts/Anthropic/2026-11-23-working-with-ai.md`
 
-## Ashby (1 episodes)
+## Ashby (2 episodes)
+
+### 2026-12-08 — [Automate new-hire onboarding with People Workflows](https://www.ashbyhq.com/product-updates/people-workflows)
+Ashby released People Workflows (8 Dec 2026), a paid add-on that automates new-hire onboarding and other employee lifecycle workflows inside Ashby: a candidate who signs an offer syncs over as a new hire with role, department, location, hiring manager and start date in place, each new hire gets a welcome portal with a task list, and onboarding and recruiting data can be combined in one report; generally available on Foundations, Legacy Plus, Plus and Enterprise plans, no price given
+Company: Ashby
+Tags: product launch, ats, integrations, automation, analytics, candidate experience
+File: `transcripts/Ashby/2026-12-08-people-workflows.md`
 
 ### 2026-09-09 — [Ashby One London product keynote: Scheduled Agents, WhatsApp, MCP and more](https://www.ashbyhq.com/ashby-one/2026/london/product-keynote)
 Ashby One London product keynote announced Scheduled Agents, WhatsApp messaging, Agentic Scheduling, Ashby MCP and AI notetaker recording sharing, with EMEA revenue up nearly 144%

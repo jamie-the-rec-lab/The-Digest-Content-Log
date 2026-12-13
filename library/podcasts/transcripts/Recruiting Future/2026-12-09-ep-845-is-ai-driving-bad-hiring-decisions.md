@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Charles Handler, President and Founder of Rocket-Hire, an industrial-organizational psychologist who has tracked and classified hiring technology vendors for more than 20 years. He advises employers and startups on assessment for a living, so he has an interest in the argument that buyers need science. The episode is sponsored by Maki, an AI interview vendor.  ·  **Show:** Recruiting Future, 09 Dec 2026
+**Tags:** ai governance, ai bias, ai screening, ai interviewing, rec tech, quality of hire, ai agents, building ai tools
+
+**When to use this:** You are about to buy, or already use, a tool that scores, ranks or interviews candidates with AI and need to know what evidence to ask the vendor for.
+
+**Big idea:** Handler's case is that the first risk of an unvalidated hiring tool is commercial, because "Ultimately, the risk is not hiring the right person for the job", and that passing a bias ratio does not show the tool works.
+
+**Frameworks & plays:**
+- Sort any vendor's use of AI into Handler's five categories. The workhorse helps build things, the vessel delivers content as a chatbot or avatar, and the creator generates questions or assessments. Risk rises sharply once the AI makes a judgement by scoring or ranking people, and is highest when an agent runs the whole process autonomously.
+- Treat anything that collects a signal from an applicant as an assessment, including the CV and AI matching of a CV to a job description.
+- Hold every tool to his three pillars, which are job related, measured well and fair.
+- Ask for technical documentation showing how the tool was built and what outcomes it has achieved fairly. He says "there's a lot of crickets" when buyers ask.
+- Ask how the vendor verified what the job requires, and whether it is only pulling skills from a job description.
+- Ask how scores are generated. If the answer is that proprietary AI knows how, Handler says that "should be a little scary".
+- Validate after purchase by comparing the tool's scores with job performance and turnover.
+
+**Data & benchmarks:**
+- Handler's vendor database has grown from 28 vendors in 2003 to about 250 during COVID and 575 now. He says he trained Claude over a couple of months to classify vendors against his schemas.
+- In his high risk category, he says "only like 20% are using science". This is his own classification and an approximate figure.
+- At HR Tech this year he says five or six vendors with ranking and matching tools told him they use AI as their scientist, which he had not heard before.
+
+**Contrarian take:**
+- Handler argues the bias debate is too narrow: "The ratio does not tell you everything. If you just go off of that, you're checking a box".
+- He notes that in the US the vendor has carried no accountability and the user has carried all of it, and expects the EU AI Act and US state laws to change that within two years. This is his prediction.
+
+**Steal this (do tomorrow):**
+- Email your screening or interview vendor and ask for the technical documentation and validation evidence behind its scores.
+- List every tool in your process that ranks or scores candidates and mark which ones have ever been checked against hiring outcomes.
+<!--/SUMMARY-->
+
 # Ep 845: Is AI Driving Bad Hiring Decisions?
 
 - **Podcast:** Recruiting Future

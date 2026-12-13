@@ -1,0 +1,689 @@
+{
+ "date": "2026-12-13",
+ "collections": {
+  "podcasts": {
+   "10x Recruiting": 0,
+   "Brainfood": 1,
+   "Building the Talent Machine": 1,
+   "Offer Accepted": 0,
+   "PromptMates": 3,
+   "Recruiting Future": 3,
+   "Recruiting Roadshow": 0,
+   "The Debrief": 1
+  },
+  "newsletters": {
+   "Ashby Community": 0,
+   "Data Driven Recruiter": 0,
+   "Full Stack Recruiter": 0,
+   "Gem Newsletter": 0,
+   "PromptMates Newsletter": 1,
+   "RecOps Collective": 1,
+   "Remade.md": 0,
+   "TA Unboxed": 2
+  },
+  "tech": {
+   "AI & I": 1,
+   "How I AI": 3,
+   "Lenny's Podcast": 0,
+   "AI For Humans": 1
+  },
+  "reports": {
+   "REC": 2,
+   "Bullhorn": 1,
+   "ManpowerGroup": 1,
+   "Greenhouse": 2
+  },
+  "news": {
+   "EEOC": 1,
+   "Ashby": 1
+  }
+ },
+ "reports": [
+  {
+   "name": "KPMG and REC, UK Report on Jobs December 2026 (November data)",
+   "extraction": "partial",
+   "url": "https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html",
+   "path": "REC/2026-12-07-report-on-jobs-december-2026.md",
+   "date": "2026-12-07",
+   "reason": "press release only; index values and full report are subscription-only via S&P Global"
+  },
+  {
+   "name": "REC JobsOutlook, August to October 2026",
+   "extraction": "partial",
+   "url": "https://www.onrec.com/node/130480",
+   "path": "REC/2026-11-27-jobsoutlook-november-2026.md",
+   "date": "2026-11-27",
+   "reason": "press release as republished by Onrec; REC original and full report not found; sample size not held; date is the Onrec page date"
+  },
+  {
+   "name": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+   "extraction": "full",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026",
+   "path": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "ManpowerGroup Employment Outlook Survey, Q1 2027",
+   "extraction": "partial",
+   "url": "https://www.prnewswire.com/news-releases/global-hiring-optimism-grows-as-employers-look-ahead-to-2027-302959859.html",
+   "path": "ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md",
+   "date": "2026-12-08",
+   "reason": "global press release plus Onrec UK coverage; full report with country and sector tables not captured (bot check / 403 on ManpowerGroup sites)"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Employer Report",
+   "extraction": "partial",
+   "url": "https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications",
+   "path": "Greenhouse/2026-11-19-future-of-hiring-employer-report-2026.md",
+   "date": "2026-11-19",
+   "reason": "US and UK/Ireland press releases and Greenhouse blog only; the report itself is behind a form"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Candidate Report",
+   "extraction": "partial",
+   "url": "https://www.greenhouse.com/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search",
+   "path": "Greenhouse/2026-10-20-future-of-hiring-candidate-report-2026.md",
+   "date": "2026-10-20",
+   "reason": "US press release only; the report itself not captured"
+  }
+ ],
+ "to_grab": [
+  {
+   "name": "iCIMS December 2026 Workforce Report",
+   "url": "https://77600727.flowpaper.com/ICIMSMonthlyInsightsDec2026FINAL/",
+   "reason": "blocked: flipbook pages are images with no readable text, PDF address returned 404, no press release found; nothing stored"
+  },
+  {
+   "name": "KPMG and REC UK Report on Jobs December 2026",
+   "url": "https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html",
+   "reason": "partial: press release only, full data subscription-only (permanent gate)"
+  },
+  {
+   "name": "REC JobsOutlook August to October 2026",
+   "url": "https://www.onrec.com/node/130480",
+   "reason": "partial: Onrec republish only, REC original not found, sample size not held"
+  },
+  {
+   "name": "ManpowerGroup Employment Outlook Survey Q1 2027",
+   "url": "https://www.prnewswire.com/news-releases/global-hiring-optimism-grows-as-employers-look-ahead-to-2027-302959859.html",
+   "reason": "partial: press release plus UK coverage; full report not captured (bot check / 403)"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Employer Report",
+   "url": "https://www.greenhouse.com/blog/conversational-ai-candidate-pipeline",
+   "reason": "partial: press releases and blog; report behind a form"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Candidate Report",
+   "url": "https://www.greenhouse.com/blog/good-ai-interview-screening",
+   "reason": "partial: US press release only"
+  },
+  {
+   "name": "Greenhouse The Hire Standard, fall 2026 edition",
+   "url": "https://www.greenhouse.com/recruiting-benchmarks",
+   "reason": "not ingested: no publish date on the page so the window could not be confirmed; report behind a form"
+  },
+  {
+   "name": "Gartner 2026 Benchmarks to Manage the Recruiting Function",
+   "url": "https://www.gartner.com/en/documents/8658997",
+   "reason": "client-only document, seen in search only, not fetched"
+  }
+ ],
+ "index": {
+  "podcasts": {
+   "items": 794,
+   "missing": 0,
+   "blocks": 206,
+   "warnings": []
+  },
+  "tech": {
+   "items": 269,
+   "missing": 0,
+   "blocks": 109,
+   "warnings": []
+  },
+  "newsletters": {
+   "items": 106,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  },
+  "reports": {
+   "items": 109,
+   "missing": 0,
+   "blocks": 2,
+   "warnings": []
+  },
+  "news": {
+   "items": 22,
+   "missing": 0,
+   "blocks": 1,
+   "warnings": []
+  },
+  "adhoc": {
+   "items": 2,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  }
+ },
+ "zero_returns": [],
+ "sources_with_nothing_new": [
+  "10x Recruiting",
+  "Offer Accepted",
+  "Recruiting Roadshow",
+  "Lenny's Podcast",
+  "Ashby Community",
+  "Data Driven Recruiter",
+  "Full Stack Recruiter",
+  "Gem Newsletter",
+  "Remade.md"
+ ],
+ "launches_swept": true,
+ "launch_sweep": {
+  "ran": true,
+  "vendors_read": 13,
+  "vendors_read_names": [
+   "Ashby",
+   "Greenhouse",
+   "Metaview",
+   "Teamtailor",
+   "Gem",
+   "Pinpoint",
+   "Juicebox",
+   "Pin",
+   "Jack & Jill",
+   "Eightfold",
+   "iCIMS",
+   "hackajob",
+   "Workday"
+  ],
+  "vendors_unreadable": [
+   {
+    "vendor": "Lever",
+    "reason": "HTTP 401 on the release notes section. Permanent refusal, not retried."
+   },
+   {
+    "vendor": "SmartRecruiters",
+    "reason": "HTTP 403 with a bot check ('Please enable JS and disable any ad blocker'). Permanent refusal, not retried."
+   },
+   {
+    "vendor": "First.cx",
+    "reason": "Substack feed returns HTTP 404 and the publication is flagged by Substack ('Potential Violation of Substack's content guidelines'). Same as the last two sweeps."
+   },
+   {
+    "vendor": "Screenloop",
+    "reason": "Search-only vendor; one search returned nothing about Screenloop."
+   },
+   {
+    "vendor": "Nova",
+    "reason": "Search-only vendor (Nova by Dweet); one search returned nothing about it."
+   }
+  ],
+  "partly_read": [
+   {
+    "vendor": "Workable",
+    "note": "The help-centre release-notes article loads but only points to an in-app 'What's new' page that is JavaScript-built. Fell through to a search and to the Backstage news listing: the two newest posts readable there are dated 2026-08-05 and 2026-04-21. No December release found; cannot rule one out."
+   },
+   {
+    "vendor": "Eightfold",
+    "note": "The feed address serves the blog listing, not RSS, and the listing carries no dates. Dates were read from each post's own page metadata instead: the newest product post is 'Meet AI recruiting teammate', 2026-11-12, already seen on the 16 Nov run. Nothing newer."
+   },
+   {
+    "vendor": "Gem",
+    "note": "Blog listing has no dates. Its lead post is still 'Introducing GeMCP' (featured 16 Sep); no new product post sits above it."
+   },
+   {
+    "vendor": "iCIMS",
+    "note": "Seasonal page still reads 'Fall Release 2026'. No changed release name, no date on the page."
+   },
+   {
+    "vendor": "Pinpoint",
+    "note": "Feed is the developer API changelog only; newest entry 2026-11-19. Nothing since."
+   },
+   {
+    "vendor": "Ashby",
+    "note": "The product-updates page renders only its featured cards without JavaScript; the full list was read from the page's own RSS feed (/product-updates/feed.xml)."
+   }
+  ],
+  "material": [
+   {
+    "vendor": "Ashby",
+    "tier": "a",
+    "release": "People Workflows",
+    "date": "2026-12-08",
+    "url": "https://www.ashbyhq.com/product-updates/people-workflows",
+    "line": "Ashby released People Workflows, a paid add-on that automates new-hire onboarding and other employee lifecycle workflows inside Ashby, picking up from the signed offer with the candidate and offer data already in place.",
+    "quote": "Today, we're releasing People Workflows, an Ashby add-on that automates new-hire onboarding and other employee lifecycle workflows in Ashby.",
+    "more_quotes": [
+     "Because People Workflows is built directly into Ashby, there's no gap between recruiting and onboarding. Once a candidate signs their offer, they sync over as a new hire with their candidate and offer data already in place, including role, department, location, hiring manager, and start date.",
+     "People Workflows is generally available today as a paid add-on for Ashby customers on Foundations, Legacy Plus, Plus, and Enterprise plans.",
+     "Native integrations cover background check providers (Checkr, First Advantage, HireRight, Zinc, and Yardstik) and HRIS data syncs (ADP and BambooHR).",
+     "Each new hire also gets a welcome portal with their own task list, so they always know what to do next, both before and after their start date.",
+     "You can also combine onboarding and recruiting data in a single report."
+    ],
+    "why_material": "A net-new product from a tier A vendor, tagged 'Major Release' by Ashby: it takes Ashby past the offer into onboarding (workflow builder, scheduling, background-check and HRIS integrations, new-hire portal, reporting joined to recruiting data).",
+    "saved_page": "_state/evidence/launch-pages/Ashby-2026-12-08-people-workflows.md",
+    "caution": "Vendor's own announcement; the two customer quotes on the page are Ashby-selected and it gives no numbers. Paid add-on, generally available on Foundations, Legacy Plus, Plus and Enterprise plans; no price given. It is an onboarding product, so one step outside core recruiting. Ashby was the featured launch on 22 Nov (AI Interviewer) and is behind two tracked sources (Offer Accepted podcast, Ashby Community newsletter), so watch for overlap."
+   }
+  ],
+  "not_taken": [
+   {
+    "vendor": "Metaview",
+    "release": "December roundup: screen-sharing in Screening interviews, chat in the Application Review agent, recurring Sourcing agent searches with automatic outreach",
+    "date": "2026-12-09",
+    "url": "https://content.metaview.ai/december-referrals-outreach-analyst-agent/",
+    "why": "Monthly roundup. Its two headline items, Referrals and the Analyst agent, were featured on 7 Dec and 29 Nov. The rest are additions to existing agents, not a net-new product, and Metaview took a launch slot in each of the last two editions. Screen-sharing in Screening is the strongest of them if a second block is wanted; the page was not saved."
+   },
+   {
+    "vendor": "Ashby",
+    "release": "Smaller December updates: transcript search, offer controls and granular offer permissions, offer e-signature preview and version history, updated source filters",
+    "date": "2026-12-01 to 2026-12-11",
+    "url": "https://www.ashbyhq.com/product-updates/feed.xml",
+    "why": "Core updates and UI changes, read from feed titles and descriptions only."
+   },
+   {
+    "vendor": "Greenhouse",
+    "release": "Release Notes: November 2026 (Candidate Insights questions, Job Admin permissions, Analytics open beta additions, Voice AI tweaks, new partners)",
+    "date": "2026-11-30",
+    "url": "https://support.greenhouse.io/hc/en-us/articles/59061858959003-Release-Notes-November-2026",
+    "why": "No net-new product. Candidate Insights was already featured on 16 Sep; the rest are permissions, settings and integrations. No December notes yet."
+   },
+   {
+    "vendor": "Teamtailor",
+    "release": "Eight product news posts, 1 to 11 Dec (Connect divisions, unsubscribed-candidate filter, jobs list, shared departments, image library, custom fonts, lead page fields)",
+    "date": "2026-12-01 to 2026-12-11",
+    "url": "https://www.teamtailor.com/en/productnews/",
+    "why": "Minor improvements and UI changes. 'Search in your own words' (26 Nov, AI search in Quick navigation) is a feature inside an existing tool, also not taken."
+   },
+   {
+    "vendor": "Pin",
+    "release": "Meet the new company details view",
+    "date": "2026-12-07",
+    "url": "https://www.pin.com/blog/meet-the-new-company-details-view/",
+    "why": "UI change. Pin's Contacts page (30 Nov) likewise. Pin's Notetaker (18 Nov) was seen on 22 Nov and passed over then; still unfeatured and inside the window."
+   },
+   {
+    "vendor": "Juicebox",
+    "release": "No release since Blends in Juicebox Agents",
+    "date": "2026-11-19",
+    "url": "https://juicebox.ai/blog/introducing-blends-in-juicebox-agents",
+    "why": "Nothing new since 19 Nov. Blends (19 Nov) and Juicebox for Mobile (12 Nov) were seen and passed over on the 22 Nov and 16 Nov runs; both are unfeatured and still inside the 8 week window."
+   },
+   {
+    "vendor": "Jack & Jill",
+    "release": "No post since 'Introducing the next generation of Jill'",
+    "date": "2026-11-30",
+    "url": "https://www.jackandjill.ai/blog",
+    "why": "Already featured on 7 Dec. Nothing newer on the blog."
+   },
+   {
+    "vendor": "hackajob",
+    "release": "Archer raises $10m to make AI work for both sides of hiring",
+    "date": "2026-11-20",
+    "url": "https://hackajob.com/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring",
+    "why": "A funding round, not a product, capability or acquisition. Tier B. Date read from hackajob's blog listing; the post itself was not read."
+   },
+   {
+    "vendor": "Workday",
+    "release": "Talent Acquisition Agent in early access",
+    "date": "2026-10-13",
+    "url": "https://blog.workday.com/en-us/talent-acquisition-agent.html",
+    "why": "Published 13 Oct, outside the 8 week window (which opens 18 Oct), early access only, tier B."
+   },
+   {
+    "vendor": "Eightfold",
+    "release": "Meet AI recruiting teammate",
+    "date": "2026-11-12",
+    "url": "https://eightfold.ai/blog/meet-ai-recruiting-teammate/",
+    "why": "Seen and left out on the 16 Nov run as a preview. Nothing newer. Tier B."
+   }
+  ]
+ },
+ "ai_news": "EEOC Approves Final Rule Rescinding Uniform Guidelines on Employee Selection Procedures",
+ "ai_news_detail": {
+  "source": "EEOC (U.S. Equal Employment Opportunity Commission)",
+  "date_published": "2026-12-08",
+  "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+  "path": "library/news/transcripts/EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md",
+  "second_source": {
+   "name": "DirectEmployers Association, DE Compliance News, 9 December 2026",
+   "url": "https://directemployers.org/2026/12/09/eeoc-rescinds-ugesp-final-rule/",
+   "confirms": "The date (8 December 2026), the 2-1 vote, the scope (selection standards including the four-fifths rule and validation requirements removed; recordkeeping kept), and the effective date (30 days after Federal Register publication, none announced). A third source, Littler (9 December 2026, https://www.littler.com/news-analysis/asap/eeoc-rescinds-eeo-reporting-requirements), confirms the vote and adds that the rule text is not yet public. Both are saved in full in the same file."
+  },
+  "why": "The biggest thing a US recruiter needs to know this week: the federal rulebook for judging whether a hiring test, assessment or screening step has adverse impact (the four-fifths rule and validation standards, in place since 1978) is being withdrawn. Those are the standards employers and vendors have leaned on to defend assessments and AI screening tools. The practical line: nothing has to change yet, the liability has not gone away, keep your records and validation evidence, and state and city bias-audit rules (New York City, Colorado, Illinois, California) still apply. No general AI release of the week came close for this reader.",
+  "caveat": "US only. It is a hiring regulation story, not an AI-specific one: the EEOC release never mentions AI, and the AI hiring tools link is DirectEmployers' advice, so attribute it. Approved but not in effect: 30 days after Federal Register publication, no date given, and per Littler the rule text was not public on 9 December. Do not say the four-fifths rule is 'abolished' or that disparate impact is gone: Title VII liability, recordkeeping and state and city rules are unchanged. The dissenting commissioner is not named in the saved pages for this vote (a search summary named Kalpana Kotagal; not verified in the file, so do not print it). The EEOC also voted the same day to end EEO-1 reporting (in the Littler and DirectEmployers text) which is a separate rule.",
+  "also_considered": [
+   {
+    "what": "Runner-up general AI story: ARC Prize 2026 results. Four teams passed 85% on the private ARC-AGI-2 test, earning the first grand prize (reported via The Neuron digest of 7 December 2026; primary page not fetched by this helper, figures unverified).",
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "why_not": "A benchmark milestone, no change to how a recruiter works. Usable only as a general 'in the world of AI' line, and only after the primary page is read."
+   },
+   {
+    "what": "Runner-up general AI story: OpenAI says one of its models disproved the smooth four-dimensional generalized Poincare conjecture; results still need independent review (Nature news, via The Neuron digest of 7 December 2026; primary page not fetched, unverified).",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "why_not": "A research claim awaiting review, not relevant to hiring. General AI line at most, with the 'claims' and 'not yet reviewed' wording kept."
+   },
+   {
+    "what": "Australia: the Privacy Act duty to disclose automated decision-making in privacy policies (APP 1.7 to 1.9) started on 10 December 2026, and commentary flags recruitment screening and candidate ranking tools as in scope (date and scope from search summaries of OAIC and law firm pages; OAIC page returned 403, not read).",
+    "url": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
+    "why_not": "Genuinely about AI in hiring, but Australia is outside the readership (UK, US, English-speaking Europe) and the regulator's page could not be fetched, so it is unverified."
+   },
+   {
+    "what": "OECD, The Employment Impact of AI: 2026 surveys of more than 8,000 employers and 22,000 workers, released 1 December 2026 (per People Matters, 2 December 2026).",
+    "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+    "why_not": "Published the week before (1 December), close in theme to last week's Anthropic pick, and a research report, which the reports helper owns. Worth a look by the editor if reports are thin; nothing from it was verified against the OECD page here."
+   },
+   {
+    "what": "The Neuron daily digest, 8 December 2026: Cohere Transcribe 2, ElevenLabs Flows video editing, WPP ad forecast and similar.",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+    "why_not": "No major model or product release this week that a recruiter would actually use."
+   }
+  ]
+ },
+ "key_points": "see evidence_files",
+ "evidence_files": [
+  "_state/evidence/podcasts.json",
+  "_state/evidence/tech.json",
+  "_state/evidence/newsletters.json",
+  "_state/evidence/reports.json",
+  "_state/evidence/launches.json",
+  "_state/evidence/news.json"
+ ],
+ "problems": [
+  {
+   "phase": 1,
+   "source": "Recruiting Future",
+   "what": "The fetcher saved 'EP 844 What AI Is Really Doing In Recruiting' (video sFua-mYgnFo, dated 2026-12-04) as new. It is a second upload of the episode already held and summarised as Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md (video BsCE77MujvA): different video id, same 32:50 duration, 96% of five-word sequences shared. Removed the new file as a true duplicate, so the fetcher logged 4 saved for this show and 3 are kept. Because the fetcher dedupes by title, it will fetch this upload again next week unless the fetcher is changed.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "PromptMates",
+   "what": "'2027 Hiring Predictions & AI Agents | Dan McCarthy' is a clip of the 19 Nov 2026 San Francisco live show already held as PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md. Kept and summarised as a clip, following the two earlier clips from the same show; flagged in the item notes.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Brainfood",
+   "what": "Ep422's saved episode description is cut off and names no guests. Panellist names and employers were taken from spoken introductions in auto-captions, so spellings (for example Casey's employer, captioned 'Communda') are unverified. Jamie Lyons is himself one of the panellists.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "Building the Talent Machine",
+   "what": "The new episode's YouTube title is only 'Brandon Jeffs Matt Texeira Building the Talent Machine', with no episode number or topic. The clean title is recorded as the two names; a headline needs writing by the editor.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "check_summaries.py",
+   "what": "Two of this run's nine new blocks were first flagged 'plays are generic' (Model ML, Building the Talent Machine); both were tightened with verbatim quotes and now pass. The check still reports 28 older blocks with problems across the library, none from this run.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Lenny's Podcast",
+   "what": "Fetcher re-saved a video already held because it was retitled: 19qrLchbQEc (Rob Snyder, now titled 'How to find product-market fit (but, actually)'). Matched by video id to the held 2026-10-25 file; duplicate deleted. Recurring fault: the fetcher dedupes by title, not video id.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "How I AI",
+   "what": "Fetcher re-saved a video already held because it was retitled: ZDpP7JXPlhc ('Token fraud is here and it's BAD'). Matched by video id to the held 2026-11-16 file; duplicate deleted. Same recurring fault.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Lenny's Podcast",
+   "what": "NEW retitle this week: Xa6rrKzNTIg, held as 2026-12-06 'Inside tech's fastest-growing role: why everyone is hiring forward deployed engineers', is now titled on YouTube 'We're entering the era of generalists | Inside tech's next wave'. Fetched again as if new; duplicate deleted, the held file and its summary kept unchanged. So Lenny's Podcast has no genuinely new episode this week. The held file still carries the old title: if this episode is featured, the editor should be aware the live YouTube title differs.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "fetch_transcripts.py",
+   "what": "The script counted 7 saves across How I AI and Lenny's Podcast, of which 3 were duplicates, so run-events.jsonl overstates new saves for those two shows (How I AI 4 logged, 3 real; Lenny's Podcast 2 logged, 0 real). Those two shows were not rerun to 'nothing new saves' because every rerun re-fetches the same three duplicates; their first pass completed with no failures and reached already-held episodes. AI & I and AI For Humans were rerun and saved nothing further.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "check_summaries.py tech",
+   "what": "Three older files, not from this run, are flagged 'figure not in the transcript': Lenny's Podcast 2026-07-26 why-ai-is-going-vertical-again (4.5), How I AI 2026-11-16 how-i-fight-token-fraud-as-an-ai-founder (5.5), AI For Humans 2026-08-10 the-optimistic-case-for-ai-from-an-ai (16000, 173, 22, 25). Left untouched: outside this run's files and fixing them means rereading each transcript. This run's five new blocks pass.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "captions",
+   "what": "Captions garble names in several new transcripts (AI & I speaker and company names; 'Opus 55' for Opus 5.5; auto captions on the How I AI GPT-6.3 review). Names and model numbers in summaries and here follow the episode descriptions. In AI & I the intro gives the GDP figure as '3 and 12%' while the speaker later says '3 and a half%'; the speaker's own wording was used.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "RecOps Collective",
+   "what": "The 2026-12-11 issue contradicts itself on the awards' history ('inaugural ROCAs', 'second-ever ROCAS', a winner 'two years running') and says it is sponsor-free while four award categories are presented by vendors. Saved as sent with a note in the file; do not state which year of the awards this is.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "TA Unboxed",
+   "what": "Both new issues are sponsored by Metaview, and the 2026-12-08 essay praises Metaview Referrals in its own text. Flagged in the files and in the evidence so it is not repeated as independent comment.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Gem Newsletter",
+   "what": "No Gem Newsletter issue found in 14 days and none has ever been saved since it was added on 4 November 2026. Not a failure of the search call; recorded so it can be checked whether the subscription is delivering.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "iCIMS December 2026 Workforce Report",
+   "what": "Report is live but could not be read (image-only flipbook, PDF 404). Blocked, nothing stored, added to _TO_GRAB.md.",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "ManpowerGroup MEOS Q1 2027",
+   "what": "Full report not reachable (bot check and 403). Saved as partial from the global press release; UK figures are from Onrec coverage, a secondary source, and are labelled as such in the file.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "REC JobsOutlook August-October 2026",
+   "what": "Decision: ingested as partial from the Onrec republish and dated 2026-11-27, the Onrec page date, because the REC original was not found. Sample size for this edition is not held and must not be quoted.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Greenhouse The Hire Standard fall 2026",
+   "what": "Decision: not ingested because no publish date could be established; flagged in _TO_GRAB.md. Its figures appear only as cited inside the Greenhouse employer report press releases.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Greenhouse Future of Hiring reports",
+   "what": "Decision: both ingested as partial from Greenhouse press releases (stated samples of 1,347 and 2,800+). Vendor sells Voice AI, the product its findings favour; flagged in the files and TSV lines. Press releases report US and UK/Ireland separately, so figures must not be mixed.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "SIA | Bullhorn Staffing Indicator 8 December",
+   "what": "Source inconsistency: Office/Clerical week-on-week change is -17.3% in the table and 17.6% in the text. Both kept as published. Week-on-week falls are a Thanksgiving effect.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "launch sweep",
+   "what": "Five of 19 vendors unreadable: Lever (HTTP 401), SmartRecruiters (HTTP 403, bot check), First.cx (feed 404), Screenloop and Nova (search found nothing). Same five as 7 Dec. None retried.",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "Workable",
+   "what": "Release notes live in a JavaScript-built in-app page. Read only through a search and the Backstage news listing, which showed nothing newer than August.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "Eightfold",
+   "what": "The feed address in config/sources.yaml no longer serves RSS; it serves the undated blog listing. Dates had to be read from each post's page. The config needs a new address.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "Ashby",
+   "what": "config/sources.yaml points at the product-updates page, which shows only featured cards without JavaScript and did not list People Workflows. The full dated list is at https://www.ashbyhq.com/product-updates/feed.xml, which is what this sweep read. Worth switching the config to it.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "launch sweep",
+   "what": "One material release found: Ashby People Workflows (8 Dec). Its page is saved to _state/evidence/launch-pages/, not library/news, which is filled only if Phase 2 features it.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "MarketingProfs AI Update 11 December 2026",
+   "what": "Weekly AI roundup returned 403; not retried, other roundups used instead.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "OAIC",
+   "what": "Media release on the Australian automated decision-making transparency rule returned 403; the item is listed in also_considered as unverified and was not picked.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "EEOC",
+   "what": "The page fetcher summarised instead of returning full text, so the three pages were downloaded directly and the text extracted from the HTML. The final rule text itself is not public yet (per Littler), so only the announcement was read.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "AI news scan",
+   "what": "Picked a US hiring regulation item (EEOC withdrawing the four-fifths rule and validation standards) as the AI news item although the EEOC release does not mention AI; the AI hiring tools link is from the second source. Chosen because it is the week's most consequential development for anyone using assessments or AI screening in the US and no general AI release cleared the bar. The editor may prefer to place it as regulation news rather than under an AI label.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 0,
+   "source": "reconcile",
+   "what": "No pending-review.json: Version 12 (site PR #56) was merged on 7 December in a session with Jamie, so there was nothing to reconcile. No open pull requests on the site repo.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "Brainfood",
+   "what": "Featured Brainfood Ep422 although Jamie is himself a panellist: it is the newest episode, the content is practical, and leaving it out because he is on it seemed the stranger call. Title trimmed to \"Talent Ops & Workflow Automation\" because YouTube cuts it off after \": Reviewing\". No guest line and no surnames printed, since the description names nobody and captions are unverified.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "Building the Talent Machine",
+   "what": "The 8 December episode has no topic in its YouTube title, so the page shows \"Brandon Jeffs and Matt Texeira\" instead of an invented headline.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "Recruiting Future",
+   "what": "Featured Ep 845 (Charles Handler, 9 Dec). Left out Ep 846 (11 Dec, general HR and business, little for recruiters) and the November round up (commentary on episodes already featured). The Ep 844 re-upload was removed as a duplicate.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "PromptMates",
+   "what": "Featured both 9 December live shows (Grafana Labs, Model ML). The Model ML show is a Jack & Jill partnership, and the bullets say so. Left out the 7 December clip: it is a segment of the 19 November live show.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "The Debrief",
+   "what": "No guest line: the description names Jeff Moore (Toast) but gives no job title, and the show is a panel.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "TA Unboxed",
+   "what": "Featured the newer issue (11 Dec). The 8 Dec issue on referrals was left out: older, and it praises its sponsor Metaview inside the essay.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "reports",
+   "what": "Featured REC Report on Jobs, ManpowerGroup MEOS Q1 2027 (global figures only, from the linked press release; the UK figures held are second-hand) and the Greenhouse employer report (vendor survey, flagged in the bullets). Left out: SIA Bullhorn week ending 28 Nov (Thanksgiving week distorts it), REC JobsOutlook (older than the Report on Jobs, sample size not held) and the Greenhouse candidate report (20 Oct, older than the employer report).",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "EEOC",
+   "what": "AI news slot went to the EEOC vote to rescind the Uniform Guidelines (8 Dec, US). It is hiring regulation, not AI news, confirmed against DirectEmployers and Littler. Placed in AI & Tech Picks as a news item, where news items have gone since September, and named in the recruiting paragraph of the brief.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "AI & Tech Picks",
+   "what": "How I AI: featured the Metaview episode (9 Dec) over the newer GPT-6.3 Astra review (11 Dec, mostly for people who code) and the basketball episode. AI & I bubble panel included, guest line shows Will England only because the description gives no title for Lauren Reeder. AI For Humans (image and video models) left out as a weak fit.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "brief",
+   "what": "Brief written in the two paragraph standing form. Last week's third closing line (\"This and much more...\") was Jamie's one-off wording for Version 12 and has not been made standing, so it was not repeated.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "helpers",
+   "what": "Refresh ran as six parallel helpers (podcasts, tech, newsletters, reports, launch sweep, AI news), all on the session model, each writing to _state/evidence/. Main thread read key points only.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 3,
+   "source": "stop hook",
+   "what": "A session hook asked for uncommitted changes to be pushed whenever the main thread paused, so checkpoint commits went to the session branch claude/bold-goodall-uedjlc during the refresh. They reach main with the final save.",
+   "severity": "noted",
+   "resolved": "yes"
+  }
+ ]
+}

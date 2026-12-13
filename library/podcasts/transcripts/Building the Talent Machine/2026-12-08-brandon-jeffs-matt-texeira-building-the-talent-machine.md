@@ -8,11 +8,11 @@
 **Big idea:** Texeira's position is that "not every recruiter needs to be an AI builder", and a leader's job is to say out loud which career track the business needs right now.
 
 **Frameworks & plays:**
-- Name three career tracks for recruiters, which he calls technical or talent engineering, delivery and operations. Then tell the team explicitly which one the company is paying for this season. His current answer is delivery, with buildathons saved for slower periods.
+- Name three career tracks for recruiters, which he calls technical or talent engineering, delivery and operations. Then tell the team explicitly which one the company is paying for this season. His current answer is "the hot thing for me right now is delivery", with buildathons saved for slower periods.
 - Test every internal build against the recruiter's existing workflow. An app he shipped about a year ago had low adherence because, in his words, "it pulled them out of their workflows".
 - Separate tools that make one recruiter faster from tools that improve the hiring process, because he finds the two are often at odds.
-- Send the candidate survey to everyone who reaches the panel interview, triggered when they are declined or the role closes. His team found that surveying only people at offer stage was skewing the data.
-- Treat missing scorecards as a talent acquisition failure to explain the value. He is recoaching managers that "You shouldn't outsource the entire hiring to recruiting".
+- Send the candidate survey to everyone who reaches the panel interview, triggered when they are declined or the role closes. At Komodo Health his team found that surveying only people at offer stage was skewing the data.
+- Treat missing scorecards as a talent acquisition failure to explain the value. He is recoaching managers that "you shouldn't outsource the entire hiring to recruiting".
 - Before building, answer three questions. Who is liable if candidate data leaks, who maintains and debugs it, and what knowledge leaves if the builder does.
 
 **Data & benchmarks:**

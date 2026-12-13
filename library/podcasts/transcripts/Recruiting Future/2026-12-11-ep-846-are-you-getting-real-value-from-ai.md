@@ -1,3 +1,35 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Johannes Sundlo, an AI advisor and author of the FullStack HR newsletter, who spent about 15 years in HR including more than six at Spotify. He is paid to help organisations adopt AI, so his view that most blockers are solvable is also his business.  ·  **Show:** Recruiting Future, 11 Dec 2026
+**Tags:** ai strategy, ai upskilling, ai governance, human-ai collaboration, building ai tools, ta leadership, rec tech
+
+**When to use this:** Your organisation says it uses AI but mostly for emails, and you need a way to find where it would actually create value.
+
+**Big idea:** Sundlo says the few organisations out in front got there by being clear on why AI matters to them and where their value is created, which "has very little to do with AI in all honesty".
+
+**Frameworks & plays:**
+- Start with the why, stated as a concrete goal. He gives the example of clients whose stated aim is to work 30 hours a week instead of 40.
+- Find the moment value is created, then remove what slows people getting to it. A sales-driven client only closed deals in the customer's office and admin was the drag, so they built an app for salespeople to dictate CRM updates, offers and contracts in the car. The target was two more meetings a week.
+- Check the second-order effects before rolling out. The same client's HR team asked what happens if salespeople are never in the office, and framed the saved admin time as coffee with colleagues.
+- Offer people two or three approved models instead of defaulting to Copilot because the company is a Microsoft customer. He describes the leading employers as saying they will make the tools safe so staff can do their best work.
+- Treat lack of knowledge as the main barrier. He says someone from legal, HR or IT has to set aside time to understand the implications, and that "most blockers are solvable".
+- Learn by giving a frontier model the hardest problem you care about, because you already know what good looks like.
+
+**Data & benchmarks:**
+- Sundlo relays that the CEO of an IT security firm told him it had seen as many security incidents this year as in all its previous years since 2010. This is a second-hand anecdote with no named source.
+- He says people who claim to use AI are often using not even "1.0% of the capability". This is a figure of speech, not a measurement.
+- He expects consultancies, lawyers and accountants to come under heavy pressure in 3 to 5 years, which he calls an educated guess.
+
+**Contrarian take:**
+- Sundlo warns HR business partners that managers can already get raw labour law knowledge from a chatbot, and could build succession or workforce plans with Claude, so HR risks being bypassed unless it leads on judgement and working relationships.
+- He says he sees no mass layoffs from AI, but fewer job openings reaching the market.
+- Both he and Matt Alder push back on the industrial revolution comparison, with Sundlo calling it "a period of intense suffering for people".
+
+**Steal this (do tomorrow):**
+- Ask where your team's value is actually created, then list the admin that delays it.
+- If your employer does not provide a leading model, he suggests paying for one month yourself at about 20 dollars and testing it on a problem you know well, without uploading real data.
+<!--/SUMMARY-->
+
 # EP 846: Are You Getting Real Value From AI?
 
 - **Podcast:** Recruiting Future
