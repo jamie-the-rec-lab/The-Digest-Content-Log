@@ -71,6 +71,14 @@ podcasts:
       url: [ 'https://www.youtube.com/channel/UCBVx8mcvimBh7cybRUiQ0MA/videos' ]
       format: panel
 
+    # Added 13 Dec 2026 at Jamie's request. The Bond Global channel
+    # (youtube.com/@BondGlobal), which publishes the House of Visionaries and
+    # Board of Visionaries podcasts. It also posts short "Get to know" clips;
+    # anything under about 700 words goes to _teasers automatically.
+    - name: House of Visionaries
+      url: [ 'https://www.youtube.com/channel/UC9OX8bQ7LVkypgshcSoVSfw/videos' ]
+      format: panel
+
 
 # ---------------------------------------------------------------------------
 # TECH ARCHIVE

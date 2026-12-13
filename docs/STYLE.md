@@ -390,7 +390,7 @@ appears after the show name in a muted style. Only these:
 | AI & I | by Every |
 
 Everything else stays plain. PromptMates Live is its own brand and gets no
-credit. Nor do Brainfood, Recruiting Future, The Debrief, Building the Talent
+credit. Nor do Brainfood, Recruiting Future, The Debrief, House of Visionaries, Building the Talent
 Machine, Lenny's Podcast or AI For Humans.
 
 **Guest lines** (podcasts and tech picks only):
