@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-13",
+ "build": "digest/builds/2026-12-14.html",
+ "model": "claude-fable-5-2",
+ "items_checked": 16,
+ "result": "mismatches",
+ "mismatches": [
+  {
+   "item": "AI & I, Is AI a Bubble?",
+   "where": "bullet 3",
+   "digest_line": "Will England's view on AI and jobs is that the direction of travel is correct, but the timelines are probably longer than people think.",
+   "source_says": "biology is really hard... let's not just assume that we're going to cure all disease in the next couple of years... my default for a lot of these things is that the direction of travel is correct. the timelines are probably longer than people think",
+   "severity": "wrong",
+   "suggested_fix": "As AI moves from code and maths into biology and the physical world, Will England's default is that the direction of travel is correct but the timelines are probably longer than people think."
+  },
+  {
+   "item": "AI & I, Is AI a Bubble?",
+   "where": "bullet 2",
+   "digest_line": "Radiologists have been predicted to disappear for about 30 years and are not going away, Will England notes, which he puts down to institutional resistance.",
+   "source_says": "And it's not a technical problem. It's just because there's the there's immune system um that doesn't want that to actually happen.",
+   "severity": "unsupported",
+   "suggested_fix": "Radiologists have been predicted to disappear for about 30 years and are not going away, says Will England, who calls it not a technical problem but an \"immune system\" that resists the change."
+  },
+  {
+   "item": "PromptMates Live, AI for Recruiter Enablement",
+   "where": "standout",
+   "digest_line": "Shane Hicks says his whole set of recruiter coaching tools took about a month to build, and warns it is heavy on token usage.",
+   "source_says": "Month: asked 'how long did it take to build' after the full demo (dashboards, interview quality, recruiter scoring, attrition predictor, portal), he says 'it took about a month to build all of that stuff'. Tokens: asked about 'the last dashboard you shown' (interview quality), he says 'It's really heavy on token usage... I remember looking at my usage after pulling some of these reports'.",
+   "severity": "unsupported",
+   "suggested_fix": "A Slack agent at Grafana Labs flags any interview scorecard that comes back with less than 20 words. Shane Hicks says everything he demoed took about a month to build, and warns the interview quality reports are heavy on token usage."
+  },
+  {
+   "item": "Brainfood, Talent Ops & Workflow Automation",
+   "where": "bullet 3",
+   "digest_line": "Job approvals and offers get human review in one panellist's recruiting operations setup, but he says his team cannot build a human review of every sourcing message that goes out.",
+   "source_says": "Host: 'Someone sticking their hand up. I don't know who that is'. Unnamed speaker: 'the things we can control is like a job approval. Like before something goes live, like we can absolutely review that. A human should review that. You know, an offer going out, we should absolutely review that. What we can't do is build like a human way to review every sourcing message that goes out'. The transcript carries no speaker names and the host does not identify this speaker, so 'he' and 'recruiting operations' are inferred; the speaker says 'talent ops'. The speaker says a human should review, not that one does.",
+   "severity": "unsupported",
+   "suggested_fix": "A human should review every job before it goes live and every offer, one Brainfood panellist argues, but a talent ops team cannot build a human review of every sourcing message that goes out."
+  },
+  {
+   "item": "REC, KPMG and REC UK Report on Jobs, December 2026",
+   "where": "bullet 3",
+   "digest_line": "Permanent placements rose modestly in London and the North of England in November, while the Midlands recorded the sharpest fall of any UK region, its quickest since May.",
+   "source_says": "The Midlands recorded the sharpest fall in permanent placements that was the quickest since May, while a solid reduction was registered in the South of England... The only monitored English area to record an increase in temp billings was the North of England",
+   "severity": "wrong",
+   "suggested_fix": "Permanent placements rose modestly in London and the North of England in November, while the Midlands recorded the sharpest fall of the English regions tracked, its quickest since May."
+  },
+  {
+   "item": "EEOC, final rule",
+   "where": "brief",
+   "digest_line": "In the US, the EEOC voted to rescind the four-fifths rule, its long-standing measure of adverse impact in hiring.",
+   "source_says": "voted 2-1 to approve a final rule rescinding the selection standards contained in the Uniform Guidelines... jointly adopted by multiple federal agencies in 1978... Among other things, the Guidelines adopted the “four-fifths rule” as a measure of adverse impact and prescribed extensive validation requirements. DirectEmployers: 'The four-fifths rule was one of the selection standards the EEOC removed.'",
+   "severity": "unsupported",
+   "suggested_fix": "In the US, the EEOC voted to rescind the selection standards in its Uniform Guidelines, including the four-fifths rule, a measure of adverse impact adopted in 1978."
+  },
+  {
+   "item": "Ashby, People Workflows",
+   "where": "bullet 2",
+   "digest_line": "People Workflows is a paid add-on for existing Ashby customers that automates new-hire onboarding inside Ashby. The announcement gives no price.",
+   "source_says": "People Workflows is generally available today as a paid add-on for Ashby customers on Foundations, Legacy Plus, Plus, and Enterprise plans... If you’re new to Ashby, request a demo with the Ashby sales team.",
+   "severity": "unsupported",
+   "suggested_fix": "People Workflows is a paid add-on for Ashby customers on its Foundations, Legacy Plus, Plus and Enterprise plans that automates new-hire onboarding inside Ashby. The announcement gives no price."
+  },
+  {
+   "item": "PromptMates Newsletter, Can a ChatGPT chat be a hiring record?",
+   "where": "bullet 2",
+   "digest_line": "OpenAI set Friday 11 December as the day custom GPTs retire on every ChatGPT plan, and PromptMates warns that custom actions such as ATS connections do not transfer.",
+   "source_says": "OpenAI retires custom GPTs on Friday 11 December, on every ChatGPT plan (FedRAMP and some deferred Enterprise workspaces have until 28 February)... Custom actions, such as ATS connections, do not transfer and must be rebuilt.",
+   "severity": "unsupported",
+   "suggested_fix": "OpenAI set Friday 11 December as the day custom GPTs retire on every ChatGPT plan, though some Enterprise and FedRAMP workspaces have until 28 February. Custom actions such as ATS connections do not transfer."
+  },
+  {
+   "item": "How I AI, Who's actually using AI at work? Ask Claude Code",
+   "where": "bullet 2",
+   "digest_line": "Metaview's database of who uses which AI tool was built almost entirely by non-engineers on its ops team using Claude Code, and staff can question it in plain English.",
+   "source_says": "We pulled all the information in from Salesforce, from uh Claude, from ChatCpt, all of our sources of data and it now lives in this huge database that was built almost entirely by non-engineers by our ops team and that is wrapped in an MCP",
+   "severity": "unsupported",
+   "suggested_fix": "Metaview's company data, including who uses which AI tool, sits in a database built almost entirely by non-engineers on its ops team using Claude Code, and staff can question it in plain English."
+  },
+  {
+   "item": "AI & I, Is AI a Bubble?",
+   "where": "bullet 1 and brief",
+   "digest_line": "AI is almost certainly a bubble, says Walleye Capital CEO Will England, though he adds that the bubble is not evenly distributed. / And in the world of AI, Walleye Capital's Will England says AI is almost certainly a bubble, though not an evenly distributed one.",
+   "source_says": "someone that has my seat at a even larger fund recently got a lot a lot of commentary for saying we are almost certainly in a bubble. I very much agree, but it's not evenly distributed.",
+   "severity": "unsupported",
+   "suggested_fix": "Bullet: We are almost certainly in an AI bubble, agrees Walleye Capital CEO Will England, echoing a peer at a larger fund, though he adds that it is not evenly distributed. Brief: And in the world of AI, Walleye Capital's Will England agrees we are almost certainly in a bubble, though not an evenly distributed one."
+  },
+  {
+   "item": "PromptMates Live, How Model ML Hires with AI Agents",
+   "where": "bullet 1",
+   "digest_line": "Model ML has the AI agent Jill reading requisitions instead of new jobs, which lets sourcing start a month or two early. Jill's maker Jack & Jill partnered on this episode.",
+   "source_says": "We have Jill reading requisitions rather than new jobs... getting not just a day or two ahead, but potentially a month or two ahead of where you actually need to be in a process.",
+   "severity": "unsupported",
+   "suggested_fix": "Model ML has the AI agent Jill reading requisitions instead of new jobs, which can put sourcing potentially a month or two ahead. Jill's maker Jack & Jill partnered on this episode."
+  },
+  {
+   "item": "PromptMates Live, How Model ML Hires with AI Agents",
+   "where": "bullet 2",
+   "digest_line": "To beat UK notice periods, Tom Russell-Hughes of Model ML works back from the date a hire must be in seat by 60 to 90 days plus time to hire.",
+   "source_says": "Be more proactive. Um, think about yeah, kind of we need this person in seat at date X. Reverse engineer it reverse engineer that by 60 90 days, whatever it might be plus your your time to hire",
+   "severity": "unsupported",
+   "suggested_fix": "To beat UK notice periods, Tom Russell-Hughes of Model ML advises working back from the date a hire must be in seat by 60 to 90 days plus time to hire."
+  },
+  {
+   "item": "The Debrief, Is Quality of Hire Garbage?",
+   "where": "bullet 3",
+   "digest_line": "Surveying new hires and their managers separately on quality of hire produces a data set that does not match, says Jeff Moore of Toast.",
+   "source_says": "if we know a great onboarding experience is they have one on ones, they have clear goals... we do a lot of employee surveys, we don't do one to one matching. So we send the survey to all the new hires and we send the survey to all the managers. And the data set comes back and it doesn't match.",
+   "severity": "unsupported",
+   "suggested_fix": "Surveying new hires and their managers about onboarding without matching them one to one produces a data set that does not match, says Jeff Moore of Toast."
+  },
+  {
+   "item": "Ashby, People Workflows",
+   "where": "title",
+   "digest_line": "People Workflows",
+   "source_says": "Automate new-hire onboarding with People Workflows",
+   "severity": "style",
+   "suggested_fix": "Use the page headline 'Automate new-hire onboarding with People Workflows', or keep 'People Workflows' only if trimming launch headlines to the product name is the standing practice."
+  },
+  {
+   "item": "Standout rows",
+   "where": "standout",
+   "digest_line": "PromptMates Newsletter row (51 words, includes 'so it is worth knowing before your next shortlist debate'); How I AI row (58 words)",
+   "source_says": "STYLE.md section 4: 'Each row is 25 to 50 words, item name and reason together.' Section 1 bans filler like \"it's worth noting\".",
+   "severity": "style",
+   "suggested_fix": "Newsletter: end the row '...Deleting it after a claim arrives can make matters worse, so call counsel first.' (source: 'Call counsel before deleting once a claim lands.'). How I AI: cut to 'Metaview went from under 20% AI adoption at the start of 2026 to nearly 90%. Nick Mayhew shows how it tracks who uses which AI tool, useful if you must prove your own team's adoption.'"
+  },
+  {
+   "item": "Brainfood, Talent Ops & Workflow Automation",
+   "where": "bullet 2",
+   "digest_line": "One talent operations lead on the Brainfood panel now assumes nobody will log into any of her team's tools, so each person's Claude or other LLM is set up to surface what they need that day.",
+   "source_says": "Facts supported (Casey, 'I lead the talent operations function'; host: 'Where is she... let's grab her'; 'We're going to assume that no one is going to go into any of our tools'). Length is 36 words against the 15 to 35 rule.",
+   "severity": "style",
+   "suggested_fix": "One talent operations lead on the Brainfood panel assumes nobody will log into any of her team's tools, so each person's Claude or other LLM surfaces what they need that day."
+  },
+  {
+   "item": "Weekly brief",
+   "where": "brief",
+   "digest_line": "Darren Bush looks at it from the candidate's side, where the AI tools that write interview questions can also predict them.",
+   "source_says": "Bush's piece is about candidates preparing for and predicting interview questions; it does not discuss employers turning away applications that seem fake or AI-generated, so 'it' has no clear referent (STYLE section 3, every point must stand alone).",
+   "severity": "style",
+   "suggested_fix": "Darren Bush points out that the AI tools hiring managers use to write interview questions can also help candidates predict them."
+  }
+ ],
+ "notes": [
+  "Read in full: all 16 source files (transcript or text body, not the summary block). 16 items, 47 bullets, 5 standout rows and both brief paragraphs checked.",
+  "No em or en dash and no banned word from STYLE section 1 found in the body. Only near miss is 'it is worth knowing' in the newsletter standout.",
+  "Brainfood attribution: bullet 1 is Jamie Lyons (introduced by name, reads from his own post). Bullet 2 is Casey, who says 'I lead the talent operations function'; 'her' is supported by the host's 'Where is she' and 'let's grab her'. Bullet 3's speaker is not identified in the transcript; the summary block says Will, which is plausible but unconfirmed, so 'he' is inferred.",
+  "Debrief attribution: 3.4 to 3.6 line and the coachable-gaps study are Tracy St.Dic, who says she is 'coming at this from the Zapier perspective' and 'what we saw at Zapier'; the unmatched survey line is Jeff Moore (Toast). Correct. No guest line is defensible: the description names Jeff Moore (Toast) but gives no job title.",
+  "How I AI: the under 20% to nearly 90% line is the host's, in the intro and again mid-show. The transcript only gives her first name (Claire); the surname Vo appears in the summary block only, not in the transcript or description. 'Non-engineers on its ops team' and 'almost entirely' are Nick Mayhew's words. The 2027 bullet paraphrases '2027 will be the year of optimization of agents' and 'moving us all from defaulting to fable to defaulting to something normal'; routing is something he says Metaview is 'looking at', acceptable.",
+  "PromptMates Newsletter: Pisa figures (55% to 71%, 37% to 74%) match exactly. 'Warns' is the digest's verb; the newsletter states it flatly. Weinstock standout and bullet 1 match.",
+  "EEOC bullets 1 and 2 match the saved pages word for word in substance (2-1, 8 December, selection standards, four-fifths rule as a measure of adverse impact, 30 days after Federal Register publication, DirectEmployers 9 December 'no publication date has been announced yet'). Bullet 3: the DirectEmployers advice is addressed to federal contractors, and its sentence is 'Hold on to your validation studies. Business-necessity evidence still matters, especially for assessments, screening questions, and AI-enabled hiring tools'; the digest's compression is close enough. The brief sentence is fair in substance but 'long-standing' and 'its' are the digest's words and it narrows the rescission to one of several standards.",
+  "Ashby: 'paid add-on' and 'gives no price' are supported (no price anywhere in the saved page). Bullets 1 and 3 and the standout match.",
+  "Greenhouse: US and UK and Ireland figures are not mixed (90% and 89%; 52% and 41%; 7% is US, the UK and Ireland figure is 5%). 'Sells its own Voice AI product' is supported by the file ('Ophir Samson, Head of Voice AI at Greenhouse', 'Tools like Greenhouse Voice AI'). 'Free to read' holds for the linked press release; the full report is behind a form.",
+  "Grafana in-section bullets all match. Only the standout's month and token wording is off.",
+  "AI & I guest line lists Will England only; the description also names Sequoia Capital's Lauren Reeder as a guest, with no job title given.",
+  "Model ML: the file header date is 2026-12-09, which the digest matches, but the PromptMates Newsletter lists the live show as 8 December and the hosts say the Grafana show is 'tomorrow'. The date follows the file; not changed.",
+  "Titles, dates and guest lines otherwise match the file headers and episode descriptions. ManpowerGroup, Recruiting Future, Building the Talent Machine, TA Unboxed and RecOps Roundup: no mismatches.",
+  "Brief covers only topics in the edition (Greenhouse, TA Unboxed, EEOC, AI & I). Each standout matches an item in the sections."
+ ]
+}

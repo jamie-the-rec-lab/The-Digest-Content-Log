@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-13",
+ "build": "digest/builds/2026-12-14.html",
+ "model": "claude-fable-5-2",
+ "pass": 2,
+ "items_checked": 16,
+ "result": "pass",
+ "mismatches": [],
+ "notes": [
+  "Pass 2. Re-read the summary-to-foot part of digest/builds/2026-12-14.html from disk and re-checked all 17 changed places against the sources read in pass 1, plus every unchanged bullet, standout, title, date and guest line. Zero wrong or unsupported lines remain.",
+  "Changed lines confirmed: brief (Bush sentence, EEOC sentence, AI paragraph); standouts for Grafana, PromptMates Newsletter and How I AI; Brainfood bullets 2 and 3; Model ML bullets 1 and 2; Debrief bullet 3; PromptMates Newsletter bullet 2; REC bullet 3; Ashby bullet 2; How I AI bullet 2; AI & I bullets 1, 2 and 3.",
+  "Reworded lines checked: AI & I bullet 2 'the obstacle is no technical problem' matches 'it's not a technical problem'; AI & I bullet 1 'agrees' matches 'I very much agree, but it's not evenly distributed'; How I AI bullet 2 matches 'all of our sources of data... huge database that was built almost entirely by non-engineers by our ops team'.",
+  "EEOC brief: 'a measure of adverse impact adopted in 1978' is supported (Guidelines 'jointly adopted by multiple federal agencies in 1978' and 'adopted the four-fifths rule as a measure of adverse impact').",
+  "Newsletter standout 'so call counsel first' is supported by 'Call counsel before deleting once a claim lands'.",
+  "Minor, not a mismatch: PromptMates Newsletter bullet 2 says 'some Enterprise and FedRAMP workspaces'; the source says 'FedRAMP and some deferred Enterprise workspaces', so 'FedRAMP and some Enterprise workspaces' would track it more closely.",
+  "Minor, not a mismatch: EEOC bullet 3 does not say that the DirectEmployers advice is addressed to federal contractors.",
+  "Ashby title kept as the product name 'People Workflows' by standing practice for launches; accepted.",
+  "Style: no em or en dash, no banned word or tic. All bullets are 22 to 34 words; standout rows are 41 to 50 words; brief is 72 and 24 words.",
+  "Carried from pass 1: host surname 'Vo' is in the How I AI summary block only; AI & I guest line omits co-guest Lauren Reeder (no job title in the description); Model ML date follows the file header (9 December) though the newsletter lists the show as 8 December."
+ ]
+}

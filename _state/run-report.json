@@ -684,6 +684,13 @@
    "what": "A session hook asked for uncommitted changes to be pushed whenever the main thread paused, so checkpoint commits went to the session branch claude/bold-goodall-uedjlc during the refresh. They reach main with the final save.",
    "severity": "noted",
    "resolved": "yes"
+  },
+  {
+   "phase": 4,
+   "source": "email figures",
+   "what": "Resend delivery figures for Version 12 were not refreshed. CLAUDE.md allows two read-only Resend calls for this, but the stored schedule prompt says never to call any Resend tool, so the stricter instruction was followed and no Resend tool was called. Version 12 figures stay blank until a session fills them in, or the schedule prompt is brought in line with CLAUDE.md.",
+   "severity": "decision",
+   "resolved": "no"
   }
  ]
 }
