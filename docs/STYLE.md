@@ -385,6 +385,7 @@ appears after the show name in a muted style. Only these:
 |---|---|
 | 10x Recruiting | by Metaview |
 | Offer Accepted | by Ashby |
+| House of Visionaries | by Bond Global |
 | Recruiting Roadshow | by Greenhouse |
 | How I AI | by Lenny's Podcast |
 | AI & I | by Every |
