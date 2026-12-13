@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-13",
+ "counts": {
+  "REC": 2,
+  "Bullhorn": 1,
+  "ManpowerGroup": 1,
+  "Greenhouse": 2
+ },
+ "reports": [
+  {
+   "name": "KPMG and REC, UK Report on Jobs December 2026 (November data)",
+   "extraction": "partial",
+   "url": "https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html",
+   "path": "REC/2026-12-07-report-on-jobs-december-2026.md",
+   "date": "2026-12-07",
+   "reason": "press release only; index values and full report are subscription-only via S&P Global"
+  },
+  {
+   "name": "REC JobsOutlook, August to October 2026",
+   "extraction": "partial",
+   "url": "https://www.onrec.com/node/130480",
+   "path": "REC/2026-11-27-jobsoutlook-november-2026.md",
+   "date": "2026-11-27",
+   "reason": "press release as republished by Onrec; REC original and full report not found; sample size not held; date is the Onrec page date"
+  },
+  {
+   "name": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+   "extraction": "full",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026",
+   "path": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "ManpowerGroup Employment Outlook Survey, Q1 2027",
+   "extraction": "partial",
+   "url": "https://www.prnewswire.com/news-releases/global-hiring-optimism-grows-as-employers-look-ahead-to-2027-302959859.html",
+   "path": "ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md",
+   "date": "2026-12-08",
+   "reason": "global press release plus Onrec UK coverage; full report with country and sector tables not captured (bot check / 403 on ManpowerGroup sites)"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Employer Report",
+   "extraction": "partial",
+   "url": "https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications",
+   "path": "Greenhouse/2026-11-19-future-of-hiring-employer-report-2026.md",
+   "date": "2026-11-19",
+   "reason": "US and UK/Ireland press releases and Greenhouse blog only; the report itself is behind a form"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Candidate Report",
+   "extraction": "partial",
+   "url": "https://www.greenhouse.com/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search",
+   "path": "Greenhouse/2026-10-20-future-of-hiring-candidate-report-2026.md",
+   "date": "2026-10-20",
+   "reason": "US press release only; the report itself not captured"
+  }
+ ],
+ "to_grab": [
+  {
+   "name": "iCIMS December 2026 Workforce Report",
+   "url": "https://77600727.flowpaper.com/ICIMSMonthlyInsightsDec2026FINAL/",
+   "reason": "blocked: flipbook pages are images with no readable text, PDF address returned 404, no press release found; nothing stored"
+  },
+  {
+   "name": "KPMG and REC UK Report on Jobs December 2026",
+   "url": "https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html",
+   "reason": "partial: press release only, full data subscription-only (permanent gate)"
+  },
+  {
+   "name": "REC JobsOutlook August to October 2026",
+   "url": "https://www.onrec.com/node/130480",
+   "reason": "partial: Onrec republish only, REC original not found, sample size not held"
+  },
+  {
+   "name": "ManpowerGroup Employment Outlook Survey Q1 2027",
+   "url": "https://www.prnewswire.com/news-releases/global-hiring-optimism-grows-as-employers-look-ahead-to-2027-302959859.html",
+   "reason": "partial: press release plus UK coverage; full report not captured (bot check / 403)"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Employer Report",
+   "url": "https://www.greenhouse.com/blog/conversational-ai-candidate-pipeline",
+   "reason": "partial: press releases and blog; report behind a form"
+  },
+  {
+   "name": "Greenhouse 2026 Future of Hiring Candidate Report",
+   "url": "https://www.greenhouse.com/blog/good-ai-interview-screening",
+   "reason": "partial: US press release only"
+  },
+  {
+   "name": "Greenhouse The Hire Standard, fall 2026 edition",
+   "url": "https://www.greenhouse.com/recruiting-benchmarks",
+   "reason": "not ingested: no publish date on the page so the window could not be confirmed; report behind a form"
+  },
+  {
+   "name": "Gartner 2026 Benchmarks to Manage the Recruiting Function",
+   "url": "https://www.gartner.com/en/documents/8658997",
+   "reason": "client-only document, seen in search only, not fetched"
+  }
+ ],
+ "index_line": "Wrote INDEX.md with 109 episodes. 0 missing index lines. | CHECK: clean (tags valid, no duplicate/orphan TSV lines, no near-dup folders).",
+ "sources_checked": [
+  "library/reports/_inbox (absent, nothing to process)",
+  "KPMG/REC UK Report on Jobs (kpmg.com)",
+  "SIA | Bullhorn Staffing Indicator (staffingindustry.com)",
+  "iCIMS newsroom research page",
+  "ManpowerGroup MEOS (PR Newswire text, Onrec)",
+  "REC JobsOutlook (Onrec, rec.uk.com press releases)",
+  "Greenhouse recruiting-benchmarks, newsroom and blog",
+  "Discovery searches: TA report December 2026; recruiting benchmarks 2027; UK hiring trends December 2026",
+  "Not due yet, not fetched: ONS (2026-12-15), Indeed UK snapshot (late December), CIPD LMO (February)"
+ ],
+ "sources_unreadable": [
+  {
+   "source": "iCIMS December 2026 Workforce Report flipbook",
+   "reason": "pages served as images, PDF path 404"
+  },
+  {
+   "source": "manpowergroup.com MEOS page and Q1 2027 global PDF",
+   "reason": "bot check page returned; not retried"
+  },
+  {
+   "source": "manpowergroup.co.uk MEOS report page",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "rec.uk.com JobsOutlook August-October 2026 release",
+   "reason": "not found on the press releases page or by search; Onrec republish used"
+  }
+ ],
+ "problems": [
+  {
+   "phase": 1,
+   "source": "iCIMS December 2026 Workforce Report",
+   "what": "Report is live but could not be read (image-only flipbook, PDF 404). Blocked, nothing stored, added to _TO_GRAB.md.",
+   "severity": "degraded",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "ManpowerGroup MEOS Q1 2027",
+   "what": "Full report not reachable (bot check and 403). Saved as partial from the global press release; UK figures are from Onrec coverage, a secondary source, and are labelled as such in the file.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "REC JobsOutlook August-October 2026",
+   "what": "Decision: ingested as partial from the Onrec republish and dated 2026-11-27, the Onrec page date, because the REC original was not found. Sample size for this edition is not held and must not be quoted.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Greenhouse The Hire Standard fall 2026",
+   "what": "Decision: not ingested because no publish date could be established; flagged in _TO_GRAB.md. Its figures appear only as cited inside the Greenhouse employer report press releases.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Greenhouse Future of Hiring reports",
+   "what": "Decision: both ingested as partial from Greenhouse press releases (stated samples of 1,347 and 2,800+). Vendor sells Voice AI, the product its findings favour; flagged in the files and TSV lines. Press releases report US and UK/Ireland separately, so figures must not be mixed.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "SIA | Bullhorn Staffing Indicator 8 December",
+   "what": "Source inconsistency: Office/Clerical week-on-week change is -17.3% in the table and 17.6% in the text. Both kept as published. Week-on-week falls are a Thanksgiving effect.",
+   "severity": "noted",
+   "resolved": "yes"
+  }
+ ],
+ "items": [
+  {
+   "path": "REC/2026-12-07-report-on-jobs-december-2026.md",
+   "publisher": "REC",
+   "title": "KPMG and REC, UK Report on Jobs December 2026 (November data)",
+   "date": "2026-12-07",
+   "url": "https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html",
+   "extraction": "partial",
+   "market": "UK",
+   "sample": "S&P Global survey of a panel of around 400 UK recruitment and employment consultancies; data collected 12-24 November 2026; diffusion indices, no index values in the free release",
+   "key_points": [
+    {
+     "point": "UK permanent placements fell for the second month in a row, at a slower rate than October",
+     "quote": "Permanent placements fell for the second month in a row, albeit at a slower rate than in October."
+    },
+    {
+     "point": "UK temp billings: steepest decline in over a year",
+     "quote": "Permanent placements fell modestly, while the decline in temp billings was the steepest recorded in over a year."
+    },
+    {
+     "point": "UK starting salaries rose at the slowest rate since May",
+     "quote": "Starting salaries increase at slowest rate since May"
+    },
+    {
+     "point": "UK vacancies declined at the steepest rate since August, driven by permanent roles",
+     "quote": "Though mild, the rate at which vacancies declined was the steepest since August."
+    },
+    {
+     "point": "Permanent placements rose modestly in London and the North of England; Midlands fell fastest since May",
+     "quote": "The Midlands recorded the sharpest fall in permanent placements that was the quickest since May, while a solid reduction was registered in the South of England. In the North of England and London, however, placements rose modestly."
+    },
+    {
+     "point": "Permanent vacancies fell in six of ten categories; Accounting/Finance and Nursing/Medical/Care grew",
+     "quote": "Permanent vacancies fell across six of the ten tracked employment categories in November."
+    }
+   ],
+   "reason": "press release only; index values and full report are subscription-only via S&P Global"
+  },
+  {
+   "path": "REC/2026-11-27-jobsoutlook-november-2026.md",
+   "publisher": "REC",
+   "title": "REC JobsOutlook, August to October 2026",
+   "date": "2026-11-27",
+   "url": "https://www.onrec.com/node/130480",
+   "extraction": "partial",
+   "market": "UK",
+   "sample": "REC JobsOutlook employer survey, August-October 2026, net balances; sample size and fieldwork dates not stated in the text read",
+   "key_points": [
+    {
+     "point": "UK employers view of the economy: net -41%, down 2 points",
+     "quote": "Employers’ perceptions of how the UK economy was performing decreased by two percentage points in the latest quarter (August-October 2026) to -41%, compared with the previous quarter (June-August 2026)."
+    },
+    {
+     "point": "Confidence in hiring and investment: net -11%, down 3 points",
+     "quote": "confidence in hiring and investment dropped by three percentage points to net: -11% this quarter (August-October 2026)"
+    },
+    {
+     "point": "Short-term permanent hiring sentiment net +7%, down 1 point",
+     "quote": "at net: +7%, than the last quarter (June-August 2026)"
+    },
+    {
+     "point": "Public sector short-term permanent hiring sentiment up 11 points to net +11%",
+     "quote": "public organisations’ short-term permanent hiring sentiments improved by 11 percentage points to net: +11%"
+    },
+    {
+     "point": "Short-term temporary hiring sentiment net +3%, up 1 point",
+     "quote": "Overall short-term temporary hiring sentiment for August-October 2026 stood at net: +3%, which was up one percentage point from last quarter (June-August 2026)."
+    },
+    {
+     "point": "London strongest for temporary hiring at net +15%, Midlands net +10%",
+     "quote": "London recorded the strongest sentiment (net: +15%), followed by the Midlands (net: +10%)"
+    }
+   ],
+   "reason": "press release as republished by Onrec; REC original and full report not found; sample size not held; date is the Onrec page date"
+  },
+  {
+   "path": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "publisher": "Bullhorn",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+   "date": "2026-12-08",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026",
+   "extraction": "full",
+   "market": "US",
+   "sample": "Weekly temporary worker hours across a sample of US staffing firms using Bullhorn, weighted and benchmarked to BLS data, indexed to week ending 13 January 2019; no firm count published",
+   "key_points": [
+    {
+     "point": "US staffing hours index 92, up 13% YoY, down 16.6% WoW (Thanksgiving week)",
+     "quote": "The US Staffing indexed value was 92 for the week ending November 28th (“last week measured”). US Staffing hours were up 13% compared to a year ago."
+    },
+    {
+     "point": "Week-on-week fall is holiday closures",
+     "quote": "US Staffing hours were down 16.6% on a week-over-week sequential basis, impacted by the Thanksgiving holiday-related business closures."
+    },
+    {
+     "point": "Commercial index 77, +14% YoY",
+     "quote": "The Commercial Staffing indexed value was 77 for the same week. Commercial hours were up 14% compared to a year ago"
+    },
+    {
+     "point": "Professional index 106, +12% YoY",
+     "quote": "The Professional Staffing indexed value was 106 for the same week. Professional hours were up 12% compared to a year ago"
+    },
+    {
+     "point": "Industrial index 87, +19% YoY",
+     "quote": "The Industrial staffing indexed value was 87 for the same week, up 19% compared to a year ago"
+    },
+    {
+     "point": "Average weekly hours per worker 31.1, up 0.9% YoY",
+     "quote": "The average weekly hours worked per worker was 31.1 hours during the week ending November 28th, up 0.9% y/y."
+    }
+   ]
+  },
+  {
+   "path": "ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md",
+   "publisher": "ManpowerGroup",
+   "title": "ManpowerGroup Employment Outlook Survey, Q1 2027",
+   "date": "2026-12-08",
+   "url": "https://www.prnewswire.com/news-releases/global-hiring-optimism-grows-as-employers-look-ahead-to-2027-302959859.html",
+   "extraction": "partial",
+   "market": "Global (42 countries), with UK figures from Onrec coverage",
+   "sample": "Interviews with 38,261 public and private employers across 42 countries, collected 22 October to 13 November 2026; seasonally adjusted Net Employment Outlook; UK sample size not stated",
+   "key_points": [
+    {
+     "point": "Global NEO 31%, +2 QoQ, +7 YoY",
+     "quote": "The seasonally adjusted global Net Employment Outlook (NEO) for Q1 2027 stands at 31%, up two points from the previous quarter and seven points from the same period last year."
+    },
+    {
+     "point": "45% of employers plan to add staff, 14% to cut, 40% no change",
+     "quote": "Nearly half of employers (45%) of employers worldwide across industries plan to increase staffing between January and March, while 14% anticipate reductions, 40% expect no change and 1% are unsure."
+    },
+    {
+     "point": "Company growth is the top reason for hiring, 47%",
+     "quote": "Company growth is the leading reason for planned hiring, cited by 47% of employers expecting to add staff."
+    },
+    {
+     "point": "UK NEO 28%, +5 QoQ, +16 YoY (via Onrec)",
+     "quote": "The UK’s Net Employment Outlook stands at 28% for Q1 2027, up five percentage points on the previous quarter and 16 points on a year earlier"
+    },
+    {
+     "point": "UK below global average 31%, above European average 21% (via Onrec)",
+     "quote": "The UK outlook remains below the global average (31%) and above the European average (21%)."
+    },
+    {
+     "point": "UK tech and IT services highest at 44% (via Onrec)",
+     "quote": "Tech and IT services reports the highest outlook at 44%, followed by utilities and natural resources (42%), information (41%), construction and real estate (38%) and finance and insurance (37%)."
+    }
+   ],
+   "reason": "global press release plus Onrec UK coverage; full report with country and sector tables not captured (bot check / 403 on ManpowerGroup sites)"
+  },
+  {
+   "path": "Greenhouse/2026-11-19-future-of-hiring-employer-report-2026.md",
+   "publisher": "Greenhouse",
+   "title": "Greenhouse 2026 Future of Hiring Employer Report",
+   "date": "2026-11-19",
+   "url": "https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications",
+   "extraction": "partial",
+   "market": "US (n=568) and UK and Ireland (n=512), reported separately; Germany and Australia surveyed but not reported in what was read",
+   "sample": "Survey of 1,347 hiring managers and recruiters across the US, UK, Ireland, Germany and Australia, 24 September to 12 October 2026. Vendor: Greenhouse sells Voice AI.",
+   "key_points": [
+    {
+     "point": "US: 90% of employers believe they turned away real candidates",
+     "quote": "nine in ten U.S. employers (90%) believe they’ve turned away real candidates because those applications seemed fake or AI-generated"
+    },
+    {
+     "point": "UK and Ireland: 89% believe they turned away real candidates",
+     "quote": "nearly nine in ten employers (89%) in the U.K. and Ireland believe they’ve turned away real candidates because those applications seemed fake or AI-generated"
+    },
+    {
+     "point": "UK and Ireland: 90% changed their process, 49% of those added a human interview",
+     "quote": "Of the nine in ten employers (90%) who have changed their hiring process because of fake or AI-generated applications, nearly half (49%) added another human interview."
+    },
+    {
+     "point": "UK and Ireland: 41% use AI interviews, 66% use or plan to within a year",
+     "quote": "four in ten (41%) employers already use them, and two in three (66%) use or plan to use them within a year"
+    },
+    {
+     "point": "US: 52% use AI interviews, 73% use or plan to within a year",
+     "quote": "52% of employers already use them, and 73% use or plan to use them within a year"
+    },
+    {
+     "point": "US: only 7% would let an AI agent decide who advances",
+     "quote": "of all the tasks employers would hand to an AI agent, deciding which candidates to advance came last, at just 7%"
+    }
+   ],
+   "reason": "US and UK/Ireland press releases and Greenhouse blog only; the report itself is behind a form"
+  },
+  {
+   "path": "Greenhouse/2026-10-20-future-of-hiring-candidate-report-2026.md",
+   "publisher": "Greenhouse",
+   "title": "Greenhouse 2026 Future of Hiring Candidate Report",
+   "date": "2026-10-20",
+   "url": "https://www.greenhouse.com/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search",
+   "extraction": "partial",
+   "market": "US (n=1,200); other markets surveyed but not reported in the release",
+   "sample": "Survey of 2,800+ job seekers across the US, UK, Ireland, Germany and Australia; fieldwork dates not stated. Vendor: Greenhouse sells Voice AI.",
+   "key_points": [
+    {
+     "point": "US: 77% used AI in their search; 60% changed or considered changing how they write",
+     "quote": "More than three in four U.S. job seekers (77%) used AI in their search in the past year, yet six in 10 (60%) have changed or considered changing how they write so their application isn’t mistaken for AI-generated content."
+    },
+    {
+     "point": "US: 81% rejected without speaking to anyone",
+     "quote": "Four in five (81%) U.S. candidates were rejected from a job in the past year without ever speaking to anyone at the company, human or AI."
+    },
+    {
+     "point": "US: 62% tried tactics to get past automated screening",
+     "quote": "Almost two-thirds (62%) have tried tactics to get past automated screening"
+    },
+    {
+     "point": "US: 48% took an AI interview; 70% of them say it let them show their skills; 7% would refuse",
+     "quote": "Nearly half (48%) have taken an AI interview in the past year, and 70% of those who did say it let them demonstrate their skills well. Only 7% would refuse an AI-led interview outright"
+    },
+    {
+     "point": "US: 96% of interviewed candidates had a complaint, 45% ghosted",
+     "quote": "Nearly all candidates who interviewed (96%) had at least one complaint, most often being ghosted by the employer (45%)."
+    },
+    {
+     "point": "US: 88% want a legal requirement on employer AI use in interviews",
+     "quote": "88% want at least one legal requirement compelling employers to be upfront and accountable when using AI in interviews, led by advance notice (55%)"
+    }
+   ],
+   "reason": "US press release only; the report itself not captured"
+  }
+ ]
+}

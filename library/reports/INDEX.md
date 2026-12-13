@@ -565,13 +565,19 @@ Company: PwC
 Tags: attrition & retention, ai adoption, skills-based hiring, compensation benchmarks, workforce planning, global data, survey
 File: `transcripts/PwC/2024-06-25-global-workforce-hopes-and-fears-2024.md`
 
-## REC (7 episodes)
+## REC (8 episodes)
 
 ### 2026-12-07 — [KPMG and REC, UK Report on Jobs December 2026 (November data)](https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html)
 KPMG and REC UK Report on Jobs, December 2026 edition (November data, panel of about 400 UK recruitment consultancies, press release only, no index values): permanent placements fell for a second month, temp billings fell at the steepest rate in over a year, starting salaries rose at the slowest rate since May, vacancies declined at the steepest rate since August and candidate supply kept rising sharply; placements rose modestly in London and the North of England.
 Company: REC
 Tags: hiring volume, compensation benchmarks, uk data, by industry, workforce planning, survey, trends / predictions
 File: `transcripts/REC/2026-12-07-report-on-jobs-december-2026.md`
+
+### 2026-11-27 — [REC JobsOutlook, August to October 2026](https://www.onrec.com/node/130480)
+REC JobsOutlook for August to October 2026 (UK employer survey, press release via Onrec, sample size not stated): employers' view of the economy fell 2 points to net -41% and confidence in hiring and investment fell 3 points to net -11%, both at their lowest in October; short-term permanent hiring sentiment net +7%, short-term temporary net +3%; public sector short-term permanent hiring intentions rose 11 points to net +11%; London strongest for temporary hiring at net +15%.
+Company: REC
+Tags: hiring volume, workforce planning, uk data, by industry, by company size, survey, trends / predictions
+File: `transcripts/REC/2026-11-27-jobsoutlook-november-2026.md`
 
 ### 2026-11-09 — [KPMG and REC, UK Report on Jobs November 2026 (October data)](https://kpmg.com/uk/en/media/press-releases/2026/11/kpmg-and-rec-uk-report-on-jobs-november-2026.html)
 KPMG/REC UK Report on Jobs for October data (about 400 agencies, press release only): permanent placements fell for the first time in four months and temp billings fell for the first time since March as employers held back before the Budget; vacancies fell at the softest pace since August 2024; candidate supply rose sharply; IT and Engineering led permanent demand.

@@ -1,3 +1,39 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** A five-person talent operations panel hosted by Hung Lee. Jeremy Lyons co-founded RecOps Collective. Casey leads talent operations at a company the captions render as "Communda" and previously worked at Zapier. Diane is a recruiter at PhantomBuster who also carries the operations work. Will works in recruiting operations and a fellow panellist places him at ElevenLabs. Jamie Lyons runs an AI transformation project at Hyper Exponential. Names come from auto-captions, so spellings are unconfirmed. GoodTime sponsored the show.  ·  **Show:** Brainfood, 11 Dec 2026
+**Tags:** recruiting operations, building ai tools, context engineering, human-ai collaboration, ai governance, candidate fraud, hiring manager alignment, recruiter workflow, rec tech
+
+**When to use this:** You run or are setting up talent operations and need to decide what to build with AI, what to centralise and how to get hiring managers to actually use it.
+
+**Big idea:** The panel's shared view is that talent operations now serves the whole hiring ecosystem, and the winning builds push the right information to people where they already work instead of asking them to open another tool.
+
+**Frameworks & plays:**
+- Build for hiring managers first. Jamie Lyons argues recruiters already know their job, so the bigger gain is interview quality outside the recruiting team.
+- Push, never pull. He calls asking people to visit a Notion page weekly a "Complete no go, like waste of time", and now sends interview briefing packs and weekly pipeline reports straight into Slack or Teams.
+- Keep hiring manager output to two high impact bullet points, because long AI documents do not get read.
+- Assume nobody logs in. Casey's team sets up each person's Claude or other assistant so a daily digest surfaces the urgent item from dozens of tools, which also frees them to pick the best tool for each job.
+- Centralise the skills that carry risk. Casey wants to push one update and know everyone is "assessing for X instead of Y". Jamie's line is that job descriptions and emails can start with individuals, while costly builds such as interview scoring or bulk CV and transcript ingestion belong with an operations owner.
+- Put human review where it scales. Will says a person should approve every job before it goes live and every offer, but nobody can read every sourcing message.
+- Fix the process before automating it. Diane rebuilt the same post intake meeting workflow in Zapier and then Make, and says the stack matters far less than controlling the input.
+
+**Data & benchmarks:**
+- Hung Lee said he had done 65 shows this year, and observed from his live poll that most viewers still schedule interviews manually. He gave no percentage.
+- Hung Lee cited a "6.3 billion dollar heist" at Binance that he said began with recruitment fraud. This is his recollection on air and is not sourced.
+
+**Tools & prompts:**
+- Jamie Lyons names Claude schedules for routine work and Claude artifacts for custom reporting, and suggests APIs instead of MCPs to cut the token cost of ingesting CVs and transcripts.
+- Diane uses AI to write a small Apps Script or formula she can check, instead of asking it for a finished dashboard.
+
+**Contrarian take:**
+- Jamie Lyons doubts the label talent engineering: "we're just throwing around the engineering concept too easily". He prefers AI talent operations.
+- Jeremy Lyons warns that fraud signals punish careful candidates, since a fresh email address and a voice over IP number are what a sensible job seeker uses to protect themselves.
+- Casey predicts the excitement about vibe coding an ATS flattens in 2027 and teams return to basics such as getting more scorecards submitted.
+
+**Steal this (do tomorrow):**
+- Take one report people are meant to go and look at, and deliver it as a scheduled message in Slack or Teams instead.
+- Ask your security team which AI connectors are approved, so the business blocks risky ones centrally.
+<!--/SUMMARY-->
+
 # Brainfood Live On Air   Ep422   Talent Ops & Workflow Automation   Reviewing
 
 - **Podcast:** Brainfood

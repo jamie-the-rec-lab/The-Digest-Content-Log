@@ -1,3 +1,38 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Matt Texeira, Senior Director of Global Talent Acquisition at Komodo Health, an AI healthcare intelligence company of about 700 people. He runs a lean team of three US recruiters and two in India, builds with AI himself and still argues most recruiters should not.  ·  **Show:** Building the Talent Machine, 08 Dec 2026
+**Tags:** ta leadership, building ai tools, recruiter career growth, candidate experience, recruiting metrics, hiring manager alignment, rec tech, ai governance, recruiting operations
+
+**When to use this:** Your recruiters feel pressure to become AI builders, or you are weighing whether to build a recruiting tool in-house or buy it.
+
+**Big idea:** Texeira's position is that "not every recruiter needs to be an AI builder", and a leader's job is to say out loud which career track the business needs right now.
+
+**Frameworks & plays:**
+- Name three career tracks for recruiters, which he calls technical or talent engineering, delivery and operations. Then tell the team explicitly which one the company is paying for this season. His current answer is delivery, with buildathons saved for slower periods.
+- Test every internal build against the recruiter's existing workflow. An app he shipped about a year ago had low adherence because, in his words, "it pulled them out of their workflows".
+- Separate tools that make one recruiter faster from tools that improve the hiring process, because he finds the two are often at odds.
+- Send the candidate survey to everyone who reaches the panel interview, triggered when they are declined or the role closes. His team found that surveying only people at offer stage was skewing the data.
+- Treat missing scorecards as a talent acquisition failure to explain the value. He is recoaching managers that "You shouldn't outsource the entire hiring to recruiting".
+- Before building, answer three questions. Who is liable if candidate data leaks, who maintains and debugs it, and what knowledge leaves if the builder does.
+
+**Data & benchmarks:**
+- Komodo Health's candidate NPS came in at 82% against what Texeira calls a typical target of around 70%. This is his own team's figure.
+- The team does not measure quality of hire. It asks the business whether it would recommit to the hire after the first 60 days, which he calls new hire impact.
+- Host Brandon Jeffs works out that 30 candidate calls a week over 50 weeks is 1,500 a year, or 15,000 conversations in 10 years.
+- Jeffs estimates only around 20 people hold a true talent engineering role with real experience. This is his guess.
+
+**Tools & prompts:**
+- Komodo Health uses Greenhouse as ATS and CRM plus its MCP, and Texeira says he is testing further Greenhouse products. He has taken part in Greenhouse product builds, so he is a close customer, not a neutral reviewer.
+
+**Contrarian take:**
+- Texeira calls maintenance of a vibe coded tool "an entire efficiency tax that a lot of people don't like to talk out loud about", and mostly opts to buy.
+- He says a one-person shop might sensibly own its own ATS, but a thousand person company has to be careful.
+
+**Steal this (do tomorrow):**
+- Tell your team in one sentence which track matters this quarter, and what they can stop feeling guilty about.
+- Check which stage triggers your candidate survey and move it earlier than offer.
+<!--/SUMMARY-->
+
 # Brandon Jeffs Matt Texeira Building the Talent Machine
 
 - **Podcast:** Building the Talent Machine

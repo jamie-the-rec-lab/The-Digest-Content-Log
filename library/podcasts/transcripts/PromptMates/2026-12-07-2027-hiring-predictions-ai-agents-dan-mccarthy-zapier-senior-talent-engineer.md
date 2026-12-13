@@ -1,3 +1,33 @@
+<!--SUMMARY-->
+## Actionable summary
+**Guest:** Dan McCarthy, Senior Talent Engineer at Zapier, who builds the AI tools and workflows behind its recruiting team and joined both Shopify and Zapier as a cold applicant. He speaks with PromptMates co-founders Joe Atkinson and Jason Miller. This is a 20 minute clip from the 19 Nov 2026 San Francisco live show, and the show was supported by Juicebox and Ashby.  ·  **Show:** PromptMates, 07 Dec 2026
+**Tags:** ai strategy, ai agents, candidate ai tools, inbound recruiting, candidate fraud, early career talent, gtm hiring, building ai tools, recruiter career growth, human-ai collaboration
+
+**When to use this:** You are planning recruiting team shape for next year and want a view on junior hiring, how many builders you need and what to do about inbound.
+
+**Big idea:** All three expect recruiting to split into a small number of technical builders and a larger group valued for relationships and closing, with AI widening the gap between people who lean in and people who hold back.
+
+**Frameworks & plays:**
+- Staff talent engineering on a ratio, as sales teams staff sales engineers. McCarthy suggests "one talent engineer for every 10 or 20 recruiters", moving to one-to-one only for very niche executive searches.
+- Keep the purpose of automation in view. McCarthy says "We're not trying to automate so we can just find more to automate", and argues that even a company of 50 or 100 people needs more than one talent person because relationships are the priority.
+- Protect inbound for non-traditional candidates. McCarthy's fear is that sourcing and inbound tools "put you in a really narrow lane of who you want to hire unless you actively don't do that".
+- Add friction at the top of the funnel. Atkinson points to Clay putting a task at the point of application without losing good candidates, and to AI interviewers as a short term way through volume.
+- Look to sales for new recruiters. Atkinson expects people to move across from graduate sales roles because relationship building and closing are the shared skills.
+
+**Data & benchmarks:**
+- Atkinson says top account executives at AI companies who carried quotas of 200 to 300 thousand now carry four to five million. He calls it "basic maths not exactly right", so treat it as a rough illustration.
+- McCarthy predicts a junior recruiter next year "will be five years ahead of a junior recruiter 10 years ago". This is a prediction.
+
+**Contrarian take:**
+- McCarthy rejects the idea that AI levels the playing field: "I think it's the opposite". He expects a wide space between strong AI users and people afraid of it.
+- McCarthy says he is more scared of narrow outbound than of the volume of inbound.
+- Miller disagrees with Atkinson that inbound cannot get worse, arguing 2,000 fraudulent applicants is worse than 1,000 because the haystack grows.
+
+**Steal this (do tomorrow):**
+- Write down the ratio of builders to recruiters you actually need before hiring a first talent engineer, and define the skills you will interview for.
+- Review one inbound filter for whether it screens out people with unusual backgrounds who could do the job.
+<!--/SUMMARY-->
+
 # 2027 Hiring Predictions & AI Agents | Dan McCarthy (Zapier Senior Talent Engineer)
 
 - **Podcast:** PromptMates

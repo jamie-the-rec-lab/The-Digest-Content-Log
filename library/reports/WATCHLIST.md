@@ -33,7 +33,7 @@ library; update it when a newer one is ingested.
 | WEF | Future of Jobs | biennial | 2023 |
 | Deloitte | State of GenAI / adjacent | ad hoc | — |
 | REC / KPMG | UK Report on Jobs | monthly | 2026-12 (November data, published 2026-12-07, partial: press release) |
-| REC | JobsOutlook | quarterly | 2026-09 (published 2026-09-29, 704 employers) |
+| REC | JobsOutlook | quarterly (rolling, roughly every two months) | 2026-11 (August to October 2026, Onrec republish dated 2026-11-27, partial, sample size not stated) |
 | CIPD | Labour Market Outlook | quarterly (Feb/May/Aug/Nov) | 2026-11 (autumn 2026, issued November 2026, full PDF) |
 | CIPD | Resourcing & Talent Planning Survey | annual | — (2024 public; grab newest) |
 | ISE | Student Recruitment Survey | annual | 2026-10 (partial, members-only) |
