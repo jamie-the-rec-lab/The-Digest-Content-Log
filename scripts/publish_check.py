@@ -23,6 +23,7 @@ WINDOW_WEEKS = 8
 SECTIONS = ["Recruiting Podcasts", "Recruiting Newsletters",
             "Recruiting reports, product updates, and more", "AI &amp; Tech Picks"]
 BRANDS = {"10x Recruiting": "by Metaview", "Offer Accepted": "by Ashby",
+          "House of Visionaries": "by Bond Global",
           "Recruiting Roadshow": "by Greenhouse", "How I AI": "by Lenny",
           "AI &amp; I": "by Every"}
 NEVER_ON_PAGE = ["RecOps Collective", "Elite Recruiter", "Recruitment Mentors"]

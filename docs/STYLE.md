@@ -385,12 +385,13 @@ appears after the show name in a muted style. Only these:
 |---|---|
 | 10x Recruiting | by Metaview |
 | Offer Accepted | by Ashby |
+| House of Visionaries | by Bond Global |
 | Recruiting Roadshow | by Greenhouse |
 | How I AI | by Lenny's Podcast |
 | AI & I | by Every |
 
 Everything else stays plain. PromptMates Live is its own brand and gets no
-credit. Nor do Brainfood, Recruiting Future, The Debrief, House of Visionaries, Building the Talent
+credit. Nor do Brainfood, Recruiting Future, The Debrief, Building the Talent
 Machine, Lenny's Podcast or AI For Humans.
 
 **Guest lines** (podcasts and tech picks only):

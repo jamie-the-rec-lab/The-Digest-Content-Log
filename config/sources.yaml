@@ -77,6 +77,7 @@ podcasts:
     # anything under about 700 words goes to _teasers automatically.
     - name: House of Visionaries
       url: [ 'https://www.youtube.com/channel/UC9OX8bQ7LVkypgshcSoVSfw/videos' ]
+      brand: by Bond Global
       format: panel
 
 
