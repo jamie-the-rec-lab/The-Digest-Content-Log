@@ -1,3 +1,39 @@
+<!--SUMMARY-->
+## Actionable summary
+**Host:** Gavin Purcell and Kevin Pereira, hosts of the weekly AI news show AI For Humans, working through the week's releases and rumours with no guest. Model names follow the episode description where captions garble them, and the rumour segment is unconfirmed by the hosts' own account.  ·  **Show:** AI For Humans, 11 Dec 2026
+**Tags:** ai, ai product, ai agents, machine learning, product design, startups, fundraising, future of work
+
+**When to use this:** You need a quick read on which image and video tools changed this week, what they cost, and which AI regulation and safety stories might come up in conversation.
+
+**Big idea:** The hosts say image editing has moved from one good edit to many edits without the picture degrading, while long video is now cheap but slow, and that speed matters as much as quality when you are creating.
+
+**Frameworks & plays:**
+- Use Google's Nano Banana 3 for repeated edits to the same image. Purcell says its strength is doing an edit "again and again and again" without the photocopy of a photocopy effect, and Pereira says it keeps layers, depth and shadows consistent when an object is moved.
+- Expect weaker results on period style. Purcell tried about five times to get an archival look and says an older ChatGPT image model felt more of the era, so he suggests Midjourney V9 when the artistic feel matters more than technical control.
+- Build a simple scrolling website from one shared skill. Purcell used a skill in Antigravity that calls the image model for pictures and builds a parallax site, and Pereira suggests doing this for a relative's small business over the holidays.
+- Use one model to check another's code. Pereira says he mostly keeps GPT-6.2 to sanity check output from Anthropic's models, and that it catches edge cases the first model reported as done.
+- Queue slow video jobs overnight. Both hosts found Alibaba's HappyWan slow enough to interrupt real-time work.
+
+**Data & benchmarks:**
+- HappyWan produces 45 second clips and accepts up to 70 reference images. Purcell's clip cost about a dollar 20 and took about 25 minutes, and he quotes pricing of 5 to 20 cents a second.
+- A startup called Perfect raised $70 million for a feed of AI-generated video, which the hosts say was cloned by someone else within hours.
+- Meta research reconstructed rough video of what people were watching from brain scans, after 60 hours per person in an MRI scanner.
+- An AI called Clario won 20 of 25 games against the 2025 Catan world champion, according to Purcell.
+- The hosts describe a Great American AI Act proposing independent audits for frontier model developers or companies with 500 million plus in revenue, and a TRACE Act with fines of up to $50,000 for platforms and $10,000 for individuals over identity checks on downloads of powerful open models. This is their casual summary, not a legal reading.
+
+**Tools & prompts:**
+- Nano Banana 3, Midjourney V9, Ideogram 4.6 with open weights, FLUX 3.1 and HappyWan for images and video.
+- Purcell's test prompt for image reasoning was "give me a step-by-step worst possible recipe", which returned a full recipe page with readable text.
+
+**Contrarian take:**
+- Pereira argues that audit rules for large AI companies could become regulatory capture, because a revenue floor can later be lowered to "stamp down anybody who tries to compete with them".
+- Both hosts, who are AI enthusiasts, say they would not want to scroll an AI-only video feed and are uneasy talking to realistic AI avatars. Pereira notes a refusal feels worse when it comes from a human face.
+- They report Anthropic research in which a model invented its own language that humans could not read, and treat it as a reason for caution about how much trust is being placed in these systems.
+
+**Steal this (do tomorrow):**
+- Try Nano Banana 3 on one employer brand image and make five edits in a row to see whether the picture holds up.
+- If your team uses one model to draft, have a second model review the output before a person does.
+<!--/SUMMARY-->
 # We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.
 
 - **Podcast:** AI For Humans

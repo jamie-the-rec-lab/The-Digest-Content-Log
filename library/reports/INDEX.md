@@ -111,7 +111,13 @@ Company: Ashby
 Tags: applications per hire, hiring volume, funnel conversion, employer branding, by function, us data, trends / predictions
 File: `transcripts/Ashby/2023-05-30-applications-per-job.md`
 
-## Bullhorn (12 episodes)
+## Bullhorn (13 episodes)
+
+### 2026-12-08 — [SIA | Bullhorn Staffing Indicator, week ending November 28, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026)
+US staffing hours up 13% YoY for the Thanksgiving week ending November 28 (index 92), down 16.6% on the week because of holiday closures; Commercial +14%, Professional +12% (index 106), Industrial +19%, IT +4% YoY, Office/Clerical -9%; average weekly hours 31.1.
+Company: Bullhorn
+Tags: hiring volume, us data, product data study, by industry, by function, trends / predictions
+File: `transcripts/Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md`
 
 ### 2026-12-01 — [SIA | Bullhorn Staffing Indicator, week ending November 21, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-1-2026)
 US staffing hours up 11% YoY and 1.9% on the week for the week ending November 21 (index 111), a new year-to-date high before Thanksgiving; Commercial +13%, Professional +9% (index 130), Industrial +19%, IT +2% YoY, Office/Clerical -8%; average weekly hours 35.5.
@@ -273,7 +279,19 @@ Company: Gem
 Tags: sourcing channels, sourcing channels, recruiter productivity, funnel conversion, talent intelligence, rec tech, survey, global data, product data study
 File: `transcripts/Gem/2026-01-01-email-outreach-benchmarks.md`
 
-## Greenhouse (1 episodes)
+## Greenhouse (3 episodes)
+
+### 2026-11-19 — [Greenhouse 2026 Future of Hiring Employer Report](https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications)
+Greenhouse survey of 1,347 recruiters and hiring managers (568 US, 512 UK and Ireland; press releases and blog only): 90% of US and 89% of UK and Ireland employers believe they have turned away real candidates because applications looked fake or AI-generated, 86% (US) and 90% (UK and Ireland) have changed their process, 52% (US) and 41% (UK and Ireland) already use AI interviews; only 7% (US) would let AI decide who advances. Vendor sells Voice AI.
+Company: Greenhouse
+Tags: candidate fraud, ai interviewing, ai screening, ai adoption, human-ai collaboration, candidate experience, uk data, us data, survey
+File: `transcripts/Greenhouse/2026-11-19-future-of-hiring-employer-report-2026.md`
+
+### 2026-10-20 — [Greenhouse 2026 Future of Hiring Candidate Report](https://www.greenhouse.com/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search)
+Greenhouse survey of 2,800+ job seekers (US figures, n=1,200; press release only): 77% used AI in their search yet 60% have changed or considered changing how they write to avoid sounding like AI, 81% were rejected without speaking to anyone, 62% have tried tactics to beat automated screening, 48% have taken an AI interview and only 7% would refuse one; 88% want legal requirements on employer AI use in interviews. Vendor sells Voice AI.
+Company: Greenhouse
+Tags: candidate experience, ai interviewing, ai screening, ai governance, ai adoption, candidate ghosting, us data, survey
+File: `transcripts/Greenhouse/2026-10-20-future-of-hiring-candidate-report-2026.md`
 
 ### 2026-03-01 — [The Hire Standard: Greenhouse Benchmark Report, March 2026 (North America)](https://www.greenhouse.com/recruiting-benchmarks)
 Across 640M applications at 6,000+ companies, applications per recruiter jumped 412% (to 746) as recruiter headcount fell 56%, yet monthly hires per recruiter more than doubled (+122%) to 4.9.
@@ -433,7 +451,13 @@ Company: LinkedIn
 Tags: ai adoption, skills-based hiring, internal mobility, employer branding, compensation benchmarks, talent intelligence, global data, trends / predictions
 File: `transcripts/LinkedIn/2023-01-01-future-of-recruiting-2023.md`
 
-## ManpowerGroup (2 episodes)
+## ManpowerGroup (3 episodes)
+
+### 2026-12-08 — [ManpowerGroup Employment Outlook Survey, Q1 2027](https://www.prnewswire.com/news-releases/global-hiring-optimism-grows-as-employers-look-ahead-to-2027-302959859.html)
+ManpowerGroup Q1 2027 survey of 38,261 employers in 42 countries (fieldwork 22 October to 13 November 2026; press release plus Onrec's UK coverage): global Net Employment Outlook 31% (+2 QoQ, +7 YoY), 45% plan to add staff and 14% to cut; UK outlook 28% (+5 QoQ, +16 YoY), led by tech and IT services at 44% and the North West at 40%.
+Company: ManpowerGroup
+Tags: hiring volume, workforce planning, by industry, by company size, global data, uk data, survey, trends / predictions
+File: `transcripts/ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md`
 
 ### 2026-09-08 — [<!--SUMMARY-->](https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-outlook-strengthens-q4-workforce-transformation)
 ManpowerGroup Q4 2026 survey of 39,878 employers in 42 countries: global Net Employment Outlook 29% (+2 QoQ, +6 YoY), 62% of hirers cite changing roles and skills, and time to hire is faster for only 28% despite AI use
@@ -541,7 +565,13 @@ Company: PwC
 Tags: attrition & retention, ai adoption, skills-based hiring, compensation benchmarks, workforce planning, global data, survey
 File: `transcripts/PwC/2024-06-25-global-workforce-hopes-and-fears-2024.md`
 
-## REC (6 episodes)
+## REC (7 episodes)
+
+### 2026-12-07 — [KPMG and REC, UK Report on Jobs December 2026 (November data)](https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html)
+KPMG and REC UK Report on Jobs, December 2026 edition (November data, panel of about 400 UK recruitment consultancies, press release only, no index values): permanent placements fell for a second month, temp billings fell at the steepest rate in over a year, starting salaries rose at the slowest rate since May, vacancies declined at the steepest rate since August and candidate supply kept rising sharply; placements rose modestly in London and the North of England.
+Company: REC
+Tags: hiring volume, compensation benchmarks, uk data, by industry, workforce planning, survey, trends / predictions
+File: `transcripts/REC/2026-12-07-report-on-jobs-december-2026.md`
 
 ### 2026-11-09 — [KPMG and REC, UK Report on Jobs November 2026 (October data)](https://kpmg.com/uk/en/media/press-releases/2026/11/kpmg-and-rec-uk-report-on-jobs-november-2026.html)
 KPMG/REC UK Report on Jobs for October data (about 400 agencies, press release only): permanent placements fell for the first time in four months and temp billings fell for the first time since March as employers held back before the Budget; vacancies fell at the softest pace since August 2024; candidate supply rose sharply; IT and Engineering led permanent demand.

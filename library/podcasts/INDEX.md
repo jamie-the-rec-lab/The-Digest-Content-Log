@@ -329,7 +329,10 @@ Company: Metaview
 Tags: ta leadership, ai strategy
 File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podcast.md`
 
-## Brainfood (166 episodes)
+## Brainfood (167 episodes)
+
+### 2026-12-11 — [Brainfood Live On Air   Ep422   Talent Ops & Workflow Automation   Reviewing](https://www.youtube.com/watch?v=H_VzQCoiVlQ)
+File: `transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md`
 
 ### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3ZMaFQ81ENA)
 Hung Lee's year-in-review on talent attraction and employer brand: AI answers and Reddit now make the first impression, leavers' accounts carry weight so offboarding is part of attraction, Canva's layoff package as the model, and target advertising narrowly; opens with a Joveo demo of its Tandem recruiting agent. Joveo sponsors and sells in this space.
@@ -1327,7 +1330,10 @@ Company: Brainfood
 Tags: ai strategy, talent market data, rec tech, staffing and agencies, regional hiring, global hiring, recruiting operations, talent intelligence
 File: `transcripts/Brainfood/2024-01-05-brainfood-live-on-air-ep239-forecasting-2024-in-recruitment-part-one.md`
 
-## Building the Talent Machine (52 episodes)
+## Building the Talent Machine (53 episodes)
+
+### 2026-12-08 — [Brandon Jeffs Matt Texeira Building the Talent Machine](https://www.youtube.com/watch?v=G6YU5GGFiM0)
+File: `transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md`
 
 ### 2026-10-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xY2OLbPRskw)
 Zapier talent engineer Dan McCarthy on what the role is: the key skill is knowing what not to build, mostly buy enterprise software, check stakeholders and maintenance first, and spend saved time on candidates.
@@ -2177,7 +2183,16 @@ Company: Growth by Design
 Tags: stakeholder management, recruiting metrics, ta leadership, hiring manager alignment, market mapping, talent density
 File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-service-providers-to-trusted-advisors-with-adam.md`
 
-## PromptMates (78 episodes)
+## PromptMates (81 episodes)
+
+### 2026-12-09 — [How Model ML Hires with AI Agents](https://www.youtube.com/watch?v=803MaEktkVI)
+File: `transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md`
+
+### 2026-12-09 — [AI for Recruiter Enablement](https://www.youtube.com/watch?v=K-UvNCEiQlM)
+File: `transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md`
+
+### 2026-12-07 — [2027 Hiring Predictions & AI Agents | Dan McCarthy (Zapier Senior Talent Engineer)](https://www.youtube.com/watch?v=UJJG7lRYA28)
+File: `transcripts/PromptMates/2026-12-07-2027-hiring-predictions-ai-agents-dan-mccarthy-zapier-senior-talent-engineer.md`
 
 ### 2026-12-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-0MM0PwhsQI)
 Second State of HR Tech show with Stakkd and Statista: 91% of knowledge workers use AI weekly but only 28% of enterprises report strong ROI and 17% run agents end to end; Statista data on candidates hiding AI use; Stakkd's count of 450 plus HR tech products, where AI recruiter tools are almost 10%, 19% have an MCP server and under half publish pricing; 2027 predictions; Ashby and Shapes sponsored.
@@ -2647,7 +2662,16 @@ Company: SDI Scout
 Tags: building ai tools, custom gpts, ai sourcing, ai market research, sourcing, talent mapping, recruiter workflow, talent intelligence
 File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.md`
 
-## Recruiting Future (314 episodes)
+## Recruiting Future (317 episodes)
+
+### 2026-12-11 — [EP 846: Are You Getting Real Value From AI?](https://www.youtube.com/watch?v=1XPQcbVAYb4)
+File: `transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md`
+
+### 2026-12-10 — [Round Up November 2026](https://www.youtube.com/watch?v=JfzDOtREKLo)
+File: `transcripts/Recruiting Future/2026-12-10-round-up-november-2026.md`
+
+### 2026-12-09 — [Ep 845: Is AI Driving Bad Hiring Decisions?](https://www.youtube.com/watch?v=3fQadCs5woE)
+File: `transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md`
 
 ### 2026-12-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BsCE77MujvA)
 Alfa AI's co-founder, a former Hays recruiter, on what recruiting agents already do from job posting to screening interviews, why most teams give up before the agent is trained, and anonymised shortlists with a human deciding; cites his own 4.7 out of 5 candidate rating for optional five-minute AI interviews. Vendor view throughout.
@@ -4661,7 +4685,10 @@ Company: Boulevard
 Tags: fractional recruiting, startup hiring, early-stage hiring, outbound sourcing, offer closing, candidate experience, recruiting metrics, gtm hiring
 File: `transcripts/Recruiting Roadshow/2026-04-02-what-great-recruiters-do-differently-alan-leung-boulevard-the-recruiting-roadsho.md`
 
-## The Debrief (11 episodes)
+## The Debrief (12 episodes)
+
+### 2026-12-09 — [Is Quality of Hire Garbage? What Happens When You Stop Measuring It | The Debrief](https://www.youtube.com/watch?v=I-WNrZuhGDY)
+File: `transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md`
 
 ### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PhqO09TL9CA)
 The Debrief hosts on partnering with the CFO: argue why a role matters rather than what it saves, vet headcount with Zapier's 'four Bs', bring talent market data finance lacks (the forward deployed engineer example), sit in budget versus actuals meetings, and use AI to learn the finance side.

@@ -42,3 +42,7 @@
 {"at": "2026-12-13T10:24:42", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}
 {"at": "2026-12-13T10:24:44", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
 {"at": "2026-12-13T10:24:45", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-13T10:25:20", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
+{"at": "2026-12-13T10:25:21", "kind": "index", "collection": "podcasts", "items": 794, "missing": 9, "blocks": 197, "warnings": []}
+{"at": "2026-12-13T10:25:31", "kind": "index", "collection": "podcasts", "items": 794, "missing": 9, "blocks": 197, "warnings": []}
+{"at": "2026-12-13T10:26:21", "kind": "index", "collection": "reports", "items": 108, "missing": 0, "blocks": 2, "warnings": []}

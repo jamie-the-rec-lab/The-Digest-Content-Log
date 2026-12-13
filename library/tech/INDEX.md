@@ -5,7 +5,10 @@ Use this to find relevant items before opening the full document.
 
 ## AI & I (47 episodes)
 
-### 2026-12-09 — [Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In](https://www.youtube.com/watch?v=qnMXWDf4_lQ)
+### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qnMXWDf4_lQ)
+Sequoia's Lauren Reeder and Walleye Capital's Will England debate whether AI is a bubble on stage at Every's Thesis conference: a bubble that is not evenly distributed, about 3 and a half percent of GDP going on the buildout, why coding wins do not automatically transfer to the physical world, radiologists still not replaced after 30 years, compute rental mark-ups, the corporate adoption gap, and customer-back application companies.
+Company: Sequoia Capital (Lauren Reeder, partner) and Walleye Capital (Will England, CEO and CIO); interviewer Natalia Quintero, Every
+Tags: ai, ai agents, ai product, fundraising, startups, go-to-market, future of work, scaling
 File: `transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md`
 
 ### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=8EVMh017XPk)
@@ -286,7 +289,10 @@ File: `transcripts/AI & I/2026-01-07-ai-in-2026-reid-hoffmans-predictions-on-age
 
 ## AI For Humans (67 episodes)
 
-### 2026-12-11 — [We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.](https://www.youtube.com/watch?v=DeUr_uC4fEo)
+### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=DeUr_uC4fEo)
+Weekly AI news roundup: Google's Nano Banana 3 and repeated image edits without degradation, Midjourney V9, Ideogram 4.6 and FLUX 3.1, Alibaba's HappyWan with 45 second clips, Meta rebuilding video from brain scans, GPT-6.3 and Claude Opus 5.6 rumours, Anthropic research on a model inventing its own language, the TRACE Act and Great American AI Act, and a $70 million startup building an AI-only video feed.
+Company: AI For Humans (hosts Gavin Purcell and Kevin Pereira)
+Tags: ai, ai product, ai agents, machine learning, product design, startups, fundraising, future of work
 File: `transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md`
 
 ### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1M9YWUU-Bjo)
@@ -687,13 +693,22 @@ File: `transcripts/AI For Humans/2026-01-09-the-ai-robot-uprising-has-begun-and-
 
 ## How I AI (90 episodes)
 
-### 2026-12-11 — [I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.youtube.com/watch?v=L5Hz5RimWWY)
+### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=L5Hz5RimWWY)
+Claire Vo's solo early-access review of OpenAI's GPT-6.3 Astra and persistent mode in Codex: a 12 hour overnight clean-up with 70 subagents, almost a quarter of a million lines of code removed across three repos, adversarial review by a second model, computer use for front-end QA, why she calls it a great engineer and a terrible product manager, when to switch persistent mode off, painterly animated shorts built in code, and its creative slop tells.
+Company: OpenAI GPT-6.3 Astra and Codex (reviewed by host Claire Vo, ChatPRD)
+Tags: ai, ai agents, ai coding, ai product, engineering, productivity, product design, founder stories
 File: `transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md`
 
-### 2026-12-09 — [Who’s actually using AI at work? Ask Claude Code](https://www.youtube.com/watch?v=keqwPfcIDgU)
+### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=keqwPfcIDgU)
+Metaview's Nick Mayhew shows how the recruiting AI vendor tracks its own AI adoption: ops and finance moving a master spreadsheet into a database with Claude Code, an MCP that answers plain English questions, a live query showing 88% weekly adoption and 93% in engineering, usage split by tool and team, the internal Slack coding agent Rook with 3,500 sessions and 1,600 merged PRs, build versus buy, a $6,000 day, and 2027 as the year of agent cost optimisation.
+Company: Metaview (Nick Mayhew, Member of Product Staff); host Claire Vo
+Tags: ai, ai agents, ai coding, data and analytics, future of work, productivity, team building, leadership, engineering, scaling
 File: `transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md`
 
-### 2026-12-07 — [We built an AI basketball coach with Claude Code](https://www.youtube.com/watch?v=Bg-lonhuqQ8)
+### 2026-12-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Bg-lonhuqQ8)
+Hoopsalytics co-founders and coaches Bill Dettering and Mike Murphy on adding an AI assistant coach to a PHP and MySQL stats product with Claude Code: prompts as the place expertise is encoded, a pace stat the model read backwards, 120 data points per box score, reports in the coach's own vocabulary, model testing by eye through OpenRouter, lineup advice the coach can overrule, and Claire Vo's nine-year-old building a report for his coach with Claude and Gamma.
+Company: Hoopsalytics (Bill Dettering and Mike Murphy, co-founders); host Claire Vo
+Tags: ai, ai product, ai coding, data and analytics, founder stories, startups, management, team building
 File: `transcripts/How I AI/2026-12-07-we-built-an-ai-basketball-coach-with-claude-code.md`
 
 ### 2026-11-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=7DID1W1d7Pc)

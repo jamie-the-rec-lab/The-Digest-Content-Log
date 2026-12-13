@@ -10,7 +10,7 @@ library; update it when a newer one is ingested.
 | Ashby | Recruiting Operations Benchmarks / Talent Trends | annual + quarterly deep-dives | 2026 |
 | Gem | Recruiting Benchmarks | annual | 2026 |
 | Gem | Email Outreach Benchmarks | annual | 2026 |
-| Greenhouse | The Hire Standard | annual | 2026-03 |
+| Greenhouse | The Hire Standard | twice a year (spring + fall) | 2026-03 (the fall 2026 edition, US data to August 2026, is live at greenhouse.com/recruiting-benchmarks but gated and undated; in _TO_GRAB.md, not ingested) |
 | LinkedIn | Future of Recruiting | annual | 2025 |
 | LinkedIn | Global Talent Report | annual | 2026 |
 | SHRM | Talent Trends | annual | 2026 |
@@ -20,7 +20,7 @@ library; update it when a newer one is ingested.
 | Deloitte | Gen Z and Millennial Survey | annual | 2026-05 |
 | Employ Inc. | Hiring Benchmarks | annual | 2026-01 |
 | Employ Inc. | Recruiter Nation Report | annual (October) | 2026-10 (published 2026-10-14, partial) |
-| iCIMS | Workforce Reports | monthly | 2026-11 (November report, PDF dated 2026-11-10) |
+| iCIMS | Workforce Reports | monthly | 2026-11 (November report, PDF dated 2026-11-10; the December 2026 report is live on the newsroom research page as of 2026-12-13 but its flipbook gave no readable text, so it is in _TO_GRAB.md, not ingested) |
 | HireVue | Global AI in Hiring | annual | 2026 |
 | NACE | Job Outlook (+ spring update) | annual + spring | Job Outlook 2027 (published 2026-11-18, partial; spring update due April 2027) |
 | Phenom | State of AI & Automation for HR | annual | 2025-12 |
@@ -28,11 +28,11 @@ library; update it when a newer one is ingested.
 | Bullhorn | GRID Talent Trends | annual | 2026-02 (2026 Recruitment Industry Trends Report, published Feb 2026 - found this run, outside the 8-week window so not ingested; last-seen updated so it is not re-flagged weekly) |
 | Josh Bersin | major TA/AI report | ad hoc | 2025-09 |
 | ManpowerGroup | Global Talent Shortage | annual | 2024 |
-| ManpowerGroup | Employment Outlook Survey (MEOS) | quarterly (Mar/Jun/Sep/Dec) | 2026-Q4 (released 2026-09-08) |
+| ManpowerGroup | Employment Outlook Survey (MEOS) | quarterly (Mar/Jun/Sep/Dec) | 2027-Q1 (released 2026-12-08, partial: press release plus UK coverage; next edition due 2027-03-09) |
 | Talent Board / ERE | CandE Benchmark | annual | 2023 |
 | WEF | Future of Jobs | biennial | 2023 |
 | Deloitte | State of GenAI / adjacent | ad hoc | — |
-| REC / KPMG | UK Report on Jobs | monthly | 2026-11 (October data, published 2026-11-09) |
+| REC / KPMG | UK Report on Jobs | monthly | 2026-12 (November data, published 2026-12-07, partial: press release) |
 | REC | JobsOutlook | quarterly | 2026-09 (published 2026-09-29, 704 employers) |
 | CIPD | Labour Market Outlook | quarterly (Feb/May/Aug/Nov) | 2026-11 (autumn 2026, issued November 2026, full PDF) |
 | CIPD | Resourcing & Talent Planning Survey | annual | — (2024 public; grab newest) |
@@ -43,9 +43,10 @@ library; update it when a newer one is ingested.
 | Mercer | Global Talent Trends | annual | 2026 |
 | ONS | Labour market overview, UK | monthly | 2026-11 (published 2026-11-17; next release 2026-12-15) |
 | Indeed Hiring Lab | UK Labour Market Snapshot | monthly | 2026-11 (published 2026-11-24, full; next edition due late December 2026) |
-| Bullhorn | Staffing Industry Indicator (SIA) | weekly | 2026-12 (week ending 21 Nov, published 2026-12-01, full; w/e 17 Oct not held) |
+| Bullhorn | Staffing Industry Indicator (SIA) | weekly | 2026-12 (week ending 28 Nov, published 2026-12-08, full; w/e 17 Oct not held) |
 | Indeed Hiring Lab / Glassdoor | U.S. Hiring and Worklife Trends Report | annual (November) | 2027 edition (published 2026-11-18, full) |
 | Robert Half | UK Salary Guide | annual (October) | 2027 edition (published 2026-10-15, full; free web guide at roberthalf.com/gb/en/insights/salary-guide) |
 | hackajob | What Talent Wants | annual (November) | 2027 edition (published 2026-11-19, full web report; vendor, sells Archer) |
+| Greenhouse | Future of Hiring Employer Report / Candidate Report | annual (October/November, new 2026) | 2026 (candidate report 2026-10-20, employer report 2026-11-19, both partial; vendor, sells Voice AI) |
 
 Add new recurring sources here as they are discovered.

@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-13",
+ "counts": {
+  "AI & I": 1,
+  "How I AI": 3,
+  "Lenny's Podcast": 0,
+  "AI For Humans": 1
+ },
+ "zero_returns": [],
+ "index_line": "Wrote INDEX.md with 269 episodes. 0 missing index lines. Summary blocks: 109/269 (40%). 160 transcripts still need one. CHECK: clean (tags valid, no duplicate/orphan TSV lines, no near-dup folders).",
+ "problems": [
+  {
+   "phase": 1,
+   "source": "Lenny's Podcast",
+   "what": "Fetcher re-saved a video already held because it was retitled: 19qrLchbQEc (Rob Snyder, now titled 'How to find product-market fit (but, actually)'). Matched by video id to the held 2026-10-25 file; duplicate deleted. Recurring fault: the fetcher dedupes by title, not video id.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "How I AI",
+   "what": "Fetcher re-saved a video already held because it was retitled: ZDpP7JXPlhc ('Token fraud is here and it's BAD'). Matched by video id to the held 2026-11-16 file; duplicate deleted. Same recurring fault.",
+   "severity": "noted",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "Lenny's Podcast",
+   "what": "NEW retitle this week: Xa6rrKzNTIg, held as 2026-12-06 'Inside tech's fastest-growing role: why everyone is hiring forward deployed engineers', is now titled on YouTube 'We're entering the era of generalists | Inside tech's next wave'. Fetched again as if new; duplicate deleted, the held file and its summary kept unchanged. So Lenny's Podcast has no genuinely new episode this week. The held file still carries the old title: if this episode is featured, the editor should be aware the live YouTube title differs.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "fetch_transcripts.py",
+   "what": "The script counted 7 saves across How I AI and Lenny's Podcast, of which 3 were duplicates, so run-events.jsonl overstates new saves for those two shows (How I AI 4 logged, 3 real; Lenny's Podcast 2 logged, 0 real). Those two shows were not rerun to 'nothing new saves' because every rerun re-fetches the same three duplicates; their first pass completed with no failures and reached already-held episodes. AI & I and AI For Humans were rerun and saved nothing further.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 1,
+   "source": "check_summaries.py tech",
+   "what": "Three older files, not from this run, are flagged 'figure not in the transcript': Lenny's Podcast 2026-07-26 why-ai-is-going-vertical-again (4.5), How I AI 2026-11-16 how-i-fight-token-fraud-as-an-ai-founder (5.5), AI For Humans 2026-08-10 the-optimistic-case-for-ai-from-an-ai (16000, 173, 22, 25). Left untouched: outside this run's files and fixing them means rereading each transcript. This run's five new blocks pass.",
+   "severity": "noted",
+   "resolved": "no"
+  },
+  {
+   "phase": 1,
+   "source": "captions",
+   "what": "Captions garble names in several new transcripts (AI & I speaker and company names; 'Opus 55' for Opus 5.5; auto captions on the How I AI GPT-6.3 review). Names and model numbers in summaries and here follow the episode descriptions. In AI & I the intro gives the GDP figure as '3 and 12%' while the speaker later says '3 and a half%'; the speaker's own wording was used.",
+   "severity": "noted",
+   "resolved": "yes"
+  }
+ ],
+ "unsummarised": [],
+ "items": [
+  {
+   "path": "How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md",
+   "show": "How I AI",
+   "brand": "by Lenny's Podcast",
+   "title": "Who's actually using AI at work? Ask Claude Code",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=keqwPfcIDgU",
+   "guest": "Nick Mayhew, Member of Product Staff at Metaview",
+   "relevance": "Strong fit: the guest works at Metaview, a recruiting AI vendor, and shows how a company measures who is really using AI by team and tool, including talent, SDRs and finance. Note it is a vendor describing its own internal practice, and the subject is company-wide AI adoption, not recruiting workflow.",
+   "key_points": [
+    {
+     "point": "Host says Metaview went from under 20% AI adoption at the start of 2026 to nearly 90% weekly or daily active use across the whole company, not just engineering.",
+     "quote": "how they went from sub 20% adoption of AI at the beginning of 2026 to nearly 90% weekly or daily active use in their entire company, not just engineering",
+     "timecode": "0:00"
+    },
+    {
+     "point": "The live query returned 88% of staff using at least one AI tool in the last week; engineering was at 93%.",
+     "quote": "you got 88% of people used at least one AI tool in the last week",
+     "timecode": "14:37"
+    },
+    {
+     "point": "The analytics database was built almost entirely by the ops team and head of finance using Claude Code, and is queried in plain English through an MCP.",
+     "quote": "it now lives in this huge database that was built almost entirely by non-engineers by our ops team and that is wrapped in an MCP that acts as our translator",
+     "timecode": "4:06"
+    },
+    {
+     "point": "Internal Slack coding agent Rook: over 3,500 sessions for the guest and 1,600 merged PRs in about a year; he admits one day in November cost $6,000.",
+     "quote": "we're talking 1,600 PRs merged and that's been over the last year with adopting Rook",
+     "timecode": "23:36"
+    },
+    {
+     "point": "Build versus buy: building their own coding agent taught them how to build agents for customers. Metaview builds agents for recruiters.",
+     "quote": "building Rook has been the key to us building agents for customers",
+     "timecode": "26:38"
+    },
+    {
+     "point": "Prediction: 2027 is about cost, moving from defaulting to the most expensive model to routing requests to cheaper ones, but only after adoption is up.",
+     "quote": "I think the 2027 will be the year of optimization of agents.",
+     "timecode": "30:57"
+    }
+   ]
+  },
+  {
+   "path": "How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+   "show": "How I AI",
+   "brand": "by Lenny's Podcast",
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=L5Hz5RimWWY",
+   "guest": "No guest: solo review by host Claire Vo",
+   "relevance": "Passes the AI gate but is mostly for people who code: a solo model review of GPT-6.3 Astra and Codex persistent mode. The transferable part for a talent leader is when to hand an agent a long overnight job and how to check it. Captions are auto-generated and drop decimals in model names; names follow the description. She had early access from OpenAI.",
+   "key_points": [
+    {
+     "point": "Persistent mode in Codex lets the model keep working for hours, for example overnight to a set time.",
+     "quote": "with persistent mode, you can give that model a substantially longer time horizon to work on the problem",
+     "timecode": "4:28"
+    },
+    {
+     "point": "She removed almost a quarter of a million lines of code across three repositories.",
+     "quote": "between these three repos, I removed almost a quarter million lines of code",
+     "timecode": "7:19"
+    },
+    {
+     "point": "One run lasted about 12 hours with 70 subagents; the agent then said the diff needed about 10 minutes of review, which she says was wrong.",
+     "quote": "There were 70 sub agents that ran.",
+     "timecode": "8:12"
+    },
+    {
+     "point": "Her headline verdict: exceptional engineer, poor at product thinking because it loses context.",
+     "quote": "It is a terrible product manager and a thinker because it just there's some moments it gets in where it just like loses loses the plot.",
+     "timecode": "13:17"
+    },
+    {
+     "point": "Paired with computer use, the agent spent 22 minutes testing one pull request in the front end, then a further hour and 25 minutes, and found a couple of bugs.",
+     "quote": "it spent um 22 minutes going through the app, every use case it could think of across the the first PR we wanted to merge",
+     "timecode": "17:29"
+    },
+    {
+     "point": "Advice for any long delegated task: ask for evidence, and switch persistent mode off for small tasks.",
+     "quote": "just ask it to give you the evidence that it did a good job",
+     "timecode": "31:55"
+    }
+   ]
+  },
+  {
+   "path": "How I AI/2026-12-07-we-built-an-ai-basketball-coach-with-claude-code.md",
+   "show": "How I AI",
+   "brand": "by Lenny's Podcast",
+   "title": "We built an AI basketball coach with Claude Code",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=Bg-lonhuqQ8",
+   "guest": "Bill Dettering and Mike Murphy, coaches and co-founders of Hoopsalytics",
+   "relevance": "Passes the AI gate but is a weak fit: a basketball stats product. The one angle a recruiter might care about is encoding expert judgement and your own vocabulary into prompts over performance data, and the host's aside that coaches use data on team performance better than tech executives do. Older than the two other How I AI episodes saved this week. The guests are describing their own product.",
+   "key_points": [
+    {
+     "point": "Their prompts are where coaching expertise is encoded, which they call the secret sauce.",
+     "quote": "our prompts, that's sort of our secret sauce again",
+     "timecode": "9:52"
+    },
+    {
+     "point": "The model first read the pace stat backwards and had to be told how to interpret it.",
+     "quote": "initially it thought that uh a higher number was faster pace, but it turns out a higher number is slower pace",
+     "timecode": "16:41"
+    },
+    {
+     "point": "The platform generates about 120 data points per box score plus full play by play.",
+     "quote": "we generate on 120 different data points in our box scores",
+     "timecode": "8:35"
+    },
+    {
+     "point": "They test models through OpenRouter by eye, started on Gemini, and currently use an OpenAI model; the most expensive model is ruled out on cost.",
+     "quote": "we use open router to test different models",
+     "timecode": "17:42"
+    },
+    {
+     "point": "The coach stays the decider and overrules the lineup suggestion when he has a reason.",
+     "quote": "if I'm going to overrule the AI, I usually got, got a good reason",
+     "timecode": "20:08"
+    },
+    {
+     "point": "Host tells technology executives that coaches run team performance on data better than they do.",
+     "quote": "these basketball coaches are smoking you in terms of running the performance of their team based on data",
+     "timecode": "21:36"
+    }
+   ]
+  },
+  {
+   "path": "AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md",
+   "show": "AI & I",
+   "brand": "by Every",
+   "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=qnMXWDf4_lQ",
+   "guest": "Lauren Reeder of Sequoia Capital and Will England, CEO and CIO of Walleye Capital, interviewed by Every's Natalia Quintero at Thesis: 2027",
+   "relevance": "Passes the AI gate but is an investor panel about valuations and compute, so of limited use to a recruiter. The useful threads for a talent leader are the adoption gap in ordinary companies, radiologists still not being replaced, and a sober 'direction right, timelines longer' view of AI and jobs. Captions garble names heavily; names follow the description. Not hosted by Dan Shipper.",
+   "key_points": [
+    {
+     "point": "England agrees AI is almost certainly a bubble, but an uneven one.",
+     "quote": "we are almost certainly in a bubble. I very much agree, but it's not evenly distributed",
+     "timecode": "4:26"
+    },
+    {
+     "point": "England puts projected US spending on the AI buildout at about 3 and a half percent of GDP over the next 5 years, more than the internet, highways, electricity and canals. (The intro garbles this figure; this is his own wording later.)",
+     "quote": "as a country we're spending you know 3 and a half% of of GDP on collectively the buildout over the next 5 years the projected numbers",
+     "timecode": "21:40"
+    },
+    {
+     "point": "England on jobs: radiologists have been predicted to disappear for about 30 years and have not, which he puts down to institutional resistance, not technology.",
+     "quote": "people have been talking about radiologists going away for I'm not kidding like 30 years and they're not going away",
+     "timecode": "12:55"
+    },
+    {
+     "point": "England's default view: right direction, longer timelines than the hype.",
+     "quote": "the direction of travel is correct. the timelines are probably longer than people think",
+     "timecode": "12:55"
+    },
+    {
+     "point": "Reeder's counterpoint: a robotics team's control stack setup went from about six months to two weeks with models writing the code.",
+     "quote": "it took them two weeks because they knew how to write the how to set up the parameters of the control systems and then models filled in the rest",
+     "timecode": "14:03"
+    },
+    {
+     "point": "England says most people in ordinary companies have barely used AI, and corporate buyers worry about security and IP. Reeder, an investor in the companies she cites, says the tools help people do jobs, not replace them.",
+     "quote": "They're used to help people do their jobs, not replace jobs.",
+     "timecode": "26:51"
+    }
+   ]
+  },
+  {
+   "path": "AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+   "show": "AI For Humans",
+   "brand": null,
+   "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo",
+   "guest": "No guest: hosts Kevin Pereira and Gavin Purcell",
+   "relevance": "Passes the AI gate as a general AI news roundup, but it is mostly image and video model news with little for a recruiter beyond awareness. Possible interest: image editing good enough for employer brand assets, and two US AI bills the hosts describe loosely. The model rumours are unconfirmed and the bill details are the hosts' casual summary, so neither should be stated as fact.",
+   "key_points": [
+    {
+     "point": "Google's Nano Banana 3 can make repeated edits to an image without it degrading, and can separate layers.",
+     "quote": "what Nano Banana 3 is good at is doing that again and again and again",
+     "timecode": "2:34"
+    },
+    {
+     "point": "Alibaba's HappyWan makes 45 second clips with up to 70 reference images; the host's clip cost about a dollar 20 and took about 25 minutes.",
+     "quote": "it created a pretty coherent 45 second single shot output for about a dollar 20 is how much that cost me to make",
+     "timecode": "15:23"
+    },
+    {
+     "point": "Meta research reconstructs rough video of what a person is watching from brain scans, after 60 hours in an MRI scanner per person.",
+     "quote": "it took 60 hours of people watching a movie in a large MRI scanner",
+     "timecode": "22:07"
+    },
+    {
+     "point": "Hosts' description of the Great American AI Act: independent audits for frontier model developers or companies with 500 million plus in revenue.",
+     "quote": "if you are training large models or if you're a company that has 500 million plus in revenue, they want independent auditors",
+     "timecode": "33:12"
+    },
+    {
+     "point": "Hosts' description of the TRACE Act: know your customer records for downloads of powerful open models, with fines up to $50,000 for platforms.",
+     "quote": "you have to keep KYC know your customer uh data on anybody who's downloading it, and you get massive fines up to $50,000 for the platform",
+     "timecode": "34:47"
+    },
+    {
+     "point": "A startup called Perfect raised $70 million for an AI-only video feed, which the hosts criticise.",
+     "quote": "they have raised $70 million from a bunch of VCs",
+     "timecode": "37:21"
+    }
+   ]
+  }
+ ]
+}
