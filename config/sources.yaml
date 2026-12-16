@@ -80,6 +80,14 @@ podcasts:
       brand: by Bond Global
       format: panel
 
+    # Added 16 Dec 2026 at Jamie's request. The show's own channel
+    # (youtube.com/@TheSqueezePodcast, "The Squeeze Podcast by Juicebox").
+    # Juicebox is also a tracked launch vendor and sponsors PromptMates, so
+    # flag it when a guest praises Juicebox.
+    - name: The Squeeze
+      url: [ 'https://www.youtube.com/channel/UCSbnRWwJhJHEHLL4pX7yJHA/videos' ]
+      brand: by Juicebox
+
 
 # ---------------------------------------------------------------------------
 # TECH ARCHIVE
