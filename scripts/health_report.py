@@ -84,7 +84,7 @@ RECURRING = {
     "podcasts": ["10x Recruiting", "Brainfood", "Offer Accepted",
                  "Recruiting Future", "Building the Talent Machine",
                  "Recruiting Roadshow", "The Debrief", "PromptMates",
-                 "House of Visionaries"],
+                 "House of Visionaries", "The Squeeze"],
     "tech": ["Lenny's Podcast", "How I AI", "AI & I", "AI For Humans"],
     "newsletters": ["Full Stack Recruiter", "TA Unboxed", "PromptMates Newsletter",
                     "Data Driven Recruiter", "RecOps Collective", "Remade.md",

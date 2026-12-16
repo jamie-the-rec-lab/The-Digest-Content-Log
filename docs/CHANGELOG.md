@@ -9,6 +9,10 @@ Format: date, what changed, why.
 
 ---
 
+## 2026-12-16
+
+- new recruiting podcast source: The Squeeze, credited "by Juicebox", from the show's own YouTube channel (`config/sources.yaml`, the health report's recurring list, the `publish_check.py` and `STYLE.md` brand lists, the sources overlay in the template and its backup). First fetched on the next weekly run. Why: Jamie asked for it to be added.
+
 ## 2026-12-13
 
 - new recruiting podcast source: House of Visionaries, the Bond Global YouTube channel (`config/sources.yaml`, the health report's recurring list, the sources overlay in the template and its backup, `STYLE.md` no-credit list). Treated as a panel show, credited "by Bond Global" (`publish_check.py` brand list too). First fetched on the next weekly run. Why: Jamie asked for the channel to be added.
