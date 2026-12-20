@@ -1,104 +1,112 @@
 {
-  "date": "2026-12-13",
-  "picked": true,
-  "title": "EEOC Approves Final Rule Rescinding Uniform Guidelines on Employee Selection Procedures",
-  "source": "EEOC (U.S. Equal Employment Opportunity Commission)",
-  "date_published": "2026-12-08",
-  "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
-  "path": "library/news/transcripts/EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md",
-  "second_source": {
-    "name": "DirectEmployers Association, DE Compliance News, 9 December 2026",
-    "url": "https://directemployers.org/2026/12/09/eeoc-rescinds-ugesp-final-rule/",
-    "confirms": "The date (8 December 2026), the 2-1 vote, the scope (selection standards including the four-fifths rule and validation requirements removed; recordkeeping kept), and the effective date (30 days after Federal Register publication, none announced). A third source, Littler (9 December 2026, https://www.littler.com/news-analysis/asap/eeoc-rescinds-eeo-reporting-requirements), confirms the vote and adds that the rule text is not yet public. Both are saved in full in the same file."
+ "date": "2026-12-20",
+ "picked": true,
+ "title": "Colorado Attorney General defers enforcement of the state's AI decision-making law for three months after its rules take effect on 14 January 2027",
+ "source": "Colorado Department of Law, Office of the Attorney General (letter from Attorney General Phil Weiser)",
+ "date_published": "2026-12-11",
+ "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+ "path": "library/news/transcripts/Colorado Attorney General/2026-12-11-admt-act-final-rules-enforcement-deferred-three-months.md",
+ "second_source": {
+  "name": "Ogletree Deakins (Simone R.D. Francis and Zachary V. Zagger), via the National Law Review, 18 December 2026",
+  "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
+  "confirms": "The rules were adopted on 19 November 2026 and filed on 9 December 2026, they take effect on 14 January 2027, the Attorney General's letter of 11 December 2026 defers enforcement for three months, the cure process follows, and the law covers tools used in hiring and other employment decisions. It adds that the law itself takes effect on 1 January 2027. A third source, Bloomberg Law (15 December 2026, https://news.bloomberglaw.com/us-law-week/colorado-delays-enforcement-of-ai-hiring-disclosure-law-to-april, free opening only), confirms the hiring scope and says enforcement starts in mid-April. All three are saved in the same file."
+ },
+ "why": "The most practical AI hiring regulation story of the week. Colorado's law on AI in consequential decisions, hiring included, is the first of the new US state notify-and-explain laws to start, and it starts within a fortnight: the law on 1 January 2027 (per Ogletree), the rules on 14 January 2027. This week employers learned the rules are final and that the Attorney General will not enforce for the first three months. For a recruiter hiring in Colorado that is a short, dated window to get candidate notices and a human review route in place for any tool that scores or ranks applicants. The week's bigger AI headlines (OpenAI Skydive, Google's Gemini agent) are general tech and sit better in the brief's AI line.",
+ "caveat": "US, Colorado only: say so. The Attorney General's letter never mentions hiring or employers (it says deployers and consumers); the hiring link is from Ogletree and Bloomberg Law, so attribute it. The letter says no enforcement 'for the first three months after the effective date' of the rules (14 January 2027) and gives no end date: 'mid-April' is Bloomberg Law's wording. The law's 1 January 2027 start is from Ogletree, not the letter. It is a pause on enforcement, not a delay to the law, and other discrimination law still applies. The letter is dated Friday 11 December 2026, two days before this week; press coverage ran 15 and 18 December. The final rules and the Act were not read, so do not describe the required notices beyond what the saved quotes say. Do not mention any court case over the law: older search results referred to an xAI lawsuit and a stay against an earlier Colorado AI law, and none of the saved pages covers it.",
+ "key_points": [
+  {
+   "point": "Colorado filed the final rules for its Automated Decision-Making Technology Act (SB 26-189) on 9 December 2026",
+   "quote": "On December 9th, 2026, the Department of Law filed the final rules implementing Senate Bill 26-189 (the “Automated Decision-Making Technology Act” or “ADMT Act”) and House Bill 26-1263 (the “Chatbot Safety Act”)."
   },
-  "why": "The biggest thing a US recruiter needs to know this week: the federal rulebook for judging whether a hiring test, assessment or screening step has adverse impact (the four-fifths rule and validation standards, in place since 1978) is being withdrawn. Those are the standards employers and vendors have leaned on to defend assessments and AI screening tools. The practical line: nothing has to change yet, the liability has not gone away, keep your records and validation evidence, and state and city bias-audit rules (New York City, Colorado, Illinois, California) still apply. No general AI release of the week came close for this reader.",
-  "caveat": "US only. It is a hiring regulation story, not an AI-specific one: the EEOC release never mentions AI, and the AI hiring tools link is DirectEmployers' advice, so attribute it. Approved but not in effect: 30 days after Federal Register publication, no date given, and per Littler the rule text was not public on 9 December. Do not say the four-fifths rule is 'abolished' or that disparate impact is gone: Title VII liability, recordkeeping and state and city rules are unchanged. The dissenting commissioner is not named in the saved pages for this vote (a search summary named Kalpana Kotagal; not verified in the file, so do not print it). The EEOC also voted the same day to end EEO-1 reporting (in the Littler and DirectEmployers text) which is a separate rule.",
-  "key_points": [
-    {
-      "point": "EEOC voted 2-1 on 8 December 2026 to approve a final rule rescinding the selection standards in the Uniform Guidelines (29 C.F.R. Part 1607)",
-      "quote": "The U.S. Equal Employment Opportunity Commission (EEOC) today voted 2-1 to approve a final rule rescinding the selection standards contained in the Uniform Guidelines on Employee Selection Procedures (Uniform Guidelines), codified by the EEOC at 29 C.F.R. Part 1607."
-    },
-    {
-      "point": "What goes: the four-fifths rule for adverse impact and the validation requirements, in place since 1978",
-      "quote": "Among other things, the Guidelines adopted the “four-fifths rule” as a measure of adverse impact and prescribed extensive validation requirements for employment tests and selection procedures."
-    },
-    {
-      "point": "Not yet in effect: effective 30 days after Federal Register publication; no publication date announced as of 9 December 2026",
-      "quote": "The final rule will become effective 30 days after publication in the Federal Register."
-    },
-    {
-      "point": "No publication date (DirectEmployers, 9 December 2026)",
-      "quote": "It takes effect 30 days after publication in the Federal Register, and no publication date has been announced yet."
-    },
-    {
-      "point": "What does not change: disparate-impact liability under Title VII, and employers need not drop existing procedures or validation studies",
-      "quote": "The final rule does not eliminate disparate-impact liability under Title VII."
-    },
-    {
-      "point": "The AI angle is DirectEmployers' advice, not the EEOC's: keep validation evidence for AI-enabled hiring tools",
-      "quote": "Hold on to your validation studies. Business-necessity evidence still matters, especially for assessments, screening questions, and AI-enabled hiring tools."
-    },
-    {
-      "point": "State and city rules untouched: California, Illinois, Colorado, Massachusetts, New Jersey, Minnesota and New York City",
-      "quote": "California, Illinois, Colorado, Massachusetts, New Jersey, Minnesota and New York City each have their own demographic-data or bias-audit requirements, and this federal rule doesn’t change any of them."
-    }
-  ],
-  "also_considered": [
-    {
-      "what": "Runner-up general AI story: ARC Prize 2026 results. Four teams passed 85% on the private ARC-AGI-2 test, earning the first grand prize (reported via The Neuron digest of 7 December 2026; primary page not fetched by this helper, figures unverified).",
-      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
-      "why_not": "A benchmark milestone, no change to how a recruiter works. Usable only as a general 'in the world of AI' line, and only after the primary page is read."
-    },
-    {
-      "what": "Runner-up general AI story: OpenAI says one of its models disproved the smooth four-dimensional generalized Poincare conjecture; results still need independent review (Nature news, via The Neuron digest of 7 December 2026; primary page not fetched, unverified).",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "why_not": "A research claim awaiting review, not relevant to hiring. General AI line at most, with the 'claims' and 'not yet reviewed' wording kept."
-    },
-    {
-      "what": "Australia: the Privacy Act duty to disclose automated decision-making in privacy policies (APP 1.7 to 1.9) started on 10 December 2026, and commentary flags recruitment screening and candidate ranking tools as in scope (date and scope from search summaries of OAIC and law firm pages; OAIC page returned 403, not read).",
-      "url": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
-      "why_not": "Genuinely about AI in hiring, but Australia is outside the readership (UK, US, English-speaking Europe) and the regulator's page could not be fetched, so it is unverified."
-    },
-    {
-      "what": "OECD, The Employment Impact of AI: 2026 surveys of more than 8,000 employers and 22,000 workers, released 1 December 2026 (per People Matters, 2 December 2026).",
-      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
-      "why_not": "Published the week before (1 December), close in theme to last week's Anthropic pick, and a research report, which the reports helper owns. Worth a look by the editor if reports are thin; nothing from it was verified against the OECD page here."
-    },
-    {
-      "what": "The Neuron daily digest, 8 December 2026: Cohere Transcribe 2, ElevenLabs Flows video editing, WPP ad forecast and similar.",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
-      "why_not": "No major model or product release this week that a recruiter would actually use."
-    }
-  ],
-  "index_line": "EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md|||The US employment regulator (EEOC) voted 2-1 on 8 Dec 2026 to approve a final rule rescinding the selection standards in the 1978 Uniform Guidelines on Employee Selection Procedures, including the four-fifths rule for adverse impact and the validation requirements for tests and assessments; not yet in effect (30 days after Federal Register publication, no date given); disparate-impact liability under Title VII, recordkeeping and state and city bias-audit rules are unchanged; US only, and the link to AI hiring tools is a compliance body's reading, not the EEOC's|||EEOC|||regulation, legal, assessment, ai screening, ai governance, us",
-  "problems": [
-    {
-      "phase": 1,
-      "source": "MarketingProfs AI Update 11 December 2026",
-      "what": "Weekly AI roundup returned 403; not retried, other roundups used instead.",
-      "severity": "noted",
-      "resolved": "yes"
-    },
-    {
-      "phase": 1,
-      "source": "OAIC",
-      "what": "Media release on the Australian automated decision-making transparency rule returned 403; the item is listed in also_considered as unverified and was not picked.",
-      "severity": "noted",
-      "resolved": "yes"
-    },
-    {
-      "phase": 1,
-      "source": "EEOC",
-      "what": "The page fetcher summarised instead of returning full text, so the three pages were downloaded directly and the text extracted from the HTML. The final rule text itself is not public yet (per Littler), so only the announcement was read.",
-      "severity": "noted",
-      "resolved": "yes"
-    },
-    {
-      "phase": 1,
-      "source": "AI news scan",
-      "what": "Picked a US hiring regulation item (EEOC withdrawing the four-fifths rule and validation standards) as the AI news item although the EEOC release does not mention AI; the AI hiring tools link is from the second source. Chosen because it is the week's most consequential development for anyone using assessments or AI screening in the US and no general AI release cleared the bar. The editor may prefer to place it as regulation news rather than under an AI label.",
-      "severity": "decision",
-      "resolved": "yes"
-    }
-  ]
+  {
+   "point": "The rules take effect on 14 January 2027, and the Attorney General will not enforce for the first three months after that",
+   "quote": "The ADMT Act rules take effect on January 14, 2027. Given the complexity of the Act and the time entities will need to come into compliance now that these rules are final, our office will not take enforcement action under the ADMT Act for the first three months after the effective date."
+  },
+  {
+   "point": "After the pause, a notice and cure process applies, except for knowing or repeated violations",
+   "quote": "After that period, when appropriate we will address violations consistent with the notice and cure process in section 6-1-1706. Consistent with the statute, this opportunity to cure does not apply to knowing or repeated violations."
+  },
+  {
+   "point": "It covers AI in employment decisions, and enforcement starts in mid-April (Bloomberg Law's reading, 15 December 2026)",
+   "quote": "The Colorado attorney general will wait until mid-April to start enforcing a new rule on businesses’ use of AI in employment decisions, partially granting industry groups’ requests for more time to prepare."
+  },
+  {
+   "point": "What it asks of employers: a chance to contest inaccurate data and ask for a human review (Bloomberg Law)",
+   "quote": "They also must give rejected consumers and workers an opportunity to contest inaccurate data and request a human review."
+  },
+  {
+   "point": "The law itself starts on 1 January 2027, and the tools in scope include anything that scores or ranks candidates (Ogletree Deakins, 18 December 2026)",
+   "quote": "Employers doing business in Colorado may want to evaluate their use of covered ADMT tools, or any tool that scores, ranks, or generates other outputs used to make, guide, or assist employment decisions, such as hiring, firing, promoting, or determining compensation for employees or job candidates"
+  }
+ ],
+ "general_ai": [
+  {
+   "what": "OpenAI launched Skydive on 14 December 2026: a new interface in the ChatGPT desktop app that controls your computer in real time from spoken or typed instructions, which OpenAI says is over 10 times faster than ChatGPT's existing computer use (around 2 minutes per task against 11 on the OSWorld 2.1 benchmark, OpenAI's own figures, running on GPT-6.1 Terra). Launched on macOS for Pro users outside the EEA, UK and Switzerland and for Business Premium users globally; the page was updated on 18 December 2026 to say it is also on Windows. Not available to UK or EEA Pro users at launch.",
+   "date": "2026-12-14",
+   "url": "https://openai.com/index/meet-skydive/",
+   "saved_page": "_state/evidence/news-pages/openai-meet-skydive.md",
+   "quote": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster",
+   "second_url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+   "confidence": "high: read on OpenAI's own page and confirmed by SiliconANGLE the same day. The real name is Skydive, as in the podcast title. Speed figures are OpenAI's own claims. Other verbatim lines on the saved page: \"We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.\" and \"Skydive takes around 2 minutes per task compared to 11 minutes before\"."
+  },
+  {
+   "what": "Google introduced the new Gemini agent on 14 December 2026: a free, proactive assistant in an Agent tab of the Gemini app that handles errands across Gmail, Calendar and the web in one continuous conversation, starting in the US, Canada, Australia and South Korea (not the UK or Europe yet).",
+   "date": "2026-12-14",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "saved_page": "_state/evidence/news-pages/google-new-gemini-agent.md",
+   "quote": "Starting today in the U.S., Canada, Australia, and South Korea, you can open the Gemini app and select the Agent tab to try it.",
+   "second_url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+   "confidence": "high on the launch, date and countries (Google's own blog post, dated 14 December 2026). The Bloomberg link was seen as a headline only and not opened."
+  }
+ ],
+ "also_considered": [
+  {
+   "what": "EU: the European Commission proposed the Quality Jobs Act on 15 December 2026, a draft directive with the first EU-wide rules on algorithmic management (\"Algorithms are not allowed to decide on whether to dismiss a worker or impose significant disciplinary measures.\"), a right to disconnect, and an estimate that around 48 million EU workers are under intensive algorithmic management. Read on the Commission's page and confirmed by The Next Web (16 December 2026, https://thenextweb.com/news/eu-quality-jobs-act-algorithmic-management-ban). Saved at _state/evidence/news-pages/eu-quality-jobs-act-proposal.md.",
+   "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en",
+   "why_not": "The strongest runner-up and verified on two sources, so the editor can use it as a second Section 4 item or an EU line if wanted. Not the pick because it is about managing and dismissing existing workers, not hiring, and it is a proposal: Parliament and Council still have to agree it, then member states get two years. Nothing for a recruiter to do yet."
+  },
+  {
+   "what": "Illinois: Bloomberg Law reported on 18 December 2026 that the state's civil rights agency published a revised draft rule on AI hiring tool notices in the Illinois Register (employers to disclose the name of the AI software, the decisions it is used for and the data it considers).",
+   "url": "https://news.bloomberglaw.com/daily-labor-report/illinois-releases-revised-proposal-on-ai-hiring-tool-notices",
+   "why_not": "Squarely about AI in hiring, but only one source and only its free opening could be read. The Illinois Register PDFs refused the fetch (403) and the agency's rules page shows nothing, so there is no primary and no second source. Unverified: try again next week when law firm write-ups appear."
+  },
+  {
+   "what": "OpenAI GPT-Live-1.2 (voice and full-duplex video model, now behind ChatGPT's voice mode), Google Gemini Helium (mid-range model) and Meta Muse Glimmer 1.5 (open-source, runs on a desktop), all released 18 December 2026 per SiliconANGLE.",
+   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+   "why_not": "Three incremental model releases read in one secondary roundup only; no company page fetched. Smaller than Skydive and the Gemini agent for a non-technical reader. Usable as a general AI line only after a primary page is read."
+  },
+  {
+   "what": "US states suing OpenAI, Anthropic and Google over what they call 'ultrahazardous' AI (BBC headline, 16 December 2026), and a proposed AI Bill of Rights from a House Democratic commission (16 December 2026).",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "why_not": "Seen as headlines in a news aggregator only, not read. General AI policy, no hiring angle found."
+  },
+  {
+   "what": "Standing checks. Mobley v. Workday: nothing new this week; search summaries say Workday's decertification motions were filed on 10 November 2026 and a hearing is set for March 2027 (not verified on a court page). EU AI Act high-risk timetable: no change found (December 2027 date already featured on 26 August). California: a privacy agency rulemaking proposal dated 4 December 2026 was mentioned in one compliance blog, not verified. New York and UK employment AI guidance: nothing new found.",
+   "url": "https://www.warden-ai.com/resources/workday-class-action-lawsuit",
+   "why_not": "No new development dated 13 to 20 December 2026 was found on any of these."
+  }
+ ],
+ "index_line": "Colorado Attorney General/2026-12-11-admt-act-final-rules-enforcement-deferred-three-months.md|||Colorado's Attorney General filed the final rules for the state's Automated Decision-Making Technology Act (SB 26-189) on 9 Dec 2026 and said in a letter dated 11 Dec 2026 that his office will not take enforcement action for the first three months after the rules take effect on 14 January 2027 (mid-April, per Bloomberg Law); the law covers AI tools used in hiring and other consequential decisions (disclosure, a chance to contest inaccurate data and ask for a human review, per Bloomberg Law and Ogletree), takes effect 1 January 2027 per Ogletree, and other discrimination law still applies; US, Colorado only; a pause on enforcement, not a delay to the law|||Colorado Attorney General|||regulation, legal, ai governance, ai transparency, ai screening, automation, us",
+ "problems": [
+  {
+   "source": "Illinois Register (ilsos.gov)",
+   "what": "Access denied (403) on the register PDFs for volume 50 issues 50 to 52, so the reported revised Illinois draft rule on AI hiring notices could not be read. Not retried."
+  },
+  {
+   "source": "Bloomberg Law",
+   "what": "Both articles (Colorado, 15 December; Illinois, 18 December) are behind a login. Only the free opening paragraphs were read; nothing was done to get past it."
+  },
+  {
+   "source": "dhrmap.com HRTech Wire",
+   "what": "Rate limited (429). Not retried; not needed."
+  },
+  {
+   "source": "Colorado final rules and SB 26-189 text",
+   "what": "Not read. The saved file holds the Attorney General's letter, the Ogletree article and Bloomberg's opening only."
+  },
+  {
+   "source": "Date of the pick",
+   "what": "The Attorney General's letter is dated 11 December 2026, the Friday before this week's window; it was reported on 15 and 18 December and was not in last week's scan. Decided to treat it as this week's news and say the letter date plainly."
+  }
+ ]
 }

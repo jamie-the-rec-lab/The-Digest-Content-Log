@@ -111,7 +111,13 @@ Company: Ashby
 Tags: applications per hire, hiring volume, funnel conversion, employer branding, by function, us data, trends / predictions
 File: `transcripts/Ashby/2023-05-30-applications-per-job.md`
 
-## Bullhorn (13 episodes)
+## Bullhorn (14 episodes)
+
+### 2026-12-15 — [SIA | Bullhorn Staffing Indicator, week ending December 5, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-15-2026)
+US staffing hours up 14% YoY for the week ending December 5 (index 105), up 14.2% on the week as hours rebounded from Thanksgiving; Commercial +15%, Professional +12% (index 124), Industrial +20%, IT +6% YoY, Office/Clerical -7%; average weekly hours 33.9; Bullhorn calls 14% the best yearly comparison of 2026.
+Company: Bullhorn
+Tags: hiring volume, us data, product data study, by industry, by function, trends / predictions
+File: `transcripts/Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md`
 
 ### 2026-12-08 — [SIA | Bullhorn Staffing Indicator, week ending November 28, 2026](https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026)
 US staffing hours up 13% YoY for the Thanksgiving week ending November 28 (index 92), down 16.6% on the week because of holiday closures; Commercial +14%, Professional +12% (index 106), Industrial +19%, IT +4% YoY, Office/Clerical -9%; average weekly hours 31.1.
@@ -349,7 +355,13 @@ Company: ISE
 Tags: uk data, early career talent, applications per hire, hiring volume, ai adoption, candidate fraud, survey, annual benchmark
 File: `transcripts/ISE/2025-10-01-student-recruitment-survey-2025.md`
 
-## Indeed (6 episodes)
+## Indeed (7 episodes)
+
+### 2026-12-01 — [Young UK Jobseekers Lose Confidence About Finding Work](https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/)
+Indeed Workforce Insights Survey with YouGov (Q2 2025 and Q2 2026, eight countries, sample size not stated in the post): only 18% of UK jobseekers aged 18 to 24 are confident of finding a job within a month, down from 31% and the lowest of eight countries; 51% of young UK adults cite lack of work experience as a barrier against 19% of those aged 25 to 64; UK graduate postings on Indeed down about 4% on the year and overall postings 28% below pre-pandemic.
+Company: Indeed
+Tags: early career talent, candidate experience, hiring volume, skills-based hiring, uk data, global data, survey, topic deep-dive
+File: `transcripts/Indeed/2026-12-01-young-uk-jobseekers-lose-confidence.md`
 
 ### 2026-11-24 — [UK Labour Market Snapshot, November 2026](https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/)
 UK job postings on Indeed rose 4.1% in the four weeks to 13 November 2026, the first real pick-up since spring, but sit 28% below early 2020 and 5.8% below a year ago (index 72); 35 of 49 sectors rose, led by retail, civil and electrical engineering; posted wage growth 3.6%, level with inflation; UK unemployment 4.6%, youth 15.1%; redundancy notifications back to 26,945; AI-related postings 10.6%, up from 5.7%.
@@ -521,7 +533,13 @@ Company: NACE
 Tags: early career talent, ai adoption, skills-based hiring, hiring volume, candidate fraud, quality of hire, survey, us data, trends / predictions
 File: `transcripts/NACE/2026-04-27-job-outlook-2026-spring-update.md`
 
-## ONS (3 episodes)
+## ONS (4 episodes)
+
+### 2026-12-15 — [Labour market overview, UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026)
+ONS UK labour market overview, December 2026: vacancies down 3,000 to 704,000 (Sep to Nov), with firms of 1 to 9 employees down 14,000 and construction down 5,000; payrolled employees down 34,000 on the year in the November flash but flat on the month at 30.3 million; unemployment 4.7% and employment 75.3% (Aug to Oct); regular pay growth 3.4% and real regular pay down 0.2% (CPIH), with the ONS warning a payroll data issue may understate pay growth by about 0.2 points.
+Company: ONS
+Tags: hiring volume, uk data, compensation benchmarks, by industry, by company size, workforce planning, trends / predictions
+File: `transcripts/ONS/2026-12-15-labour-market-overview-uk-december-2026.md`
 
 ### 2026-11-17 — [Labour market overview, UK: November 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026)
 ONS UK labour market overview, November 2026: vacancies down 22,000 to 690,000 (Aug to Oct), with the smallest firms at 73,000, their lowest outside the pandemic since 2012; payrolled employees down 95,000 on the year in the October flash; unemployment 4.6% and employment 75.4% (partly a survey rotation effect); regular pay growth slowed to 3.5%.

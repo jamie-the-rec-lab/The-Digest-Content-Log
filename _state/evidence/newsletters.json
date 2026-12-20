@@ -1,204 +1,138 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-20",
  "counts": {
   "Ashby Community": 0,
-  "Data Driven Recruiter": 0,
+  "Data Driven Recruiter": 1,
   "Full Stack Recruiter": 0,
   "Gem Newsletter": 0,
   "PromptMates Newsletter": 1,
   "RecOps Collective": 1,
   "Remade.md": 0,
-  "TA Unboxed": 2
+  "TA Unboxed": 1
  },
  "nothing_new": [
-  "Ashby Community (no email from the sender in the last 14 days; monthly, last saved 2026-11-26)",
-  "Data Driven Recruiter (only DDR87 of 2026-12-03 in the window, already saved)",
-  "Full Stack Recruiter (only the 2026-12-01 issue in the window, already saved)",
-  "Gem Newsletter (the search line returned nothing in the last 14 days; no issue has ever been saved, the folder does not exist yet)",
-  "Remade.md (no email from the sender in the last 14 days; last saved 2026-09-18)"
+  "Ashby Community",
+  "Full Stack Recruiter",
+  "Gem Newsletter",
+  "Remade.md"
  ],
- "index_line": "Wrote INDEX.md with 106 episodes. 0 missing index lines. CHECK: clean (tags valid, no duplicate/orphan TSV lines, no near-dup folders).",
+ "index_line": "Wrote INDEX.md with 110 episodes. 0 missing index lines. Summary blocks: 0/110 (not expected for this collection). CHECK: clean (tags valid, no duplicate/orphan TSV lines, no near-dup folders).",
  "problems": [
   {
-   "phase": 1,
-   "source": "RecOps Collective",
-   "what": "The 2026-12-11 issue contradicts itself on the awards' history ('inaugural ROCAs', 'second-ever ROCAS', a winner 'two years running') and says it is sponsor-free while four award categories are presented by vendors. Saved as sent with a note in the file; do not state which year of the awards this is.",
-   "severity": "noted",
-   "resolved": "yes"
-  },
-  {
-   "phase": 1,
-   "source": "TA Unboxed",
-   "what": "Both new issues are sponsored by Metaview, and the 2026-12-08 essay praises Metaview Referrals in its own text. Flagged in the files and in the evidence so it is not repeated as independent comment.",
-   "severity": "noted",
-   "resolved": "yes"
-  },
-  {
-   "phase": 1,
-   "source": "Gem Newsletter",
-   "what": "No Gem Newsletter issue found in 14 days and none has ever been saved since it was added on 4 November 2026. Not a failure of the search call; recorded so it can be checked whether the subscription is delivering.",
-   "severity": "noted",
-   "resolved": "no"
+   "source": "Data Driven Recruiter",
+   "what": "DDR88 has no usable public link: the email's only post link carries a slug for a different issue (ddr83-are-recruiters-ruining-forward-deployed-engineering-24d9305dcd024016) and returned 404 on 2026-12-20; the beehiiv archive page showed nothing newer than issue 82. public_url recorded as null, not guessed."
   }
  ],
  "items": [
   {
-   "path": "TA Unboxed/2026-12-08-not-all-referrals-are-equal.md",
-   "thread_id": "1a254b9072884f5f",
-   "newsletter": "TA Unboxed",
+   "path": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+   "thread_id": "1a27ebfb4921225b",
+   "newsletter": "Data Driven Recruiter",
    "display": null,
-   "subject": "Not all referrals are equal",
-   "date": "2026-12-08",
-   "public_url": "https://taunboxed.substack.com/p/not-all-referrals-are-equal",
-   "sponsor": "Metaview sponsors the edition. The opening block ('A word from our sponsor, Metaview' to 'See how Metaview Referrals works') is sponsor copy, and the later paragraph beginning 'That's why I'm interested in what Metaview is trying with Referrals' is the author praising his sponsor's product inside the essay.",
+   "subject": "DDR88 - Are AI Interviews BS?",
+   "date": "2026-12-16",
+   "public_url": null,
+   "sponsor": "CandidHQ (the author's own product)",
+   "notes": "By Luke Eaton. No usable public link: the only link in the email has a slug for a different issue (ddr83-are-recruiters-ruining-forward-deployed-engineering-...) and returned 404; the issue is not on the public archive page. Sponsor CandidHQ is Luke Eaton's own product (launch 25 January, Founding 25 discount): he is selling something. Studies are named but not linked in the email (Jabarian and Henkel at PSG Global Solutions; Sackett et al. 2022; Greenhouse survey of 2,950 job seekers; a 2025 PNAS paper): figures are his retelling, check against the originals before printing. Greenhouse percentages are for US candidates only. The legal table is his summary and he says he is not a lawyer. Subject says 'AI Interviews BS', the issue headline says 'Are AI Interviewers Bullshit?'.",
    "key_points": [
     {
-     "point": "Darren Bush's argument: referral programmes keep running but are not managed as a source of talent, and the ATS records several different things under one label.",
-     "quote": "We keep the scheme running, but we don’t always manage it as a source of talent. When we do look at it, the ATS gives us one label for several very different things."
+     "point": "A field experiment with about 70,000 applicants at PSG Global Solutions found the voice AI group got 12% more offers and 18% more starts, and 80% chose the AI when given the choice.",
+     "quote": "The AI group got 12% more job offers, 18% more job starts, and were 17% more likely to still be employed after 30 days. When given the choice, 80% picked the AI."
     },
     {
-     "point": "Bush's three types of referral: social introduction, professional awareness, first-hand vouch (his own framework, no data behind it).",
-     "quote": "Between a social introduction and a first-hand vouch, there’s a useful middle ground: knowing of someone’s work without having worked alongside them."
+     "point": "The catch: humans still made the decisions from the transcripts, so the AI was doing the structured, form-like part of the process.",
+     "quote": "Humans made the hiring decisions, mostly by reading the AI’s transcripts. The roles were high volume and everyone got the same questions."
     },
     {
-     "point": "Bush quotes Bill Boorman on referrals being both recommendations and introductions.",
-     "quote": "Bill Boorman makes the broader point: “Companies need to approach referrals as both recommendations and introductions.”"
+     "point": "Greenhouse's survey (2,950 job seekers; US figures) shows the candidate cost: 38% have pulled out over an AI interview and 70% were not clearly told beforehand.",
+     "quote": "38% have pulled out of a hiring process because it included an AI interview"
     },
     {
-     "point": "Bush's practical fix: keep the 'employee referral' source field and add a short note on what the referrer can speak to and how they know.",
-     "quote": "I’d keep the ‘employee referral’ source field and add a short note alongside it: What can the referrer speak to, and how do they know?"
-    },
-    {
-     "point": "Bush's question for a first-hand vouch asks for one concrete example of observed work.",
-     "quote": "“What did you personally see them do that’s relevant to this role?” Get one example: what they were responsible for, what they did, and what happened."
-    },
-    {
-     "point": "Bush's measure for a referral programme: how many referrals produced a standout candidate, with a caution that a high Standout rate can just mean a small hand-picked group was screened.",
-     "quote": "Otherwise, a high Standout rate might mean you screened a small, hand-picked group."
-    },
-    {
-     "point": "SPONSOR COPY (Metaview's product as described in the sponsored block, not independent comment): Metaview Referrals shows which colleagues might know a candidate and asks them through a private link.",
-     "quote": "That colleague gets a private link and can say yes or no and explain why, without needing a Metaview account."
+     "point": "His practical advice: rename it, put it in the job ad, offer a human route, send everyone an outcome and track drop-off at that stage.",
+     "quote": "Name it a “voice application” or an “AI screening questionnaire” and put that in the job ad. Frame it as an elevated application rather than a diminished interview."
     }
    ]
   },
   {
-   "path": "TA Unboxed/2026-12-11-how-candidates-can-game-your-hiring-system.md",
-   "thread_id": "1a2642c0d0738e0d",
-   "newsletter": "TA Unboxed",
-   "display": null,
-   "subject": "How candidates can game your hiring system",
-   "date": "2026-12-11",
-   "public_url": "https://taunboxed.substack.com/p/how-candidates-can-game-your-hiring",
-   "sponsor": "Metaview sponsors the edition. The opening block ('A word from our sponsor, Metaview' to 'See how Metaview Referrals works') is sponsor copy for Metaview Referrals. The essay itself does not mention Metaview.",
-   "key_points": [
-    {
-     "point": "Darren Bush: hiring managers use ChatGPT and Claude to write interview questions, and candidates can use the same tools to predict them.",
-     "quote": "Hiring managers are using ChatGPT and Claude to help create interview questions. Candidates can use the same tools to predict those questions and prepare their responses."
-    },
-    {
-     "point": "Bush's anecdote (one friend, not research): a candidate predicted 50% of their interview questions word for word.",
-     "quote": "I had a friend who went to an interview and accurately predicted 50% of the questions they would be asked, word for word."
-    },
-    {
-     "point": "Bush's core point: a question anyone can generate is one anyone can prepare for, so stopping at the polished first answer rewards preparation.",
-     "quote": "If the assessment stops at a polished first answer, we might be rewarding the person who prepared best rather than learning who would do the work best."
-    },
-    {
-     "point": "The piece is built on Laszlo Bock's Apply Within playbook for candidates; Bush lists five tactics from it, including the X/Y/Z CV formula.",
-     "quote": "Rewriting their CV to show results using the X/Y/Z formula."
-    },
-    {
-     "point": "Bush quotes Bock's playbook on likeability (the email spells the name 'Lazlo' here and 'Laszlo' earlier).",
-     "quote": "In the playbook he writes: “People hire people they like. Qualifications are a distant second.”"
-    },
-    {
-     "point": "Bush does not blame candidates: the flaw is the employer's if format fluency or likeability gets someone through while a capable person is filtered out.",
-     "quote": "The flaw is ours if someone gets through mainly by learning the format, telling a polished story, or being more likeable, while someone capable gets filtered out because they’re less fluent in the rules."
-    }
-   ]
-  },
-  {
-   "path": "PromptMates Newsletter/2026-12-07-can-a-chatgpt-chat-be-a-hiring-record.md",
-   "thread_id": "1a250d3f66e3ba8b",
+   "path": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+   "thread_id": "1a274dca216f747c",
    "newsletter": "PromptMates Newsletter",
    "display": null,
-   "subject": "Can a ChatGPT chat be a hiring record?",
-   "date": "2026-12-07",
-   "public_url": "https://promptmates.beehiiv.com/p/can-a-chatgpt-chat-be-a-hiring-record",
-   "sponsor": "Juicebox sponsors the edition. The block headed 'The AI Sourcing Platform Behind Notion, Ramp, and Lovable' (to 'End of sponsor copy') is Juicebox's copy; its figures (800M+ profiles, 30+ data sources, 3x replies, 15% off) are vendor claims and must not be used as fact.",
+   "subject": "AI screening cut name bias by 63%",
+   "date": "2026-12-14",
+   "public_url": "https://promptmates.beehiiv.com/p/ai-screening-cut-name-bias-by-63",
+   "sponsor": "Scede",
+   "notes": "Sponsor block is a Scede live session on Claude Plugins for Talent Teams dated Tuesday 15 December, already past. The two bias studies are working papers, not peer reviewed (the newsletter says so). All items are PromptMates' summaries of third-party sources (Berkshire Associates, Martyn Redstone of Warden AI, Nisos, Zapier, KPMG/REC, Indeed, Camunda, Google, Anthropic, OpenAI): check figures against the linked originals. The Zapier $30,000 is 'roughly' and self-reported. EEOC change takes effect 30 days after Federal Register publication, date not given. Claude Duet 17 December date has passed.",
    "key_points": [
     {
-     "point": "David Weinstock (described by the newsletter as a PromptMates member) says a ChatGPT chat comparing candidates is usually a business record and can be requested in a discrimination claim; deleting it after a claim can make matters worse.",
-     "quote": "says chats like this are usually business records rather than a private exchange with a lawyer, and that deleting one after a claim arrives can make matters worse."
+     "point": "On 8 December the EEOC voted 2 to 1 to rescind the guidelines containing the four-fifths rule, which most bias audits rely on; Title VII liability and NYC Local Law 144 audits remain.",
+     "quote": "On 8 December the EEOC voted 2 to 1 to rescind the guidelines that contain it, with the change taking effect 30 days after Federal Register publication."
     },
     {
-     "point": "Per the newsletter's summary of Weinstock: courts have split, a New York judge held Claude chats not privileged, a Michigan judge protected ChatGPT materials as work product.",
-     "quote": "A New York judge held a defendant’s Claude chats were not privileged, while a Michigan judge protected a former employee’s ChatGPT materials as work product."
+     "point": "The ICO's final guidance on automated decisions came out on 9 December: a ranking that decides which applications recruiters see first can itself be a significant decision.",
+     "quote": "Saying “a human makes the final decision” may not be enough, though. The ICO’s own example is a system that scores applicants and so decides which applications recruiters see first, and that ranking can be a significant decision in itself."
     },
     {
-     "point": "Databricks' People team (per Marina Pearce's article and CPO Amy Reichanadter, i.e. the company describing its own build) unified data from more than 20 HR systems and gave each People function its own certified agent.",
-     "quote": "They unified people data from more than 20 HR systems and agreed the metric definitions once, with access controlled down to the row and column."
+     "point": "Working paper on an Italian job platform: human screeners shortlisted immigrant-sounding names 27% less often and the LLM cut that penalty by 63%, but the age penalty returned at the employer's hiring decision.",
+     "quote": "Human screeners shortlisted applicants with immigrant-sounding names 27% less often than otherwise identical candidates, and the AI cut that penalty by 63%, with no fall in hires or employer satisfaction."
     },
     {
-     "point": "a16z's Erik Torenberg and Sarah Wang, 'Upside Down Hiring': list the two dozen best people you know and make an offer the minute one is available.",
-     "quote": "say to list the two dozen best people you know and, the minute one becomes available, make an offer and “figure out a job for them”."
-    },
-    {
-     "point": "VENDOR CLAIM repeated by the newsletter: Gem says referrals convert at 11 times the rate of inbound applicants.",
-     "quote": "says they convert at 11 times the rate of inbound applicants."
-    },
-    {
-     "point": "OpenAI retires custom GPTs on Friday 11 December on every ChatGPT plan; custom actions such as ATS connections do not transfer.",
-     "quote": "OpenAI retires custom GPTs on Friday 11 December, on every ChatGPT plan (FedRAMP and some deferred Enterprise workspaces have until 28 February)."
-    },
-    {
-     "point": "Attributed to the BLS: US employers cut 6,000 jobs in November and the two prior months were revised down by 78,000 combined.",
-     "quote": "The BLS says US employers cut 6,000 jobs in November and revised the two months before down by 78,000 combined."
-    },
-    {
-     "point": "Pisa researchers' simulation (a preprint, per the linked SeekingSapiens summary): one AI rewrite displaced 55% to 71% of the original top five CVs, and 37% to 74% of rewritten sentences were unsupported by the original CV.",
-     "quote": "One rewrite displaced 55% to 71% of the original top five, and 37% to 74% of the rewritten sentences were unsupported by the original CV."
+     "point": "Zapier's talent team dropped a reference check tool costing roughly $30,000 a year for its own workflow that writes reference questions aimed at scorecard gaps.",
+     "quote": "Tracy St.Dic (Global Head of Talent, Zapier) says her team dropped a reference check tool costing roughly $30,000 a year and built its own workflow, which writes reference questions aimed at gaps in interview scorecards."
     }
    ]
   },
   {
-   "path": "RecOps Collective/2026-12-11-week-of-december-7th-2026.md",
-   "thread_id": "1a26373d05662ea9",
+   "path": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md",
+   "thread_id": "1a286ae3a19e55b6",
    "newsletter": "RecOps Collective",
    "display": "RecOps Roundup",
-   "subject": "Week of December 7th, 2026",
-   "date": "2026-12-11",
-   "public_url": "https://recops.substack.com/p/week-of-december-7th-2026",
-   "sponsor": "The newsletter states it is sponsor-free, but four of the five ROCA award categories are 'presented by' vendors (Metaview, Noon, Pinpoint, candidate.fyi), which the issue calls 'the vendors who sponsored the categories'. The vendor updates section is a list of vendors' own announcements, titles only.",
+   "subject": "Week of December 14th, 2026",
+   "date": "2026-12-18",
+   "public_url": "https://recops.substack.com/p/week-of-december-14th-2026",
+   "sponsor": null,
+   "notes": "Lead piece is an excerpt from a longer article by Nhi Vu; the link to the original was tracked and is stripped. All figures come from 'the Flowmingo data', one vendor's own platform data; the email does not give Nhi Vu's role or employer, the sample size or the period beyond 'since mid-August'. The headline's '6 in 10 first-round interviews happen outside of 9 to 5' is not explained in the excerpt: do not print it without the original. The newsletter states it is sponsor-free. Vendor updates are titles only.",
    "key_points": [
     {
-     "point": "RecOps Collective announced its 2026 ROCA award winners. Builders category (presented by Metaview): winner Elyssa Lakin.",
-     "quote": "Winner: Elyssa Lakin"
+     "point": "Completion rates depend on when you read them: of invited candidates who finished, 47.9% were done within a day, 84.8% by day 3 and 97.4% by the end of the first week.",
+     "quote": "47.9% had done so within a day of the invitation, 84.8% by the end of day 3 and 97.4% by the end of the first week. The median finisher took just under 25 hours."
     },
     {
-     "point": "SpecOps category (presented by Pinpoint): winner Amy Jensen, described as two years running.",
-     "quote": "Winner: Amy Jensen (two years running)"
+     "point": "Report completion by cohort age (for example 72 hours and 7 days after sending), not calendar date, so batches compare fairly.",
+     "quote": "Report by cohort age, not calendar date. Read completion for each batch of invitations at a fixed age, such as 72 hours and 7 days after sending, so a Monday batch and a Friday batch are compared fairly."
     },
     {
-     "point": "Other winners: Jennifer Ukwenya (Connectors, presented by Noon), Stephanie Baysinger (Legacy, presented by RecOps Collective), Jayda Adams (Up-And-Comers, presented by candidate.fyi).",
-     "quote": "Winner: Jennifer Ukwenya"
+     "point": "Give candidates a window of several days and let the deadline fall late in their evening, not at 9am or 5pm.",
+     "quote": "Offer a window of several days instead of a slot. 3 days covers about 85% of the people who will finish, and 7 days covers nearly all of them."
     },
     {
-     "point": "GAP: the issue contradicts itself on whether these are the first or second awards ('inaugural ROCAs' and 'second-ever ROCAS'); do not state which.",
-     "quote": "Thus concludes our second-ever ROCAS."
+     "point": "Store and bucket timestamps in the candidate's time zone, or the evening pattern disappears from the dashboard.",
+     "quote": "If timestamps are stored in head-office time, an interview finished at 9pm in Manila shows up as a morning entry in New York, and the evening pattern vanishes from the dashboard."
+    }
+   ]
+  },
+  {
+   "path": "TA Unboxed/2026-12-18-the-top-5-biggest-ta-ideas-in-2026.md",
+   "thread_id": "1a28838806dc0558",
+   "newsletter": "TA Unboxed",
+   "display": null,
+   "subject": "The top 5 biggest TA ideas in 2026",
+   "date": "2026-12-18",
+   "public_url": "https://taunboxed.substack.com/p/the-top-5-biggest-ta-ideas-in-2026",
+   "sponsor": "Metaview",
+   "notes": "By Darren Bush. A year-end roundup of his own earlier editions with a reader poll: no new research, no read counts, thin on practical content. Sponsor block promotes Metaview's fillmore. The five titles are listed 'in reverse order' by his own description; the email does not number them.",
+   "key_points": [
+    {
+     "point": "After 69 editions, his five most-read newsletters of 2026 were about role definition, the Claude TA Playbook Part 2, hiring reporting, the kickoff meeting and 50+ ways to use Claude without candidate data.",
+     "quote": "When you break it down, two subjects dominate that list: experimenting with technology and improving the fundamentals of hiring; that’s probably my sweet spot as well."
     },
     {
-     "point": "Listed reading, title only (the article was not read, so the figure in the title is Nhi Vu's claim, unverified): 6 in 10 first-round interviews happen outside 9 to 5.",
-     "quote": "Nhi Vu’s 6 in 10 First-Round Interviews Happen Outside 9 to 5 (article)"
+     "point": "One of six questions that kept resurfacing: whether hiring signals can still be trusted.",
+     "quote": "AI-generated applications, interview assistance and candidate fraud are forcing us to reconsider what our assessments actually measure."
     },
     {
-     "point": "Vendor announcements listed by title only, each the vendor's own: Brainner Talent Rediscovery, Humanly Pipeline, Jack & Jill's Jill Connectors, Pinpoint integrations.",
-     "quote": "Jack & Jill (AI Recruiter) - Product Update/Release: Jill Connectors"
-    },
-    {
-     "point": "Five RecOps jobs listed, including Stripe and Akamai (a role focused on candidate integrity and hiring security).",
-     "quote": "Akamai Technologies - Talent Acquisition Operations Manager (Candidate Integrity & Hiring Security)"
+     "point": "Practical playbooks beat big-picture theory with readers: his university series performed worst.",
+     "quote": "But the practical Claude playbooks and kickoff meeting ideas resonated much more strongly."
     }
    ]
   }

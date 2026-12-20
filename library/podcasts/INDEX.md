@@ -3,7 +3,19 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## 10x Recruiting (54 episodes)
+## 10x Recruiting (56 episodes)
+
+### 2026-12-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=P6meErjbk9A)
+Eitan Sheer on the recruiting academy he built at Applied Intuition: hire new graduates for smart, ambitious and gritty at half or a third of a senior recruiter's cost, test sales instinct by arguing with them for 15 minutes about a topic they chose, give two weeks of quizzed training with no candidate contact, then volume reps on new grad hiring, two in one closing calls and a public scoreboard of inputs and hires.
+Company: Applied Intuition (Eitan Sheer, former head of talent; show is produced by Metaview)
+Tags: recruiter training, early career talent, ta leadership, interview design, recruiting metrics, offer closing, talent density, startup hiring, recruiter career growth
+File: `transcripts/10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md`
+
+### 2026-12-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i7qghAHE--Y)
+Nolan Church and Metaview's Siadhal Magos grade last year's 2026 predictions: AI first screens are the default only in high-volume roles (Metaview's own data puts candidate ratings at 4.5 out of five, with about 35% of screens outside working hours), sourcing is far from 90% automated and recruiters may be spending more time on it, timing still beats message in outreach, the agent manager title never arrived, and comp bands may go at pre-IPO startups.
+Company: Metaview (hosts Nolan Church and Siadhal Magos; show is produced by Metaview, whose products are discussed)
+Tags: ai interviewing, ai screening, ai sourcing, outbound sourcing, candidate experience, high-volume hiring, compensation, rec tech, ai strategy
+File: `transcripts/10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md`
 
 ### 2026-11-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WFVhef_26sM)
 Moniepoint's Chloe Seeley on an interviewer coaching agent built by an exec recruiter in about two months: it checks each Metaview-recorded interview against the stage rubric, sends private Slack feedback within five minutes, flags missed rubric areas to the next interviewer, and is checked by a second devil's advocate agent.
@@ -329,7 +341,13 @@ Company: Metaview
 Tags: ta leadership, ai strategy
 File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podcast.md`
 
-## Brainfood (167 episodes)
+## Brainfood (168 episodes)
+
+### 2026-12-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=oFBK53cxIYo)
+Hung Lee's year-end verdict panel on 2026: a Veris Insights study splitting the recruiter role into 396 tasks found AI adoption and AI fit unrelated, match scores on some tools jumped from about 10% to 80% as candidates gamed them, Bill Boorman on the apply to apply layer and matching engines deciding who gets hired, Kyle Lagunas on teams with AI outcomes winning budget and headcount, Cheney Hamilton on mapping work before AI, and 2027 forecasts of prove it pressure and the return of the sourcer.
+Company: Brainfood (host Hung Lee; co-host Michael of Equitas and Screenloop; panel: Kyle Lagunas of Kyle & Co, Bill Boorman, Cheney Hamilton of Bloor Research, Andrew Monroe of Veris Insights, John of the Recruitment Events Company; names from captions, unverified)
+Tags: ai agents, ai screening, candidate ai tools, candidate fraud, rec tech, talent market data, recruiting operations, job advertising, early career talent, sourcing
+File: `transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md`
 
 ### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=H_VzQCoiVlQ)
 Hung Lee's year-in-review panel on talent operations: build for hiring managers and push briefings into Slack instead of asking people to open a tool, centralise the AI skills that carry risk, set up each person's assistant to surface the day's urgent item, talent ops versus talent engineering, security and fraud signals that punish careful candidates, and 2027 forecasts of headless tools and a return to basics. GoodTime sponsored.
@@ -1653,7 +1671,99 @@ Company: Eric Friedman
 Tags: startup hiring, executive search, reference checks, quality of hire, ta leadership, employer storytelling, rec tech, ai strategy
 File: `transcripts/Building the Talent Machine/2025-08-08-pilot-building-the-talent-machine-w-eric-friedman.md`
 
-## Offer Accepted (89 episodes)
+## House of Visionaries (14 episodes)
+
+### 2026-11-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BcAHLDVFRjQ)
+Bond Global's Ryan O'Hara runs the same six 2030 predictions past Lucy Szypula and Matt Doucette: neither thinks AI will out-decide recruiters, Doucette's test of asking how many of a vendor's product managers ever recruited, AI CVs so perfectly matched that recruiters decline them and fall back on networks, everyone a builder versus a separate ops team orchestrating agents, reinvesting saved time in quality of hire, and recruiters building a recruiter brain in Claude.
+Company: hyperexponential (Lucy Szypula) and Matt Doucette, talent consultant; host Ryan O'Hara of Bond Global
+Tags: ai agents, building ai tools, ai upskilling, human-ai collaboration, candidate ai tools, ta leadership, recruiter career growth, capacity planning, rec tech, quality of hire
+File: `transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md`
+
+### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IZ5sZ7P1Lpw)
+Bond Global's Ryan O'Hara puts six 2030 predictions to three UK people leaders with thumbs up or down paddles: all three vote that TA teams halve but argue for redeploying recruiters, OakNorth built its own performance tool for 700 plus people using two technical HR hires, why a regulator makes the hiring decision stay human, a recruiter role split between closers and agent orchestrators, tailored candidate prep as the next build, and under 1% of candidates opting out of interview recording.
+Company: Primer, Deliveroo, OakNorth (Caitriona Staunton, Jamie Edwards, Alan Cairns; host Ryan O'Hara of Bond Global)
+Tags: ai agents, building ai tools, human-ai collaboration, ai interview notes, ta leadership, recruiter career growth, capacity planning, rec tech, candidate experience
+File: `transcripts/House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md`
+
+### 2026-07-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3ZePqojFQhg)
+Outlook Therapeutics' Danielle Greene on winning a seat at the table with money saved: tracking agency fees avoided as a contract coordinator until the total reached a million dollars in six months, filling six critical roles herself in 45 days at a 22 person biotech, a front of house and back of house TA model with contract recruiters behind one business partner, and writing a 90 day plan during the interview process.
+Company: Outlook Therapeutics (Danielle Greene, VP Head of People)
+Tags: ta leadership, stakeholder management, recruiting metrics, hiring manager alignment, recruiter career growth, staffing and agencies, startup hiring, recruiting operations
+File: `transcripts/House of Visionaries/2026-07-30-house-of-visionaries-i-saved-1m-in-6-months-thats-how-i-got-a-seat-at-the-table.md`
+
+### 2026-06-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RJX7-Ivccwg)
+Three Boston robotics leaders on running technical teams: a weekly all-team update document and a 'just say it' principle, Locus's six-month MBO review plus a values-based annual review, 100 day feedback periods, renaming 'AI first' to a '10x org' of people, process and tools, dual-track careers that let managers step back without penalty, and hiring from adjacent industries to make robots producible.
+Company: Locus Robotics, Rise Robotics, Familiar Machines & Magic (Tracy Simek, Hiten Sonpal, Ira Renfrew)
+Tags: engineering hiring, startup hiring, talent density, dei, early career talent, ai governance, human-ai collaboration, evp
+File: `transcripts/House of Visionaries/2026-06-17-house-of-visionaries-what-does-it-take-to-build-world-class-robotic-teams.md`
+
+### 2026-06-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=o0b6gRXxhBo)
+CPO Alan Cairns on starting as a new people leader with two questions and a dated roadmap, why workforce planning is where people and TA most often fall out (50 sales hires land about 12 a quarter, so revenue has to be phased too), setting talent density as a stated target such as 10% to 20%, the three inputs behind an executive pay number, and his view that an ATS could be replaced by a CRM, an AI model with plugins, a note-taker and a sourcing tool.
+Company: OakNorth (Alan Cairns, CPO per the host's spoken intro)
+Tags: ta leadership, headcount planning, talent density, compensation, quality of hire, hiring manager alignment, ai upskilling, human-ai collaboration, rec tech
+File: `transcripts/House of Visionaries/2026-06-15-get-to-know-alan-cairns-board-of-visionaries-uk.md`
+
+### 2026-06-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=gKAkiF9FUCw)
+Hyper Exponential's talent lead Lucy Szypula on two gates before any role goes live (a scoped role and an interview process that matches the job), asking "what's the least human could do in this workflow", a talent career framework with an AI and automation builder competency, starting AI adoption from what you protect, build and optimise for plus your constraints, adding external referral as a source of hire, and closing as helping candidates make an informed decision.
+Company: Hyper Exponential (Lucy Szypula, leads talent acquisition)
+Tags: ai upskilling, building ai tools, human-ai collaboration, ai screening, structured interviewing, interview design, offer closing, ta leadership, recruiter career growth, startup hiring
+File: `transcripts/House of Visionaries/2026-06-08-get-to-know-lucy-szypula-board-of-visionaries-uk.md`
+
+### 2026-06-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hggvHpv1keI)
+Talent leader Matt Doucette, then at Nebius, on the step TA skips between strategy and execution, the military idea of commander's intent applied to recruiting teams, planning headcount with 20 to 30% load because scaling companies run 15 to 20% behind, a senior talent partner backed by candidate-facing recruiters, presenting like a revenue function instead of a service, and why an embedded recruiter still out-predicts a tool.
+Company: Nebius (Matt Doucette; the description says he has since left)
+Tags: ta leadership, recruiting operations, recruiting metrics, capacity planning, headcount planning, stakeholder management, talent intelligence, rec tech, human-ai collaboration, startup hiring
+File: `transcripts/House of Visionaries/2026-06-01-get-to-know-matt-doucette-board-of-visionaries-uk.md`
+
+### 2026-05-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1u5Fi1rq6Go)
+People leader Caitriona Staunton on how early Google held its hiring bar (a 30 page packet on every hire, decision by committee, no single veto, a founder's referral rejected), designing policy for the 95% who will not abuse it, the ice cream freezer lesson on restrictions, the rituals that hold a fully remote company together at Primer (weekly 15 minute donut calls, use it or lose it peer recognition, workations paid from the office budget), and why AI on the org chart is overhyped.
+Company: Primer (Caitriona Staunton, VP of People per the host's spoken intro)
+Tags: ta leadership, talent density, hiring manager alignment, values interviews, evp, employer branding, retention, global hiring, ai upskilling, dei
+File: `transcripts/House of Visionaries/2026-05-28-get-to-know-caitriona-staunton-board-of-visionaries-uk.md`
+
+### 2026-05-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WmhTwODmDh4)
+Deliveroo's Jamie Edwards, a former software co-founder and product lead, on why he would protect TA operations above all and keep it separate from delivery recruiting, building for 12 to 18 months ahead, candidate experience as effort reduction and self-serve instead of more personal touch, refusing "Google does it" as a business case, hiring for values and raw potential over matching experience, and his worry that AI outreach will push candidates into paid walled gardens.
+Company: Deliveroo (Jamie Edwards, talent and organisational development lead)
+Tags: recruiting operations, recruiting enablement, candidate experience, ta leadership, startup hiring, rec tech, candidate ai tools, building ai tools, outbound sourcing
+File: `transcripts/House of Visionaries/2026-05-21-get-to-know-jamie-edwards-board-of-visionaries-uk.md`
+
+### 2026-04-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=KobhMe5vDX0)
+Five minute panel clip on the people function in five years: one panellist expects big growth in TA ops and people ops until half of these teams are technical people running systems and AI, with full automation more like a 10, 15 or 20 year journey; another sees careers splitting into a builder path and a strategy path; a third wants HR to shed its tactical, reactive image. Predictions only, no data.
+Company: Bond Global / House of Visionaries panel (with Kymera Therapeutics and Door3 Talent)
+Tags: ai strategy, recruiting operations, ai upskilling, human-ai collaboration, ta leadership, recruiter career growth, rec tech
+File: `transcripts/House of Visionaries/2026-04-15-what-do-you-think-the-people-function-may-look-like-in-5-years.md`
+
+### 2026-04-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=11UW8j1nomE)
+Five minute panel clip on whether companies have pulled back on people and culture: one panellist blames a weak economy plus leaders asking whether they still need people and warns of the most disengaged workforce of a generation, another says firms that tell staff AI will replace them get a workforce that feels temporary, and Door3 Talent's Mike says fear messaging is the wrong path and AI is commoditising parts of the people function. Opinion only, no data.
+Company: Bond Global / House of Visionaries panel (with Kymera Therapeutics and Door3 Talent)
+Tags: ai strategy, ai upskilling, human-ai collaboration, retention, ta leadership, recruiter career growth
+File: `transcripts/House of Visionaries/2026-04-15-do-you-think-companies-have-pulled-back-on-the-important-of-people-and-culture.md`
+
+### 2026-03-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=o82w40eZcSU)
+Bond Global's Ben Rutter and Sabrina with Sybil Solis and Mike Brown on AI in people teams: why 'we can replace you' messaging risks a disengaged workforce, centralised versus decentralised adoption and how both fail, shadow AI on personal phones, an 'AI summer camp' progression from play to building for your team, starting with your own idea before using AI, and Rutter's view that the real shift is a 10 to 20 year journey.
+Company: Kymera Therapeutics and Door3 Talent (Sybil Solis, Mike Brown; with Ben Rutter and Sabrina of Bond Global)
+Tags: ai strategy, ai governance, ai upskilling, human-ai collaboration, building ai tools, ta leadership, recruiting operations
+File: `transcripts/House of Visionaries/2026-03-26-house-of-visionaries-podcast-redefining-people-culture-in-the-age-of-ai.md`
+
+### 2026-02-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=T-cYujmlLo4)
+Hyperproof's Brooke Sullivan on fake applicants at a remote startup: a quarter when every other candidate her recruiter spoke to was fake, the free pattern check of new LinkedIn profile, new email address and VoIP number, layered situational questions and a local weather question, the fake connection drop when a candidate is caught, pausing onboarding to verify employment yourself, Tofu and a Greenhouse identity feature, and not letting suspicion turn into bias.
+Company: Hyperproof (Brooke Sullivan)
+Tags: deepfake candidates, candidate fraud, interview cheating, interview design, reference checks, hiring manager alignment, startup hiring, engineering hiring, neuroinclusive hiring, rec tech
+File: `transcripts/House of Visionaries/2026-02-20-sabrina-brooke-house-of-visionaries-scale-candidate-fraud.md`
+
+### 2026-01-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=OeIYKJkidBw)
+A nine minute launch promo for Bond Global's Scale community in which Christina, a Boston people leader formerly at Rapid7, previews her 'scaling with soul' talk: how CEO Corey Thomas challenged her after the 2015 IPO to keep the company a great place to work, adding process without bureaucracy, and why builders who do it for the love of the game outlast those in it for money.
+Company: Rapid7 (Christina, former people leader; surname not given) and Bond Global's Scale community
+Tags: startup hiring, early-stage hiring, ta leadership, retention, evp, employer branding
+File: `transcripts/House of Visionaries/2026-01-28-house-of-visionaries-scale-the-launch-sabrina-and-christina.md`
+
+## Offer Accepted (90 episodes)
+
+### 2026-12-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Yf8ZNTFs_M8)
+Shannon Ogborn's year-end solo review of 24 guest conversations in seven trends, with unnamed guest clips: settle intake and ask whether your target candidates want the job, screen people in, treat candidate drop-off as a leaky funnel and deliver rejections live, put quality of hire in hiring managers' performance reviews, start small with AI on scheduling and feedback chasing, carry interview findings into onboarding, and stop adding steps after about five.
+Company: Offer Accepted (host Shannon Ogborn; show is produced by Ashby)
+Tags: hiring manager alignment, skills-based hiring, candidate experience, rejections, interviewer training, quality of hire, ta leadership, onboarding, internal mobility, recruiter productivity
+File: `transcripts/Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md`
 
 ### 2026-12-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IlSt1mnNF94)
 Trainline's head of TA on taking candidate NPS from about minus 11 to plus 55 in two years: hiring recruiters for empathy and resilience with scenarios, offering every interviewed reject detailed feedback by email or call, tying low interviewer feedback completion to probation fails, and rehiring more silver medallists; Ashby customer on Ashby's show.
@@ -2189,7 +2299,13 @@ Company: Growth by Design
 Tags: stakeholder management, recruiting metrics, ta leadership, hiring manager alignment, market mapping, talent density
 File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-service-providers-to-trusted-advisors-with-adam.md`
 
-## PromptMates (81 episodes)
+## PromptMates (82 episodes)
+
+### 2026-12-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=e3nnk9v3PN8)
+Camunda's Casey Firey demos an agent that recommends which recruiter should take each new role: a webhook fires when an opening is created in Ashby, one agent reads capacity, pipeline and past performance through Ashby's API, a second checks time off in Bob, and the recommendation with rationale and trade-offs lands in Slack for the head of recruiting to decide.
+Company: Camunda (Casey Firey, Head of Global Talent Operations)
+Tags: ai agents, building ai tools, recruiting operations, capacity planning, human-ai collaboration, recruiter workflow, rec tech
+File: `transcripts/PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md`
 
 ### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=K-UvNCEiQlM)
 Grafana Labs' VP of TA demos the tools he built with Claude on Greenhouse and BrightHire data: coaching hiring managers one to one from their last 12 interviews, checking interviews against the ideal candidate profile, Slack agents that flag scorecards under 20 words, an eight-area recruiter score with coaching report, an attrition predictor that triggers confidential sourcing, and a recruiter portal with competitor battle cards. Opens with a Juicebox Blends demo; Juicebox sponsored.
@@ -2677,7 +2793,19 @@ Company: SDI Scout
 Tags: building ai tools, custom gpts, ai sourcing, ai market research, sourcing, talent mapping, recruiter workflow, talent intelligence
 File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.md`
 
-## Recruiting Future (317 episodes)
+## Recruiting Future (319 episodes)
+
+### 2026-12-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=cifw75Tu5ik)
+Maki CEO Max Legardez Coquin (also the episode's sponsor) on his book Trailblazers, drawn from Maki's own enterprise clients: bring legal, IT, procurement and finance in at the start, begin with a four to eight week proof of value on one role (80% of his cases), scale in waves by country or business unit, and judge AI on hiring quality and attrition, not only time saved. All results quoted are vendor figures.
+Company: Maki (Max Legardez Coquin, Co-Founder and CEO; Maki sponsors the episode)
+Tags: ai interviewing, ai screening, ai governance, high-volume hiring, stakeholder management, quality of hire, retention, rec tech, context engineering, ta leadership
+File: `transcripts/Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md`
+
+### 2026-12-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=eD-UqwLlOLE)
+Pinpoint CEO Tom Hacquoil (also the episode's sponsor) on where AI in TA really stands: adoption is "very broad, very shallow", teams that gain define success first and redesign the process, many asking for AI need automation, context matters more than the model, career sites should state how AI is used, a recruiter must be able to say why anyone was rejected, and blocked teams should clean and connect their data now.
+Company: Pinpoint (Tom Hacquoil, Co-Founder and CEO; Pinpoint sponsors the episode)
+Tags: ai strategy, ai governance, context engineering, rec tech, candidate experience, candidate communication, rejections, ta leadership, ai upskilling, human-ai collaboration
+File: `transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md`
 
 ### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1XPQcbVAYb4)
 AI advisor and former HR leader Johannes Sundlo on what the few organisations ahead on AI do differently: state the why (one client's goal is a 30 hour week), find where value is created and remove what slows it (a sales team dictating CRM admin in the car to gain two more meetings a week), offer two or three approved models, and treat lack of knowledge as the main barrier; plus his warning that HR will be bypassed unless it learns the tools.

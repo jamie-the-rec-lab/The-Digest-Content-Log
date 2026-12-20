@@ -3,7 +3,13 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## AI & I (47 episodes)
+## AI & I (48 episodes)
+
+### 2026-12-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NcPZTut0xPo)
+TypeSafe AI cofounder Diogo Almeida on why chat models trained to please people are unreliable at decisions: human in the loop versus run in the background work, a draft versus a full send, decision models as a smart if statement that returns probabilities, AI slop and ignored inbound, north stars at OpenAI and Anthropic, benchmarks that reward bad actors, and his fear of an AI winter.
+Company: TypeSafe AI, maker of Jev (Diogo Almeida, cofounder and CEO); host Dan Shipper
+Tags: ai, ai product, ai agents, machine learning, product strategy, startups, founder stories, future of work
+File: `transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md`
 
 ### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qnMXWDf4_lQ)
 Sequoia's Lauren Reeder and Walleye Capital's Will England debate whether AI is a bubble on stage at Every's Thesis conference: a bubble that is not evenly distributed, about 3 and a half percent of GDP going on the buildout, why coding wins do not automatically transfer to the physical world, radiologists still not replaced after 30 years, compute rental mark-ups, the corporate adoption gap, and customer-back application companies.
@@ -287,7 +293,13 @@ Company: AI & I
 Tags: ai, ai agents
 File: `transcripts/AI & I/2026-01-07-ai-in-2026-reid-hoffmans-predictions-on-agents-work-and-creation.md`
 
-## AI For Humans (67 episodes)
+## AI For Humans (68 episodes)
+
+### 2026-12-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3H6XrJmxhO0)
+Weekly AI news roundup: OpenAI's ChatGPT Skydive voice computer use tested live, tweeting and pressing pay without asking, GPT-6.3 Astra pricing cars from a taxi video and modelling a New York block in Blender, lip reading and shredded document demos, Meta's Muse Video 2 at 8 cents a second, Kling 4.5, Google's Lyria 4, Runway Swap, Claude home screen widgets and Roblox's real-time video model.
+Company: AI For Humans (hosts Gavin Purcell and Kevin Pereira)
+Tags: ai, ai agents, ai product, ai coding, machine learning, product design, productivity, future of work
+File: `transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md`
 
 ### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=DeUr_uC4fEo)
 Weekly AI news roundup: Google's Nano Banana 3 and repeated image edits without degradation, Midjourney V9, Ideogram 4.6 and FLUX 3.1, Alibaba's HappyWan with 45 second clips, Meta rebuilding video from brain scans, GPT-6.3 and Claude Opus 5.6 rumours, Anthropic research on a model inventing its own language, the TRACE Act and Great American AI Act, and a $70 million startup building an AI-only video feed.
@@ -1233,7 +1245,19 @@ Company: Wade Foster
 Tags: ai, ai agents, startups, founder stories, hiring
 File: `transcripts/How I AI/2026-01-05-zapiers-ceo-shares-his-personal-ai-stack-wade-foster.md`
 
-## Lenny's Podcast (65 episodes)
+## Lenny's Podcast (67 episodes)
+
+### 2026-12-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fWtz2rP38vs)
+Melvin Johnson, who oversees post-training for Gemini at Google DeepMind, on how the Neon model was built: fast back to back releases every couple of weeks, behaviour metrics ranked above capability and a 2% trade-off, hallucination cut from double digits to lower single digits, an agent categorising critics' replies against internal evals, in-house designers correcting the model in a weekly loop, agent swarms, and about a year and a half of blocked promotions for sitting between the research and engineering ladders.
+Company: Google DeepMind, Gemini (Melvin Johnson, post-training lead)
+Tags: ai, ai product, machine learning, ai agents, product design, product strategy, leadership, careers
+File: `transcripts/Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md`
+
+### 2026-12-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=asPA1ke_c8c)
+Jeff Patton, author of User Story Mapping, on what has not changed about building products: AI lets teams do dumb things faster, the two tests of a good team (weekly time with users and measuring whether a release helped), waiter versus doctor, output versus outcome versus impact, the SOAP note against AI-only customer research, a 2.65 million user product rebuilt with Claude that users hated, hiring for motivation over tool skills, and dropping the "As a user, I want" story format.
+Company: Jeff Patton, author of User Story Mapping (product coach and consultant)
+Tags: product management, product strategy, user research, ai, ai coding, ai product, leadership, hiring, team building
+File: `transcripts/Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md`
 
 ### 2026-12-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
 Serval's Jack Gaul on what a forward deployed engineer does and how to hire one: three axes of communication, product sense and engineering, product sense the hardest to find, the split into deployment strategist, deployed software engineer and success engineer, no closers, saying no to customers, pilots as proof, and a 30k referral bonus with a paid week off; Lenny says FDE openings grew 400% in a year to about 1,500.

@@ -1,84 +1,67 @@
-{"at": "2026-12-13T10:21:01", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:22:22", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md"}
-{"at": "2026-12-13T10:22:23", "kind": "fetch", "source": "10x Recruiting", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:24", "kind": "fetch", "source": "AI & I", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:31", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md"}
-{"at": "2026-12-13T10:22:33", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md"}
-{"at": "2026-12-13T10:22:35", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-12-07-we-built-an-ai-basketball-coach-with-claude-code.md"}
-{"at": "2026-12-13T10:22:37", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-16-token-fraud-is-here-and-its-bad-heres-what-you-need-to-know.md"}
-{"at": "2026-12-13T10:22:38", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md"}
-{"at": "2026-12-13T10:22:38", "kind": "fetch", "source": "How I AI", "outcome": "ok", "saved": 4, "skipped": 6, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:39", "kind": "fetch", "source": "Brainfood", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:48", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-12-06-were-entering-the-era-of-generalists-inside-techs-next-wave.md"}
-{"at": "2026-12-13T10:22:49", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md"}
-{"at": "2026-12-13T10:22:50", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-10-25-how-to-find-product-market-fit-but-actually-rob-snyder-author-the-power-of-pull.md"}
-{"at": "2026-12-13T10:22:51", "kind": "fetch", "source": "Building the Talent Machine", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:52", "kind": "fetch", "source": "Lenny's Podcast", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:57", "kind": "fetch", "source": "Offer Accepted", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:22:59", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md"}
-{"at": "2026-12-13T10:23:00", "kind": "fetch", "source": "AI For Humans", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:06", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-12-07-2027-hiring-predictions-ai-agents-dan-mccarthy-zapier-senior-talent-engineer.md"}
-{"at": "2026-12-13T10:23:08", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:10", "kind": "index", "collection": "tech", "items": 269, "missing": 5, "blocks": 104, "warnings": []}
-{"at": "2026-12-13T10:23:15", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md"}
-{"at": "2026-12-13T10:23:17", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md"}
-{"at": "2026-12-13T10:23:18", "kind": "fetch", "source": "AI & I", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:18", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:23", "kind": "fetch", "source": "AI For Humans", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:25", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md"}
-{"at": "2026-12-13T10:23:29", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-10-round-up-november-2026.md"}
-{"at": "2026-12-13T10:23:34", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md"}
-{"at": "2026-12-13T10:23:36", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-04-ep-844-what-ai-is-really-doing-in-recruiting.md"}
-{"at": "2026-12-13T10:23:37", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 4, "skipped": 6, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:44", "kind": "fetch", "source": "Recruiting Roadshow", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:23:58", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md"}
-{"at": "2026-12-13T10:24:00", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:13", "kind": "fetch", "source": "Brainfood", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:18", "kind": "fetch", "source": "Building the Talent Machine", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:24", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:29", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:34", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:40", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
-{"at": "2026-12-13T10:24:42", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:24:44", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:24:45", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:25:20", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
-{"at": "2026-12-13T10:25:21", "kind": "index", "collection": "podcasts", "items": 794, "missing": 9, "blocks": 197, "warnings": []}
-{"at": "2026-12-13T10:25:31", "kind": "index", "collection": "podcasts", "items": 794, "missing": 9, "blocks": 197, "warnings": []}
-{"at": "2026-12-13T10:26:21", "kind": "index", "collection": "reports", "items": 108, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:27:09", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:28:02", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:30:51", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:31:12", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:31:39", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:31:52", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:31:52", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
-{"at": "2026-12-13T10:31:52", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:31:52", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:31:52", "kind": "index", "collection": "news", "items": 21, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:31:52", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:33:52", "kind": "index", "collection": "news", "items": 22, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "news", "items": 22, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:37:58", "kind": "index", "collection": "news", "items": 22, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:40:22", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:40:22", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
-{"at": "2026-12-13T10:40:22", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:40:22", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:40:22", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:40:22", "kind": "index", "collection": "news", "items": 22, "missing": 0, "blocks": 1, "warnings": []}
-{"at": "2026-12-13T10:41:25", "kind": "index", "collection": "podcasts", "items": 794, "missing": 0, "blocks": 206, "warnings": []}
-{"at": "2026-12-13T10:41:25", "kind": "index", "collection": "tech", "items": 269, "missing": 0, "blocks": 109, "warnings": []}
-{"at": "2026-12-13T10:41:25", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:41:26", "kind": "index", "collection": "newsletters", "items": 106, "missing": 0, "blocks": 0, "warnings": []}
-{"at": "2026-12-13T10:41:26", "kind": "index", "collection": "reports", "items": 109, "missing": 0, "blocks": 2, "warnings": []}
-{"at": "2026-12-13T10:41:26", "kind": "index", "collection": "news", "items": 22, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-20T10:21:48", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md"}
+{"at": "2026-12-20T10:21:54", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md"}
+{"at": "2026-12-20T10:21:55", "kind": "fetch", "source": "10x Recruiting", "outcome": "ok", "saved": 2, "skipped": 8, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:22:16", "kind": "transcript_failed", "source": "Brainfood", "title": "2026 12 18 Crowdcast \u2014 Brainfood Live On Air   Ep423   Recruitment in 2026, The ", "id": "oFBK53cxIYo", "detail": "http_408: Request failed, please retry", "permanent": false}
+{"at": "2026-12-20T10:22:16", "kind": "fetch", "source": "Brainfood", "outcome": "ok", "saved": 0, "skipped": 9, "failed": 1, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:22:21", "kind": "fetch", "source": "Building the Talent Machine", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:22:35", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md"}
+{"at": "2026-12-20T10:22:36", "kind": "fetch", "source": "Offer Accepted", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:22:46", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md"}
+{"at": "2026-12-20T10:22:47", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:22:52", "kind": "fetch", "source": "PromptMates", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:22:57", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md"}
+{"at": "2026-12-20T10:22:59", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md"}
+{"at": "2026-12-20T10:23:01", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Recruiting Future/2026-12-04-ep-844-what-ai-is-really-doing-in-recruiting.md"}
+{"at": "2026-12-20T10:23:02", "kind": "fetch", "source": "Recruiting Future", "outcome": "ok", "saved": 3, "skipped": 7, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:23:07", "kind": "fetch", "source": "Recruiting Roadshow", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:23:11", "kind": "fetch", "source": "The Debrief", "outcome": "ok", "saved": 0, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:23:29", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md"}
+{"at": "2026-12-20T10:23:42", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md"}
+{"at": "2026-12-20T10:23:49", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-07-30-house-of-visionaries-i-saved-1m-in-6-months-thats-how-i-got-a-seat-at-the-table.md"}
+{"at": "2026-12-20T10:23:54", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-06-17-house-of-visionaries-what-does-it-take-to-build-world-class-robotic-teams.md"}
+{"at": "2026-12-20T10:24:04", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-06-15-get-to-know-alan-cairns-board-of-visionaries-uk.md"}
+{"at": "2026-12-20T10:24:11", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-06-08-get-to-know-lucy-szypula-board-of-visionaries-uk.md"}
+{"at": "2026-12-20T10:24:21", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-06-01-get-to-know-matt-doucette-board-of-visionaries-uk.md"}
+{"at": "2026-12-20T10:24:28", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-05-28-get-to-know-caitriona-staunton-board-of-visionaries-uk.md"}
+{"at": "2026-12-20T10:24:45", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-05-21-get-to-know-jamie-edwards-board-of-visionaries-uk.md"}
+{"at": "2026-12-20T10:24:53", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-04-15-do-you-think-companies-have-pulled-back-on-the-important-of-people-and-culture.md"}
+{"at": "2026-12-20T10:24:54", "kind": "fetch", "source": "House of Visionaries", "outcome": "ok", "saved": 10, "skipped": 0, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": true, "hit_limit": true}
+{"at": "2026-12-20T10:25:00", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md"}
+{"at": "2026-12-20T10:25:01", "kind": "fetch", "source": "AI & I", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:25:06", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/How I AI/2026-11-16-token-fraud-is-here-and-its-bad-heres-what-you-need-to-know.md"}
+{"at": "2026-12-20T10:25:08", "kind": "fetch", "source": "How I AI", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:25:13", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md"}
+{"at": "2026-12-20T10:25:15", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md"}
+{"at": "2026-12-20T10:25:18", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-12-06-were-entering-the-era-of-generalists-inside-techs-next-wave.md"}
+{"at": "2026-12-20T10:25:20", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/Lenny's Podcast/2026-10-25-how-to-find-product-market-fit-but-actually-rob-snyder-author-the-power-of-pull.md"}
+{"at": "2026-12-20T10:25:21", "kind": "fetch", "source": "Lenny's Podcast", "outcome": "ok", "saved": 4, "skipped": 6, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:25:26", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md"}
+{"at": "2026-12-20T10:25:28", "kind": "fetch", "source": "AI For Humans", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "tech/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:25:43", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-04-15-what-do-you-think-the-people-function-may-look-like-in-5-years.md"}
+{"at": "2026-12-20T10:25:57", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-03-26-house-of-visionaries-podcast-redefining-people-culture-in-the-age-of-ai.md"}
+{"at": "2026-12-20T10:26:08", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-02-20-sabrina-brooke-house-of-visionaries-scale-candidate-fraud.md"}
+{"at": "2026-12-20T10:26:19", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/House of Visionaries/2026-01-28-house-of-visionaries-scale-the-launch-sabrina-and-christina.md"}
+{"at": "2026-12-20T10:26:21", "kind": "fetch", "source": "House of Visionaries", "outcome": "ok", "saved": 4, "skipped": 10, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 15, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:26:33", "kind": "index", "collection": "podcasts", "items": 814, "missing": 20, "blocks": 206, "warnings": []}
+{"at": "2026-12-20T10:26:33", "kind": "index", "collection": "tech", "items": 276, "missing": 7, "blocks": 109, "warnings": []}
+{"at": "2026-12-20T10:31:46", "kind": "index", "collection": "newsletters", "items": 110, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-20T10:32:57", "kind": "index", "collection": "news", "items": 23, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-20T10:33:24", "kind": "saved", "path": "/home/user/The-Digest-Content-Log/library/podcasts/transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md"}
+{"at": "2026-12-20T10:33:26", "kind": "fetch", "source": "Brainfood", "outcome": "ok", "saved": 1, "skipped": 9, "failed": 0, "pending": 0, "destination": "podcasts/transcripts", "scan_limit": 10, "backfill": false, "clamped": false, "more_beyond_limit": false, "hit_limit": false}
+{"at": "2026-12-20T10:33:39", "kind": "index", "collection": "reports", "items": 112, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-20T10:36:00", "kind": "index", "collection": "podcasts", "items": 815, "missing": 1, "blocks": 227, "warnings": []}
+{"at": "2026-12-20T10:36:00", "kind": "index", "collection": "tech", "items": 273, "missing": 0, "blocks": 113, "warnings": []}
+{"at": "2026-12-20T10:36:09", "kind": "index", "collection": "podcasts", "items": 815, "missing": 0, "blocks": 227, "warnings": []}
+{"at": "2026-12-20T10:36:09", "kind": "index", "collection": "news", "items": 25, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-20T10:36:38", "kind": "index", "collection": "podcasts", "items": 815, "missing": 0, "blocks": 227, "warnings": []}
+{"at": "2026-12-20T10:36:38", "kind": "index", "collection": "tech", "items": 273, "missing": 0, "blocks": 113, "warnings": []}
+{"at": "2026-12-20T10:36:38", "kind": "index", "collection": "newsletters", "items": 110, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-20T10:36:38", "kind": "index", "collection": "reports", "items": 112, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-20T10:36:38", "kind": "index", "collection": "news", "items": 25, "missing": 0, "blocks": 1, "warnings": []}
+{"at": "2026-12-20T10:36:38", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-20T10:39:18", "kind": "index", "collection": "podcasts", "items": 815, "missing": 0, "blocks": 227, "warnings": []}
+{"at": "2026-12-20T10:39:18", "kind": "index", "collection": "tech", "items": 273, "missing": 0, "blocks": 113, "warnings": []}
+{"at": "2026-12-20T10:39:18", "kind": "index", "collection": "adhoc", "items": 2, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-20T10:39:18", "kind": "index", "collection": "newsletters", "items": 110, "missing": 0, "blocks": 0, "warnings": []}
+{"at": "2026-12-20T10:39:18", "kind": "index", "collection": "reports", "items": 112, "missing": 0, "blocks": 2, "warnings": []}
+{"at": "2026-12-20T10:39:18", "kind": "index", "collection": "news", "items": 25, "missing": 0, "blocks": 1, "warnings": []}

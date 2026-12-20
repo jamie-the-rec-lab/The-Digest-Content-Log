@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-20",
  "ran": true,
  "vendors_read_names": [
   "Ashby",
@@ -14,42 +14,44 @@
   "Eightfold",
   "iCIMS",
   "hackajob",
+  "Nova",
+  "Workable",
   "Workday"
  ],
  "vendors_unreadable": [
   {
    "vendor": "Lever",
-   "reason": "HTTP 401 on the release notes section. Permanent refusal, not retried."
+   "reason": "HTTP 401 on the release notes section, same as last week. Tried once, not retried."
   },
   {
    "vendor": "SmartRecruiters",
-   "reason": "HTTP 403 with a bot check ('Please enable JS and disable any ad blocker'). Permanent refusal, not retried."
+   "reason": "HTTP 403 on the what's-new page, same as last week (bot check then). Tried once, not retried."
   },
   {
    "vendor": "First.cx",
-   "reason": "Substack feed returns HTTP 404 and the publication is flagged by Substack ('Potential Violation of Substack's content guidelines'). Same as the last two sweeps."
+   "reason": "Substack feed and the publication's home page both return HTTP 404. Same as the last three sweeps."
   },
   {
    "vendor": "Screenloop",
-   "reason": "Search-only vendor; one search returned nothing about Screenloop."
-  },
-  {
-   "vendor": "Nova",
-   "reason": "Search-only vendor (Nova by Dweet); one search returned nothing about it."
+   "reason": "Search-only vendor; two searches returned only directory listings, no dated Screenloop release or news."
   }
  ],
  "partly_read": [
   {
-   "vendor": "Workable",
-   "note": "The help-centre release-notes article loads but only points to an in-app 'What's new' page that is JavaScript-built. Fell through to a search and to the Backstage news listing: the two newest posts readable there are dated 2026-08-05 and 2026-04-21. No December release found; cannot rule one out."
-  },
-  {
-   "vendor": "Eightfold",
-   "note": "The feed address serves the blog listing, not RSS, and the listing carries no dates. Dates were read from each post's own page metadata instead: the newest product post is 'Meet AI recruiting teammate', 2026-11-12, already seen on the 16 Nov run. Nothing newer."
+   "vendor": "Ashby",
+   "note": "The product-updates page shows only featured cards without JavaScript; the full list was read from the page's own RSS feed (/product-updates/feed.xml), titles, tags and descriptions only."
   },
   {
    "vendor": "Gem",
-   "note": "Blog listing has no dates. Its lead post is still 'Introducing GeMCP' (featured 16 Sep); no new product post sits above it."
+   "note": "Blog listing carries no dates. Its lead post is still 'Introducing GeMCP' (featured 16 Sep); no new product post above it. One search found no December 2026 Gem announcement."
+  },
+  {
+   "vendor": "Metaview",
+   "note": "RSS feed read from content.metaview.ai/rss (the configured address redirects there), newest 15 items, 10 to 17 Dec, plus the product-updates listing page (titles only, no dates on it)."
+  },
+  {
+   "vendor": "Greenhouse",
+   "note": "Release notes section has no December 2026 article yet (newest is November 2026, seen last week). The newsroom listing was read as well, which is where the 15 Dec item came from."
   },
   {
    "vendor": "iCIMS",
@@ -60,73 +62,109 @@
    "note": "Feed is the developer API changelog only; newest entry 2026-11-19. Nothing since."
   },
   {
-   "vendor": "Ashby",
-   "note": "The product-updates page renders only its featured cards without JavaScript; the full list was read from the page's own RSS feed (/product-updates/feed.xml)."
+   "vendor": "Eightfold",
+   "note": "The feed address serves the blog listing, not RSS, with no dates and only one post showing. That post's date was read from its own page metadata."
+  },
+  {
+   "vendor": "Workable",
+   "note": "The help-centre article only points to workable.com/recent-updates, which is JavaScript-built and came back empty. Fell through to a search and the Backstage news listing, which carries no dates. No December release found; cannot rule one out."
+  },
+  {
+   "vendor": "Nova",
+   "note": "Search-only vendor. The search surfaced Nova by Dweet's own changelog (nova.dweet.com/docs/changelog.md), which was read directly: top two entries only."
+  },
+  {
+   "vendor": "hackajob",
+   "note": "Search plus hackajob's employer blog listing. Newest post is still the 20 Nov funding post."
+  },
+  {
+   "vendor": "Workday",
+   "note": "Search-only, two searches. Nothing dated December 2026 for recruiting."
   }
  ],
  "material": [
   {
-   "vendor": "Ashby",
+   "vendor": "Greenhouse",
    "tier": "a",
-   "release": "People Workflows",
-   "date": "2026-12-08",
-   "url": "https://www.ashbyhq.com/product-updates/people-workflows",
-   "line": "Ashby released People Workflows, a paid add-on that automates new-hire onboarding and other employee lifecycle workflows inside Ashby, picking up from the signed offer with the candidate and offer data already in place.",
-   "quote": "Today, we're releasing People Workflows, an Ashby add-on that automates new-hire onboarding and other employee lifecycle workflows in Ashby.",
+   "release": "Greenhouse plugin for ChatGPT",
+   "date": "2026-12-15",
+   "url": "https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt",
+   "line": "Greenhouse launched a plugin for ChatGPT that connects it to live candidate, interview and job data in Greenhouse, so recruiters and hiring managers can check what needs attention and take actions in Greenhouse from the conversation, within their existing Greenhouse permissions.",
+   "quote": "Greenhouse, the first Orchestrated Hiring Ecosystem, today launched the Greenhouse plugin for ChatGPT.",
    "more_quotes": [
-    "Because People Workflows is built directly into Ashby, there's no gap between recruiting and onboarding. Once a candidate signs their offer, they sync over as a new hire with their candidate and offer data already in place, including role, department, location, hiring manager, and start date.",
-    "People Workflows is generally available today as a paid add-on for Ashby customers on Foundations, Legacy Plus, Plus, and Enterprise plans.",
-    "Native integrations cover background check providers (Checkr, First Advantage, HireRight, Zinc, and Yardstik) and HRIS data syncs (ADP and BambooHR).",
-    "Each new hire also gets a welcome portal with their own task list, so they always know what to do next, both before and after their start date.",
-    "You can also combine onboarding and recruiting data in a single report."
+    "The plugin connects ChatGPT to live candidate, interview and job data in Greenhouse, so recruiters and hiring managers can see what needs their attention, gather the evidence behind a hiring decision and act on it in Greenhouse without leaving the conversation.",
+    "Greenhouse remains the system of record, and every action follows the organization’s existing permissions.",
+    "Teams can also check a candidate’s status, review a pipeline for stalled candidates, turn interview notes into a draft scorecard, move candidates forward, schedule interviews and create jobs and job posts without leaving the conversation.",
+    "Each person signs in with their own Greenhouse account, and ChatGPT can only see and do what that person already can in Greenhouse.",
+    "The Greenhouse plugin for ChatGPT is available today in the ChatGPT directory for Greenhouse Recruiting customers on Core, Plus and Pro plans."
    ],
-   "why_material": "A net-new product from a tier A vendor, tagged 'Major Release' by Ashby: it takes Ashby past the offer into onboarding (workflow builder, scheduling, background-check and HRIS integrations, new-hire portal, reporting joined to recruiting data).",
-   "saved_page": "_state/evidence/launch-pages/Ashby-2026-12-08-people-workflows.md",
-   "caution": "Vendor's own announcement; the two customer quotes on the page are Ashby-selected and it gives no numbers. Paid add-on, generally available on Foundations, Legacy Plus, Plus and Enterprise plans; no price given. It is an onboarding product, so one step outside core recruiting. Ashby was the featured launch on 22 Nov (AI Interviewer) and is behind two tracked sources (Offer Accepted podcast, Ashby Community newsletter), so watch for overlap."
+   "why_material": "A tier A vendor putting its ATS, with write actions (move candidates, schedule interviews, create jobs), inside ChatGPT. It is the direct counterpart of 'Greenhouse in Claude', which was featured on 16 Nov, and follows the featured Greenhouse MCP (26 Aug). Taken on that precedent.",
+   "saved_page": "_state/evidence/launch-pages/Greenhouse-2026-12-15-greenhouse-plugin-for-chatgpt.md",
+   "caution": "Vendor's own press release; the quotes are from Greenhouse and OpenAI executives, no numbers given. Strictly it is an integration built on the existing Greenhouse MCP, and section 5 says to ignore new integrations: it is here only because the Claude equivalent was featured, so Phase 2 may reasonably pass on it as a repeat of that story. Available to Greenhouse Recruiting customers on Core, Plus and Pro plans via the ChatGPT directory; no price given. Not in the Greenhouse release notes yet (no December notes published)."
+  },
+  {
+   "vendor": "Juicebox",
+   "tier": "a",
+   "release": "Compensation Intelligence",
+   "date": "2026-12-18",
+   "url": "https://juicebox.ai/blog/compensation-intelligence-in-search",
+   "line": "Juicebox added Compensation Intelligence to search: a market view of cash, equity and total pay for a search, filters and ranking by base or total pay (also settable on an Agent), and a pay breakdown on each profile, with pay estimates on what it says is over 100M profiles.",
+   "quote": "Today we're bringing Compensation Intelligence into how you search.",
+   "more_quotes": [
+    "Now you can set a pay range up front, see what the market pays for your role, and spend your time on people who actually match your budget.",
+    "Filter by base or total comp:\nSet a minimum, a maximum, or both",
+    "Add the same range to your Agent and it sources candidates inside your budget around the clock",
+    "View base, equity, and bonus separately on any profile",
+    "Juicebox now offers richer compensation data from a variety of sources, so you can feel confident in your sense of the market.",
+    "Compensation Intelligence and Outbox are live in Juicebox today."
+   ],
+   "why_material": "A new named capability from a tier A vendor that changes how a search is run (pay as a filter, a ranking criterion and an Agent setting, plus a market pay view), rather than a UI change. Borderline: it is a data capability inside the existing search product, not a net-new product or an AI capability in the strict sense.",
+   "saved_page": "_state/evidence/launch-pages/Juicebox-2026-12-18-compensation-intelligence.md",
+   "caution": "Vendor's own blog post. '100M+ profiles' appears only as a section heading ('Get comp on 100M+ profiles') and is Juicebox's unverified claim; the pay figures are estimates, and the post itself invites users to flag wrong numbers. The '$150K to $180K' range and 'senior PM in San Francisco' are illustrations, not data. No pricing or plan availability stated, only 'live in Juicebox today'. The same post also announces Outbox (a view of sent, queued and scheduled emails), a minor addition. The weaker of the two candidates this week; Juicebox's last two releases (Mobile, Blends) were passed over."
   }
  ],
  "not_taken": [
   {
-   "vendor": "Metaview",
-   "release": "December roundup: screen-sharing in Screening interviews, chat in the Application Review agent, recurring Sourcing agent searches with automatic outreach",
-   "date": "2026-12-09",
-   "url": "https://content.metaview.ai/december-referrals-outreach-analyst-agent/",
-   "why": "Monthly roundup. Its two headline items, Referrals and the Analyst agent, were featured on 7 Dec and 29 Nov. The rest are additions to existing agents, not a net-new product, and Metaview took a launch slot in each of the last two editions. Screen-sharing in Screening is the strongest of them if a second block is wanted; the page was not saved."
-  },
-  {
-   "vendor": "Ashby",
-   "release": "Smaller December updates: transcript search, offer controls and granular offer permissions, offer e-signature preview and version history, updated source filters",
-   "date": "2026-12-01 to 2026-12-11",
-   "url": "https://www.ashbyhq.com/product-updates/feed.xml",
-   "why": "Core updates and UI changes, read from feed titles and descriptions only."
-  },
-  {
-   "vendor": "Greenhouse",
-   "release": "Release Notes: November 2026 (Candidate Insights questions, Job Admin permissions, Analytics open beta additions, Voice AI tweaks, new partners)",
-   "date": "2026-11-30",
-   "url": "https://support.greenhouse.io/hc/en-us/articles/59061858959003-Release-Notes-November-2026",
-   "why": "No net-new product. Candidate Insights was already featured on 16 Sep; the rest are permissions, settings and integrations. No December notes yet."
-  },
-  {
-   "vendor": "Teamtailor",
-   "release": "Eight product news posts, 1 to 11 Dec (Connect divisions, unsubscribed-candidate filter, jobs list, shared departments, image library, custom fonts, lead page fields)",
-   "date": "2026-12-01 to 2026-12-11",
-   "url": "https://www.teamtailor.com/en/productnews/",
-   "why": "Minor improvements and UI changes. 'Search in your own words' (26 Nov, AI search in Quick navigation) is a feature inside an existing tool, also not taken."
+   "vendor": "Juicebox",
+   "release": "Agents move to a credit model on Starter and Growth plans",
+   "date": "2026-12-14",
+   "url": "https://juicebox.ai/blog/agent-credits-starter-growth",
+   "why": "A pricing change, not a product, capability or acquisition."
   },
   {
    "vendor": "Pin",
-   "release": "Meet the new company details view",
-   "date": "2026-12-07",
-   "url": "https://www.pin.com/blog/meet-the-new-company-details-view/",
-   "why": "UI change. Pin's Contacts page (30 Nov) likewise. Pin's Notetaker (18 Nov) was seen on 22 Nov and passed over then; still unfeatured and inside the window."
+   "release": "Pin, now on your phone",
+   "date": "2026-12-17",
+   "url": "https://www.pin.com/blog/pin-now-on-your-phone/",
+   "why": "Pin's existing app made usable on a phone browser (app.pin.com): an access and UI change, no new capability. Juicebox for Mobile was passed over on the same grounds on 16 Nov. Pin's Notetaker (18 Nov) was seen on 22 Nov and passed over then; not brought back."
   },
   {
-   "vendor": "Juicebox",
-   "release": "No release since Blends in Juicebox Agents",
-   "date": "2026-11-19",
-   "url": "https://juicebox.ai/blog/introducing-blends-in-juicebox-agents",
-   "why": "Nothing new since 19 Nov. Blends (19 Nov) and Juicebox for Mobile (12 Nov) were seen and passed over on the 22 Nov and 16 Nov runs; both are unfeatured and still inside the 8 week window."
+   "vendor": "Ashby",
+   "release": "Five core updates, 15 to 18 Dec: Job Consideration custom fields, email open tracking on the candidate profile, reorder stages in the Offer stage group, confidential job at creation, take-home load balancing",
+   "date": "2026-12-15 to 2026-12-18",
+   "url": "https://www.ashbyhq.com/product-updates",
+   "why": "All tagged core-update by Ashby: settings and UI changes, read from feed titles and descriptions only. People Workflows (8 Dec) was featured on 13 Dec."
+  },
+  {
+   "vendor": "Metaview",
+   "release": "SOC 2 Type II certification post; no product release since the December roundup",
+   "date": "2026-12-12",
+   "url": "https://content.metaview.ai/announcing-our-soc-2-type-ii-certification/",
+   "why": "A compliance certification, not a product. Everything else in the feed from 10 to 17 Dec is blog, case-study and listicle content. 'The Candidate Attention Report' (15 Dec, https://content.metaview.ai/the-candidate-attention-report-400k-hours-of-outreach-prove-customization-wins/) is a research report, not a launch: one for the reports sweep, not read here."
+  },
+  {
+   "vendor": "Teamtailor",
+   "release": "No product news post since 'Choose which divisions show up in Connect'",
+   "date": "2026-12-11",
+   "url": "https://www.teamtailor.com/en/productnews/",
+   "why": "Nothing dated after 11 Dec. The 1 to 11 Dec posts were considered last week and left out as minor."
+  },
+  {
+   "vendor": "Greenhouse",
+   "release": "No December 2026 release notes yet",
+   "date": "2026-11-30",
+   "url": "https://support.greenhouse.io/hc/en-us/sections/360000710732-Release-notes",
+   "why": "Newest article is still Release Notes: November 2026, considered last week."
   },
   {
    "vendor": "Jack & Jill",
@@ -136,62 +174,69 @@
    "why": "Already featured on 7 Dec. Nothing newer on the blog."
   },
   {
+   "vendor": "Eightfold",
+   "release": "Workforce Intelligence",
+   "date": "2026-12-16",
+   "url": "https://eightfold.ai/blog/meet-workforce-intelligence/",
+   "why": "Tier B, and a workforce planning product (breaking roles into tasks for people or AI agents), not recruiting. Its Work Design part is not available yet: the post says it 'opens in Early Access in early 2027'. Does not outweigh tier A this week."
+  },
+  {
+   "vendor": "Nova",
+   "release": "Navigation: switch products from the left side of Nova",
+   "date": "2026-12-14",
+   "url": "https://nova.dweet.com/docs/changelog.md",
+   "why": "A navigation change. The entry before it (30 Nov, share a Shortlist with the hiring manager) is a feature inside the existing sourcing tool. Tier B."
+  },
+  {
    "vendor": "hackajob",
-   "release": "Archer raises $10m to make AI work for both sides of hiring",
+   "release": "No post since 'Archer raises $10m to make AI work for both sides of hiring'",
    "date": "2026-11-20",
-   "url": "https://hackajob.com/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring",
-   "why": "A funding round, not a product, capability or acquisition. Tier B. Date read from hackajob's blog listing; the post itself was not read."
+   "url": "https://hackajob.com/employer/blog",
+   "why": "Considered last week (a funding round). Nothing newer on the blog; search found no December launch."
   },
   {
    "vendor": "Workday",
-   "release": "Talent Acquisition Agent in early access",
+   "release": "Nothing new; Talent Acquisition Agent in early access",
    "date": "2026-10-13",
    "url": "https://blog.workday.com/en-us/talent-acquisition-agent.html",
-   "why": "Published 13 Oct, outside the 8 week window (which opens 18 Oct), early access only, tier B."
+   "why": "Considered last week: outside the 8 week window and early access only. Searches found no December 2026 recruiting release. Date carried from last week's sweep, not re-read."
   },
   {
-   "vendor": "Eightfold",
-   "release": "Meet AI recruiting teammate",
-   "date": "2026-11-12",
-   "url": "https://eightfold.ai/blog/meet-ai-recruiting-teammate/",
-   "why": "Seen and left out on the 16 Nov run as a preview. Nothing newer. Tier B."
+   "vendor": "iCIMS",
+   "release": "Fall Release 2026 (unchanged)",
+   "date": null,
+   "url": "https://www.icims.com/en-gb/products/whats-new/",
+   "why": "Same seasonal release name as previous sweeps, so no new signal. No date on the page."
   }
  ],
  "problems": [
   {
-   "phase": 1,
-   "source": "launch sweep",
-   "what": "Five of 19 vendors unreadable: Lever (HTTP 401), SmartRecruiters (HTTP 403, bot check), First.cx (feed 404), Screenloop and Nova (search found nothing). Same five as 7 Dec. None retried.",
-   "severity": "degraded",
-   "resolved": "no"
+   "source": "Lever",
+   "what": "HTTP 401 again on the release notes section. Second week running; treat as permanent."
   },
   {
-   "phase": 1,
+   "source": "SmartRecruiters",
+   "what": "HTTP 403 again on the what's-new page. Second week running; treat as permanent."
+  },
+  {
+   "source": "First.cx",
+   "what": "firststage.substack.com feed and home page both 404. Fourth sweep running; the source entry in config/sources.yaml probably needs replacing or removing."
+  },
+  {
    "source": "Workable",
-   "what": "Release notes live in a JavaScript-built in-app page. Read only through a search and the Backstage news listing, which showed nothing newer than August.",
-   "severity": "noted",
-   "resolved": "no"
+   "what": "The configured help-centre article has no release notes on it; it points to workable.com/recent-updates, which needs JavaScript. No dated source for Workable releases is readable without a browser."
   },
   {
-   "phase": 1,
    "source": "Eightfold",
-   "what": "The feed address in config/sources.yaml no longer serves RSS; it serves the undated blog listing. Dates had to be read from each post's page. The config needs a new address.",
-   "severity": "noted",
-   "resolved": "no"
+   "what": "The configured feed address is not an RSS feed; it serves the blog listing without dates."
   },
   {
-   "phase": 1,
-   "source": "Ashby",
-   "what": "config/sources.yaml points at the product-updates page, which shows only featured cards without JavaScript and did not list People Workflows. The full dated list is at https://www.ashbyhq.com/product-updates/feed.xml, which is what this sweep read. Worth switching the config to it.",
-   "severity": "noted",
-   "resolved": "no"
+   "source": "Metaview",
+   "what": "www.metaview.ai/resources/rss redirects (308) to content.metaview.ai/rss, and the feed is very large (about 590k characters). Config could point at the new address."
   },
   {
-   "phase": 1,
-   "source": "launch sweep",
-   "what": "One material release found: Ashby People Workflows (8 Dec). Its page is saved to _state/evidence/launch-pages/, not library/news, which is filled only if Phase 2 features it.",
-   "severity": "decision",
-   "resolved": "yes"
+   "source": "Gem",
+   "what": "Blog listing has no dates, so a new post can only be spotted by a change at the top of the list."
   }
  ]
 }

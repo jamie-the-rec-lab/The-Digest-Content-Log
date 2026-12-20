@@ -1,17 +1,15 @@
 {
- "date": "2026-12-13",
- "build": "digest/builds/2026-12-14.html",
+ "date": "2026-12-20",
+ "build": "digest/builds/2026-12-21.html",
  "model": "claude-fable-5-2",
- "pass": 3,
- "items_checked": 16,
+ "pass": 2,
+ "items_checked": 17,
  "result": "pass",
  "mismatches": [],
  "notes": [
-  "Pass 3. Re-read the summary-to-foot part of digest/builds/2026-12-14.html from disk and checked the 12 tidied lines against their sources, then re-scanned every other line. Zero wrong or unsupported lines.",
-  "Confirmed: brief EEOC sentence ('including the four-fifths rule for measuring adverse impact, adopted in 1978'); AI pick standout; Brainfood bullets 1 and 3; Model ML bullet 1 ('can put sourcing a month or two ahead', source 'potentially a month or two ahead', the 'can' keeps the hedge) and bullet 2 (advice, 60 to 90 days plus time to hire); Debrief bullet 3 ('we don't do one to one matching... the data set comes back and it doesn't match'); TA Unboxed bullet 2 ('accurately predicted 50% of the questions they would be asked, word for word'; the piece gives no data beyond the anecdote); Ashby bullet 2; How I AI bullet 3; AI & I bullet 2 ('it's not a technical problem') and bullet 3 ('my default for a lot of these things').",
-  "Also changed since pass 2 and confirmed: PromptMates Newsletter bullet 2 now reads 'FedRAMP and some Enterprise workspaces', which tracks the source.",
-  "Style only, not a mismatch: the How I AI standout row is now 51 words against the 25 to 50 rule. Changing 'useful if you are asked to prove' to 'useful if asked to prove' brings it to 49.",
-  "Style: no em or en dash, no banned word or tic. All bullets are 22 to 34 words; other standout rows are 41 to 50 words; brief is 71 and 24 words.",
-  "Carried forward: EEOC bullet 3 does not say the DirectEmployers advice is addressed to federal contractors; host surname 'Vo' is in the How I AI summary block only; AI & I guest line omits co-guest Lauren Reeder (no job title in the description); Model ML date follows the file header (9 December) though the newsletter lists the show as 8 December; Ashby title kept as product name by standing practice."
+  "Pass 1 (on digest/builds/2026-12-20.html) found 11 mismatches: 5 wrong, 6 unsupported, 0 style. All 11 were corrected from the sources before this pass.",
+  "Pass 2 re-read digest/builds/2026-12-21.html from disk, summary block to foot. Each of the 11 corrected lines was checked again against its source and now matches: 10x bullet 3 and Podcast standout (Sheer ran the close himself: 'they pull me in ... I'm just doing the whole deal'); AI For Humans bullet 1, AI pick standout and the AI paragraph of the brief ('hit pay on a sample purchase ... staging server ... what would have been a $5 order without checking with me', one host's own trial); AI For Humans bullet 2 ('start setting up the post ... it had scheduled and fired off like multiple posts'); AI For Humans bullet 3 ('Mac only and it's for pro and business users', now stated as the launch); AI & I bullet 3 (description now attributed to host Dan Shipper, 1:24); brief on Colorado ('first three months after the effective date' of rules taking effect 14 January 2027); Data Driven Recruiter standout and brief ('about 70,000 applicants'); Brainfood bullet 2 ('matches going from about 10% to 80% this year'); RecOps bullet 3 ('Bucket hours in the candidate's time zone'); Colorado bullet 2 ('in order to assess compliance with existing legal obligations').",
+  "Every other bullet, all five standout rows and both brief paragraphs were re-scanned and are unchanged from the wording verified against the sources in pass 1. No em or en dash, no banned word, tic or shape found.",
+  "Residual points accepted, not mismatches: 10x 'Every close' follows Sheer's 'all their close cycles are done two in one', though he adds that for the last cohorts the team was 'too big for me to do that'. Recruiting Future 'right to work' paraphrases 'qualified to work in the United Kingdom'. Offer Accepted has no speaker labels; the two attributed lines read as guest clips from the paragraph breaks and the host's framing. PromptMates Live trade-offs appear in some recommendations, not all. The Zapier saving is Tracy St.Dic's own account. AI & I 'inbound nobody reads' is a little stronger than 'at least I ignore it all'. Skydive: the saved OpenAI page says Pro access excludes the UK, EEA and Switzerland and that Windows was added on 18 December; the bullet now describes only the launch, as the hosts did. Juicebox pay figures are the vendor's estimates."
  ]
 }

@@ -1,22 +1,75 @@
 {
- "date": "2026-12-13",
- "build": "digest/builds/2026-12-14.html",
- "sources": {
-  "Brainfood, Talent Ops & Workflow Automation": "library/podcasts/transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md",
-  "PromptMates Live, AI for Recruiter Enablement": "library/podcasts/transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md",
-  "PromptMates Live, How Model ML Hires with AI Agents": "library/podcasts/transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md",
-  "Recruiting Future, Is AI Driving Bad Hiring Decisions?": "library/podcasts/transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md",
-  "The Debrief, Is Quality of Hire Garbage?": "library/podcasts/transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md",
-  "Building the Talent Machine, Brandon Jeffs and Matt Texeira": "library/podcasts/transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md",
-  "TA Unboxed, How candidates can game your hiring system": "library/newsletters/transcripts/TA Unboxed/2026-12-11-how-candidates-can-game-your-hiring-system.md",
-  "RecOps Roundup, Week of December 7th, 2026": "library/newsletters/transcripts/RecOps Collective/2026-12-11-week-of-december-7th-2026.md",
-  "PromptMates Newsletter, Can a ChatGPT chat be a hiring record?": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-07-can-a-chatgpt-chat-be-a-hiring-record.md",
-  "REC, KPMG and REC UK Report on Jobs, December 2026": "library/reports/transcripts/REC/2026-12-07-report-on-jobs-december-2026.md",
-  "ManpowerGroup, Employment Outlook Survey, Q1 2027": "library/reports/transcripts/ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md",
-  "Greenhouse, 2026 Future of Hiring Employer Report": "library/reports/transcripts/Greenhouse/2026-11-19-future-of-hiring-employer-report-2026.md",
-  "Ashby, People Workflows": "library/news/transcripts/Ashby/2026-12-08-people-workflows.md",
-  "How I AI, Who's actually using AI at work? Ask Claude Code": "library/tech/transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md",
-  "AI & I, Is AI a Bubble?": "library/tech/transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md",
-  "EEOC, final rule": "library/news/transcripts/EEOC/2026-12-08-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures.md"
- }
+ "date": "2026-12-20",
+ "build": "digest/builds/2026-12-21.html",
+ "items": [
+  {
+   "item": "Brainfood, Recruitment in 2026, The Verdict!",
+   "source": "library/podcasts/transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md"
+  },
+  {
+   "item": "10x Recruiting, How to Build an Elite Recruiting Team From Scratch (also Podcast standout)",
+   "source": "library/podcasts/transcripts/10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md"
+  },
+  {
+   "item": "Recruiting Future, AI In TA Without The Noise",
+   "source": "library/podcasts/transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md"
+  },
+  {
+   "item": "Offer Accepted, 7 Recruiting Trends and Lessons That Defined 2026",
+   "source": "library/podcasts/transcripts/Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md"
+  },
+  {
+   "item": "PromptMates Live, How Camunda Automates Recruiter Assignment",
+   "source": "library/podcasts/transcripts/PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md"
+  },
+  {
+   "item": "House of Visionaries, 2030 TA Predictions",
+   "source": "library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md"
+  },
+  {
+   "item": "RecOps Roundup, Week of December 14th, 2026",
+   "source": "library/newsletters/transcripts/RecOps Collective/2026-12-18-week-of-december-14th-2026.md"
+  },
+  {
+   "item": "Data Driven Recruiter, Are AI Interviews BS? (also Newsletter standout)",
+   "source": "library/newsletters/transcripts/Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md"
+  },
+  {
+   "item": "PromptMates Newsletter, AI screening cut name bias by 63%",
+   "source": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md"
+  },
+  {
+   "item": "ONS, Labour market overview, UK: December 2026",
+   "source": "library/reports/transcripts/ONS/2026-12-15-labour-market-overview-uk-december-2026.md"
+  },
+  {
+   "item": "Bullhorn, SIA | Bullhorn Staffing Indicator",
+   "source": "library/reports/transcripts/Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md"
+  },
+  {
+   "item": "Indeed, Young UK Jobseekers Lose Confidence (also Report standout)",
+   "source": "library/reports/transcripts/Indeed/2026-12-01-young-uk-jobseekers-lose-confidence.md"
+  },
+  {
+   "item": "Juicebox, Compensation Intelligence",
+   "source": "library/news/transcripts/Juicebox/2026-12-18-compensation-intelligence.md"
+  },
+  {
+   "item": "Greenhouse plugin for ChatGPT (also Launch standout)",
+   "source": "library/news/transcripts/Greenhouse/2026-12-15-greenhouse-plugin-for-chatgpt.md"
+  },
+  {
+   "item": "AI For Humans, OpenAI's Skydive (also AI pick standout and the 'And in the world of AI' paragraph)",
+   "source": "library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+   "also": "_state/evidence/news-pages/openai-meet-skydive.md"
+  },
+  {
+   "item": "AI & I, Jev's Cofounder Doesn't Hold Back on Modern AI",
+   "source": "library/tech/transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md"
+  },
+  {
+   "item": "Ogletree Deakins news, Colorado AI Rules Take Effect January 14, 2027, Amid AG Concerns",
+   "source": "library/news/transcripts/Colorado Attorney General/2026-12-11-admt-act-final-rules-enforcement-deferred-three-months.md"
+  }
+ ]
 }

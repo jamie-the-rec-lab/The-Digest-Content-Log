@@ -33,6 +33,14 @@ Company: Bullhorn
 Tags: market news, uk, automation, ai screening, human-ai collaboration
 File: `transcripts/CNBC/2026-11-08-ai-recruitment-agency-fees.md`
 
+## Colorado Attorney General (1 episodes)
+
+### 2026-12-11 (date on the letter; reported in the press on 15 and 18 December 2026) — [Colorado Attorney General defers enforcement of the state's AI decision-making law (hiring included) for three months after its rules take effect on 14 January 2027](https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf)
+Colorado's Attorney General filed the final rules for the state's Automated Decision-Making Technology Act (SB 26-189) on 9 Dec 2026 and said in a letter dated 11 Dec 2026 that his office will not take enforcement action for the first three months after the rules take effect on 14 January 2027 (mid-April, per Bloomberg Law); the law covers AI tools used in hiring and other consequential decisions (disclosure, a chance to contest inaccurate data and ask for a human review, per Bloomberg Law and Ogletree), takes effect 1 January 2027 per Ogletree, and other discrimination law still applies; US, Colorado only; a pause on enforcement, not a delay to the law
+Company: Colorado Attorney General
+Tags: regulation, legal, ai governance, ai transparency, ai screening, automation, us
+File: `transcripts/Colorado Attorney General/2026-12-11-admt-act-final-rules-enforcement-deferred-three-months.md`
+
 ## Dayforce (1 episodes)
 
 ### 2026-10-23 (BetaKit: agreement announced on a Friday, 23 Oct; the other outlets published 26 Oct) — [Dayforce agrees to acquire Ribbon AI to add voice and video AI interviewing to Agentic Recruiting](https://betakit.com/?p=411302)
@@ -65,7 +73,13 @@ Company: LinkedIn
 Tags: market news, us, automation, ai screening, candidate experience, human-ai collaboration
 File: `transcripts/Fortune/2026-09-30-linkedin-ceo-30-percent-more-applications.md`
 
-## Greenhouse (1 episodes)
+## Greenhouse (2 episodes)
+
+### 2026-12-15 — [Greenhouse Brings Live Hiring Data and Actions into ChatGPT](https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt)
+Greenhouse launched a plugin for ChatGPT that connects it to live candidate, interview and job data in Greenhouse, so recruiters and hiring managers can check what needs attention and take actions in Greenhouse from the conversation, within their existing Greenhouse permissions. (2026-12-15; vendor's own announcement)
+Company: Greenhouse
+Tags: product launch, integrations, ats, ai agents, automation, global
+File: `transcripts/Greenhouse/2026-12-15-greenhouse-plugin-for-chatgpt.md`
 
 ### 2026-10-22 (from the press release) — [Greenhouse launches Greenhouse in Claude, a plugin for running hiring work from inside Claude](https://www.greenhouse.com/newsroom/greenhouse-brings-the-orchestrated-hiring-ecosystem-to-anthropics-claude)
 Greenhouse launched Greenhouse in Claude (22 Oct 2026), an open beta plugin for Core, Plus and Pro customers that gives a daily brief, pipeline review, debrief prep and draft scorecards inside Claude, and can advance candidates and schedule interviews within each user's own permissions; pricing not stated
@@ -86,6 +100,14 @@ Jack & Jill announced a $40M Series A led by Air Street Capital for its paired c
 Company: Jack & Jill
 Tags: funding, ai agents, ai sourcing, candidate experience, human-ai collaboration, uk, us
 File: `transcripts/Jack & Jill/2026-09-15-series-a-40m.md`
+
+## Juicebox (1 episodes)
+
+### 2026-12-18 — [Compensation Intelligence, now built into your search](https://juicebox.ai/blog/compensation-intelligence-in-search)
+Juicebox added Compensation Intelligence to search: a market view of cash, equity and total pay for a search, filters and ranking by base or total pay (also settable on an Agent), and a pay breakdown on each profile, with pay estimates on what it says is over 100M profiles. (2026-12-18; vendor's own announcement)
+Company: Juicebox
+Tags: product launch, ai sourcing, analytics, crm, global
+File: `transcripts/Juicebox/2026-12-18-compensation-intelligence.md`
 
 ## Metaview (3 episodes)
 

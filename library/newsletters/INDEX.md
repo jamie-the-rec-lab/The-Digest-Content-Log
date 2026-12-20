@@ -35,7 +35,13 @@ Company: Ashby
 Tags: rec tech, recruiting operations, ai interviewing, ai interview notes, talent intelligence, talent market data, recruiting metrics, recruiting enablement, ai agents, context engineering
 File: `transcripts/Ashby Community/2026-08-03-your-talent-insights-from-ashby-this-month.md`
 
-## Data Driven Recruiter (12 episodes)
+## Data Driven Recruiter (13 episodes)
+
+### 2026-12-16 — [DDR88 - Are AI Interviews BS?]()
+Luke Eaton argues an AI interviewer is a structured application form with a voice, not an interview: a 70,000-applicant PSG Global Solutions field experiment found 12% more offers and 18% more starts from the voice AI, while Greenhouse's survey of US candidates found 38% have pulled out over an AI interview and 70% were not clearly told; he lists the US, EU and UK rules and says to label it honestly, offer a human route, send an outcome and track drop-off; sponsor is his own product CandidHQ.
+Company: Data Driven Recruiter
+Tags: ai interviewing, structured interviewing, candidate experience, candidate communication, ai bias, high-volume hiring, recruiting metrics, interview design
+File: `transcripts/Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md`
 
 ### 2026-12-03 — [DDR87 - Is Upside Down Hiring Bullshit??]()
 Luke Eaton tests a16z's 'upside-down hiring' (hire the best people first, find the job later) against the evidence: star analysts who moved firms underperformed for at least five years, 33% of acqui-hired staff left in year one against 12% of normal hires; his answer is a 5 to 10% talent reserve agreed with Finance, a one-page value thesis per name, a five-day panel and a six-month review.
@@ -165,7 +171,13 @@ Company: Full Stack Recruiter
 Tags: recruitment marketing, employer branding, employer storytelling, recruiter workflow, building ai tools, prompt engineering, recruiter productivity
 File: `transcripts/Full Stack Recruiter/2026-07-14-the-linkedin-posts-you-remember-are-lying-to-you.md`
 
-## PromptMates Newsletter (26 episodes)
+## PromptMates Newsletter (27 episodes)
+
+### 2026-12-14 — [AI screening cut name bias by 63%]()
+The EEOC voting 2 to 1 on 8 December to rescind the guidelines containing the four-fifths rule and the ICO's final guidance on automated decisions of 9 December; Nisos on North Korean IT workers paying Americans to sit interviews; Zapier replacing a roughly $30,000 a year reference check tool; Camunda's recruiter-assignment agents on Ashby, Bob and Slack; an 8090 engineering VP's interview teleprompter built with Claude; a working paper where an LLM cut a 27% name penalty by 63%; Scede sponsored.
+Company: PromptMates Newsletter
+Tags: ai bias, ai screening, ai agents, building ai tools, candidate fraud, reference checks, talent market data, capacity planning, ai interviewing
+File: `transcripts/PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md`
 
 ### 2026-12-07 — [Can a ChatGPT chat be a hiring record?]()
 David Weinstock on ChatGPT chats comparing candidates being requestable in a discrimination claim; Databricks' People team unifying 20+ HR systems with an agent per People function; a16z's Upside Down Hiring with Luke Eaton's guardrails; custom GPTs retiring 11 December; BLS reporting 6,000 US jobs cut in November; a Pisa simulation where one AI CV rewrite displaced 55% to 71% of the top five; Juicebox sponsored.
@@ -323,7 +335,13 @@ Company: PromptMates
 Tags: ai agents, building ai tools, claude code, recruiter workflow, ai bias, outbound sourcing, ai screening, context engineering, candidate fraud, deepfake candidates
 File: `transcripts/PromptMates Newsletter/2026-06-16-rebuilding-your-talent-team-around-ai.md`
 
-## RecOps Collective (22 episodes)
+## RecOps Collective (23 episodes)
+
+### 2026-12-18 — [Week of December 14th, 2026]()
+Excerpt from Nhi Vu on first-round completion timing using Flowmingo data (47.9% of finishers done within a day, 84.8% by day 3, 97.4% by a week): report by cohort age, name the denominator, bucket hours in the candidate's time zone, and offer a multi-day window with an evening deadline; then the weekly list of articles, vendor updates (Dover Talent Pools, Greenhouse Plugin for ChatGPT, Pin mobile, SmartRecruiters December), events and seven recops jobs.
+Company: RecOps Collective
+Tags: recruiting operations, recruiting metrics, candidate experience, interview design, structured interviewing, ai interviewing, rec tech, recruiter career growth
+File: `transcripts/RecOps Collective/2026-12-18-week-of-december-14th-2026.md`
 
 ### 2026-12-11 — [Week of December 7th, 2026]()
 The 2026 ROCA award winners (Elyssa Lakin, Jennifer Ukwenya, Stephanie Baysinger, Amy Jensen, Jayda Adams) with vendor-presented categories; the weekly list of articles, a paper on recruiters and older workers and a 2027 systems admin survey; vendor updates (Brainner Talent Rediscovery, Humanly Pipeline, Jill Connectors, Pinpoint integrations, JuiceboxCon); events to mid January and five recops jobs.
@@ -471,7 +489,13 @@ Company: Remade.md
 Tags: ai agents, ai sourcing, context engineering, building ai tools, ai upskilling, ai strategy, recruiting operations, talent intelligence, recruiter workflow
 File: `transcripts/Remade.md/2026-07-20-stop-tokenmaxxing-start-roi-maxxing.md`
 
-## TA Unboxed (30 episodes)
+## TA Unboxed (31 episodes)
+
+### 2026-12-18 — [The top 5 biggest TA ideas in 2026]()
+Darren Bush's year-end review after 69 editions: his five most-read newsletters of 2026 (role definition, the Claude TA Playbook Part 2, hiring reporting, the kickoff meeting, 50+ ways to use Claude without candidate data), six questions that kept resurfacing, his university series as the worst performer, and a reader poll on what to explore in 2027; Metaview fillmore sponsored.
+Company: TA Unboxed
+Tags: building ai tools, claude code, recruiting metrics, hiring manager alignment, recruiting operations, candidate fraud, ta leadership, recruiter workflow
+File: `transcripts/TA Unboxed/2026-12-18-the-top-5-biggest-ta-ideas-in-2026.md`
 
 ### 2026-12-11 — [How candidates can game your hiring system]()
 Darren Bush reads Laszlo Bock's Apply Within playbook for candidates from the employer's side: if CV formulas, job description language, referrals, rehearsed answers and rapport improve a candidate's odds, and both sides use ChatGPT and Claude for interview questions, the process may reward preparation and likeability over ability; he asks for evidence tied to the job instead of 'I liked them'; Metaview Referrals sponsored.
