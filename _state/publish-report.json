@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-20",
+ "version": 14,
+ "edition_date": "21st December 2026",
+ "url": "https://thereclab.ai/digest",
+ "proposed": true,
+ "review_url": "https://thereclab-site-git-digest-review-the-rec-lab-s-projects.vercel.app/digest",
+ "pr_url": "https://github.com/jamie-the-rec-lab/thereclab-site/pull/58",
+ "pr_number": 58,
+ "preview_built": true,
+ "awaiting_previous": null,
+ "dry_run": false,
+ "fact_check": "corrected 11",
+ "fact_check_detail": "Pass 1 found 11 (5 wrong, 6 unsupported, 0 style), all fixed from the sources. Pass 2: 0 mismatches across 17 items.",
+ "checks_passed": true,
+ "template_restored": false,
+ "launches": [
+  "Juicebox",
+  "Greenhouse"
+ ],
+ "sections": {
+  "Recruiting Podcasts": 6,
+  "Recruiting Newsletters": 3,
+  "Recruiting reports, product updates, and more": 5,
+  "AI & Tech Picks": 3
+ },
+ "build": "digest/builds/2026-12-21.html",
+ "archive": "digest/published/2026-12-21-v14.html",
+ "site_commit": "191d0f9fdcd8aea36174b7a79c4f6c717dbd423a",
+ "problems": []
+}

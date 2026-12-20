@@ -689,6 +689,62 @@
    "what": "The Attorney General's letter is dated 11 December 2026, the Friday before this week's window; it was reported on 15 and 18 December and was not in last week's scan. Decided to treat it as this week's news and say the letter date plainly.",
    "severity": "info",
    "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "selection",
+   "what": "Recruiting Future: featured Ep 847 (Pinpoint's Tom Hacquoil) and left Ep 848 (Maki) out. 848's headline figures are unsourced vendor claims from the episode sponsor and its captions are garbled; 847 is the more usable episode. 848 is newer, so it stays eligible.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "selection",
+   "what": "TA Unboxed left out: this week's issue is a year-end roundup of his own most-read editions with nothing new to act on. 10x Recruiting's predictions episode (15 Dec) left out in favour of the newer academy episode. Lenny's Podcast left out: neither new episode clears the subject gate for this reader. House of Visionaries makes its first appearance with the 25 Nov panel only; the 24 Nov panel runs the same six hot takes.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "selection",
+   "what": "Two launches included as single items: Greenhouse plugin for ChatGPT (strictly an integration, taken because the Claude equivalent was featured on 16 Nov and it adds write actions) and Juicebox Compensation Intelligence (borderline: a pay filter inside search). Either is easy to drop if Jamie disagrees.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "AI news",
+   "what": "The Colorado item links to the Ogletree Deakins article (National Law Review, 18 Dec) and is credited to it, because the Attorney General's letter never mentions hiring. It sits after the two episodes in AI & Tech Picks as SELECTION.md says, so publish_check's 'not freshest first' flag on that section is accepted, not fixed. US, Colorado only.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "guest lines",
+   "what": "No guest line on 10x Recruiting (the description names Eitan Sheer but gives no title), Brainfood (description cut off, panellists unverified, so no panellist is named in the bullets) or House of Visionaries (panel). Data Driven Recruiter DDR88 has no public link yet, so the public page links to lukeeaton.com per PUBLISH.md step 6.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "fact-check",
+   "what": "Pass 1 found 11 mismatches (5 wrong, 6 unsupported, 0 style), all corrected from the sources. Pass 2: 0 mismatches across 17 items.",
+   "severity": "info",
+   "resolved": "yes"
+  },
+  {
+   "phase": 2,
+   "source": "brief",
+   "what": "final_check still notes the AI sentence of the brief is 34 words; left as is because it is one sentence by rule and the fact-checker approved the wording.",
+   "severity": "decision",
+   "resolved": "yes"
+  },
+  {
+   "phase": 3,
+   "source": "email figures",
+   "what": "Resend get-email-metrics read once (read-only): Version 13 sent 139, delivered 137, bounced 2, unsubscribed 0. Saved to digest/email-metrics.json. list-broadcasts was not needed.",
+   "severity": "info",
+   "resolved": "yes"
   }
  ]
 }
