@@ -6,31 +6,39 @@ featured log, the archive copies and the two state files the next steps read.
     python3 scripts/record_edition.py _state/edition.json --pr <number> --pr-url <url> --site-commit <sha>
                                       [--preview-built yes|no] [--problem "<text>"]...
 
-Writes, in one go and only after every check has passed:
+Every check runs first. Then it writes, in this order:
 
+    _state/pending-review.json               status "recording": what reconcile.py needs to undo this
+    digest/featured-log.tsv                  one row added per item: run date, source, id, title
     digest/version.txt                       the new version number
-    digest/featured-log.tsv                  one row per item: run date, source, id, title
     digest/published/<monday>-v<N>.html      the public page, byte for byte (_state/public.html)
     digest/published/<monday>-v<N>.json      the edition data it was built from
-    _state/pending-review.json               what reconcile.py needs to undo this next week
     _state/publish-report.json               what health_report.py reads
+    _state/pending-review.json               status "recorded"
+
+The undo record is written first, so a run cut off part-way can always be
+finished (run the same command again: nothing is added twice) or undone
+(reconcile.py). Rows are only ever ADDED here. This mode never deletes or
+rewrites a row of the featured log.
 
 It refuses (exit 1, nothing written) if the edition data is not valid, the public
-page was not built from this data, the version does not follow digest/version.txt,
-an earlier edition is still waiting to be reconciled, or an item's id is already
-in the featured log. Running it again for the same version is safe: nothing is
-added twice, and a later `--preview-built yes` or a new pull request number is
-taken up.
+page was not built from this data, the version does not follow
+digest/version.txt, an earlier edition is still waiting to be reconciled (the
+same version number with another run date included: that would replace it), or
+an item's id is already in the featured log. With `--dry-run` and no pull
+request it makes all those checks and writes nothing: run it before proposing.
 
 After Jamie asks for a change to an edition already proposed (edit
 _state/edition.json, rebuild with build_page.py, push, then):
 
     python3 scripts/record_edition.py _state/edition.json --edit --site-commit <sha>
-                                      [--removed <id>]... [--added <id>]...
+                                      [--removed <id>]... [--added <id>]... [--preview-built yes|no]
 
 `--edit` overwrites this version's two archive copies and the site commit. The
-featured log is left alone unless an item was taken off the page (`--removed`,
-its row goes so it can be used another week) or put on it (`--added`).
+featured log must still match the page: an item taken off the page needs
+`--removed <id>` (its row, and only its row, is deleted so the item can run
+another week) and an item put on it needs `--added <id>`. Without them the
+edit is refused and the message names the ids.
 
 When a run ends with nothing proposed, so the report does not show last week's
 edition as this week's:
@@ -47,7 +55,6 @@ Other options: --public <file> (the public page, default _state/public.html),
 """
 
 import argparse
-import glob
 import json
 import os
 import re
@@ -126,9 +133,45 @@ def log_ids(lines):
     return out
 
 
-def write_log(root, lines):
-    text = "\n".join(lines) + "\n" if lines else LOG_HEADER
-    write_text(os.path.join(root, "digest", "featured-log.tsv"), text)
+def row_id(row):
+    cols = row.split("\t") if isinstance(row, str) else []
+    return cols[2] if len(cols) >= 3 else None
+
+
+def append_rows(root, rows):
+    """Add rows to the end of the featured log. Every byte already in the file
+    is written back unchanged, and the swap is one step, so a row is never lost."""
+    if not rows:
+        return
+    path = os.path.join(root, "digest", "featured-log.tsv")
+    try:
+        old = open(path, "rb").read()
+    except OSError:
+        old = LOG_HEADER.encode("utf-8")
+    if old and not old.endswith(b"\n"):
+        old += b"\n"
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path + ".tmp", "wb") as f:
+        f.write(old + ("\n".join(rows) + "\n").encode("utf-8"))
+    os.replace(path + ".tmp", path)
+
+
+def remove_rows(root, rows):
+    """Delete exactly these rows (whole-line matches) from the featured log and
+    return how many went. Only two callers: `--edit --removed`, and
+    reconcile.py when a pull request was closed unmerged. Nothing else may."""
+    wanted = set(rows)
+    path = os.path.join(root, "digest", "featured-log.tsv")
+    try:
+        lines = open(path, "rb").read().decode("utf-8").splitlines(keepends=True)
+    except OSError:
+        return 0
+    keep = [l for l in lines if l.rstrip("\r\n") not in wanted]
+    if len(keep) != len(lines):
+        with open(path + ".tmp", "wb") as f:
+            f.write("".join(keep).encode("utf-8"))
+        os.replace(path + ".tmp", path)
+    return len(lines) - len(keep)
 
 
 def row_for(view, item):
@@ -140,62 +183,39 @@ def page_items(view):
     return [it for sec in view["sections"] for it in sec["items"]]
 
 
+def copy_data(src, dst):
+    """Archive the edition data. Editing from the archive copy itself is allowed."""
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    if os.path.exists(dst) and os.path.samefile(src, dst):
+        return
+    shutil.copyfile(src, dst + ".tmp")
+    os.replace(dst + ".tmp", dst)
+
+
 # ---- what the reviews found ---------------------------------------------------
 def review_summary(root):
-    """A summary of _state/review/, or None when there is nothing there."""
-    rdir = os.path.join(root, "_state", "review")
-    if not os.path.isdir(rdir):
+    """A summary of _state/review/ for the report, or None when there is
+    nothing there. What counts as an open "must" is decided in one place,
+    run_check.review_state, so the report cannot disagree with the run check."""
+    if not os.path.isdir(os.path.join(root, "_state", "review")):
         return None
-    responses = {}                     # round -> {finding id: action}
-    counts = {"fixed": 0, "cut": 0, "declined": 0}
-    for path in glob.glob(os.path.join(rdir, "response-r*.json")):
-        m = re.search(r"response-r(\d+)\.json$", path)
-        data = read_json(path)
-        rows = data if isinstance(data, list) else (data or {}).get("responses") or []
-        for r in rows:
-            if isinstance(r, dict) and r.get("id"):
-                responses.setdefault(int(m.group(1)), {})[r["id"]] = r.get("action")
-                if r.get("action") in counts:
-                    counts[r["action"]] += 1
-    reviewers, missing, rounds = {}, [], 0
-    for name in dl.REVIEWERS:
-        files = {}
-        for path in glob.glob(os.path.join(rdir, f"{name}-r*.json")):
-            m = re.search(r"-r(\d+)\.json$", path)
-            data = read_json(path)
-            if m and isinstance(data, dict):
-                files[int(m.group(1))] = data
-        if not files:
-            missing.append(name)
-            continue
-        last = max(files)
-        rounds = max(rounds, last)
-        found = {}
-        for rnd in sorted(files):
-            for f in files[rnd].get("findings") or []:
-                if isinstance(f, dict):
-                    found.setdefault(f.get("id") or f"{rnd}:{len(found)}", f.get("severity"))
-        # A "must" in the last round is still open unless the editor's answer
-        # to that round cut the line.
-        open_must = [f.get("id") for f in files[last].get("findings") or []
-                     if isinstance(f, dict) and f.get("severity") == "must"
-                     and responses.get(last, {}).get(f.get("id")) != "cut"]
-        reviewers[name] = {"rounds": last, "pass": bool(files[last].get("pass")) or not open_must,
-                           "findings": len(found),
-                           "must": sum(1 for s in found.values() if s == "must"),
-                           "should": sum(1 for s in found.values() if s != "must"),
-                           "open_must": len(open_must)}
-    scripts = {}
-    for path in sorted(glob.glob(os.path.join(rdir, "scripts-*.json"))):
-        data = read_json(path)
-        if isinstance(data, dict):
-            scripts[os.path.basename(path)[:-5]] = {"pass": bool(data.get("pass")),
-                                                    "findings": len(data.get("findings") or [])}
-    if not reviewers and not scripts and not any(counts.values()):
+    import run_check
+    st = run_check.review_state(root)
+    reviewers = {}
+    for name, r in (st.get("reviewers") or {}).items():
+        still = r.get("open_must")
+        still = len(still) if isinstance(still, (list, tuple, set)) else int(still or 0)
+        reviewers[name] = {"rounds": r.get("rounds"), "pass": still == 0, "findings": r.get("findings"),
+                           "must": r.get("must"), "should": r.get("should"), "open_must": still}
+    scripts = {k: {"pass": bool(v.get("pass")), "findings": int(v.get("must") or 0) + int(v.get("should") or 0)}
+               for k, v in (st.get("scripts") or {}).items() if isinstance(v, dict)}
+    missing = list(st.get("missing") or [])
+    responses = dict(st.get("responses") or {})
+    if not reviewers and not scripts and not any(responses.values()):
         return None
-    return {"rounds": rounds, "open_must": sum(r["open_must"] for r in reviewers.values()),
+    return {"rounds": st.get("rounds") or 0, "open_must": sum(r["open_must"] for r in reviewers.values()),
             "passed": bool(reviewers) and not missing and all(r["pass"] for r in reviewers.values()),
-            "reviewers": reviewers, "missing": missing, "scripts": scripts, "responses": counts}
+            "reviewers": reviewers, "missing": missing, "scripts": scripts, "responses": responses}
 
 
 def fact_check_line(review):
@@ -212,7 +232,10 @@ def fact_check_line(review):
 # ---- the checks every mode shares ----------------------------------------------
 def load_checked(root, edition_path, public_path):
     """The edition data, its view and the public page bytes, all checked."""
-    ed = bp.load_edition(edition_path)
+    try:
+        ed = bp.load_edition(edition_path)
+    except bp.EditionUnreadable as e:
+        fail(str(e))
     try:
         names = bp.source_names(dl.load_sources(root))
     except dl.ConfigError as e:
@@ -225,7 +248,7 @@ def load_checked(root, edition_path, public_path):
         public = open(public_path, encoding="utf-8").read()
     except OSError as e:
         fail(f"cannot read the public page {public_path} ({e}). Run build_page.py first.")
-    if "mail.google.com" in public:
+    if bp.is_gmail(public):
         fail(f"{public_path} has a Gmail link in it, so it is not the public page.")
     if public != bp.render_html(view, bp.read_template(root), private=False):
         fail(f"{public_path} was not built from {edition_path} as it now stands. Run "
@@ -285,6 +308,9 @@ def report_core(root, view, site, a, archive_rel, data_rel, review):
         "archive": archive_rel,
         "archive_data": data_rel,
         "site_commit": a.site_commit,
+        # The edition data exactly as recorded, so a later check can tell whether
+        # _state/edition.json is still the edition this report describes.
+        "edition_sha256": dl.file_hash(a.edition),
         "problems": list(a.problem or []),
     }
 
@@ -319,7 +345,11 @@ def not_proposed(root, a):
             "build": None, "archive": None, "archive_data": None, "site_commit": None,
             "problems": list(a.problem or []),
         }
-    report.update({"proposed": False, "blocked_by": a.not_proposed, "review": review_summary(root)})
+    try:
+        review = review_summary(root)
+    except Exception:
+        review = None
+    report.update({"proposed": False, "blocked_by": a.not_proposed, "review": review})
     if a.fact_check:
         report["fact_check"] = a.fact_check
     # An edition whose pull request has not been reconciled, whatever its state:
@@ -337,27 +367,46 @@ def not_proposed(root, a):
     return 0
 
 
+def interrupted(e, what):
+    print(f"record_edition: interrupted while writing ({type(e).__name__}: {e}).", file=sys.stderr)
+    print(f"record_edition: {what}", file=sys.stderr)
+    return 1
+
+
 def record(root, a):
     site = (dl.load_config(root).get("site") or {})
-    check_pr(a, site.get("repo"))
-    check_commit(a.site_commit)
+    # With --dry-run and no pull request yet, every other check still runs:
+    # the way to find out, before proposing, whether this edition can be recorded.
+    precheck = a.dry_run and a.pr is None and not a.pr_url and not a.site_commit
+    if not precheck:
+        check_pr(a, site.get("repo"))
+        check_commit(a.site_commit)
     public_path = a.public or os.path.join(root, "_state", "public.html")
     ed, view, public = load_checked(root, a.edition, public_path)
-    n, iso = view["version"], view["monday"].isoformat()
+    n, iso, run_date = view["version"], view["monday"].isoformat(), view["run_date"].isoformat()
     archive = os.path.join(root, "digest", "published", f"{iso}-v{n}.html")
     data = os.path.join(root, "digest", "published", f"{iso}-v{n}.json")
     pending_path = os.path.join(root, "_state", "pending-review.json")
     pending = read_json(pending_path)
+    if pending is not None and not isinstance(pending, dict):
+        fail("_state/pending-review.json is not a record this script wrote. Hard stop: do not guess.")
     current = read_version(root)
 
-    again = bool(pending) and pending.get("version") == n
-    if pending and not again:
-        fail(f"Version {pending.get('version')} (pull request {pending.get('pr_number')}) is still "
-             "waiting to be reconciled. Run scripts/reconcile.py first; while that pull request is "
-             "open, no new edition is recorded.")
-    if again:
-        previous_live = pending.get("previous_live_version", n - 1)
-        own = {r.split("\t")[2] for r in pending.get("featured_rows") or [] if r.count("\t") >= 2}
+    if pending:
+        waiting = (f"Version {pending.get('version')} from the run of {pending.get('run_date')} "
+                   f"(pull request {pending.get('pr_number')}) is still waiting to be reconciled.")
+        if pending.get("version") != n:
+            fail(waiting + " Run scripts/reconcile.py first; while that pull request is open, "
+                 "no new edition is recorded.")
+        if pending.get("run_date") != run_date:
+            fail(waiting + f" This edition is also Version {n} but from the run of {run_date}: "
+                 "recording it would replace the one that is waiting and free its items to run again. "
+                 "That is a hard stop. Run scripts/reconcile.py first; a new edition takes the next number.")
+        # The same edition again: a run cut off part-way, a preview confirmation,
+        # or a new pull request for the same proposal. Finish from the pending file.
+        previous_live = pending.get("previous_live_version")
+        previous_live = previous_live if isinstance(previous_live, int) else n - 1
+        own = {row_id(r): r for r in pending.get("featured_rows") or [] if row_id(r)}
     else:
         if n != current + 1:
             fail(f"the edition says Version {n} but digest/version.txt says {current}, so the next "
@@ -365,7 +414,7 @@ def record(root, a):
         if os.path.exists(archive) or os.path.exists(data):
             fail(f"{rel(root, archive)} already exists. An archived edition is never overwritten "
                  "by a new one; use --edit to correct this version.")
-        previous_live, own = current, set()
+        previous_live, own = current, {}
 
     lines = read_log_lines(root)
     logged = log_ids(lines)
@@ -377,49 +426,65 @@ def record(root, a):
     if clash:
         fail("already in the featured log, so it cannot be featured again:\n  - "
              + "\n  - ".join(f"{it['id']}  (logged: {logged[it['id']].split(chr(9))[0]})" for it in clash))
+    page_rows = [own.get(it["id"]) or row_for(view, it) for it in items]
+    to_add = [r for r in page_rows if row_id(r) not in logged]
     on_page = {it["id"] for it in items}
-    gone = own - on_page                                   # recorded before, cut since
-    lines = [l for l in lines if not (l.count("\t") >= 2 and l.split("\t")[2] in gone
-                                      and l in (pending or {}).get("featured_rows", []))]
-    kept = log_ids(lines)
-    new_rows = [row_for(view, it) for it in items if it["id"] not in kept]
-    rows = [kept[it["id"]] if it["id"] in kept else row_for(view, it) for it in items]
+    # Rows recorded for this edition whose item has since been cut. They stay in
+    # the log and in the undo record: only --edit --removed deletes a row.
+    cut_since = [r for i, r in own.items() if i not in on_page]
 
-    review = review_summary(root)
+    try:
+        review = review_summary(root)
+        review_fault = None
+    except Exception as e:                              # the record matters more than its summary
+        review, review_fault = None, f"The review summary could not be read ({type(e).__name__}: {e})."
     report = report_core(root, view, site, a, rel(root, archive), rel(root, data), review)
+    if review_fault:
+        report["problems"].append(review_fault)
     if report["fact_check"] == "failed":
         report["problems"].append("The fact-check has a 'must' finding still open in its last round.")
     pending_out = {
+        "status": "recording",
         "pr_number": a.pr, "pr_url": a.pr_url, "review_url": site.get("review_url", ""),
-        "version": n, "edition_date": view["edition_date"], "run_date": view["run_date"].isoformat(),
+        "version": n, "edition_date": view["edition_date"], "run_date": run_date,
         "previous_live_version": previous_live,
         "archive": rel(root, archive), "archive_data": rel(root, data),
-        "site_commit": a.site_commit, "featured_rows": rows,
+        "site_commit": a.site_commit, "edition_sha256": report["edition_sha256"],
+        "featured_rows": page_rows + cut_since,
     }
-    summary = (f"Version {n} ({view['edition_date']}): {len(items)} items, {len(new_rows)} featured-log "
-               f"row(s) added" + (f", {len(gone)} removed" if gone else "")
-               + f", pull request {a.pr}, fact-check: {report['fact_check']}")
+    summary = (f"Version {n} ({view['edition_date']}): {len(items)} items, {len(to_add)} featured-log "
+               f"row(s) added, pull request {a.pr}, fact-check: {report['fact_check']}")
     if a.dry_run:
-        print("dry run, nothing written. It would record:")
+        print("dry run, nothing written. " + ("This edition can be recorded once its pull request is open:"
+                                             if precheck else "It would record:"))
         print("  " + summary)
-        for r in new_rows:
+        for r in to_add:
             print("  + " + r)
         return 0
 
-    write_log(root, lines + new_rows)
-    write_text(os.path.join(root, "digest", "version.txt"), f"{n}\n")
-    write_text(archive, public)
-    os.makedirs(os.path.dirname(data), exist_ok=True)
-    shutil.copyfile(a.edition, data)
-    write_json(pending_path, pending_out)
-    write_json(os.path.join(root, "_state", "publish-report.json"), report)
+    try:
+        write_json(pending_path, pending_out)           # first: from here on it can be finished or undone
+        append_rows(root, to_add)
+        write_text(os.path.join(root, "digest", "version.txt"), f"{n}\n")
+        write_text(archive, public)
+        copy_data(a.edition, data)
+        write_json(os.path.join(root, "_state", "publish-report.json"), report)
+        write_json(pending_path, dict(pending_out, status="recorded"))
+    except Exception as e:
+        return interrupted(e, "The record is unfinished: _state/pending-review.json says how far it got. "
+                              "Mend the cause and run the same command again. It finishes the record "
+                              "and adds nothing twice.")
     bp.record_event(root, "record", outcome="recorded", version=n, edition_date=view["edition_date"],
-                    items=len(items), rows_added=len(new_rows), pr_number=a.pr,
-                    archive=rel(root, archive), fact_check=report["fact_check"])
+                    items=len(items), rows_added=len(to_add), pr_number=a.pr,
+                    archive=rel(root, archive), fact_check=report["fact_check"],
+                    edition_sha256=report["edition_sha256"])
     print("recorded: " + summary)
-    for path in ("digest/version.txt", "digest/featured-log.tsv", rel(root, archive), rel(root, data),
-                 "_state/pending-review.json", "_state/publish-report.json"):
+    for path in ("_state/pending-review.json", "digest/featured-log.tsv", "digest/version.txt",
+                 rel(root, archive), rel(root, data), "_state/publish-report.json"):
         print("wrote " + path)
+    for r in cut_since:
+        print(f"note: logged for this edition but no longer on the page: {row_id(r)}. Its row stays "
+              "until `--edit --removed` takes it out.")
     if report["preview_built"] is None:
         print("note: the preview is not confirmed yet. Once the review address shows this version, "
               "run the same command again with --preview-built yes.")
@@ -435,7 +500,7 @@ def edit(root, a):
         check_pr(a, site.get("repo"))
     public_path = a.public or os.path.join(root, "_state", "public.html")
     ed, view, public = load_checked(root, a.edition, public_path)
-    n, iso = view["version"], view["monday"].isoformat()
+    n, iso, run_date = view["version"], view["monday"].isoformat(), view["run_date"].isoformat()
     archive = os.path.join(root, "digest", "published", f"{iso}-v{n}.html")
     data = os.path.join(root, "digest", "published", f"{iso}-v{n}.json")
     if n != read_version(root):
@@ -444,80 +509,99 @@ def edit(root, a):
     if not os.path.exists(archive):
         fail(f"{rel(root, archive)} does not exist, so Version {n} was never recorded. "
              "Record it first, without --edit.")
+    pending_path = os.path.join(root, "_state", "pending-review.json")
+    pending = read_json(pending_path)
+    if pending is not None and not (isinstance(pending, dict) and pending.get("version") == n
+                                    and pending.get("run_date") == run_date):
+        fail("_state/pending-review.json names another edition (Version "
+             f"{pending.get('version') if isinstance(pending, dict) else '?'}), not the one being edited.")
 
-    run_date = view["run_date"].isoformat()
     lines = read_log_lines(root)
     logged = log_ids(lines)
     items = {it["id"]: it for it in page_items(view)}
-    removed, added = list(a.removed or []), list(a.added or [])
+    # This edition's rows: the ones its undo record lists, or, once it has been
+    # reconciled, the rows carrying its run date.
+    if pending:
+        own = {row_id(r): r for r in pending.get("featured_rows") or [] if row_id(r)}
+    else:
+        own = {i: r for i, r in logged.items() if r.split("\t")[0] == run_date}
+    removed, added, take_out, put_in = list(a.removed or []), list(a.added or []), [], []
     for iid in removed:
         if iid in items:
             fail(f"--removed {iid!r}: that item is still on the page.")
         if iid not in logged:
-            fail(f"--removed {iid!r}: there is no such row in the featured log.")
-        if logged[iid].split("\t")[0] != run_date:
-            fail(f"--removed {iid!r}: its row is dated {logged[iid].split(chr(9))[0]}, so it belongs "
-                 "to an earlier edition and stays.")
+            continue                                   # already gone (this command run twice)
+        if iid not in own or logged[iid].split("\t")[0] != run_date:
+            fail(f"--removed {iid!r}: its row is dated {logged[iid].split(chr(9))[0]} and belongs "
+                 "to another edition, so it stays.")
+        take_out.append(logged[iid])
     for iid in added:
         if iid not in items:
             fail(f"--added {iid!r}: that item is not on the page.")
+        if iid in logged and logged[iid].split("\t")[0] == run_date:
+            continue                                   # already added (this command run twice)
         if iid in logged:
-            fail(f"--added {iid!r}: it is already in the featured log "
-                 f"(logged {logged[iid].split(chr(9))[0]}).")
-    lines = [l for l in lines if not (l.count("\t") >= 2 and l.split("\t")[2] in removed)]
-    new_rows = [row_for(view, items[iid]) for iid in added]
+            fail(f"--added {iid!r}: it is already in the featured log from an earlier edition "
+                 f"(logged {logged[iid].split(chr(9))[0]}), so it cannot be featured again.")
+        put_in.append(row_for(view, items[iid]))
+    gone = {row_id(r) for r in take_out} | {i for i in removed if i not in logged}
+    after = (set(logged) - gone) | {row_id(r) for r in put_in}
+    unlogged = [i for i in items if i not in after]
+    stale = [i for i in own if i not in items and i not in gone]
+    if unlogged or stale:
+        fail("the featured log would no longer match the page:"
+             + "".join(f"\n  - on the page but not logged: {i}  (add --added {i!r})" for i in unlogged)
+             + "".join(f"\n  - logged for this edition but off the page: {i}  (add --removed {i!r})"
+                       for i in stale))
+    rows_now = [r for i, r in own.items() if i not in gone] + put_in
 
-    pending_path = os.path.join(root, "_state", "pending-review.json")
-    pending = read_json(pending_path)
     report_path = os.path.join(root, "_state", "publish-report.json")
     report = read_json(report_path)
     if a.dry_run:
         print(f"dry run, nothing written. It would overwrite {rel(root, archive)} and "
-              f"{rel(root, data)}, set the site commit to {a.site_commit}, remove {len(removed)} "
-              f"featured-log row(s) and add {len(new_rows)}.")
+              f"{rel(root, data)}, set the site commit to {a.site_commit}, remove {len(take_out)} "
+              f"featured-log row(s) and add {len(put_in)}.")
         return 0
 
-    write_text(archive, public)
-    shutil.copyfile(a.edition, data)
-    if removed or new_rows:
-        write_log(root, lines + new_rows)
-    if pending and pending.get("version") == n:
-        pending["site_commit"] = a.site_commit
-        pending["archive"], pending["archive_data"] = rel(root, archive), rel(root, data)
-        pending["featured_rows"] = [r for r in pending.get("featured_rows") or []
-                                    if not (r.count("\t") >= 2 and r.split("\t")[2] in removed)] + new_rows
-        write_json(pending_path, pending)
-    if report and report.get("version") == n:
-        report["site_commit"] = a.site_commit
-        report["sections"] = {s["label"]: len(s["items"]) for s in view["sections"]}
-        report["items"] = len(items)
-        report["picks"] = [{"label": p["label"], "item": p["item"]["id"], "source": p["item"]["display"],
-                            "title": p["item"]["title"]} for p in view["picks"]]
-        report["launches"] = list(dict.fromkeys(it["display"] for it in items.values()
-                                                if it["kind"] == "launch"))
-        report["archive"], report["archive_data"] = rel(root, archive), rel(root, data)
-        report["edited_on"] = dl.today().isoformat()
-        if a.pr is not None:
-            report["pr_number"], report["pr_url"] = a.pr, a.pr_url
-        if a.preview_built:
-            report["preview_built"] = a.preview_built == "yes"
-        write_json(report_path, report)
+    sha = dl.file_hash(a.edition)
+    try:
+        if pending:                                     # the undo record first, as when recording
+            pending.update({"site_commit": a.site_commit, "archive": rel(root, archive),
+                            "archive_data": rel(root, data), "edition_sha256": sha,
+                            "featured_rows": rows_now})
+            write_json(pending_path, pending)
+        remove_rows(root, take_out)
+        append_rows(root, put_in)
+        write_text(archive, public)
+        copy_data(a.edition, data)
+        if isinstance(report, dict) and report.get("version") == n:
+            report.update({
+                "site_commit": a.site_commit, "edition_sha256": sha,
+                "sections": {s["label"]: len(s["items"]) for s in view["sections"]},
+                "items": len(items),
+                "picks": [{"label": p["label"], "item": p["item"]["id"], "source": p["item"]["display"],
+                           "title": p["item"]["title"]} for p in view["picks"]],
+                "launches": list(dict.fromkeys(it["display"] for it in items.values()
+                                               if it["kind"] == "launch")),
+                "archive": rel(root, archive), "archive_data": rel(root, data),
+                "edited_on": dl.today().isoformat(),
+            })
+            if a.pr is not None:
+                report["pr_number"], report["pr_url"] = a.pr, a.pr_url
+            if a.preview_built:
+                report["preview_built"] = a.preview_built == "yes"
+            write_json(report_path, report)
+    except Exception as e:
+        return interrupted(e, "The edit is half recorded. Mend the cause and run the same command again.")
     bp.record_event(root, "record", outcome="edited", version=n, site_commit=a.site_commit,
-                    rows_removed=len(removed), rows_added=len(new_rows))
+                    rows_removed=len(take_out), rows_added=len(put_in), removed_rows=take_out,
+                    edition_sha256=sha)
     print(f"edit recorded: Version {n} archive overwritten, site commit {a.site_commit}, "
-          f"{len(removed)} featured-log row(s) removed, {len(new_rows)} added")
+          f"{len(take_out)} featured-log row(s) removed, {len(put_in)} added")
     if a.pr is not None and pending and pending.get("pr_number") != a.pr:
         print(f"note: _state/pending-review.json still names pull request {pending.get('pr_number')}, "
               "the one reconcile.py will look up. If this new pull request replaces it as the "
               "proposal, record again without --edit.")
-    after = log_ids(lines + new_rows)
-    unlogged = [i for i in items if i not in after]
-    stale = [l.split("\t")[2] for l in lines + new_rows
-             if l.count("\t") >= 2 and l.split("\t")[0] == run_date and l.split("\t")[2] not in items]
-    for i in unlogged:
-        print(f"note: on the page but not in the featured log: {i}  (pass --added if it is new)")
-    for i in stale:
-        print(f"note: logged for this edition but no longer on the page: {i}  (pass --removed)")
     return 0
 
 
@@ -541,7 +625,9 @@ def main(argv=None):
     ap.add_argument("--checks-passed", choices=["yes", "no"],
                     help="override the script check result read from _state/review/")
     ap.add_argument("--problem", action="append", help="a problem for the report (repeatable)")
-    ap.add_argument("--dry-run", action="store_true", help="say what would be written, write nothing")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="say what would be written, write nothing (no pull request needed: "
+                         "use it before proposing)")
     ap.add_argument("--root", default=dl.ROOT, help="work in a copy of the repo (tests)")
     a = ap.parse_args(argv)
     root = os.path.abspath(a.root)

@@ -1,12 +1,14 @@
 # GATHER: how the library is gathered
 
 Steps 1 to 2c and 8 of `docs/RUN.md`. `config/sources.yaml` lists what is
-gathered. This guide says how. The main thread runs the scripts and starts the
-helpers. It never opens a source.
+gathered. The main thread runs the scripts and starts the helpers. It never
+opens a source.
 
 - **In the window** means dated within the 8 weeks that end on the run date.
 - **A page that comes back nearly empty** is built by JavaScript. Search for
   what it holds instead.
+- **A source that cannot be read never stops the edition.** Log it and leave
+  the item out.
 
 ## What a gather helper writes
 
@@ -16,7 +18,19 @@ Three things for each item:
    `library/<collection>/transcripts/<Source>/<YYYY-MM-DD>-<slug>.md`. The
    collections are `podcasts`, `tech`, `newsletters`, `reports`, `news` and
    `adhoc`. `<Source>` is the `name` in config (the vendor or publisher for news
-   and launches), with real spaces, never `%20`.
+   and launches), with real spaces, never `%20`. The scripts read its first
+   lines, so write them exactly:
+
+   ```
+   # <the real title>
+
+   - **Source:** <name>
+   - **Date:** <publish date, YYYY-MM-DD>
+   - **URL:** <link>
+   - **Fetched:** <run date, YYYY-MM-DD>
+   ```
+
+   A newsletter has `- **Public:** <link, or none>` in place of the URL line.
 2. **One TSV line**, in a side file of the helper's own,
    `_state/evidence/tsv/<collection>--<any unique name>.tsv`. Never write to a
    collection's `episode_summaries.tsv` or `INDEX.md`: parallel helpers share
@@ -35,28 +49,23 @@ Each helper ends by logging the row its section gives, with
 `python3 scripts/log_decision.py "<source>" "<what>"`. No row means the job did
 not happen. That is not the same as a quiet week.
 
+When every helper has finished, `python3 scripts/collect_evidence.py` merges
+the side files, rebuilds the indexes and validates every handover (`docs/RUN.md`
+step 2c).
+
 ## 1. Podcasts and tech shows
 
-```
-python3 scripts/fetch_all.py
-```
+`python3 scripts/fetch_all.py` takes every show under `podcasts:` and `tech:`,
+lists new episodes from the show's YouTube feed and gets each transcript from
+TranscriptAPI. Nothing else may fetch from YouTube. An episode already held is
+skipped by its video id, whatever its title is now. A failure is parked, tried
+once more at the end and logged by the script. A permanent failure (private,
+removed, members-only, bot check) is not retried.
 
-For every show under `podcasts:` and `tech:` it lists new episodes from the
-show's YouTube feed and gets each transcript from TranscriptAPI. Nothing else
-may fetch from YouTube. An episode already held is skipped by its video id,
-whatever its title is now. A failure is parked and tried once more at the end.
-A permanent failure (private, removed, members-only, bot check) is not retried.
-The script logs its own problems.
-
-It prints one row per show and writes `_state/fetch-summary.json`, which lists
-each show's `saved_files`. Exit 0 means the fetch ran, even if some shows
-failed: leave those for next week. Exit 1 (no show could be listed) or 2
-(config unreadable) is a failed step: see `docs/FIXES.md`.
-
-**Reading order** (`docs/RUN.md` steps 2 and 8). The date starts each file
-name. Files dated in the window are candidates: `digest-reader` helpers read
-them now. Everything else is archive only and is read once the edition is
-proposed, so a usage limit never costs the edition.
+It ends with two lists, also in `_state/fetch-summary.json`: `read_now`, the
+files `digest-reader` helpers read at step 2, and `read_later`, read at step 8
+once the edition is proposed, so a usage limit never costs the edition. A
+handover carried over from an earlier week is never read again.
 
 ## 2. Newsletters (`digest-newsletters`)
 
@@ -71,10 +80,9 @@ For each entry under `newsletters:`:
    library folder.
 2. Read the plain text body. Use the HTML only when the plain text is nearly
    empty or a "view in browser" stub.
-3. Write the library file: a header (subject, source, date, fetched date,
-   public link), then the issue without its unsubscribe block, tracking links
-   and email addresses. Keep a sponsor block, marked as such, and name the
-   sponsor in the handover's `interest`.
+3. Write the library file: the header, then the issue without its unsubscribe
+   block, tracking links and email addresses. Keep a sponsor block, marked as
+   such, and name the sponsor in the handover's `interest`.
 4. Set the handover's links. `private_url` is the Gmail permalink,
    `https://mail.google.com/mail/u/0/#all/<threadId>`. `url` is the issue's own
    public archive link, taken from the email and fetched once to confirm it
@@ -89,18 +97,17 @@ For each entry under `newsletters:`:
 
 First read `SOURCES.md` (where to look, the quality bar), `WATCHLIST.md`
 (recurring editions) and `FORMAT.md` (the file layout) in `library/reports/`.
-Where they differ from this guide, this guide wins: never a browser, and the
-word is `complete`, not `full`.
+Where they differ from this guide, this guide wins: no browser, no writing to
+the shared TSV or index, and the word is `complete`, not `full`.
 
-1. **The inbox first.** Write up any file in `library/reports/_inbox/`. A
-   fuller copy of a report already held overwrites that file. Then `git rm` the
-   inbox file and delete its line in `_TO_GRAB.md`.
+1. **The inbox first.** Write up any file in `library/reports/_inbox/`, if the
+   folder exists. A fuller copy of a report already held overwrites that file.
+   Then `git rm` the inbox file and delete its line in `_TO_GRAB.md`.
 2. **Then look** at the target pages, the watchlist editions now due and the
    discovery searches. Take a report only if its source dates it inside the
-   window, it is not already held, and it clears the quality bar in
-   `SOURCES.md`: a credible publisher, a stated method and sample, primary
-   research. Anything borderline goes in `_TO_GRAB.md` for Jamie, not in the
-   library.
+   window, it is not already held, and it clears the quality bar: a credible
+   publisher, a stated method and sample, primary research. Anything borderline
+   goes in `_TO_GRAB.md` for Jamie, not in the library.
 3. **At most six new reports a run**, not counting the inbox. Watchlist
    editions and UK sources come first. Log the titles left over for next week.
 4. **One file per report**, with the real publish date and the key figures
@@ -112,9 +119,9 @@ word is `complete`, not `full`.
      it, say what was read, and add it to `_TO_GRAB.md`.
    - **blocked:** not even a summary was readable. Store nothing. Add the title
      and link to `_TO_GRAB.md`.
-6. **`_TO_GRAB.md` holds one line per report.** Change the line a report
-   already has. Never add a second. Mark a subscription or members-only wall
-   `permanent` and do not list it again.
+6. **`_TO_GRAB.md` holds one line per report.** Change a report's line, never
+   add a second. Mark a subscription or members-only wall `permanent` and do
+   not list it again.
 7. Log `"reports" "ran: <n> complete, <n> partial, <n> blocked; could not read <sources>"`.
    Partial and blocked are expected, not failures.
 
@@ -130,7 +137,7 @@ Sweep every vendor under `launches:`, tier `a` first.
 3. A release needs a date stated by its source, in the window. A release with
    no date is a gap, never an estimate.
 4. Save each material release's page to `library/news/transcripts/<Vendor>/`
-   with the full text, link and date. Write its TSV line and its handover
+   with the header and the full text. Write its TSV line and its handover
    (`kind` is `launch`). The vendor's own claims go in `cautions` as claims.
 5. Log `"launch sweep" "ran: <n> vendors read; could not read <names, why>; material: <names or none>"`,
    even when nothing was found.
@@ -162,22 +169,8 @@ One or two searches for each of two things:
    there is one. Its first caution reads "General AI story, no recruiting
    angle".
 
-Save each to `library/news/transcripts/<Publisher>/` with the full text and
-its source links, then write its TSV line and handover (`kind` is `news`).
-The checks read that file, so a story that was not saved cannot be used.
+Save each to `library/news/transcripts/<Publisher>/` with the header, the full
+text and its source links, then write its TSV line and handover (`kind` is
+`news`).
 
 Log `"AI news" "ran: <recruiter item or none>; general story: <title or none>"`.
-
-## 6. Collect
-
-When every helper has finished:
-
-```
-python3 scripts/collect_evidence.py
-```
-
-It merges the side files into each collection's TSV, rebuilds every index,
-validates every handover and writes `_state/run-report.json`. Exit 0 means
-everything is in order. Exit 1 names each refused handover and each file in the
-window with no summary or handover: `docs/RUN.md` step 2c says what to do. It
-also lists the archive-only files left for step 8.

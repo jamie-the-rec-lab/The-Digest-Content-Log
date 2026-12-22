@@ -20,8 +20,8 @@ public site or a subscriber's inbox until he says so.
 | `config/` | `sources.yaml`: every show, newsletter and vendor tracked, with its display name and credit. `config.yaml`: the site repo, the review address, the Slack target, the schedule. |
 | `scripts/` | The tools, listed below. |
 | `library/` | The archive, in six collections: `podcasts` (recruiting shows), `tech` (AI and tech shows), `newsletters`, `reports`, `news` (launches and AI news) and `adhoc` (one-offs added by hand). Each has `transcripts/`, `INDEX.md`, `TAXONOMY.md` and `episode_summaries.tsv`. |
-| `digest/` | `template.html`, `version.txt`, `featured-log.tsv` (what has run, never pruned), `builds/` (this edition, with Jamie's private links), `published/` (every edition as proposed, never deleted), `email-metrics.json`. |
-| `_state/` | The run's working files: `fetch-summary.json`, `evidence/items/` (one handover per item), `run-report.json`, `edition.json` (the page as data), `review/` (findings and answers), `publish-report.json`, `pending-review.json`, `skip-ids.txt` (videos the fetcher never saves) and `RUN_LOG.tsv` (every problem and decision, appended, never pruned). |
+| `digest/` | `template.html`, `version.txt`, `featured-log.tsv` (what has run, never pruned), `builds/` (this edition's build copy, whose newsletter links are Gmail permalinks that open only for the mailbox owner), `published/` (every edition as proposed, never deleted), `email-metrics.json`. |
+| `_state/` | The run's working files: `run.json`, `fetch-summary.json`, `evidence/items/` (one handover per item, carried over until the item is featured or leaves the window), `evidence/rejected/` (handovers that failed validation), `run-report.json`, `edition.json` (the page as data), `review/` (findings and answers), `run-check.json`, `publish-report.json`, `pending-review.json`, `skip-ids.txt` (videos the fetcher never saves) and `RUN_LOG.tsv` (every problem and decision, appended, never pruned). |
 | `tests/` | Shell tests for the page, email and record scripts, with fixtures. They touch nothing in the repo. |
 
 ## Documents
@@ -69,6 +69,7 @@ row says otherwise.
 | `quote_check.py` | Confirms every quote and figure on the page is in its source file |
 | `page_check.py` | Checks the edition: shape, labels, counts, banned words, the window and featured-log gates, links |
 | `shuffle_bullets.py` | Prints every bullet in shuffled order, for the standalone reviewer |
+| `changed_lines.py` | Lists every line of the page that differs between two copies of the edition, for a re-check |
 | `build_page.py` | Builds the page from `_state/edition.json` and the template: a build copy and a public copy |
 | `record_edition.py` | Writes the version, the featured-log rows, the archive copy and the two review files |
 | `run_check.py` | Answers "did the run do what a run does?" |
@@ -126,14 +127,15 @@ names, display names and credits from there.
 - **Summary block:** the written summary at the top of a transcript, between
   `<!--SUMMARY-->` markers.
 - **Handover:** one file per item that tells the editor what the piece is, with
-  quotes to back it.
+  quotes to back it. It is carried over from week to week until the item is
+  featured or leaves the window.
 - **Edition:** `_state/edition.json`, the page as data.
 - **Pick:** one of up to three highlights at the top of the page: Listen, Read,
   Try.
 - **Finding:** one problem a reviewer or a check script reports, with a code.
 - **Build copy, public copy:** the same page twice. The build copy links
-  newsletters to the issue in Jamie's inbox. The public copy uses public links,
-  and is what is proposed and archived.
+  newsletters by Gmail permalink, which opens only for the mailbox owner. The
+  public copy uses public links, and is what is proposed and archived.
 - **Teaser:** a clip under about 700 words, or a short one titled as a trailer
   or preview. Filed in `_teasers` and ignored by everything else.
 - **Gap:** something that could not be read or confirmed. It is recorded and

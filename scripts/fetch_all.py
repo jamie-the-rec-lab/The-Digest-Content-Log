@@ -13,9 +13,12 @@ hammered. Then:
 
   * a show whose listing was full and held nothing already saved is run again
     at the feed's ceiling of 15, because there may be more behind the first ten
-  * a show whose listing failed, or which had a transcript fail for a reason
-    that waiting might fix, is parked and tried once more at the end. Anything
-    still failing is left for next week. A permanent failure is never retried.
+  * a show whose listing failed, or which had a transcript fail, for a reason
+    that waiting might fix (a timeout, a server error, an unreachable host) is
+    parked and tried once more at the end: two tries in all, never more.
+    Anything still failing is left for next week. A rate limit, a key or plan
+    problem, a missing feed, an episode with no captions and anything
+    unavailable for good are never tried again.
 
 It prints one table and writes it to _state/fetch-summary.json: per show, how
 many episodes were saved (with their file paths), already held, skipped as
@@ -23,11 +26,21 @@ duplicates, failed and pending. Problems go to _state/RUN_LOG.tsv. Running it
 again the same day adds to that day's summary; it never forgets what an earlier
 pass saved.
 
-It ends with the two reading lists, also in the summary:
-  read_now    files dated inside the 8 week window that have no summary block:
-              today's new episodes, plus any an earlier run saved and never read
+It ends with the reading lists, also in the summary:
+  read_now    episodes for digest-reader helpers now: today's new episodes
+              dated inside the 8 week window, plus any episode in the window
+              that could still be featured (not featured, and not older than
+              the newest one already featured from its show) and has no summary
+              block or no handover. An episode whose handover is already in
+              _state/evidence/items/ (carried over, or marked could_not_read)
+              is never listed, nor is one whose handover was rejected.
   read_later  today's new episodes dated outside the window, read once the
               edition is proposed
+  hand_to_gatherers
+              newsletter issues and reports in the window that could still be
+              featured and have no handover. Their gather helper can write one
+              from the library file. Normally empty; it matters in the week
+              after an edition is closed without merging.
 
 Exit 0 when the fetch ran, even if some shows failed (a failed fetch never
 stops the run). Exit 1 when no show at all could be listed. Exit 2 when
@@ -54,14 +67,16 @@ SWEEP_WAIT = 60              # seconds before the parked shows are tried again
 
 
 def one_pass(show, url, limit):
-    """Run the fetcher for one address. Returns (result dict, problem or None)."""
+    """Run the fetcher for one address, each request made once: the sweep at
+    the end is the second try. Returns (result dict, problem or None)."""
     try:
-        res = ft.fetch_show(url, show["name"], show["destination"], show["cutoff"], str(limit))
+        res = ft.fetch_show(url, show["name"], show["destination"], show["cutoff"], str(limit),
+                            attempts=1)
         return res, None
     except ft.DestinationError as e:
         return None, ("refused", str(e))
     except ft.ListingError as e:
-        return None, ("listing failed", str(e))
+        return None, ("listing failed" if ft.listing_worth_retrying(e) else "listing refused", str(e))
     except Exception as e:                      # one show must never stop the others
         runlog.record("fetch", source=show["name"], outcome="crashed", detail=repr(e)[:200])
         return None, ("crashed", repr(e))
@@ -97,7 +112,7 @@ def fetch_show(show, pause):
         absorb(entry, url, res, problem, first=True)
         if problem and problem[0] in ("listing failed", "crashed"):
             parked.append(url)
-        elif res and any(not f["permanent"] for f in res["failed"]):
+        elif res and any(f.get("retry") for f in res["failed"]):
             parked.append(url)
     return entry, parked
 
@@ -172,8 +187,8 @@ def merge_previous(entries, today_iso):
 
 
 def reading_lists(entries, today, root=None):
-    """(read_now, of which left by earlier runs, read_later): repo-relative
-    paths of transcripts that still have no summary block."""
+    """(read_now, of which left by earlier runs, read_later, hand_to_gatherers):
+    repo-relative paths of library files that still need a reader."""
     root = root or dl.ROOT
     iso = today.isoformat()
     start = (today - datetime.timedelta(days=dl.window_days(root))).isoformat()
@@ -188,22 +203,45 @@ def reading_lists(entries, today, root=None):
         m = re.match(r"(\d{4}-\d{2}-\d{2})-", os.path.basename(rel))
         return m.group(1) if m else ""
 
+    # files somebody has already dealt with: a handover exists, or one was rejected
+    handled = set()
+    for sub in ("items", "rejected"):
+        for path in glob.glob(os.path.join(root, "_state", "evidence", sub, "*.json")):
+            try:
+                h = json.load(open(path, encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if isinstance(h, dict) and isinstance(h.get("source_file"), str):
+                handled.add(h["source_file"].replace("\\", "/"))
+    rows = dl.read_featured_log(root)
+    featured = {r["item_id"] for r in rows}
+    newest = {}                       # folder -> date of its newest featured item
+    for r in rows:
+        m = re.match(r"([^/]+)/(\d{4}-\d{2}-\d{2})-", r["item_id"])
+        if m and not re.match(r"https?:", r["item_id"]) and m.group(2) > newest.get(m.group(1), ""):
+            newest[m.group(1)] = m.group(2)
+
+    def candidates(colls):
+        """In the window, could still be featured, and nobody has dealt with it."""
+        out = []
+        for coll in colls:
+            base = os.path.join(root, "library", coll, "transcripts")
+            for path in sorted(glob.glob(os.path.join(glob.escape(base), "*", "*.md"))):
+                rel = os.path.relpath(path, root).replace("\\", "/")
+                folder = os.path.basename(os.path.dirname(path))
+                d = dated(rel)
+                if folder.startswith("_") or not (start <= d <= iso) or rel in handled:
+                    continue
+                if f"{folder}/{os.path.basename(path)}" in featured or d < newest.get(folder, ""):
+                    continue
+                out.append(rel)
+        return out
+
     saved = [p for e in entries for p in e.get("saved_files", [])]
-    now = [p for p in saved if unread(p) and start <= dated(p) <= iso]
+    now = [p for p in saved if start <= dated(p) <= iso and p not in handled]
     later = [p for p in saved if unread(p) and not (start <= dated(p) <= iso)]
-    featured = {r["item_id"] for r in dl.read_featured_log(root)}
-    older = []
-    for coll in ("podcasts", "tech", "adhoc"):
-        base = os.path.join(root, "library", coll, "transcripts")
-        for path in sorted(glob.glob(os.path.join(glob.escape(base), "*", "*.md"))):
-            rel = os.path.relpath(path, root)
-            folder = os.path.basename(os.path.dirname(path))
-            if folder.startswith("_") or rel in saved or not (start <= dated(rel) <= iso):
-                continue
-            if f"{folder}/{os.path.basename(path)}" in featured or not unread(rel):
-                continue
-            older.append(rel)
-    return now + older, older, later
+    older = [p for p in candidates(("podcasts", "tech", "adhoc")) if p not in saved]
+    return now + older, older, later, candidates(("newsletters", "reports"))
 
 
 def table(entries):
@@ -333,24 +371,32 @@ def main():
     entries = merge_previous(entries, today_iso)
     text, totals = table(entries)
     problems = log_problems(entries, today_iso)
-    read_now, older, read_later = reading_lists(entries, dl.today(a.date))
+    read_now, older, read_later, gatherers = reading_lists(entries, dl.today(a.date))
     out = {"date": today_iso, "started": started,
            "finished": datetime.datetime.now().isoformat(timespec="seconds"),
            "shows": entries, "totals": totals, "problems": problems,
-           "read_now": read_now, "read_now_left_by_earlier_runs": older, "read_later": read_later}
+           "read_now": read_now, "read_now_left_by_earlier_runs": older, "read_later": read_later,
+           "hand_to_gatherers": gatherers}
     os.makedirs(dl.STATE, exist_ok=True)
     with open(SUMMARY, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
         f.write("\n")
     runlog.record("fetch_all", shows=len(entries), **totals)
     print("\n" + text)
-    print(f"\nRead now (step 2): {len(read_now)} file(s) dated in the window with no summary block"
-          + (f", {len(older)} of them saved by an earlier run and never read" if older else "") + ".")
+    print(f"\nRead now (step 2): {len(read_now)} episode(s) for digest-reader helpers"
+          + (f", {len(older)} of them from earlier weeks: still in the window, never featured, "
+             f"and with no summary block or no handover" if older else "") + ".")
     for p in read_now:
         print(f"  {p}")
     print(f"Read at step 8: {len(read_later)} new file(s) dated outside the window.")
     for p in read_later:
         print(f"  {p}")
+    if gatherers:
+        print(f"For the gather helpers (step 2b): {len(gatherers)} newsletter issue(s) and report(s) in "
+              f"the window have no handover. Give each helper its paths: it writes the handover "
+              f"from the library file, without fetching again.")
+        for p in gatherers:
+            print(f"  {p}")
     print(f"\nWritten to {os.path.relpath(SUMMARY, dl.ROOT)}."
           + (f" {len(problems)} problem(s) logged to _state/RUN_LOG.tsv." if problems else ""))
     if entries and all(e["status"] not in ("ok", "feed empty") for e in entries):

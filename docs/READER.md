@@ -39,15 +39,8 @@ something advanced, say what this reader could do with an off-the-shelf tool.
 ## Markets
 
 No market is the default. An item must clearly matter somewhere, and the reader
-must be able to tell where. Name the market on every figure ("UK permanent
-placements", never "permanent placements"), and give a local body or law a few
-words of explanation.
-
-## Access
-
-Never send the reader to something they cannot open for free. A free email
-sign-up is acceptable. Paying is not. If a report's summary is free and its
-full data is paid, link to the summary and use only the free figures.
+must be able to tell where: every figure names its market (`docs/STYLE.md`,
+"Numbers").
 
 ## Voice
 

@@ -31,6 +31,7 @@ COR="#b3411f"; DARK="#1a1a1a"; TXT="#33302b"; MUT="#8a7f70"; BODY="#4a453d"; LIN
 UNSUB_TOKEN="{{{RESEND_UNSUBSCRIBE_URL}}}"
 TEST_UNSUB="https://thereclab.ai/digest"
 WEB_VIEW="https://thereclab.ai/digest/subscriber"
+JAMIE_SLOT="\x00JAMIE SAYS\x00"   # stands in for his words while the rest is tidied
 TRACKING=re.compile(r"[?&](utm_[a-z]+|mc_cid|mc_eid|fbclid|gclid|igshid|_hsenc|_hsmi|mkt_tok)=", re.I)
 
 def _tidy(t):
@@ -65,7 +66,7 @@ def business():
 def read_page(src):
     """Everything the email needs from the page, as plain data."""
     raw=open(src,encoding="utf-8").read()
-    if "mail.google.com" in raw:
+    if "mail.google.com" in raw.lower():
         # Gmail permalinks only open for Jamie. They are in his build copy
         # (digest/builds/), never in the public page the email is built from.
         sys.exit(f"build_email: {src} has Gmail links in it, so it is the build copy, not the public page. "
@@ -297,7 +298,7 @@ def build(p, biz):
 {notice_html}
 {label_html}
 {brief_html}
-{jamie_html}{heading_html}
+{JAMIE_SLOT if jamie_html else ""}{heading_html}
 {so_html}
 </td></tr>
 {sect_html}
@@ -320,7 +321,7 @@ def build(p, biz):
             lines+=[f"* {(f+' ') if f else ''}{r}{(' '+h) if h else ''}" for f,h,r in points]
             lines.append("")
         if p["jamie"]:
-            lines+=[p["jamie_label"]]+p["jamie"]+[""]
+            lines+=[p["jamie_label"], JAMIE_SLOT, ""]
         if standouts: lines+=[standout_heading, ""]
     else:
         lines+=[brief_label, theme, "", standout_heading, ""]
@@ -359,6 +360,10 @@ def build(p, biz):
         email=email.replace(ch, ", ")
         text=text.replace(ch, ", ")
     email=email.replace("&mdash;", ", ").replace("&ndash;", ", ")
+    # Jamie's own line goes in after the safety net, so it prints exactly as he
+    # wrote it, as it does on the page. Nobody edits his words, not even a script.
+    email=email.replace(JAMIE_SLOT, jamie_html)
+    text=text.replace(JAMIE_SLOT, "\n".join(p["jamie"]))
     return email, text
 
 

@@ -22,8 +22,10 @@ step() { # step "<what>" <command...>   runs the command, reports ok or FAILED
 step "template and its backup are identical" cmp digest/template.html digest/template.backup.html
 step "build_page builds the fixture" python3 scripts/build_page.py "$FIX" --out-dir "$TMP/page"
 step "build_email builds from the new page" python3 scripts/build_email.py "$TMP/page/public.html" "$TMP/email" --test
-step "build_email still builds Version 13" python3 scripts/build_email.py digest/published/2026-12-14-v13.html "$TMP/v13"
-step "build_email still builds Version 14 as published" python3 scripts/build_email.py digest/published/2026-12-21-v14.html "$TMP/v14"
+# Frozen copies of two editions built by hand before the rewrite, so these do
+# not depend on what digest/published/ holds this week.
+step "build_email still builds Version 13" python3 scripts/build_email.py tests/fixtures/published-v13.html "$TMP/v13"
+step "build_email still builds Version 14 as first proposed" python3 scripts/build_email.py tests/fixtures/published-v14.html "$TMP/v14"
 
 REPO="$REPO" FIX="$FIX" TMP="$TMP" python3 - <<'PY' || fail=1
 import html, json, os, re, subprocess, sys
@@ -175,9 +177,14 @@ check("email --test: prints the path and sha256 of each test copy", len(re.finda
 r = subprocess.run(["python3", f"{REPO}/scripts/build_email.py", f"{TMP}/page/2026-12-21.html", f"{TMP}/private"], capture_output=True, text=True)
 check("email: refuses the build copy, which has Gmail links", r.returncode == 1 and "Gmail links" in r.stderr and not os.path.exists(f"{TMP}/private.html"), r.stderr)
 
+open(f"{TMP}/capitals.html", "w", encoding="utf-8").write(public.replace("https://www.lukeeaton.com", "https://MAIL.Google.com/mail/u/0/#all/abc"))
+r = subprocess.run(["python3", f"{REPO}/scripts/build_email.py", f"{TMP}/capitals.html", f"{TMP}/capitals-out"], capture_output=True, text=True)
+check("email: refuses a Gmail link however it is capitalised (code review M-c)",
+      r.returncode == 1 and "Gmail links" in r.stderr and not os.path.exists(f"{TMP}/capitals-out.html") and not os.path.exists(f"{TMP}/capitals-out.txt"), r.stderr)
+
 # older editions still build: same items, same bullets, five standouts
 for name in ("v13", "v14"):
-    page = read(f"{REPO}/digest/published/" + {"v13": "2026-12-14-v13.html", "v14": "2026-12-21-v14.html"}[name])
+    page = read(f"{REPO}/tests/fixtures/published-{name}.html")
     ps, es = BeautifulSoup(page, "html.parser"), BeautifulSoup(read(f"{TMP}/{name}.html"), "html.parser")
     txt = read(f"{TMP}/{name}.txt")
     lis = [" ".join(li.get_text(" ", strip=True).split()) for li in ps.select("ul.pts li")]
@@ -204,6 +211,7 @@ refuses("a pick whose item is not on the page", lambda e: e["picks"][0].update(i
 refuses("an opening point whose item is not on the page", lambda e: e["opening"]["points"][0].update(item="nope"), "opening.points[0].item")
 refuses("missing url", lambda e: first(e).pop("url"), "url: missing or not a web address")
 refuses("a Gmail link as the public url", lambda e: first(e).update(url="https://mail.google.com/mail/u/0/#all/abc"), "a Gmail link only works for Jamie")
+refuses("a Gmail link as the public url, written in capitals (code review M-c)", lambda e: first(e).update(url="https://Mail.Google.com/mail/u/0/#all/abc"), "a Gmail link only works for Jamie")
 refuses("a tracking parameter on a url", lambda e: first(e).update(url=first(e)["url"] + "&utm_source=x"), "tracking parameter")
 refuses("a private_url that is not a Gmail permalink", lambda e: first(e).update(private_url="https://example.com/x"), "private_url")
 refuses("a date that is not a date", lambda e: first(e).update(date="17 Dec 2026"), "date: must be YYYY-MM-DD")
@@ -221,18 +229,37 @@ refuses("a version that is not a number", lambda e: e.update(version="14"), "ver
 refuses("a run date that is not a date", lambda e: e.update(run_date="20/12/2026"), "run_date: must be YYYY-MM-DD")
 refuses("something written as Jamie that is not text", lambda e: e.update(jamie_says={"text": "hi"}), "jamie_says")
 
-def jamie(e): e["jamie_says"] = "First line, with <b>marks</b> & all.\n\nSecond paragraph."
+def jamie(e): e["jamie_says"] = "First line, with <b>marks</b> & all.\n\nSecond paragraph \u2014 with his own dash."
 r, out = build(jamie)
 page = read(f"{out}/public.html") if r.returncode == 0 else ""
 check("'Jamie says' prints his words, escaped, as two paragraphs, between the opening and the picks",
       page.count('<div class="jamie">') == 1 and '<p class="jamie-label">Jamie says</p>' in page
       and '<p class="jamie-text">First line, with &lt;b&gt;marks&lt;/b&gt; &amp; all.</p>' in page
-      and '<p class="jamie-text">Second paragraph.</p>' in page
+      and '<p class="jamie-text">Second paragraph \u2014 with his own dash.</p>' in page
       and page.find('class="brief-pts"') < page.find('<div class="jamie">') < page.find('<h2 class="sh">'), r.stderr)
 subprocess.run(["python3", f"{REPO}/scripts/build_email.py", f"{out}/public.html", f"{TMP}/jamie"], capture_output=True)
 jh, jt = read(f"{TMP}/jamie.html"), read(f"{TMP}/jamie.txt")
-check("email carries 'Jamie says'", "Jamie says\nFirst line, with <b>marks</b> & all.\nSecond paragraph.\n" in jt
-      and "First line, with &lt;b&gt;marks&lt;/b&gt; &amp; all." in jh and ">Jamie says</p>" in jh)
+check("email carries 'Jamie says' exactly as he wrote it, his dash included (code review M-d)",
+      "Jamie says\nFirst line, with <b>marks</b> & all.\nSecond paragraph \u2014 with his own dash.\n" in jt
+      and "First line, with &lt;b&gt;marks&lt;/b&gt; &amp; all." in jh and ">Second paragraph \u2014 with his own dash.</p>" in jh
+      and ">Jamie says</p>" in jh and "\x00" not in jh + jt)
+
+# code review M-e: the build must not refuse what the page check allows
+r, out = build(lambda e: e["opening"]["ai_point"].update(item=None))
+page = read(f"{out}/public.html") if r.returncode == 0 else ""
+ai = BeautifulSoup(page, "html.parser").select_one(".brief-ai")
+check("an AI point with no entry to link to builds, and prints without a link",
+      r.returncode == 0 and ai is not None and ai.find("a") is None and ai.find("strong").get_text() == "And in the world of AI,"
+      and ai.get_text().startswith("And in the world of AI, OpenAI's Skydive"), r.stderr)
+subprocess.run(["python3", f"{REPO}/scripts/build_email.py", f"{out}/public.html", f"{TMP}/nolink"], capture_output=True)
+check("... and the email carries it, also without a link",
+      ed["opening"]["ai_point"]["text"] in read(f"{TMP}/nolink.txt")
+      and '<strong style="color:#1a1a1a;">And in the world of AI,</strong> OpenAI' in read(f"{TMP}/nolink.html"))
+r = subprocess.run(["python3", f"{REPO}/scripts/build_page.py", f"{TMP}/no-such-file.json", "--out-dir", f"{TMP}/none"], capture_output=True, text=True)
+open(f"{TMP}/broken.json", "w").write('{"version": 14, broken')
+r2 = subprocess.run(["python3", f"{REPO}/scripts/build_page.py", f"{TMP}/broken.json", "--out-dir", f"{TMP}/none"], capture_output=True, text=True)
+check("an edition file that is missing or not JSON: exit 2, as the check scripts do, nothing written",
+      r.returncode == 2 and r2.returncode == 2 and "not valid JSON" in r2.stderr and not os.path.exists(f"{TMP}/none"), r.stderr + r2.stderr)
 
 def thin(e):
     e["sections"][1]["items"] = []; e["sections"][3]["items"] = []

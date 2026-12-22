@@ -58,14 +58,18 @@ class ConfigError(ValueError):
 
 def _strip_comment(line):
     """Drop a trailing comment. A '#' only starts one at the start of the line
-    or after whitespace, and never inside quotes."""
+    or after whitespace, and never inside a quoted value. A quote mark only
+    opens a quoted value where a value can start (after "key: ", "- ", "[" or
+    ","), so the apostrophe in `name: Lenny's Podcast  # note` is just a letter."""
     quote = None
     for i, ch in enumerate(line):
         if quote:
             if ch == quote:
                 quote = None
         elif ch in "'\"":
-            quote = ch
+            before = line[:i].rstrip()
+            if not before or before[-1] in ":-[,":
+                quote = ch
         elif ch == "#" and (i == 0 or line[i - 1] in " \t"):
             return line[:i]
     return line
@@ -238,12 +242,35 @@ def source_names(sources):
 def norm_url(u):
     """A URL reduced to what identifies the page: no scheme, no www, no query
     string, no trailing slash, lower-case host."""
-    u = (u or "").strip()
+    u = u.strip() if isinstance(u, str) else ""
     u = re.sub(r"^https?://", "", u, flags=re.I)
     u = re.sub(r"^www\.", "", u, flags=re.I)
     u = u.split("#")[0].split("?")[0].rstrip("/")
     host, _, path = u.partition("/")
     return host.lower() + ("/" + path if path else "")
+
+
+def featured_key(item_id):
+    """The form in which a featured-log key is compared. A library path is
+    compared exactly as written. A web address is compared after lower-casing
+    its scheme and host and dropping one trailing slash, and nothing else: the
+    query string and the fragment stay, because two releases on one page are
+    told apart by their anchors."""
+    if not isinstance(item_id, str):
+        return ""
+    t = item_id.strip()
+    m = re.match(r"(?i)^(https?)://([^/?#]*)(.*)$", t)
+    if not m:
+        return t
+    rest = m.group(3)
+    if rest.endswith("/"):
+        rest = rest[:-1]
+    return f"{m.group(1).lower()}://{m.group(2).lower()}{rest}"
+
+
+def is_must(severity):
+    """Severities are written by models as well as scripts: "MUST" is a must."""
+    return isinstance(severity, str) and severity.strip().lower() == "must"
 
 
 def signup_pages(sources):
@@ -257,10 +284,26 @@ def signup_pages(sources):
 
 # ----------------------------------------------------------------- dates ---
 
-def today(override=None):
-    """The run date. A --date argument or DIGEST_TODAY (tests) wins over the clock."""
+def today(override=None, follow_run=True):
+    """The run date. A --date argument or DIGEST_TODAY (tests) wins over the
+    clock. A run that was opened yesterday, less than 18 hours ago, keeps its
+    own date, so one that crosses midnight does not fail its own checks.
+    preflight.py, which decides the run date, asks for the clock alone."""
     v = override or os.environ.get("DIGEST_TODAY")
-    return datetime.date.fromisoformat(v) if v else datetime.date.today()
+    if v:
+        return datetime.date.fromisoformat(v)
+    now = datetime.datetime.now()
+    if follow_run:
+        run = read_run()
+        try:
+            opened = datetime.datetime.fromisoformat(run.get("opened_at", ""))
+            run_date = datetime.date.fromisoformat(run.get("run_date", ""))
+            if run_date == now.date() - datetime.timedelta(days=1) and \
+                    datetime.timedelta(0) <= now - opened < datetime.timedelta(hours=18):
+                return run_date
+        except (TypeError, ValueError):
+            pass
+    return now.date()
 
 
 def parse_date(s):
@@ -374,7 +417,7 @@ def write_findings(path, reviewer, findings, edition_path=None, edition=None, rn
     """Write a findings file in the common format (docs/REVIEW.md). Besides the
     agreed keys it records which edition was checked, by content hash, so
     run_check.py can tell a check of last week's page from a check of this one."""
-    musts = [f for f in findings if f.get("severity") == "must"]
+    musts = [f for f in findings if is_must(f.get("severity"))]
     out = {"reviewer": reviewer, "round": rnd, "pass": not musts, "findings": findings,
            "checked_at": datetime.datetime.now().isoformat(timespec="seconds"),
            "edition": {"version": (edition or {}).get("version"),
@@ -390,8 +433,8 @@ def write_findings(path, reviewer, findings, edition_path=None, edition=None, rn
 
 
 def print_findings(title, findings):
-    musts = [f for f in findings if f.get("severity") == "must"]
-    shoulds = [f for f in findings if f.get("severity") != "must"]
+    musts = [f for f in findings if is_must(f.get("severity"))]
+    shoulds = [f for f in findings if not is_must(f.get("severity"))]
     if not findings:
         print(f"{title}: clean.")
         return
@@ -434,6 +477,7 @@ def log_row(source, what, severity="decision", phase="-", resolved=None, date=No
     happened, severity, resolved. A row already there for the same date, source
     and text is not written twice, so a script that is run again the same day
     does not double the log. Returns the row, or None if it was already there."""
+    severity = str(severity).strip().lower()
     if severity not in SEVERITIES:
         raise ValueError(f"severity must be one of {', '.join(SEVERITIES)}")
     if resolved is None:

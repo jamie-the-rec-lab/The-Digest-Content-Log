@@ -60,7 +60,8 @@ The build writes four files into `_state/tmp/`, which is never committed:
 
 Check what it prints against the page: the same sections with the same counts,
 the opening and the picks. Do not send if it warns that the sender's name or
-address is missing, or that the build carries anything that tracks.
+address is missing, or that the build carries anything that tracks. If it says
+the email carries the one-off note, ask Jamie whether this send should.
 
 ## 2. Send the test (first green light)
 
@@ -92,10 +93,10 @@ Then tell Jamie the test is in both inboxes, and wait.
 
 1. **Merge only on his word.** The broadcast links to the public page, so the
    edition must be on the site first. Either Jamie merges the pull request
-   himself, or he tells the session to in his own words ("merge", "push it
-   out"). If his green light on the test does not say, ask: "Merge the pull
-   request and schedule the broadcast for <time>?" On his yes, with the
-   `pr_number` from `_state/pending-review.json`:
+   himself, or he says "merge" in the session. If his green light on the test
+   does not say, ask: "Merge the pull request and schedule the broadcast for
+   <time>?" On his yes, with the `pr_number` from
+   `_state/pending-review.json`:
 
    ```
    gh api -X PUT repos/jamie-the-rec-lab/thereclab-site/pulls/<number>/merge
@@ -137,22 +138,25 @@ Then tell Jamie the test is in both inboxes, and wait.
 - Add the edition to `digest/email-metrics.json`, in the shape of the entries
   already there, with its broadcast id and send date and its figures `null`.
   Fill in the previous edition's figures as section 5 says.
-- If `business.email_notice` in `config/config.yaml` was set for this send, set
-  it back to `""`, or the same note goes out every week.
-- Clear the two handover files, so no later run can mistake them for its own:
+- If `business.email_notice` in `config/config.yaml` was set for this send,
+  set it back to `""`, or the same note goes out every week. "Saving" in
+  `CLAUDE.md` says how that one change is saved.
+- Remove the run's two report files, so no later run can mistake them for its
+  own:
 
   ```
   git rm -q --ignore-unmatch _state/run-report.json _state/publish-report.json
   ```
 
-- Log the test and the broadcast with `scripts/log_decision.py`. Then commit
-  `digest/`, `_state/` and `config/config.yaml` and push to `main`.
+- Log the test and the broadcast with `scripts/log_decision.py`, then save the
+  run state as "Saving" in `CLAUDE.md` says.
 
 ## 5. Email figures (read-only)
 
 `digest/email-metrics.json` holds one entry for each edition: version, edition
 date, broadcast id, send date, sent, delivered, bounced, unsubscribed. The
-report prints the last four.
+report prints the last four. Set its `updated` field to today's date whenever
+it changes.
 
 - **Who fills it in:** the weekly run at step 9, and a send session.
 - **With exactly two Resend tools**, which only read: `list-broadcasts`, to find

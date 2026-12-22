@@ -5,7 +5,8 @@ Build the digest page from the edition data.
     python3 scripts/build_page.py _state/edition.json [--text] [--check] [--out-dir DIR]
 
 Checks the edition data first. Any problem is printed and the script exits 1
-without writing anything. Otherwise it fills digest/template.html and writes:
+without writing anything (exit 2 if the file cannot be read at all, as the
+check scripts do). Otherwise it fills digest/template.html and writes:
 
     digest/builds/<monday>.html   Jamie's copy: Gmail permalinks where an item has a private_url
     _state/public.html            the copy for the site: public links only
@@ -99,30 +100,44 @@ def source_names(sources):
 
 
 def record_event(root, kind, **fields):
-    """Record to _state/run-events.jsonl, but only for the real repo. A test
-    that works in a copy elsewhere must not write to the real run record."""
-    if os.path.realpath(root) != os.path.realpath(ROOT):
-        return
+    """Record what a script did in the run-events.jsonl of the repo it worked
+    on. For the real repo that goes through runlog.py; for a copy elsewhere
+    (tests, --root) the same line goes to that copy, never to the real record."""
     try:
-        sys.path.insert(0, os.path.join(ROOT, "scripts"))
-        import runlog
-        runlog.record(kind, **fields)
+        if os.path.realpath(root) == os.path.realpath(ROOT):
+            import runlog
+            runlog.record(kind, **fields)
+            return
+        import datetime
+        row = {"at": datetime.datetime.now().isoformat(timespec="seconds"), "kind": kind}
+        row.update(fields)
+        os.makedirs(os.path.join(root, "_state"), exist_ok=True)
+        with open(os.path.join(root, "_state", "run-events.jsonl"), "a", encoding="utf-8") as f:
+            f.write(json.dumps(row) + "\n")
     except Exception:
-        pass
+        pass          # recording must never break the run
 
 
 # ---- reading and checking the edition data -----------------------------------
+class EditionUnreadable(Exception):
+    """The edition file is missing or is not one JSON object (exit 2, as the checks do)."""
+
+
 def load_edition(path):
     try:
         with open(path, encoding="utf-8") as f:
             ed = json.load(f)
     except OSError as e:
-        raise SystemExit(f"build_page: cannot read {path}: {e}")
+        raise EditionUnreadable(f"cannot read {path}: {e}")
     except json.JSONDecodeError as e:
-        raise SystemExit(f"build_page: {path} is not valid JSON: {e}")
+        raise EditionUnreadable(f"{path} is not valid JSON: {e}")
     if not isinstance(ed, dict):
-        raise SystemExit(f"build_page: {path} must hold one JSON object")
+        raise EditionUnreadable(f"{path} must hold one JSON object")
     return ed
+
+
+def is_gmail(url):
+    return isinstance(url, str) and "mail.google.com" in url.lower()
 
 
 def clean(s):
@@ -219,7 +234,7 @@ def check(ed, sources=None):
             url = it.get("url")
             if not isinstance(url, str) or not re.match(r"https?://\S+$", url.strip()):
                 errors.append(f"{wi}.url: missing or not a web address, found {url!r}")
-            elif "mail.google.com" in url:
+            elif is_gmail(url):
                 errors.append(f"{wi}.url: a Gmail link only works for Jamie. Put the public link in "
                               "url and the Gmail permalink in private_url")
             elif TRACKING.search(url):
@@ -227,7 +242,7 @@ def check(ed, sources=None):
                               f"({TRACKING.search(url).group(1)}). Use the clean address")
             pu = it.get("private_url")
             if pu is not None and not (isinstance(pu, str)
-                                       and pu.startswith("https://mail.google.com/")):
+                                       and pu.lower().startswith("https://mail.google.com/")):
                 errors.append(f"{wi}.private_url: must be null or a Gmail permalink "
                               f"(https://mail.google.com/...), found {pu!r}")
             _text(it.get("who"), f"{wi}.who", errors, required=False)
@@ -280,7 +295,8 @@ def check(ed, sources=None):
                     errors.append(f"opening.ai_point.text: must open with '{AI_OPENER}'")
                 elif t and not t[len(AI_OPENER):].strip():
                     errors.append("opening.ai_point.text: nothing follows the opening words")
-                on_page(ai.get("item"), "opening.ai_point.item")
+                if ai.get("item") is not None:       # null: the point prints with no link
+                    on_page(ai.get("item"), "opening.ai_point.item")
 
     js = ed.get("jamie_says")
     if js is not None and not (isinstance(js, str) and js.strip()):
@@ -363,7 +379,7 @@ def build_view(ed, sources=None):
     ai = op.get("ai_point")
     if ai:
         points.append({"lead": AI_OPENER, "text": clean(ai["text"])[len(AI_OPENER):].strip(),
-                       "item": items[ai["item"]], "ai": True})
+                       "item": items[ai["item"]] if ai.get("item") else None, "ai": True})
     picks = sorted(ed.get("picks") or [], key=lambda p: PICK_LABELS.index(p["label"]))
     js = ed.get("jamie_says")
     return {
@@ -412,7 +428,9 @@ def html_opening(v, private):
         for p in v["points"]:
             cls = "brief-pt brief-ai" if p.get("ai") else "brief-pt"
             inner = f'<strong>{esc(p["lead"])}</strong> {esc(p["text"])}'
-            L.append(f'      <p class="{cls}" role="listitem">{_a(p["item"], private, inner)}</p>')
+            if p["item"]:
+                inner = _a(p["item"], private, inner)
+            L.append(f'      <p class="{cls}" role="listitem">{inner}</p>')
         L.append('    </div>')
     return "\n".join(L) + "\n"
 
@@ -544,7 +562,11 @@ def main(argv=None):
     ap.add_argument("--out-dir", help="write the outputs here instead of the repo (tests)")
     a = ap.parse_args(argv)
 
-    ed = load_edition(a.edition)
+    try:
+        ed = load_edition(a.edition)
+    except EditionUnreadable as e:
+        print(f"build_page: {e}", file=sys.stderr)
+        return 2
     try:
         sources = source_names(dl.load_sources())
     except dl.ConfigError as e:
@@ -596,7 +618,7 @@ def main(argv=None):
             print(f"build_page: an unfilled slot is left in the {name} page. Nothing was written.",
                   file=sys.stderr)
             return 1
-    if "mail.google.com" in public_html:
+    if is_gmail(public_html):
         print("build_page: a Gmail link is in the public page. Nothing was written.", file=sys.stderr)
         return 1
 

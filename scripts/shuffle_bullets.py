@@ -7,6 +7,10 @@ as soon as the title is gone.
 
     python3 scripts/shuffle_bullets.py _state/edition.json
 
+The opening's lead sentence and the who and meta lines are left out on purpose:
+they are not lines a reader meets on their own. (scripts/changed_lines.py lists
+those too, for the reviewers who do check them.)
+
 Each line starts with a short id, like "[L07]". The map from id back to the
 place on the page is written to _state/review/shuffle-map.json (not for the
 reviewer). The order is seeded from the run date, so running it again on the
@@ -52,7 +56,8 @@ def load(path):
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
     except (OSError, json.JSONDecodeError) as e:
-        sys.exit(f"shuffle_bullets: cannot read {path}: {e}")
+        print(f"shuffle_bullets: cannot read {path}: {e}", file=sys.stderr)
+        sys.exit(2)
     return data
 
 
@@ -88,7 +93,9 @@ def main(argv=None):
         ap.error("the edition data file is needed")
     edition = load(a.edition)
     if not isinstance(edition, dict) or not dl.parse_date(edition.get("run_date")):
-        sys.exit(f"shuffle_bullets: {a.edition} has no run_date, so there is no seed for the order")
+        print(f"shuffle_bullets: {a.edition} has no run_date, so there is no seed for the order",
+              file=sys.stderr)
+        return 2
     lines = shuffled(edition)
     if not lines:
         sys.exit(f"shuffle_bullets: {a.edition} has no bullets, points or picks to print")

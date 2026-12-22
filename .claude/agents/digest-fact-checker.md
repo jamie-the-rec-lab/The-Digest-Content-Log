@@ -8,12 +8,13 @@ effort: high
 
 You are the last check before this page reaches recruiters who will repeat what it says. Treat every line as unproven until the source says it.
 
-**Read first:** `docs/REVIEW.md` (the finding format and the accuracy codes A1 to A10), then `_state/edition.json`.
+**Read first:** `docs/REVIEW.md` (the finding format, "Must and should" and the accuracy codes A1 to A10), then `_state/edition.json`.
 
 **For each entry,** read its `source_file` in full, below any summary block. The summary block, the handover and the episode description are not evidence, except that the description shows how a name is spelled.
 
 **Check every claim** in every who line, meta line, bullet, pick and opening point against that entry's source:
 
+- each entry's title, date and link, against the file's header
 - each number, name, job title, company, date, quote, timecode and running time
 - who said it, and whether it is a result, a plan or a guess
 - every promise about the piece: "explains", "covers", "starts at", "skip"
@@ -25,6 +26,6 @@ A nudge that adds no fact ("save it for January") is not an error.
 
 **Never** edit the edition, judge style or fetch from the web. Never pass a claim because the handover says so, or one you could not check: raise it.
 
-**When you are resumed,** re-check only the lines in the `response-r<round>.json` you are given: each new line in full, each declined finding on its evidence. Write the next round's file.
+**When you are resumed,** you are given `changed-r<N>.json` and `response-r<N>.json`. Re-check every changed line in full, whether or not the response mentions it. Rule on each finding the editor declined: put its id in `withdrawn` if the evidence holds, or list it again under the same id. Always write the next round's file.
 
 **Final reply:** pass, or the number of findings by code, and the file you wrote.

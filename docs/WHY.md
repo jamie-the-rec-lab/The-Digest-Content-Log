@@ -218,14 +218,20 @@ ran out of room to read them". On 20 December the list was 27 transcripts.
 **Fetch runs once.** The old guide said to rerun each show "until nothing new
 saves". On 13 December every rerun fetched the same three duplicates again.
 
-**A week gathered with no edition is read again.** Handovers are cleared when
-the next run opens, and a handover stamped on an earlier day is refused, so
-last week's material can never be mistaken for this week's. The cost: in a week
-when the pull request before it was still open, the run gathered and built
-nothing, and that week's items would never have reached an editor. So step 1
-lists every library file dated after the last recorded edition, and the readers
-read those again. Keeping such handovers until an edition has been built from
-them would be simpler, and needs a change to the scripts.
+**Handovers are carried over, and no source is read twice.** A handover is
+kept until its item is featured or leaves the window, and is marked as carried
+when it comes back. Without that, a week gathered while the pull request before
+it was still open would never have reached an editor, and an item the editor
+passed over could not be picked up later. The first draft of this guide had the
+readers read such files again. That would have meant reading everything twice
+after a week with no edition, and a reader cannot rebuild a newsletter's
+handover, because it has no way to check the link.
+
+**One bad source never stops the edition.** In the first draft, one unreadable
+transcript or one refused handover failed the check before proposing, and it
+would have failed it again every week until the file left the window. A
+handover that fails validation is now set aside with the reason, logged and
+left out.
 
 **Archive reading comes last.** The 6 December run died on a usage limit at the
 start of gathering. On 20 December about 376,000 tokens went on a new show's
@@ -235,7 +241,10 @@ redo, and never the edition.
 
 **Resume, never restart.** A reviewer that is resumed still has the sources in
 context. On 20 December the second fact-check pass read the whole page and all
-17 sources again, an estimated 122,000 tokens, to confirm eleven fixes.
+17 sources again, an estimated 122,000 tokens, to confirm eleven fixes. The
+cold reader is the exception: having seen the old page it is no longer cold, so
+each re-check starts a new one, and it is never shown another reviewer's
+findings.
 
 **The agent-type fallback.** A cloud session that opens two repos may ignore
 most of a repo's settings. The documentation says helper briefs still load.
@@ -264,15 +273,23 @@ The table of 22 December sets both for each helper:
 connector was attached but needed signing in again, and served no tools. On
 15 and 16 November the runs died at set-up before the job began, because the
 set-up script installed a package into a different Python
-(`scripts/cloud_setup.sh` now uses `python3 -m pip`).
+(`scripts/cloud_setup.sh` now uses `python3 -m pip`). Preflight also sends
+TranscriptAPI one request with no video named, to learn that the service
+answers before an hour of work depends on it. The checklist says so because
+two reviewers were surprised by it.
 
-**Save first, then a report that writes nothing.** The old report appended
-rows to the run log after the save, so they were lost when the machine was
-wiped, or the run saved several times: three on 20 December, once before the
-fact-check had passed. Running it a second time for the email also wrote every
-row twice unless a flag was remembered, which left doubled rows on
-23 September. The report now only reads. It asks git whether the run is saved
-and says so on its first line if it is not.
+**Save twice, and a report that writes nothing.** The record of an edition
+(its version, its featured-log rows, the note of its pull request) exists only
+on the machine until it is pushed. Archive reading is the step most likely to
+hit a usage limit, and the main thread shares that limit. So the run saves as
+soon as the edition is recorded, and again at the end. The save names its
+target, `HEAD:main`, because a cloud session usually sits on a side branch and
+a bare push would save the run where next week cannot find it. The old report
+appended rows to the run log after the save, so they were lost, or the run
+saved several times: three on 20 December, once before the fact-check had
+passed. Running it a second time for the email also wrote every row twice
+unless a flag was remembered. The report now only reads, and says on its first
+line if the run is not saved.
 
 **One Slack message that tells the truth.** The 20 December report was 8,142
 characters, sent as three messages. Two fifths of it was one standing list of
@@ -286,10 +303,15 @@ shows that a source has failed six weeks running and not once.
 
 **Working files carry today's date.** A report left over from last week must
 never be mistaken for this week's, or a failed gathering step hands old
-material to a new edition. Preflight clears last week's gathering files, and
+material to a new edition. Preflight clears last week's working files, and
 `scripts/run_check.py` reads the date written inside each file. The edition and
 its review files are cleared later, only when a new edition is begun, because
 Jamie may still be editing last week's.
+
+**A week too thin to send.** An edition with nothing in it cannot pass the
+checks, and the fix loop would have spun for two rounds on a finding nobody
+could fix. So a week with too little is not proposed: the run gathers, saves
+and says why.
 
 **Ask a service for only what you need.** Fetching the site's digest page to
 read its version marker returned 49,000 characters. Listing the folder and
@@ -504,6 +526,19 @@ pass.
 
 **A cold reader.** Nothing in the old run asked "would I open this?".
 
+**Changed lines are computed, not reported.** A reviewer once re-checked only
+the lines the editor listed as changed. A line the editor altered and did not
+list would have passed unseen, so a script compares the two copies of the
+edition and every re-check covers exactly what differs.
+
+**A declined "must" is judged by the reviewer who raised it.** Otherwise the
+editor could close its own finding by declining it.
+
+**A review that did not happen is said, not hidden.** A reviewer that writes no
+file is asked again, then replaced. Without a fact-check nothing is proposed.
+Without one of the other three the edition goes on and the report says which
+review is missing.
+
 **Each reviewer sees only what its job needs.** The cold reader gets the words
 of the page and nothing about how it was made. The standalone reviewer gets
 every line shuffled, with no title above it: a line that only makes sense
@@ -537,6 +572,43 @@ cloud machine are all today. One looked for the opening by an exact class name
 and silently found nothing once the class changed. One counted "use" as naming
 the US market. One flagged every item against its own row in the featured log.
 
+**Real cases behind the catalogue.** The catalogue in `docs/REVIEW.md` keeps
+one case only where a code needs it. These are the rest, each from a published
+edition (V3 is Version 3) or from the Version 14 rewrite.
+
+- **A1 invented causation.** "The discipline behind 18 hires and 65% headcount
+  growth" joined two unconnected facts (V4).
+- **A3 the wrong speaker.** The host's "low-rate years" was given to the guest
+  (V3).
+- **A6 a target or a beta as a result.** A beta was called "shipped" (V4).
+- **A7 contents promised that are not there.** "The keynote recording is on
+  Ashby's page" (V3).
+- **A8 a duration not in the source.** "Under 5 minutes", a newsletter's
+  standing claim about itself.
+- **A9 a flourish.** "Automatic" was added to "disqualifying criteria" (V3).
+- **A10 a wrong date.** An item dated after the window had closed (V3).
+- **R2 no reason to open it.** "A number for any early careers conversation"
+  (V14).
+- **R3 two entries that sound alike.** First bullets opening "If you hire" and
+  "If you place" (rewrite).
+- **R5 a date that had passed.** An 11 December deadline on a page built on
+  13 December.
+- **R6 an opening point with no reason to care.** "Regulation: Colorado's rules
+  take effect on 14 January" (V14).
+- **S4 a fragment.** "36 minutes."
+- **E1 an interest not on the page.** Pinpoint sponsored its own chief
+  executive's episode (V14).
+- **E2 a figure with no market.** A Talent Board figure lost "North American"
+  (V3).
+- **E3 a pick that does not open.** Data Driven Recruiter, picked in V9, V11
+  and V14.
+- **E4 one figure three times.** 18% ran in the opening, a pick and its entry
+  (V14).
+- **M1 a quote not in the source.** "I'm kind of a three" welded two phrases
+  together (V3).
+- **M3 a dead link.** A per-issue link that returned 404 (V12).
+- **M6 an older item after a newer one.** Episode 819 a week after 820 (V2).
+
 ## `docs/PUBLISH.md`
 
 **The page is built by a script from one file of data.** The run used to type
@@ -567,7 +639,9 @@ he does not.
 **The public copy carries no Gmail link.** The build copy links newsletters to
 the issue in Jamie's inbox. If one of those links reached the public page,
 that newsletter's link would be broken for every reader and nothing else would
-notice.
+notice. No guide calls the build copy private: this repo is public on GitHub.
+A Gmail permalink opens only for the owner of the mailbox, and that is all the
+guides claim.
 
 **Every link is requested before proposing.** A dead link is the most visible
 error a digest can carry.

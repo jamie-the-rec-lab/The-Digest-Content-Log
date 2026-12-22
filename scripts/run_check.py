@@ -13,27 +13,54 @@ last week's material looks perfectly fine.
 It never trusts a file's modification time: on a machine that cloned the repo
 today every file is dated today. It reads the dates written inside the files.
 
+Every run writes its verdict to _state/run-check.json: pass or fail, the
+reasons, the warnings and a hash of _state/edition.json. scripts/health_report.py
+calls a run healthy only when that file says the final check passed on the
+edition as it stands.
+
+Three kinds of answer:
+  failed    a step did not happen. Each line says what to do. Exit 1.
+  warning   a source or a helper let the run down and that was dealt with: a
+            rejected handover, an episode that could not be read, a gather
+            helper or a reviewer that failed twice. A bad source never stops
+            the edition, so these do not fail the check; they go in the report.
+            What turns a failure into a warning is a row in today's run log
+            that names the file or the job (scripts/log_decision.py --problem),
+            so nothing is waved through in silence.
+  note      for information.
+
 What it checks:
   * the run was opened today (_state/run.json, written by preflight.py)
-  * the fetch ran today and covered every show in config (_state/fetch-summary.json)
-  * the collect ran today, no handover was refused, every handover file present
-    was collected today (one carried over from an earlier week is restamped by
-    the collect, so it counts), and each gather helper logged its "ran:" row
+  * the fetch ran today and covered every show in config
+  * the collect ran today and every handover file present was collected today
+    (one carried over from an earlier week is restamped by the collect)
+  * each gather helper logged its "ran:" row (warning if its failure is logged)
   * every index was rebuilt today, with no warnings
-  * every episode saved today has its summary block; before proposing, only
-    those dated in the window must have one (and a handover), the rest are
-    read at step 8
-  * unless last week's edition is still waiting, so none is due: the edition is
-    dated today, both check scripts passed on the edition exactly as it now
-    stands, and each of the four reviewers has a findings file with no "must"
-    left open (a "must" in a reviewer's last round is open unless the editor's
-    answer to that round was to cut the line)
+  * every episode due a reader has its summary block and its handover (warning
+    if its handover says could_not_read, was rejected, or the gap is logged).
+    Before proposing, episodes dated outside the window are left for step 8
+  * unless no edition is due: the edition is dated today; both check scripts
+    passed on the edition exactly as it now stands; the fact-checker has a
+    findings file; so has each other reviewer (warning if the run log says it
+    wrote no file); and no "must" is open
   * without --pre: the edition was recorded. The public copy and links were
     checked, digest/version.txt holds the version, the archive copies exist,
     _state/pending-review.json names it, and every item on the page has its
     row in digest/featured-log.tsv
 
-Exit 0 clean, exit 1 if something did not happen. It changes no file.
+When a "must" is closed (docs/REVIEW.md):
+  * the editor's answer was "cut"; or
+  * the answer was "fixed" and the same reviewer has written a later round
+    without listing the finding again; or
+  * the answer was "declined" and a later file from that reviewer names its id
+    in "withdrawn". A finding the reviewer keeps is listed again under its old
+    id, and is then judged by the answer to that later round.
+A "must" from the cold reader or from a script cannot be declined: it stays
+open until it is fixed or cut. A findings file that says "pass": false but
+lists no "must" counts as open. A file with no "findings" list is no file.
+Severities and actions are read whatever their capitals ("MUST" is a must).
+
+Exit 0 when nothing failed, exit 1 when something did.
 """
 
 import argparse
@@ -47,6 +74,9 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import digestlib as dl
 import runlog
+
+RESULT = "run-check.json"
+NO_WITHDRAWAL = ("cold-reader",)        # a fresh helper each round: it cannot rule on a decline
 
 
 def read_json(path):
@@ -70,79 +100,120 @@ def events_for(root, iso):
                 e = json.loads(line)
             except ValueError:
                 continue
-            if str(e.get("at", "")).startswith(iso):
+            if isinstance(e, dict) and str(e.get("at", "")).startswith(iso):
                 out.append(e)
     except OSError:
         pass
     return out
 
 
+def logged_today(rows, *names, problems_only=True):
+    """Is there a row in today's run log that names one of these? By default
+    only a problem row counts (logged with --problem or --blocked)."""
+    wanted = [n.lower() for n in names if n]
+    for r in rows:
+        if problems_only and str(r.get("severity", "")).strip().lower() not in ("degraded", "blocked"):
+            continue
+        text = (r.get("source", "") + " " + r.get("what", "")).lower()
+        if any(n in text for n in wanted):
+            return True
+    return False
+
+
 def review_state(root):
     """What the review folder says. Returns a dict:
-    {reviewers: {name: {rounds, findings, must, should, open_must: [ids]}},
-     missing: [names], rounds, responses: {fixed, cut, declined},
-     unanswered: [ids], scripts: {name: {pass, must, should, sha256, public, links}}}"""
+    {reviewers: {name: {rounds, findings, must, should, open_must: [ids], open_why: {id: why}}},
+     missing: [reviewers with no usable findings file], unusable: ["file: why"],
+     rounds, responses: {fixed, cut, declined},
+     scripts: {name: {pass, must, should, sha256, public, links}}}"""
     rdir = os.path.join(root, "_state", "review")
     responses, counts = {}, {"fixed": 0, "cut": 0, "declined": 0}
     for path in glob.glob(os.path.join(rdir, "response-r*.json")):
         m = re.search(r"response-r(\d+)\.json$", path)
         data = read_json(path)
-        rows = data if isinstance(data, list) else (data or {}).get("responses") or []
-        for r in rows:
+        rows = data if isinstance(data, list) else (data.get("responses") if isinstance(data, dict) else None)
+        for r in rows or []:
             if isinstance(r, dict) and r.get("id"):
-                responses.setdefault(int(m.group(1)), {})[r["id"]] = r.get("action")
-                if r.get("action") in counts:
-                    counts[r["action"]] += 1
-    reviewers, missing, rounds, unanswered = {}, [], 0, []
+                action = str(r.get("action", "")).strip().lower()
+                responses.setdefault(int(m.group(1)), {})[str(r["id"])] = action
+                if action in counts:
+                    counts[action] += 1
+    reviewers, missing, unusable, rounds = {}, [], [], 0
     for name in dl.REVIEWERS:
-        files = {}
-        for path in glob.glob(os.path.join(rdir, f"{name}-r*.json")):
+        files, says_failed, withdrawn = {}, {}, set()
+        for path in sorted(glob.glob(os.path.join(rdir, f"{name}-r*.json"))):
             m = re.search(r"-r(\d+)\.json$", path)
+            if not m:
+                continue
             data = read_json(path)
-            if m and isinstance(data, dict):
-                files[int(m.group(1))] = data
+            if not isinstance(data, dict) or not isinstance(data.get("findings"), list):
+                unusable.append(os.path.basename(path) + ": " + (
+                    "not readable as JSON" if not isinstance(data, dict) else "has no \"findings\" list"))
+                continue
+            rnd = int(m.group(1))
+            files[rnd] = [f for f in data["findings"] if isinstance(f, dict)]
+            says_failed[rnd] = data.get("pass") is False
+            if name not in NO_WITHDRAWAL and isinstance(data.get("withdrawn"), list):
+                withdrawn |= {str(w) for w in data["withdrawn"] if isinstance(w, (str, int))}
         if not files:
             missing.append(name)
             continue
         last = max(files)
         rounds = max(rounds, last)
-        found = {}
+        seen = {}                                   # id -> (latest round it is listed in, is it a must)
+        total = {}
         for rnd in sorted(files):
-            for f in files[rnd].get("findings") or []:
-                if not isinstance(f, dict):
-                    continue
-                found[f.get("id") or f"{name}:{rnd}:{len(found)}"] = f.get("severity")
-                if rnd in responses and f.get("id") not in responses[rnd] and f.get("severity") == "must":
-                    unanswered.append(f.get("id"))
-        open_must = [f.get("id") or "?" for f in files[last].get("findings") or []
-                     if isinstance(f, dict) and f.get("severity") == "must"
-                     and responses.get(last, {}).get(f.get("id")) != "cut"]
-        reviewers[name] = {"rounds": last, "findings": len(found),
-                           "must": sum(1 for s in found.values() if s == "must"),
-                           "should": sum(1 for s in found.values() if s != "must"),
-                           "open_must": open_must}
+            for n, f in enumerate(files[rnd]):
+                fid = str(f.get("id") or f"{name}-r{rnd}#{n + 1}")
+                must = dl.is_must(f.get("severity"))
+                seen[fid] = (rnd, must)
+                total.setdefault(fid, must)
+        open_must, why = [], {}
+        for fid, (rnd, must) in seen.items():
+            if not must or fid in withdrawn:
+                continue
+            action = responses.get(rnd, {}).get(fid)
+            if action == "cut":
+                continue
+            if action == "fixed" and any(r > rnd for r in files):
+                continue          # the reviewer has been back since and did not list it again
+            open_must.append(fid)
+            why[fid] = ("answered \"fixed\", but the reviewer has not checked it again" if action == "fixed"
+                        else ("declined, and a \"must\" from the cold reader cannot be declined: fix it or cut it"
+                              if name in NO_WITHDRAWAL else
+                              "declined, and the reviewer has not withdrawn it") if action == "declined"
+                        else "not answered")
+        if says_failed.get(last) and not any(dl.is_must(f.get("severity")) for f in files[last]):
+            fid = f"{name}-r{last}"
+            open_must.append(fid)
+            why[fid] = "the file says \"pass\": false but lists no \"must\" finding that can be read"
+        reviewers[name] = {"rounds": last, "findings": len(total),
+                           "must": sum(1 for v in total.values() if v),
+                           "should": sum(1 for v in total.values() if not v),
+                           "open_must": open_must, "open_why": why}
     scripts = {}
     for key in ("scripts-quotes", "scripts-page"):
         data = read_json(os.path.join(rdir, key + ".json"))
-        if isinstance(data, dict):
-            fs = [f for f in data.get("findings") or [] if isinstance(f, dict)]
-            musts = [f for f in fs if f.get("severity") == "must"]
+        if isinstance(data, dict) and isinstance(data.get("findings"), list):
+            fs = [f for f in data["findings"] if isinstance(f, dict)]
+            musts = [f for f in fs if dl.is_must(f.get("severity"))]
             scripts[key] = {"pass": not musts, "must": len(musts), "should": len(fs) - len(musts),
                             "sha256": (data.get("edition") or {}).get("sha256"),
                             "public": data.get("public"), "links": bool(data.get("links_checked"))}
-    return {"reviewers": reviewers, "missing": missing, "rounds": rounds, "responses": counts,
-            "unanswered": unanswered, "scripts": scripts}
+    return {"reviewers": reviewers, "missing": missing, "unusable": unusable, "rounds": rounds,
+            "responses": counts, "scripts": scripts}
 
 
 def edition_due(root, iso, events):
     """(due, why not). No new edition is due when last week's is still waiting
     for Jamie, when reconcile could not tell, or when the run recorded that it
-    proposed nothing."""
+    proposed nothing (a hard stop, or too thin a week to build one)."""
     rec = [e for e in events if e.get("kind") == "reconcile"]
     if rec and rec[-1].get("outcome") in ("open", "cannot_tell"):
         return False, ("last week's edition is still waiting for review" if rec[-1]["outcome"] == "open"
                        else "reconcile.py could not tell what happened to last week's edition")
-    pub = read_json(os.path.join(root, "_state", "publish-report.json")) or {}
+    pub = read_json(os.path.join(root, "_state", "publish-report.json"))
+    pub = pub if isinstance(pub, dict) else {}
     if pub.get("date") == iso and pub.get("proposed") is False:
         waiting = pub.get("awaiting_previous")
         if isinstance(waiting, dict):
@@ -153,11 +224,15 @@ def edition_due(root, iso, events):
 
 
 def check(root, today, pre):
-    bad, note = [], []
+    """Returns (failed, warnings, notes, edition hash). failed and warnings are
+    lists of (what, detail); notes are lines of text."""
+    bad, warn, note = [], [], []
     iso = today.isoformat()
     days = dl.window_days(root)
     start = (today - datetime.timedelta(days=days)).isoformat()
     events = events_for(root, iso)
+    rows = dl.read_run_log(root, iso)
+    LOG = "python3 scripts/log_decision.py --problem"
 
     # --- the run was opened today -----------------------------------------
     run = dl.read_run(root)
@@ -169,7 +244,7 @@ def check(root, today, pre):
 
     # --- the fetch ---------------------------------------------------------
     fetch = read_json(os.path.join(root, "_state", "fetch-summary.json"))
-    saved = []
+    due = []
     if not isinstance(fetch, dict) or fetch.get("date") != iso:
         bad.append(("fetch did not run", f"_state/fetch-summary.json is "
                     f"{'missing' if not isinstance(fetch, dict) else 'dated ' + str(fetch.get('date'))}: "
@@ -180,23 +255,24 @@ def check(root, today, pre):
         except dl.ConfigError as e:
             wanted = []
             bad.append(("config", str(e)))
-        have = {s.get("name"): s for s in fetch.get("shows", [])}
+        have = {s.get("name"): s for s in fetch.get("shows", []) if isinstance(s, dict)}
         absent = [n for n in wanted if n not in have]
         if absent:
             bad.append(("shows not fetched", ", ".join(absent) + ": in config but not in today's fetch summary"))
         failed = [n for n, s in have.items() if s.get("status") not in ("ok", "feed empty")]
         if failed:
-            note.append("could not be fetched this week (already logged): " + ", ".join(failed))
-        for s in fetch.get("shows", []):
-            saved += [p for p in s.get("saved_files", []) if os.path.isfile(os.path.join(root, p))]
-        # in-window episodes an earlier run saved and never read are due today too
-        saved += [p for p in fetch.get("read_now") or [] if p not in saved
-                  and os.path.isfile(os.path.join(root, p))]
+            warn.append(("show not fetched", "could not be fetched this week (logged by fetch_all.py): "
+                         + ", ".join(failed)))
+        for s in have.values():
+            due += [p for p in s.get("saved_files", []) if os.path.isfile(os.path.join(root, p))]
+        # in-window episodes from earlier weeks that still needed a reader are due today too
+        due += [p for p in fetch.get("read_now") or [] if p not in due
+                and os.path.isfile(os.path.join(root, p))]
 
     # --- the collect -------------------------------------------------------
     report = read_json(os.path.join(root, "_state", "run-report.json"))
     handover_files = sorted(glob.glob(os.path.join(root, "_state", "evidence", "items", "*.json")))
-    by_source = {}
+    by_source, rejected_sources = {}, set()
     if not isinstance(report, dict) or report.get("date") != iso:
         bad.append(("collect did not run", f"_state/run-report.json is "
                     f"{'missing' if not isinstance(report, dict) else 'dated ' + str(report.get('date'))}: "
@@ -204,14 +280,22 @@ def check(root, today, pre):
         report = {}
     else:
         for r in report.get("refused_handovers") or []:
-            bad.append(("handover refused", f"{r.get('file')}: " + "; ".join(
-                f"{e.get('field')}: {e.get('message')}" for e in r.get("errors", []))[:300]))
-        listed = {h.get("file") for h in report.get("handovers") or []} | \
-                 {r.get("file") for r in report.get("refused_handovers") or []}
+            if not isinstance(r, dict):
+                continue
+            rejected_sources.add(r.get("source_file"))
+            warn.append(("handover rejected", f"{r.get('file')}: left out of this week's evidence. " + "; ".join(
+                f"{e.get('field')}: {e.get('message')}" for e in r.get("errors", []) if isinstance(e, dict))[:240]))
+        listed = {h.get("file") for h in report.get("handovers") or [] if isinstance(h, dict)}
         for name, text in (report.get("gather_log") or {}).items():
-            if not text:
-                bad.append(("gather step missing", f"{name}: no \"ran:\" row in the run log today, so that "
-                            f"job did not run or did not finish"))
+            if text:
+                continue
+            if logged_today(rows, name):
+                warn.append(("gather step failed", f"{name}: no \"ran:\" row today; its failure is logged, "
+                             f"and the edition goes on without it"))
+            else:
+                bad.append(("gather step missing", f"{name}: no \"ran:\" row in the run log today, and nothing "
+                            f"logged about why. Start that helper once more and run collect_evidence.py "
+                            f"again. If it fails again: {LOG} \"{name}\" \"<what went wrong>\""))
         for coll, data in (report.get("index") or {}).items():
             for w in (data or {}).get("warnings") or []:
                 bad.append(("index warning", f"{coll}: {w}"))
@@ -231,7 +315,7 @@ def check(root, today, pre):
                         f"{h.get('collected')!r}, not {iso}: run scripts/collect_evidence.py, which "
                         f"carries it over or clears it"))
         carried += bool(h.get("carried"))
-        if h.get("source_file"):
+        if isinstance(h.get("source_file"), str):
             by_source[h["source_file"]] = h
     if handover_files and not stale:
         note.append(f"{len(handover_files)} handovers, all collected today"
@@ -244,51 +328,66 @@ def check(root, today, pre):
         bad.append(("index not rebuilt", ", ".join(not_rebuilt) + ": no index event dated today "
                     "(scripts/collect_evidence.py rebuilds all six)"))
 
-    # --- everything saved today was read ------------------------------------
-    unread_now, unread_archive, no_handover = [], [], []
-    for p in saved:
-        m = re.match(r"(\d{4}-\d{2}-\d{2})-", os.path.basename(p))
+    # --- everything due a reader was read ------------------------------------
+    unread_archive, unread = [], 0
+    for p in due:
+        name = os.path.basename(p)
+        m = re.match(r"(\d{4}-\d{2}-\d{2})-", name)
         inside = bool(m) and start <= m.group(1) <= iso
         try:
             has = "<!--SUMMARY-->" in open(os.path.join(root, p), encoding="utf-8").read(4000)
         except OSError:
             has = False
-        if not has:
-            (unread_now if inside else unread_archive).append(p)
-        if inside and p not in by_source:
-            no_handover.append(p)
-    if unread_now:
-        bad.append(("saved but not summarised", f"{len(unread_now)} episode(s) saved today and dated in the "
-                    f"window have no summary block, e.g. {unread_now[0]}"))
-    if no_handover:
-        bad.append(("saved but no handover", f"{len(no_handover)} episode(s) saved today and dated in the "
-                    f"window have no handover, so the editor cannot see them, e.g. {no_handover[0]}"))
+        h = by_source.get(p)
+        if h and h.get("could_not_read"):
+            warn.append(("episode could not be read", f"{p}: its handover says so "
+                         f"({str(h['could_not_read'])[:100]}). Left out of this week's edition"))
+            continue
+        if not inside:
+            if not has:
+                unread_archive.append(p)
+            continue
+        gaps = ([] if has else ["no summary block"]) + ([] if h else ["no handover, so the editor cannot see it"])
+        if not gaps:
+            continue
+        if p in rejected_sources:
+            warn.append(("episode left out", f"{p}: its handover was rejected ({', '.join(gaps)})"))
+        elif logged_today(rows, name, name[:-3], p):
+            warn.append(("episode left out", f"{p}: {', '.join(gaps)}; logged, and the edition goes on without it"))
+        else:
+            unread += 1
+            bad.append(("episode not read", f"{p}: {', '.join(gaps)}. Give it to a digest-reader and run "
+                        f"collect_evidence.py again. If it cannot be read: {LOG} \"{name}\" \"<why>\""))
     if unread_archive:
         msg = (f"{len(unread_archive)} episode(s) saved today, dated outside the window, have no summary "
                f"block yet, e.g. {unread_archive[0]}")
         if pre:
             note.append(msg + " (read at step 8)")
+        elif logged_today(rows, "archive reading", "step 8"):
+            warn.append(("archive reading not finished", msg + ". Logged; they stay on the summary backlog"))
         else:
-            bad.append(("archive reading not finished", msg + ". Step 8 did not finish: log it"))
-    if saved and not unread_now and not unread_archive:
-        note.append(f"{len(saved)} episodes saved today, all summarised")
+            bad.append(("archive reading not finished", msg + f". Step 8 did not finish. Start readers for "
+                        f"them, or if a limit cut it short: {LOG} \"archive reading\" \"<why it stopped>\""))
+    if due and not unread and not unread_archive:
+        note.append(f"{len(due)} episode(s) were due a reader today; none is waiting")
 
     # --- the edition ---------------------------------------------------------
-    due, why = edition_due(root, iso, events)
-    if not due:
+    ed_path = os.path.join(root, "_state", "edition.json")
+    due_edition, why = edition_due(root, iso, events)
+    if not due_edition:
         note.append(f"no new edition is due: {why}")
-        return bad, note
+        return bad, warn, note, None
     if not [e for e in events if e.get("kind") == "reconcile"]:
         pending = read_json(os.path.join(root, "_state", "pending-review.json"))
         if isinstance(pending, dict) and pending.get("run_date") != iso:
             bad.append(("reconcile did not run", f"_state/pending-review.json still names Version "
                         f"{pending.get('version')} from {pending.get('run_date')}, and no reconcile event is "
                         f"recorded today: run scripts/reconcile.py before anything is proposed"))
-    ed_path = os.path.join(root, "_state", "edition.json")
     edition = read_json(ed_path)
     if not isinstance(edition, dict):
-        bad.append(("no edition", "_state/edition.json is missing or unreadable"))
-        return bad, note
+        bad.append(("no edition", "_state/edition.json is missing or unreadable. If the week is too thin "
+                    "to build one, record that: python3 scripts/record_edition.py --not-proposed \"<why>\""))
+        return bad, warn, note, None
     if edition.get("run_date") != iso:
         bad.append(("edition not from today", f"_state/edition.json has run_date {edition.get('run_date')}, "
                     f"not {iso}: it is an earlier week's"))
@@ -302,19 +401,37 @@ def check(root, today, pre):
             bad.append(("check out of date", f"scripts/{script} last ran on a different version of the "
                         f"edition: run it again on _state/edition.json as it now stands"))
         elif not s["pass"]:
-            bad.append(("check failed", f"scripts/{script} has {s['must']} \"must\" finding(s) open"))
+            bad.append(("check failed", f"scripts/{script} has {s['must']} \"must\" finding(s) open. A "
+                        f"\"must\" from a script cannot be declined: reword the line or cut it"))
+    for u in review["unusable"]:
+        bad.append(("review file unusable", f"_state/review/{u}. Resume that reviewer and ask for the "
+                    f"file again in the format docs/REVIEW.md gives"))
     for name in review["missing"]:
-        bad.append(("review missing", f"no findings file from the {name} in _state/review/"))
+        plain = name.replace("-", " ")
+        if name == "fact-checker":
+            bad.append(("fact-check missing", "no findings file from the fact-checker in _state/review/. "
+                        "Resume it once and ask for the file; if there is still none, start one fresh "
+                        "fact-checker. Without a fact-check nothing is proposed"))
+        elif logged_today(rows, name, plain, problems_only=False):
+            warn.append(("review did not happen", f"the {plain} wrote no findings file; logged, and the "
+                         f"edition goes on without that review"))
+        else:
+            bad.append(("review missing", f"no findings file from the {name} in _state/review/. Resume it "
+                        f"once and ask for the file; if there is still none, start one fresh helper with "
+                        f"the same brief. If that writes none either, log it and go on: {LOG} \"{name}\" "
+                        f"\"wrote no findings file after a resume and a fresh start\""))
     for name, r in review["reviewers"].items():
         if r["open_must"]:
-            bad.append(("must still open", f"{name}, round {r['rounds']}: " + ", ".join(map(str, r["open_must"]))
-                        + " not cut and not cleared by a later round"))
-    if review["reviewers"] and not review["missing"] and not any(r["open_must"] for r in review["reviewers"].values()):
+            bad.append(("must still open", f"{name}: " + "; ".join(
+                f"{fid} ({r['open_why'].get(fid, 'open')})" for fid in r["open_must"])))
+    if review["reviewers"] and not any(r["open_must"] for r in review["reviewers"].values()):
         total = sum(r["findings"] for r in review["reviewers"].values())
-        note.append(f"four reviewers, {review['rounds']} round(s), {total} finding(s), no \"must\" open")
+        n = len(review["reviewers"])
+        note.append(f"{'four reviewers' if n == 4 else str(n) + ' of four reviewers'}, {review['rounds']} "
+                    f"round(s), {total} finding(s), no \"must\" open")
 
     if pre:
-        return bad, note
+        return bad, warn, note, sha
 
     # --- the edition was recorded ---------------------------------------------
     v = edition.get("version")
@@ -322,7 +439,8 @@ def check(root, today, pre):
     if page and page.get("sha256") == sha and not (page.get("public") and page.get("links")):
         bad.append(("public copy not checked", "the last page_check.py run did not include --public and "
                     "--links, so the page readers get and its links were never checked"))
-    pub = read_json(os.path.join(root, "_state", "publish-report.json")) or {}
+    pub = read_json(os.path.join(root, "_state", "publish-report.json"))
+    pub = pub if isinstance(pub, dict) else {}
     if pub.get("date") != iso or not pub.get("proposed"):
         bad.append(("not recorded", f"_state/publish-report.json does not record an edition proposed today "
                     f"(date {pub.get('date')}, proposed {pub.get('proposed')}): run scripts/record_edition.py"))
@@ -341,13 +459,19 @@ def check(root, today, pre):
     for key in ("archive_data", "build"):
         if pub.get(key) and not os.path.isfile(os.path.join(root, pub[key])):
             bad.append(("file missing", f"{pub[key]} is named in the record but is not there"))
+    data_copy = pub.get("archive_data")
+    if data_copy and os.path.isfile(os.path.join(root, data_copy)):
+        if read_json(os.path.join(root, data_copy)) != edition:
+            bad.append(("edition changed since it was recorded", f"_state/edition.json no longer matches "
+                        f"{data_copy}, the copy recorded with the pull request. Record the change "
+                        f"(record_edition.py --edit, docs/PUBLISH.md) or put the edition back"))
     pending = read_json(os.path.join(root, "_state", "pending-review.json"))
     if not isinstance(pending, dict) or pending.get("version") != v or pending.get("run_date") != iso:
         bad.append(("pending review not written", "_state/pending-review.json does not name this edition, so "
                     "next week's run could not settle it"))
-    logged = {r["item_id"] for r in dl.read_featured_log(root) if r["date"] == iso}
+    logged = {dl.featured_key(r["item_id"]) for r in dl.read_featured_log(root) if r["date"] == iso}
     ids = [item.get("id") for _, _, _, item in dl.iter_items(edition)]
-    absent = [i for i in ids if i not in logged]
+    absent = [i for i in ids if dl.featured_key(i) not in logged]
     if absent:
         bad.append(("items not logged as featured", f"{len(absent)} of {len(ids)} items have no row dated {iso} "
                     f"in digest/featured-log.tsv, so they could repeat: {absent[0]}"))
@@ -355,7 +479,22 @@ def check(root, today, pre):
         note.append(f"Version {v} recorded: {len(ids)} items logged as featured")
     if pub.get("proposed") and pub.get("preview_built") is not True:
         note.append("the preview has not been confirmed as built (docs/PUBLISH.md section 4)")
-    return bad, note
+    return bad, warn, note, sha
+
+
+def write_result(root, today, pre, bad, warn, note, sha):
+    out = {"date": today.isoformat(), "mode": "pre" if pre else "final", "pass": not bad,
+           "checked_at": datetime.datetime.now().isoformat(timespec="seconds"),
+           "edition_sha256": sha,
+           "failed": [{"what": k, "detail": d} for k, d in bad],
+           "warnings": [{"what": k, "detail": d} for k, d in warn],
+           "notes": note}
+    path = os.path.join(root, "_state", RESULT)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(out, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+    return out
 
 
 def main():
@@ -365,14 +504,19 @@ def main():
     ap.add_argument("--root", default=dl.ROOT, help="repo root (tests)")
     a = ap.parse_args()
     today = dl.today(a.date)
-    bad, note = check(a.root, today, a.pre)
+    bad, warn, note, sha = check(a.root, today, a.pre)
+    write_result(a.root, today, a.pre, bad, warn, note, sha)
     for n in note:
         print("  " + n)
+    if warn:
+        print(f"\n{len(warn)} warning(s). None stops the edition; each goes in the report:")
+        for kind, detail in warn:
+            print(f"  [{kind}] {detail}")
     if os.path.realpath(a.root) == os.path.realpath(dl.ROOT) and not a.date:
-        runlog.record("run_check", pre=a.pre, failed=len(bad), what=[k for k, _ in bad])
+        runlog.record("run_check", pre=a.pre, failed=len(bad), warnings=len(warn), what=[k for k, _ in bad])
     if not bad:
-        print("Run check: clean. " + ("Everything before proposing has happened."
-                                      if a.pre else "The run did everything a run should."))
+        print("\nRun check: clean. " + ("Everything before proposing has happened."
+                                        if a.pre else "The run did everything a run should."))
         sys.exit(0)
     print(f"\nRun check: {len(bad)} thing(s) did not happen.\n")
     for kind, detail in bad:

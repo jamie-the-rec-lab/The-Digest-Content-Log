@@ -16,7 +16,10 @@ run changes nothing a first run got right):
    the required fields, the kind, the dates, the id, a quote for every point,
    and that each quote, the running time and any start time really are in the
    source file. A handover that passes is stamped `"collected": "<run date>"`
-   and `"first_collected"`, the day it was first accepted.
+   and `"first_collected"`, the day it was first accepted. A handover that fails
+   is moved to _state/evidence/rejected/ with the reasons written into it, and
+   logged: it cannot reach the editor, and it cannot fail again next week. The
+   helper that wrote it can be resumed once to write it again.
    A handover from an earlier run is carried over when its item is still inside
    the 8 week window and no settled edition has featured it: it is checked like
    any other, restamped with today's date and marked `"carried": true`, so the
@@ -26,10 +29,11 @@ run changes nothing a first run got right):
    totals and warnings, sources with nothing new, the handovers, what each
    gather helper logged, files still without a summary block, and problems.
 
-Exit 0 when everything is in order. Exit 1 when a handover is refused, or a
-file saved this run and dated in the window has no summary block or no
-handover; the output names each file and field and says what to do. Exit 2 when
-config/sources.yaml cannot be read.
+A bad source never stops the edition. A rejected handover, an unread episode
+or a gather helper that logged nothing is printed with what to do about it
+once, and recorded in the run report, but the exit is still 0. Exit 1 only when
+nothing at all could be collected (no fetch today, no gather row, no usable
+handover). Exit 2 when config/sources.yaml cannot be read.
 
 Optional inputs, used only when they carry today's date in a "date" field:
 _state/evidence/sweep.json (the launch sweep, copied in as "launch_sweep") and
@@ -148,9 +152,7 @@ def settled_featured(root, run_date):
     out = {}
     for r in dl.read_featured_log(root):
         if r["date"] < run_date.isoformat() and r["date"] != waiting:
-            out[r["item_id"]] = r["date"]
-            if re.match(r"https?://", r["item_id"]):
-                out[dl.norm_url(r["item_id"])] = r["date"]
+            out[dl.featured_key(r["item_id"])] = r["date"]
     return out
 
 
@@ -160,10 +162,10 @@ def leftover_reason(h, run_date, days, settled):
     run and by this script every time it collects."""
     if not isinstance(h, dict) or not _text(h.get("id")):
         return "it cannot be read"
-    if _text(h.get("could_not_read")):
-        return "its source could not be read at the time"
-    iid = h["id"]
-    when = settled.get(iid) or (settled.get(dl.norm_url(iid)) if re.match(r"https?://", iid) else None)
+    # A featured key matches exactly: a different anchor or query string on the
+    # same page is a different item. A handover that says could_not_read is kept
+    # like any other, so the same unreadable file is not handed out every week.
+    when = settled.get(dl.featured_key(h["id"]))
     if when:
         return f"its item was featured on {when}"
     d = dl.parse_date(h.get("date"))
@@ -324,8 +326,35 @@ def validate_handover(h, root, run_date, days, sources_cache):
     return errors, warnings
 
 
+def reject(root, path, errors, iso, h=None, move=True):
+    """Move a handover that failed its checks to _state/evidence/rejected/,
+    with the reasons, so it cannot reach the editor and cannot fail again next
+    week. Returns the entry for the run report."""
+    rel = os.path.relpath(path, root)
+    entry = {"file": rel, "errors": [{"field": f, "message": m} for f, m in errors],
+             "id": h.get("id") if isinstance(h, dict) else None,
+             "source_file": h.get("source_file") if isinstance(h, dict) else None}
+    if not move:
+        return entry
+    dest_dir = os.path.join(root, "_state", "evidence", "rejected")
+    os.makedirs(dest_dir, exist_ok=True)
+    dest = os.path.join(dest_dir, os.path.basename(path))
+    if isinstance(h, dict):
+        with open(dest, "w", encoding="utf-8") as f:
+            json.dump(dict(h, rejected={"on": iso, "errors": entry["errors"]}), f, indent=1, ensure_ascii=False)
+            f.write("\n")
+        os.remove(path)
+    else:                                         # not JSON at all: keep it as it is, reasons beside it
+        os.replace(path, dest)
+        with open(dest + ".reason.txt", "w", encoding="utf-8") as f:
+            f.write(f"Rejected on {iso}.\n" + "\n".join(f"{e['field']}: {e['message']}" for e in entry["errors"]) + "\n")
+    entry["moved_to"] = os.path.relpath(dest, root)
+    return entry
+
+
 def collect_handovers(root, run_date, days, stamp=True):
-    """Validate every handover file. Returns (good, refused, notes)."""
+    """Validate every handover file. Returns (good, refused, notes). A file
+    that fails is moved to _state/evidence/rejected/ (when `stamp` is on)."""
     good, refused, notes, seen, cache = [], [], [], {}, {}
     iso = run_date.isoformat()
     for path in sorted(glob.glob(os.path.join(root, "_state", "evidence", "items", "*.json"))):
@@ -334,7 +363,7 @@ def collect_handovers(root, run_date, days, stamp=True):
             raw = open(path, encoding="utf-8").read()
             h = json.loads(raw)
         except (OSError, ValueError) as e:
-            refused.append({"file": rel, "errors": [{"field": "(file)", "message": f"not valid JSON: {e}"}]})
+            refused.append(reject(root, path, [("(file)", f"not valid JSON: {e}")], iso, move=stamp))
             continue
         earlier = isinstance(h, dict) and h.get("collected") not in (None, iso)
         if earlier and isinstance(h.get("in_window"), bool):
@@ -351,7 +380,7 @@ def collect_handovers(root, run_date, days, stamp=True):
         for field, msg in warnings:
             notes.append(f"{rel}: {field}: {msg}")
         if errors:
-            refused.append({"file": rel, "errors": [{"field": f, "message": m} for f, m in errors]})
+            refused.append(reject(root, path, errors, iso, h, move=stamp))
             continue
         first = h.get("first_collected") or h.get("collected") or iso
         stamped = dict(h, collected=iso, first_collected=first, carried=first != iso)
@@ -398,7 +427,7 @@ def fetched_today(root, coll, run_iso):
             head = open(path, encoding="utf-8").read(6000)
         except OSError:
             continue
-        if re.search(r"^- \*\*Fetched:\*\*\s*%s\b" % re.escape(run_iso),
+        if re.search(r"^\s*[-*]?\s*\*\*Fetched:?\*\*:?\s*%s\b" % re.escape(run_iso),
                      head.split("<!--/SUMMARY-->", 1)[-1], re.M):
             out.setdefault(folder, []).append(os.path.relpath(path, root))
     return out
@@ -471,12 +500,19 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
     good, refused, hnotes = collect_handovers(root, run_date, days, stamp)
     notes += hnotes
     by_file = {h["source_file"]: h for h in good if h.get("source_file")}
-    refused_files = set()
-    for r in refused:
-        try:
-            refused_files.add(json.load(open(os.path.join(root, r["file"]), encoding="utf-8")).get("source_file"))
-        except Exception:
-            pass
+    for h in good:                                # a handover may point at a file it could not read
+        if h.get("could_not_read") and h.get("id") and not h.get("source_file"):
+            for coll in dl.COLLECTIONS:
+                guess = f"library/{coll}/transcripts/{h['id']}"
+                if os.path.isfile(os.path.join(root, guess)):
+                    by_file[guess] = h
+    refused_files = {r["source_file"] for r in refused if r.get("source_file")}
+    for r in refused:                             # logged here, so a rejection is never silent
+        if stamp:
+            dl.log_row(os.path.basename(r["file"]), "Handover rejected and left out of this week's "
+                       "evidence: " + "; ".join(f"{e['field']}: {e['message']}" for e in r["errors"])[:400]
+                       + (f" Moved to {r['moved_to']}." if r.get("moved_to") else ""),
+                       severity="degraded", phase="2c collect", date=run_iso, root=root)
 
     # 4. what is new
     fetch = {}
@@ -517,7 +553,8 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
     for p in to_read:
         d = file_date(os.path.join(root, p))
         inside = bool(d) and start.isoformat() <= d <= run_iso
-        if not has_block(root, p):
+        unreadable = bool((by_file.get(p) or {}).get("could_not_read"))
+        if not has_block(root, p) and not unreadable:
             unsummarised["in_window" if inside else "archive"].append(p)
         if inside and p not in by_file and p not in refused_files:
             no_handover.append(p)
@@ -579,7 +616,7 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
 
     for r in refused:
         problems.append({"source": r["file"], "severity": "degraded",
-                         "what": "handover refused: " + "; ".join(
+                         "what": "handover rejected: " + "; ".join(
                              f"{e['field']}: {e['message']}" for e in r["errors"])[:600]})
     for p in unsummarised["in_window"]:
         problems.append({"source": p, "severity": "degraded",
@@ -610,6 +647,7 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
         "unsummarised": unsummarised,
         "no_handover": no_handover,
         "tsv": tsv,
+        "fetch_ran": bool(fetch),
         "gather_log": gather,
         "launches_swept": bool(gather.get("launch sweep") or sweep),
         "launch_sweep": sweep,
@@ -627,6 +665,8 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
 
 
 def show(report):
+    """Print what was collected and what the main thread should do about it.
+    Returns the number of things to act on."""
     c = report["collections"]
     total = lambda d: sum(d.values())
     print(f"Collected for {report['date']} (window {report['window']['from']} to {report['window']['to']}).")
@@ -642,7 +682,7 @@ def show(report):
     inw = sum(1 for h in report["handovers"] if h.get("in_window"))
     carried = sum(1 for h in report["handovers"] if h.get("carried"))
     print(f"  Handovers: {len(report['handovers'])} accepted ({inw} in the window, {carried} carried "
-          f"over from earlier weeks), {len(report['refused_handovers'])} refused.")
+          f"over from earlier weeks), {len(report['refused_handovers'])} rejected.")
     for c in report.get("cleared_handovers") or []:
         print(f"  cleared a left-over handover: {os.path.basename(c['file'])} ({c['why']})")
     for name, text in report["gather_log"].items():
@@ -654,29 +694,46 @@ def show(report):
             print(f"    {p}")
     for n in report["notes"]:
         print(f"  note: {n}")
-    faults = 0
+    todo = 0
     for r in report["refused_handovers"]:
-        faults += 1
-        print(f"\nREFUSED {r['file']}")
+        todo += 1
+        print(f"\nREJECTED {r['file']}" + (f"\n  moved to {r['moved_to']}, and logged" if r.get("moved_to") else ""))
         for e in r["errors"]:
             print(f"  {e['field']}: {e['message']}")
-        print("  Resume the helper that wrote it, once, with the lines above. Never mend a handover yourself.")
+        print("  Resume the helper that wrote it, once, with the lines above: it writes the handover again "
+              "under the same name in _state/evidence/items/. Never mend a handover yourself. If it is "
+              "rejected again, leave it: the item is out of this week's edition and the report says so.")
     for p in report["unsummarised"]["in_window"]:
-        faults += 1
-        print(f"\nNO SUMMARY {p}\n  Saved this run and dated in the window. Give it to a new digest-reader.")
+        todo += 1
+        print(f"\nNO SUMMARY {p}\n  Dated in the window and unread. Give it to a new digest-reader. If it "
+              f"cannot be read, its handover says so in could_not_read, or log it:\n"
+              f"  python3 scripts/log_decision.py --problem \"{os.path.basename(p)}\" \"<why it could not be read>\"")
     for p in report["no_handover"]:
         if p in report["unsummarised"]["in_window"]:
             continue
-        faults += 1
-        print(f"\nNO HANDOVER {p}\n  Saved this run and dated in the window, but no handover points at it, "
-              f"so the editor will not see it. Give it to a new digest-reader.")
-    others = [p for p in report["problems"] if not p["what"].startswith(("handover refused", "saved this run"))]
+        todo += 1
+        print(f"\nNO HANDOVER {p}\n  Dated in the window, but no handover points at it, so the editor will "
+              f"not see it. Give it to a new digest-reader, or log why not:\n"
+              f"  python3 scripts/log_decision.py --problem \"{os.path.basename(p)}\" \"<why>\"")
+    for name, text in report["gather_log"].items():
+        if not text:
+            todo += 1
+            print(f"\nNO ROW from {name}\n  That helper did not finish. Start it once more. If it fails "
+                  f"again, log it and go on without it:\n"
+                  f"  python3 scripts/log_decision.py --problem \"{name}\" \"<what went wrong>\"")
+    if not report.get("fetch_ran"):
+        todo += 1
+        print("\nNO FETCH TODAY\n  _state/fetch-summary.json is missing or from another day. Run "
+              "python3 scripts/fetch_all.py, then this again.")
+    others = [p for p in report["problems"] if not p["what"].startswith(("handover rejected", "saved this run"))
+              and "\"ran:\" row" not in p["what"] and p.get("source") != "fetch"]
     if others:
         print("\nProblems recorded in _state/run-report.json:")
         for p in others:
             print(f"  [{p['severity']}] {p['source']}: {p['what'][:220]}")
-    print(f"\nWritten to _state/run-report.json." + ("" if faults else " Nothing refused, nothing unread."))
-    return faults
+    print("\nWritten to _state/run-report.json." + ("" if todo else " Nothing rejected, nothing unread.")
+          + (" None of the above stops the edition: act on each once, then go on." if todo else ""))
+    return todo
 
 
 def main():
@@ -691,13 +748,20 @@ def main():
     except dl.ConfigError as e:
         print(f"collect_evidence: {e}")
         sys.exit(2)
-    faults = show(report)
+    show(report)
     if os.path.realpath(a.root) == os.path.realpath(dl.ROOT) and not a.date:
         runlog.record("collect", handovers=len(report["handovers"]), refused=len(report["refused_handovers"]),
                       unsummarised=len(report["unsummarised"]["in_window"]),
                       archive_unread=len(report["unsummarised"]["archive"]),
                       no_handover=len(report["no_handover"]))
-    sys.exit(1 if faults else 0)
+    # A bad source never stops the edition, so a rejected handover or an unread
+    # file is not a failure here. Only having nothing at all to collect is.
+    nothing = not report.get("fetch_ran") and not report["handovers"] \
+        and not any(report["gather_log"].values())
+    if nothing:
+        print("\nNothing at all could be collected: no fetch today, no gather helper logged a row and "
+              "there is no usable handover. The gathering steps have not run.")
+    sys.exit(1 if nothing else 0)
 
 
 if __name__ == "__main__":

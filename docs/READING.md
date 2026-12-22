@@ -2,29 +2,29 @@
 
 For every helper that opens a source: `digest-reader` and the four gather helpers. You are the only one who reads the whole piece. The editor writes the page from what you hand over, and the library keeps what you write for years. So read once, and write both outputs while the source is open.
 
-1. **The summary block**, at the top of the library file, for the archive. Podcast, tech and adhoc transcripts only. A newsletter, report, launch or news item has none: its library file is its archive form.
-2. **The handover**, one JSON file for this week's editor, with draft bullets. Every item in the window, of every kind.
+1. **The summary block**, at the top of the library file, for the archive. Podcast, tech and adhoc transcripts only.
+2. **The handover**, one JSON file for this week's editor, with draft bullets. Every item in the window, of every kind. A file outside the window gets none.
 
-Each item also gets a TSV line (`docs/GATHER.md`). A file outside the window gets the summary block and the TSV line, and no handover.
+Each item also gets a TSV line (`docs/GATHER.md`).
 
 ## Rules for both outputs
 
 - **Only what the source says.** Never invent, tidy, convert or round a figure, quote, name, title or date. `null` is a good answer: an empty field is expected, and better than padding.
 - **The episode description is marketing copy.** It is evidence of how a name or title is spelled, which captions garble, and of nothing that was said.
 - **Captions carry no speaker names.** If you cannot tell who said a line, say so in `cautions` and attribute it to nobody.
-- **If the source cannot be read** (cut off, a wall, garbled), say why in `could_not_read` and guess nothing.
+- **If the source cannot be read** (cut off, a wall, garbled), write a handover with only the identity fields and the reason in `could_not_read`. Guess nothing.
 
 ## How to read: two steps, both required
 
-**Step 1: gather the evidence.** Read the whole source. Collect the 10 to 12 most specific moments: a number, a price, a named tool, an exact phrase, a step-by-step account of how someone did something. Write each as a short verbatim quote with its timecode or section and a line of context. Skip general opinions and anything most recruiters already agree with.
+**Step 1: gather the evidence.** Read the whole source. Collect the 10 to 12 most specific moments: a number, a price, a named tool, an exact phrase, a step-by-step account of how someone did something. Write each as a short verbatim quote with its timecode or section. Skip general opinions and anything most recruiters already agree with.
 
 **Step 2: write from that list only.** Every figure and claim in either output traces back to a quote from step 1. If you catch yourself adding a statistic to make a line land, or turning a target into a result, stop: that is where errors enter.
 
 ## Output 1: the summary block
 
-Its reader never heard the episode. It is Jamie, or a search on his behalf, months from now, asking "how are teams measuring quality of hire". So **write the play, not the biography**: what someone in another country, at a company of another size, could do, with the number that makes it credible. Name a person only when the claim's weight depends on who makes it. Generalise the method ("a WhatsApp group, Slack workspace or membership site" when they used WhatsApp). Never generalise the facts.
+Its reader never heard the episode: Jamie, or a search on his behalf, months from now. So **write the play, not the biography**: what someone in another country, at a company of another size, could do, with the number that makes it credible. Name a person only when the claim's weight depends on who makes it. Generalise the method ("a WhatsApp group, Slack workspace or membership site" when they used WhatsApp). Never generalise the facts.
 
-Put it at the very top of the file, above the `# ` title: 250 to 450 words, in complete standalone sentences. British English, and no em or en dashes in your own prose (never alter a quote to remove one). Leave out a section with nothing in it. Panels, roundups and host-only episodes use `**Host:**` in place of `**Guest:**`. Skip a file that already has a block.
+Put it at the very top of the file, above the `# ` title: 250 to 450 words of British English, in complete standalone sentences, with no em or en dashes in your own prose (never alter a quote to remove one). Leave out a section with nothing in it. Panels, roundups and host-only episodes use `**Host:**` in place of `**Guest:**`. If the file already has a block, leave it as it is and still write the TSV line and the handover.
 
 ```
 <!--SUMMARY-->
@@ -55,9 +55,9 @@ Put it at the very top of the file, above the `# ` title: 250 to 450 words, in c
 
 ## Output 2: the handover
 
-`_state/evidence/items/<kind>--<slug>.json`, where `<slug>` is the library file's folder and name in lower case, with every run of other characters turned into a hyphen.
+`_state/evidence/items/<kind>--<slug>.json`. The slug is the library file's folder and name without `.md`, in lower case, with every run of characters that are not letters or digits turned into one hyphen.
 
-The editor reads this before anything else. Its first job is to answer five questions: what is this piece, who is talking, who is it for, what does it announce, what is its best moment. Cautions come last and stay short. Copy every quote from the file: `scripts/collect_evidence.py` refuses a handover whose quotes are not in `source_file` word for word.
+Its first job is to answer five questions for the editor: what is this piece, who is talking, who is it for, what does it announce, what is its best moment. Cautions come last and stay short. Copy every quote from the file: `scripts/collect_evidence.py` refuses a handover whose quotes are not in `source_file` word for word.
 
 ```
 {"id":"...","kind":"podcast|tech|newsletter|report|launch|news","source":"...","title":"...",
@@ -76,7 +76,7 @@ The editor reads this before anything else. Its first job is to answer five ques
 
 - `id`: the featured-log key. The library path `Folder/file.md`, or the URL for a launch or news item.
 - `source`: the library name in `config/sources.yaml`, which is also the folder.
-- `title`: the source's real title, less episode numbers ("Ep 805:"), a trailing "with <name>" and a repeated newsletter name. Never invented or improved. If it has no topic, the guests' names as the description gives them.
+- `title`: the source's real title, less episode numbers ("Ep 805:"), a trailing "with <name>" and a repeated newsletter name, with any em or en dash turned into a comma or colon. Never invented or improved. If it has no topic, the guests' names as the description gives them.
 - `date`: from the file header. `in_window`: true when it falls in the 8 weeks ending on the run date.
 - `url`: the link for readers. `private_url`: a newsletter's Gmail permalink, otherwise null.
 
@@ -92,10 +92,9 @@ The editor reads this before anything else. Its first job is to answer five ques
 
 **Practical.**
 
-- `running_time`: the file header's Duration, rounded to the minute ("36 min", "1 hr 40"). Null for text.
-- `where_to_start`: the timecode a listener short of time should jump to and what is there, taken only from chapters or timecodes in the file. Null when it starts at the start.
-- `link_opens`: what `url` really opens.
-- `market`: the market its figures belong to, or null.
+- `running_time`: the file header's Duration, rounded to the minute. Null for text.
+- `where_to_start`: the timecode a listener short of time should jump to and what is there, only from chapters or timecodes in the file. Null when it starts at the start.
+- `link_opens`: what `url` really opens. `market`: the market its figures belong to, or null.
 
 **Evidence.**
 
@@ -104,6 +103,6 @@ The editor reads this before anything else. Its first job is to answer five ques
 
 **Your view.**
 
-- `draft_bullets`: one to three bullets, written now, following "The entry" and "Numbers" in `docs/STYLE.md`. The editor sizes and may rewrite them, but bullets drafted with the source open are the best material it gets.
+- `draft_bullets`: one to three bullets, written now, following "The entry" and "Numbers" in `docs/STYLE.md`. The editor may rewrite them, but bullets drafted with the source open are the best material it gets.
 - `send_to_a_friend` and `why`: would you send this to a recruiter you respect, and one honest sentence of why. "No" is useful.
 - `could_not_read`: null, or what stopped you.

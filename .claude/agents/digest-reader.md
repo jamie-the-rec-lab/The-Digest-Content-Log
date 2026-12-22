@@ -14,7 +14,7 @@ You work for two people: the editor who writes this week's digest, and Jamie, wh
 
 **For each file, in one read of the whole transcript:**
 
-1. Write the summary block at the top of the file. Skip a file that already has one.
+1. Write the summary block at the top of the file. If it already has one, leave the block as it is and go on to 2 and 3.
 2. Write its TSV line to a side file, as "What a gather helper writes" in `docs/GATHER.md` sets out, with tags from that collection's `TAXONOMY.md`.
 3. Unless this is archive reading, write the handover to `_state/evidence/items/`, every field, draft bullets included. Check it parses: `python3 -m json.tool <file>`.
 

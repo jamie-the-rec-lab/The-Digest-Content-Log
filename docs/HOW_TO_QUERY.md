@@ -16,8 +16,6 @@ A searchable archive of recruiting podcasts, newsletters and industry reports, s
 
 Default collection for AI, sourcing, interviewing and TA-strategy questions. Vocabulary in `TAXONOMY.md`.
 
-**Frozen:** no longer auto-updated by the weekly job and excluded from the scout digest. The files remain fully queryable on demand: it just doesn't grow. Its strongest value to in-house TA is AI-adoption trends and sourcing craft; it's near-silent on candidate experience, assessment and internal mobility.
-
 **Newsletters: written industry commentary** (`newsletters/INDEX.md` + `newsletters/transcripts/`):
 
 - `newsletters/transcripts/PromptMates Newsletter/`: PromptMates weekly (AI recruiting). Ingested from email.
@@ -34,7 +32,7 @@ The place for hard benchmarks: time-to-fill, offer acceptance, recruiter capacit
 
 A manually-curated catch-all for individual items worth keeping that don't belong to a subscribed source: a single podcast episode or a one-off newsletter. Sub-foldered by type (`Podcasts/`, `Newsletters/`). NOT in the weekly scheduled job, it's filled by hand. Shares the core AI/TA taxonomy. NOTE: industry reports now sit in the dedicated `reports/` collection, not here, drop report PDFs in `reports/_inbox/` instead.
 
-To add an item: just tell Claude the link or file. A single YouTube video → `python3 scripts/fetch_transcripts.py "<watch-url>" "Podcasts" "adhoc/transcripts"`. A one-off article → Claude fetches and cleans it. Then Claude tags it and runs `python3 scripts/build_index.py adhoc`. (For an industry report, drop the PDF in `reports/_inbox/` and it gets ingested into the reports collection.)
+To add an item: just tell Claude the link or file. Claude fetches and cleans it, saves it under `adhoc/transcripts/`, tags it and runs `python3 scripts/build_index.py adhoc`. The fetcher takes a show's channel or playlist address, not a single video's. (For an industry report, drop the PDF in `reports/_inbox/` and it gets ingested into the reports collection.)
 
 
 ## What each file is

@@ -2,8 +2,11 @@
 """
 Is this session fit to run the weekly job? Step 0 of the run, before any work.
 
-    python3 scripts/preflight.py            check, and on "go" open today's run
-    python3 scripts/preflight.py --check    check only, change nothing
+    python3 scripts/preflight.py                 check, and on "go" open today's run
+    python3 scripts/preflight.py --check         check only, change nothing
+    python3 scripts/preflight.py --new-edition   step 3: clear the last edition's working files
+                                                 (_state/review/, edition.json, edit-notes.md,
+                                                 page.txt, public.html), tracked by git or not
 
 Exit 0: go. Exit 1: stop, with each reason printed (do only the save and the
 report, and put the reasons first in the report).
@@ -16,7 +19,9 @@ What stops the run:
     is not one the fetcher can turn into a feed, or two sources share a name
   * a script or a helper brief the run needs is missing
   * digest/version.txt or digest/featured-log.tsv is missing, or the featured
-    log has fewer rows than the copy on origin/main (it looks wiped)
+    log has lost rows that are on origin/main (it looks wiped). Rows of the
+    newest edition there may be gone, because reconcile.py, an edit or a roll
+    back takes those out; any older row missing stops the run
   * `gh api` cannot read the site repo, so nothing could be proposed
 
 What is only a warning (printed, logged, and the run goes on):
@@ -24,6 +29,7 @@ What is only a warning (printed, logged, and the run goes on):
     transcript address with no video named, which cannot return a transcript
     and so cannot use a credit.
   * the clone is not on `main`, or has uncommitted changes outside run state
+  * the site repo is not cloned beside this one, where docs/PUBLISH.md expects it
   * optional tools that are missing (OCR for scanned PDFs, bs4 for the email)
 
 Connectors (Gmail, Slack, Resend) belong to the session, and a script cannot
@@ -33,7 +39,8 @@ thread to check against the tools it has been given.
 On "go", unless --check is given, it opens the run: it writes _state/run.json
 with today's date and clears what the gather steps of an earlier run left
 behind, so nothing from last week can be taken for this week's:
-  * _state/evidence/tsv/, _state/fetch-summary.json, _state/run-report.json,
+  * _state/evidence/tsv/ (after merging any index line an earlier run never
+    merged), _state/fetch-summary.json, _state/run-report.json,
     _state/run-events.jsonl and the optional sweep.json, reports.json and
     to-grab.md
   * in _state/evidence/items/, only the handovers that can no longer be used:
@@ -90,8 +97,9 @@ def check_git(root, stops, warns, notes, network):
     if network:
         code, out = git(root, "fetch", "--quiet", "origin", "main", timeout=120)
         if code != 0:
-            stops.append("could not fetch origin/main (%s), so there is no telling whether this "
-                         "clone is up to date" % out.splitlines()[-1][:160] if out else "no output")
+            why = out.splitlines()[-1][:160] if out else "no output"
+            stops.append(f"could not fetch origin/main ({why}), so there is no telling whether this "
+                         f"clone is up to date")
             return
     code, tip = git(root, "rev-parse", "--verify", "--quiet", "origin/main")
     if code != 0:
@@ -100,7 +108,8 @@ def check_git(root, stops, warns, notes, network):
     code, _ = git(root, "merge-base", "--is-ancestor", "origin/main", "HEAD")
     if code != 0:
         stops.append("this clone does not contain the tip of origin/main (%s): it is behind, so the "
-                     "run would start from stale state. Start from an up to date main" % tip[:10])
+                     "run would start from stale state. Bring it up to date (git merge --no-edit "
+                     "origin/main, as docs/FIXES.md says) and run this again" % tip[:10])
     _, branch = git(root, "rev-parse", "--abbrev-ref", "HEAD")
     if branch != "main":
         notes.append(f"the clone is on branch {branch}, not main; the save still goes to main")
@@ -185,12 +194,39 @@ def check_files(root, stops, warns, notes):
     else:
         code, text = git(root, "show", "origin/main:digest/featured-log.tsv")
         if code == 0:
-            committed = sum(1 for l in text.splitlines() if l.strip() and not l.startswith("#")
-                            and dl.parse_date(l.split("\t")[0]))
-            if len(rows) < committed:
-                stops.append(f"digest/featured-log.tsv has {len(rows)} rows here and {committed} on "
-                             f"origin/main: it looks wiped or cut. Restore it before anything is selected")
+            stop, note = featured_log_shortfall(rows, text)
+            if stop:
+                stops.append(stop)
+            if note:
+                notes.append(note)
     return site
+
+
+def featured_log_shortfall(rows, committed_text):
+    """Compare the featured log here with the copy on origin/main. Returns
+    (stop message or None, note or None).
+
+    Rows may legitimately be missing only from the newest edition on main: that
+    is what reconcile.py does when its pull request was closed unmerged, and
+    what an edit with --removed or a roll back does. Any other row gone means
+    the log was wiped or cut, and nothing may be selected until it is restored."""
+    here = {(r["date"], r["item_id"]) for r in rows}
+    committed = []
+    for line in committed_text.splitlines():
+        p = line.split("\t")
+        if line.strip() and not line.startswith("#") and len(p) >= 3 and dl.parse_date(p[0]):
+            committed.append((p[0], p[2]))
+    missing = [c for c in committed if c not in here]
+    if not missing:
+        return None, None
+    newest = max(d for d, _ in committed)
+    older = [m for m in missing if m[0] != newest]
+    if older:
+        return (f"digest/featured-log.tsv is missing {len(older)} row(s) that are on origin/main and "
+                f"belong to editions before the latest (for example {older[0][0]} {older[0][1][:60]}): "
+                f"it looks wiped or cut. Restore it before anything is selected"), None
+    return None, (f"{len(missing)} featured-log row(s) of the latest edition ({newest}) are on origin/main "
+                  f"but not here: taken out by reconcile.py, an edit or a roll back, and not yet saved")
 
 
 def check_site(site, stops):
@@ -208,6 +244,16 @@ def check_site(site, stops):
                          f"{(r.stderr or r.stdout).strip().splitlines()[-1][:160] if (r.stderr or r.stdout).strip() else 'no answer'}")
     except (OSError, subprocess.TimeoutExpired) as e:
         stops.append(f"gh api did not answer for the site repo {repo} ({e})")
+
+
+def check_site_clone(root, site, warns):
+    """docs/PUBLISH.md pushes the edition from a clone of the site repo that
+    sits beside this one. Better to hear now than at step 6."""
+    repo = site.get("repo") or ""
+    name = repo.split("/")[-1]
+    if name and not os.path.isdir(os.path.join(os.path.dirname(os.path.realpath(root)), name, ".git")):
+        warns.append(f"the site repo is not cloned beside this one (../{name}). Clone it before the "
+                     f"edition is proposed: gh repo clone {repo} ../{name}")
 
 
 def check_transcripts(warns, notes):
@@ -261,9 +307,35 @@ def open_run(root, today):
         for rel, _, why in ce.clear_leftovers(root, today, dl.window_days(root)):
             cleared.append(f"{rel} ({why})")
         kept = len(glob.glob(os.path.join(state, "evidence", "items", "*.json")))
-        for path in glob.glob(os.path.join(state, "evidence", "tsv", "*.tsv")):
+        # A side file an earlier run never merged still holds index lines nobody
+        # will write again, so merge before clearing.
+        leftover_tsv = glob.glob(os.path.join(state, "evidence", "tsv", "*.tsv"))
+        if leftover_tsv:
+            merged = ce.merge_tsv(root, [])
+            if merged["added"] or merged["updated"]:
+                cleared.append(f"(merged {merged['added'] + merged['updated']} index line(s) an earlier "
+                               f"run left in its side files)")
+        for path in leftover_tsv:
             os.remove(path)
             cleared.append(os.path.relpath(path, root))
+        # Rejected handovers are kept while their item could still matter, then go.
+        settled = ce.settled_featured(root, today)
+        for path in glob.glob(os.path.join(state, "evidence", "rejected", "*")):
+            if path.endswith(".reason.txt"):
+                continue
+            try:
+                h = json.load(open(path, encoding="utf-8"))
+                on = dl.parse_date((h.get("rejected") or {}).get("on")) if isinstance(h, dict) else None
+                gone = bool(ce.leftover_reason(h, today, dl.window_days(root), settled))
+            except (OSError, ValueError):
+                h, on, gone = None, None, False
+            if on is None:
+                on = datetime.date.fromtimestamp(os.path.getmtime(path))
+            if gone or (today - on).days > dl.window_days(root):
+                for victim in (path, path + ".reason.txt"):
+                    if os.path.exists(victim):
+                        os.remove(victim)
+                cleared.append(os.path.relpath(path, root))
         for name in ("fetch-summary.json", "run-report.json", "evidence/sweep.json", "evidence/reports.json"):
             path = os.path.join(state, name)
             if not os.path.exists(path):
@@ -296,15 +368,51 @@ def open_run(root, today):
     return cleared, run
 
 
+NEW_EDITION_FILES = ("_state/review", "_state/edition.json", "_state/edit-notes.md", "_state/page.txt",
+                     "_state/public.html")
+
+
+def new_edition(root, today):
+    """Clear the working files of the last edition, whatever git thinks of
+    them, so the editor and the reviewers start from nothing. Refuses once
+    today's edition has been recorded."""
+    pending = None
+    try:
+        pending = json.load(open(os.path.join(root, "_state", "pending-review.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    if isinstance(pending, dict) and pending.get("run_date") == today.isoformat():
+        print(f"Not cleared: Version {pending.get('version')} was recorded today, and these are its "
+              f"working files. To change that edition follow docs/PUBLISH.md.")
+        return 1
+    removed = []
+    for rel in NEW_EDITION_FILES:
+        path = os.path.join(root, rel)
+        if os.path.isdir(path):
+            shutil.rmtree(path)
+            removed.append(rel + "/")
+        elif os.path.exists(path):
+            os.remove(path)
+            removed.append(rel)
+    os.makedirs(os.path.join(root, "_state", "review"), exist_ok=True)
+    print("Cleared for a new edition: " + (", ".join(removed) if removed else "nothing was there")
+          + ". _state/review/ is ready.")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--check", action="store_true", help="check only: do not open the run or clear anything")
+    ap.add_argument("--new-edition", action="store_true",
+                    help="clear the last edition's working files (step 3) and do nothing else")
     ap.add_argument("--offline", action="store_true",
                     help="skip everything that needs the network or git (tests)")
     ap.add_argument("--date", default=None, help="override today, YYYY-MM-DD (tests)")
     ap.add_argument("--root", default=dl.ROOT, help="repo root (tests)")
     a = ap.parse_args()
-    today = dl.today(a.date)
+    if a.new_edition:
+        sys.exit(new_edition(a.root, dl.today(a.date)))
+    today = dl.today(a.date, follow_run=False)        # preflight decides the run date: the clock's
     stops, warns, notes = [], [], []
     real = os.path.realpath(a.root) == os.path.realpath(dl.ROOT)
 
@@ -313,6 +421,7 @@ def main():
     site = check_files(a.root, stops, warns, notes)
     if not a.offline:
         check_site(site, stops)
+        check_site_clone(a.root, site, warns)
         check_transcripts(warns, notes)
     else:
         notes.append("offline: the git, site repo and TranscriptAPI checks were skipped")
