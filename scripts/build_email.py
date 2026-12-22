@@ -123,6 +123,11 @@ def main(src, outp):
                 href=""; title=vg.get_text(" ", strip=True) if vg else ""
             g=art.select_one(".guest")
             guest=g.get_text(" ", strip=True) if g else ""
+            # The pitch paragraph (entry shape trialled on Version 14, December
+            # 2026): one short paragraph above the "Try this" lines. Absent on
+            # pages written as three bullets, which build exactly as before.
+            pe=art.select_one("p.pitch")
+            pitch=_tidy(pe.get_text(" ", strip=True)) if pe else ""
             bullets=[]
             for bli in art.select("ul.pts li"):
                 ba=bli.find("a")
@@ -132,15 +137,19 @@ def main(src, outp):
                 # have that markup, which is why it went unnoticed until 11 Sep 2026.
                 bullets.append((_tidy(bli.get_text(" ", strip=True)),
                                 ba.get("href","") if ba else ""))
-            items.append((src_txt, cdate, href, title, guest, bullets))
+            items.append((src_txt, cdate, href, title, guest, bullets, pitch))
         sections.append((label, items))
 
     # --- render HTML email ---
+    LABELS=("Try this:", "Good to know:", "Take away:", "Worth knowing:")
     def bullet_li(bt, bh):
+        for lab in LABELS:
+            if bt.startswith(lab) and not bh:
+                return f'<li style="margin:0 0 5px;"><strong style="color:{DARK};">{esc(lab)}</strong>{esc(bt[len(lab):])}</li>'
         if bh:
             return f'<li style="margin:0 0 5px;"><a href="{bh}" style="color:{BODY};text-decoration:none;">{esc(bt)}</a></li>'
         return f'<li style="margin:0 0 5px;">{esc(bt)}</li>'
-    def item_html(src_txt, cdate, href, title, guest, bullets):
+    def item_html(src_txt, cdate, href, title, guest, bullets, pitch=""):
         # src_txt may contain a <span class="brand">by X</span>; strip class, keep muted
         st=src_txt.replace('<span class="brand">','<span style="color:#9a8f70;font-weight:normal;">')
         b="".join(bullet_li(bt,bh) for bt,bh in bullets)
@@ -152,7 +161,10 @@ def main(src, outp):
         return (f'<tr><td style="padding:16px 20px 14px;border-bottom:1px solid {LINE};">'
                 f'<p style="margin:0 0 3px;font-family:{FONT};font-size:12px;font-weight:bold;color:{COR};text-transform:uppercase;letter-spacing:1px;">{st} <span style="color:{MUT};font-weight:normal;">&middot; {esc(cdate)}</span></p>'
                 f'{title_html}'
-                f'{gh}<ul style="margin:9px 0 0;padding-left:20px;color:{BODY};font-family:{FONT};font-size:14px;line-height:1.5;">{b}</ul></td></tr>')
+                f'{gh}'
+                + (f'<p style="margin:9px 0 0;font-family:{FONT};font-size:14px;color:{BODY};line-height:1.5;">{esc(pitch)}</p>' if pitch else '')
+                + (f'<ul style="margin:9px 0 0;padding-left:20px;color:{BODY};font-family:{FONT};font-size:14px;line-height:1.5;">{b}</ul>' if bullets else '')
+                + '</td></tr>')
 
     def bar(label):
         return (f'<tr><td bgcolor="{BAR}" style="background-color:{BAR};color:#f3ede2;font-family:{FONT};font-size:11px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;padding:11px 20px;">{label}</td></tr>')
@@ -219,14 +231,18 @@ def main(src, outp):
     lines.append("")
     for lbl,items in sections:
         lines.append(html.unescape(lbl).upper())
-        for st,cd,href,title,guest,bullets in items:
+        for st,cd,href,title,guest,bullets,pitch in items:
             plain_src=BeautifulSoup(st,"html.parser").get_text(" ",strip=True)
             if href:
                 lines.append(f"- {title} ({plain_src}, {cd}) {href}")
             else:
                 lines.append(f"- {title} ({plain_src}, {cd})")
-                for bt,bh in bullets:
-                    lines.append(f"    * {bt}{(' '+bh) if bh else ''}")
+            # The plain text part used to print bullets only for a grouped
+            # vendor block (no title link), so every normal item arrived as a
+            # bare title. Print the pitch and the bullets for every item.
+            if pitch: lines.append(f"    {pitch}")
+            for bt,bh in bullets:
+                lines.append(f"    * {bt}{(' '+bh) if bh else ''}")
         lines.append("")
     lines.append("View on the web: https://thereclab.ai/digest/subscriber")
     lines.append("Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}")
