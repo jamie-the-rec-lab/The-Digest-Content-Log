@@ -65,8 +65,25 @@ def main(src, outp):
     # paragraph opening "And in the world of AI,". Keep every one, in order.
     brief_paras=[b.get_text(" ", strip=True) for b in soup.select(".summary .brief-text")]
     brief_paras=[b for b in brief_paras if b]
+    # Labelled points (trialled on Version 14, December 2026): when the page
+    # marks the brief up as <p class="brief-text brief-pt"> lines, each with a
+    # bold <strong> label and a link to its item, carry the label and the link
+    # into the email as a bulleted list. A page with plain paragraphs is
+    # untouched and goes through the paragraph path below.
+    brief_points=[]
+    for bp in soup.select(".summary .brief-text.brief-pt"):
+        st=bp.find("strong"); la=bp.find("a")
+        label=st.get_text(" ", strip=True) if st else ""
+        href=la.get("href","") if la else ""
+        whole=bp.get_text(" ", strip=True).lstrip("\u2022").replace("\xa0"," ").strip()
+        body=whole[len(label):].strip() if label and whole.startswith(label) else whole
+        if body: brief_points.append((label, href, _tidy(body)))
+    if brief_points:
+        brief_paras=[(l+" "+t).strip() for l,_,t in brief_points]
     brief_label=bl.get_text(strip=True) if bl else ""
     theme="\n\n".join(brief_paras)
+    if brief_points:
+        theme="\n".join(f"* {(l+' ') if l else ''}{t}{(' '+h) if h else ''}" for l,h,t in brief_points)
     sh=soup.select_one(".summary h2.sh")
     standout_heading=sh.get_text(" ", strip=True) if sh else "Standout content from this week"
     standouts=[]
@@ -153,6 +170,16 @@ def main(src, outp):
     brief_html="\n".join(
         f'<p style="margin:0 0 {18 if i==len(brief_paras)-1 else 10}px;font-family:{FONT};font-size:14px;color:{BODY};line-height:1.55;">{esc(b)}</p>'
         for i,b in enumerate(brief_paras))
+    if brief_points:
+        def point_row(i, label, href, t):
+            pad=0 if i==len(brief_points)-1 else 8
+            lab=f'<strong style="color:{DARK};">{esc(label)}</strong> ' if label else ''
+            txt=(f'<a href="{href}" style="color:{BODY};text-decoration:underline;">{esc(t)}</a>' if href else esc(t))
+            cell=f'font-family:{FONT};font-size:14px;color:{BODY};line-height:1.55;padding:0 0 {pad}px;'
+            return (f'<tr><td valign="top" width="16" style="width:16px;{cell}">&bull;</td>'
+                    f'<td valign="top" style="{cell}">{lab}{txt}</td></tr>')
+        brief_html=('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px;">'
+                    + "".join(point_row(i,*bp) for i,bp in enumerate(brief_points)) + '</table>')
     email=f'''<!DOCTYPE html>
 <html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta http-equiv="X-UA-Compatible" content="IE=edge"><title>{esc(kicker)}</title></head>
 <body style="margin:0;padding:0;background-color:#efe9df;">
