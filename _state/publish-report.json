@@ -26,6 +26,6 @@
  },
  "build": "digest/builds/2026-12-21.html",
  "archive": "digest/published/2026-12-21-v14.html",
- "site_commit": "191d0f9fdcd8aea36174b7a79c4f6c717dbd423a",
+ "site_commit": "73087a046c47530acb92bc4e34d6715de3dac863",
  "problems": []
 }
