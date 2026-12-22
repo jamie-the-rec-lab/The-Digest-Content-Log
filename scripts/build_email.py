@@ -174,9 +174,9 @@ def main(src, outp):
         def point_row(i, label, href, t):
             pad=0 if i==len(brief_points)-1 else 8
             lab=f'<strong style="color:{DARK};">{esc(label)}</strong> ' if label else ''
-            txt=(f'<a href="{href}" style="color:{BODY};text-decoration:underline;">{esc(t)}</a>' if href else esc(t))
+            txt=(f'<a href="{href}" style="color:{BODY};text-decoration:none;">{esc(t)}</a>' if href else esc(t))
             cell=f'font-family:{FONT};font-size:14px;color:{BODY};line-height:1.55;padding:0 0 {pad}px;'
-            return (f'<tr><td valign="top" width="16" style="width:16px;{cell}">&bull;</td>'
+            return (f'<tr><td valign="top" width="16" style="width:16px;{cell}color:{COR};">&bull;</td>'
                     f'<td valign="top" style="{cell}">{lab}{txt}</td></tr>')
         brief_html=('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px;">'
                     + "".join(point_row(i,*bp) for i,bp in enumerate(brief_points)) + '</table>')
