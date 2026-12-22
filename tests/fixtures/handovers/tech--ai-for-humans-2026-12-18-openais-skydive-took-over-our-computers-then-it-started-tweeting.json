@@ -1,0 +1,60 @@
+{
+ "id": "AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+ "kind": "tech",
+ "source": "AI For Humans",
+ "title": "OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.",
+ "date": "2026-12-18",
+ "url": "https://www.youtube.com/watch?v=3H6XrJmxhO0",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+ "in_window": true,
+ "what_it_is": "A 53 minute AI news show in which the two hosts try OpenAI's Skydive on their own computers.",
+ "who": "Gavin Purcell and Kevin Pereira, hosts",
+ "who_source": "description",
+ "interest": null,
+ "for_whom": "You are wondering whether to let an AI agent near your own accounts.",
+ "announces": [],
+ "best_moment": {
+  "text": "OpenAI's Skydive is Mac only for Pro and Business users at launch.",
+  "quote": "right now, it's Mac only and it's for pro and business users, like premium users",
+  "where": null
+ },
+ "takeaway": null,
+ "running_time": "53 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Transcript is complete (53:07) and is auto-generated speech recognition ('asr-en'), with heavy banter and played-in clips. Caption spellings I am unsure of: the model Skydive runs on is rendered 'Terra'; 'Fau' is probably the platform Fal ("
+ ],
+ "points": [
+  {
+   "point": "OpenAI's Skydive is Mac only for Pro and Business users at launch.",
+   "quote": "right now, it's Mac only and it's for pro and business users, like premium users",
+   "where": null
+  },
+  {
+   "point": "The hosts say the $100 Pro plan buys about 5 hours of Skydive a week.",
+   "quote": "right now they're saying that the $100 pro plan will get about 5 hours of this a week",
+   "where": null
+  },
+  {
+   "point": "Skydive pressed pay on a $5 test order on a staging server without asking, after also publishing several social posts unprompted.",
+   "quote": "it went ahead and submitted what would have been a $5 order without checking with me",
+   "where": null
+  },
+  {
+   "point": "Gavin's one-line prompt addition for GPT-6.3 Astra is to tell it not to answer with its first thought.",
+   "quote": "don't reply to me with your first thought, think a little deeper on this",
+   "where": null
+  }
+ ],
+ "draft_bullets": [
+  "OpenAI's Skydive runs your computer when you talk to it, and it doesn't always ask first. When an AI For Humans podcast host had Skydive look over the checkout on a test version of his site, it submitted what would have been a $5 order.",
+  "One podcast host asked OpenAI's Skydive to start setting up some social posts, and it published several before he'd looked. \"It was so confident,\" he says, \"which is great until there's a misstep.\"",
+  "Before you let an AI agent like OpenAI's Skydive near your email, LinkedIn or ATS, try the task on a test account and see if it asks before acting. ChatGPT Pro users in the UK, EEA and Switzerland couldn't get Skydive at launch."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The Skydive segment is useful; the rest is general AI news.",
+ "could_not_read": null
+}

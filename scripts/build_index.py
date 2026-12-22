@@ -11,8 +11,12 @@ summary line will still appear in the index (without a summary/tags) and
 are listed at the end so you know which ones to summarise.
 
 Usage:
-    python3 build_index.py            # core library (root)
-    python3 build_index.py agency     # the "agency" collection subfolder
+    python3 scripts/build_index.py              # the podcasts collection
+    python3 scripts/build_index.py tech         # any other collection: tech,
+                                                # newsletters, reports, news, adhoc
+
+The weekly run does not call this directly: scripts/collect_evidence.py rebuilds
+every index after merging the helpers' TSV side files.
 """
 import os, re, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -35,11 +39,30 @@ def load_allowed_tags(root):
     return allowed
 
 
-def main():
-    # Optional first arg: a collection subfolder (e.g. "agency") that has its
-    # own transcripts/, episode_summaries.tsv and INDEX.md. Defaults to the
-    # core library at the project root.
-    root = os.path.join(BASE, sys.argv[1] if len(sys.argv) > 1 else "podcasts")
+def title_of(txt):
+    """The item's title: the first '# ' heading after the summary block. A
+    summarised file starts with the block, not the title, so taking the first
+    line of the file titled every summarised episode "<!--SUMMARY-->"."""
+    body = txt.split("<!--/SUMMARY-->", 1)[-1]
+    m = re.search(r"^# (.+)$", body, re.M)
+    if m:
+        return m.group(1).strip()
+    for line in body.splitlines():          # no heading at all: first real line
+        if line.strip() and not line.strip().startswith("<!--"):
+            return line.lstrip("# ").strip()
+    return ""
+
+
+def build(coll="podcasts", base=None, record=True):
+    """Rebuild one collection's INDEX.md. Returns what it found:
+    {collection, items, missing (files with no index line), blocks, no_block
+    (files with no summary block), warnings}. `base` is the library folder
+    (tests point it at a copy); `record` writes the counts to the run events."""
+    root = os.path.join(base or BASE, coll)
+    if not os.path.isdir(os.path.join(root, "transcripts")):
+        print(f"{coll}: no transcripts folder at {root}, nothing to index.")
+        return {"collection": coll, "items": 0, "missing": [], "blocks": 0, "no_block": [],
+                "warnings": [f"no transcripts folder for {coll}"]}
     summ = {}
     dup_counts = {}
     tsv = os.path.join(root, "episode_summaries.tsv")
@@ -68,7 +91,6 @@ def main():
             dup_counts[rel] = dup_counts.get(rel, 0) + 1
             summ[rel] = (s.strip(), company.strip(), tags.strip())
 
-    coll = sys.argv[1] if len(sys.argv) > 1 else "podcasts"
     titles = {"podcasts": "# Podcast Transcript Index", "agency": "# Agency Transcript Index",
               "newsletters": "# Newsletter Index", "reports": "# Reports Index",
               "adhoc": "# Ad-hoc Library Index"}
@@ -82,12 +104,12 @@ def main():
         d = os.path.join(tdir, pod)
         if not os.path.isdir(d) or pod.startswith("_"):
             continue
-        files = sorted(glob.glob(f"{d}/*.md"))
+        files = sorted(glob.glob(f"{glob.escape(d)}/*.md"))
         out.append(f"## {pod} ({len(files)} episodes)\n")
         rows = []
         for fp in files:
             txt = open(fp, encoding="utf-8").read()
-            title = txt.splitlines()[0].lstrip("# ").strip()
+            title = title_of(txt)
             date = (re.search(r"\*\*Date:\*\* (.*)", txt) or [None, ""])[1].strip()
             url = (re.search(r"\*\*URL:\*\* (.*)", txt) or [None, ""])[1].strip()
             rel = f"{pod}/{os.path.basename(fp)}"
@@ -112,14 +134,16 @@ def main():
     # the written summary inside the transcript itself, and it is what makes the
     # archive searchable by what was actually said. Nothing used to check it, so
     # a run could write every index line, skip every summary, and look healthy.
-    have = 0
+    have, no_block = 0, []
     for pod in sorted(os.listdir(tdir)):
         d = os.path.join(tdir, pod)
         if not os.path.isdir(d) or pod.startswith("_"):
             continue
-        for fp in glob.glob(f"{d}/*.md"):
+        for fp in sorted(glob.glob(f"{glob.escape(d)}/*.md")):
             if "<!--SUMMARY-->" in open(fp, encoding="utf-8").read(4000):
                 have += 1
+            else:
+                no_block.append(f"{pod}/{os.path.basename(fp)}")
     pct = (100 * have // total) if total else 0
     # Summary blocks are for spoken-word transcripts. Newsletters keep the full
     # issue and reports keep their key figures, so they are not expected to have
@@ -137,7 +161,7 @@ def main():
     warnings = []
     actual = {f"{pod}/{os.path.basename(fp)}"
               for pod in os.listdir(tdir) if os.path.isdir(os.path.join(tdir, pod)) and not pod.startswith("_")
-              for fp in glob.glob(os.path.join(tdir, pod, "*.md"))}
+              for fp in glob.glob(os.path.join(glob.escape(os.path.join(tdir, pod)), "*.md"))}
 
     # 1. unknown tags (not declared in this collection's TAXONOMY.md)
     allowed = load_allowed_tags(root)
@@ -170,14 +194,24 @@ def main():
         if len(names) > 1:
             warnings.append(f"near-duplicate folders: {sorted(names)}")
 
-    runlog.record("index", collection=coll, items=total, missing=len(missing),
-                  blocks=have, warnings=warnings)
+    if record:
+        runlog.record("index", collection=coll, items=total, missing=len(missing),
+                      blocks=have, warnings=warnings)
     if warnings:
         print(f"CHECK: {len(warnings)} warning(s):")
         for w in warnings:
             print("  WARN:", w)
     else:
         print("CHECK: clean (tags valid, no duplicate/orphan TSV lines, no near-dup folders).")
+    return {"collection": coll, "items": total, "missing": missing, "blocks": have,
+            "no_block": no_block, "warnings": warnings}
+
+
+def main():
+    if len(sys.argv) > 1 and sys.argv[1].startswith("-"):
+        print(__doc__)
+        return
+    build(sys.argv[1] if len(sys.argv) > 1 else "podcasts")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,362 @@
+#!/usr/bin/env python3
+"""
+Is this session fit to run the weekly job? Step 0 of the run, before any work.
+
+    python3 scripts/preflight.py            check, and on "go" open today's run
+    python3 scripts/preflight.py --check    check only, change nothing
+
+Exit 0: go. Exit 1: stop, with each reason printed (do only the save and the
+report, and put the reasons first in the report).
+
+What stops the run:
+  * this clone does not contain the tip of origin/main (it fetches first), so
+    the run would start from stale state and its save would be refused
+  * digest/template.html differs from digest/template.backup.html
+  * config/sources.yaml or config/config.yaml cannot be read, a show's address
+    is not one the fetcher can turn into a feed, or two sources share a name
+  * a script or a helper brief the run needs is missing
+  * digest/version.txt or digest/featured-log.tsv is missing, or the featured
+    log has fewer rows than the copy on origin/main (it looks wiped)
+  * `gh api` cannot read the site repo, so nothing could be proposed
+
+What is only a warning (printed, logged, and the run goes on):
+  * the TranscriptAPI host does not answer. One request is made to its
+    transcript address with no video named, which cannot return a transcript
+    and so cannot use a credit.
+  * the clone is not on `main`, or has uncommitted changes outside run state
+  * optional tools that are missing (OCR for scanned PDFs, bs4 for the email)
+
+Connectors (Gmail, Slack, Resend) belong to the session, and a script cannot
+see them. The note at the end lists the ones the run expects, for the main
+thread to check against the tools it has been given.
+
+On "go", unless --check is given, it opens the run: it writes _state/run.json
+with today's date and clears what the gather steps of an earlier run left
+behind, so nothing from last week can be taken for this week's:
+  * _state/evidence/tsv/, _state/fetch-summary.json, _state/run-report.json,
+    _state/run-events.jsonl and the optional sweep.json, reports.json and
+    to-grab.md
+  * in _state/evidence/items/, only the handovers that can no longer be used:
+    those whose item a settled edition has featured, or whose item has left
+    the 8 week window. A handover for an item that is still in the window and
+    has not been featured is kept. scripts/collect_evidence.py marks it
+    `"carried": true`, and the editor sees it again without the source being
+    read twice. (The items of an edition still waiting for review keep theirs
+    until its pull request is settled.)
+Running it twice on one day clears nothing the second time. It never touches
+_state/edition.json, _state/review/ or the publish records.
+"""
+
+import argparse
+import datetime
+import glob
+import json
+import os
+import shutil
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import digestlib as dl
+import runlog
+
+SCRIPTS = ["preflight.py", "reconcile.py", "fetch_all.py", "fetch_transcripts.py",
+           "collect_evidence.py", "build_index.py", "quote_check.py", "page_check.py",
+           "shuffle_bullets.py", "build_page.py", "record_edition.py", "run_check.py",
+           "health_report.py", "log_decision.py", "runlog.py", "digestlib.py"]
+BRIEFS = ["digest-reader", "digest-newsletters", "digest-reports", "digest-launches",
+          "digest-news", "digest-editor", "digest-fact-checker", "digest-cold-reader",
+          "digest-standalone-reviewer", "digest-standards-reviewer"]
+GUIDES = ["RUN.md", "GATHER.md", "READING.md", "READER.md", "SELECT.md", "STYLE.md",
+          "PREFERENCES.md", "REVIEW.md", "PUBLISH.md"]
+TRANSCRIPT_PROBE = "https://transcriptapi.com/api/v2/youtube/transcript"
+
+
+def git(root, *args, timeout=60):
+    try:
+        r = subprocess.run(["git", "-C", root] + list(args), capture_output=True, text=True, timeout=timeout)
+        return r.returncode, (r.stdout + r.stderr).strip()
+    except (OSError, subprocess.TimeoutExpired) as e:
+        return 99, str(e)
+
+
+def check_git(root, stops, warns, notes, network):
+    code, _ = git(root, "rev-parse", "--is-inside-work-tree")
+    if code != 0:
+        stops.append("this folder is not a git clone, so the run could not be saved")
+        return
+    if network:
+        code, out = git(root, "fetch", "--quiet", "origin", "main", timeout=120)
+        if code != 0:
+            stops.append("could not fetch origin/main (%s), so there is no telling whether this "
+                         "clone is up to date" % out.splitlines()[-1][:160] if out else "no output")
+            return
+    code, tip = git(root, "rev-parse", "--verify", "--quiet", "origin/main")
+    if code != 0:
+        stops.append("there is no origin/main to compare with")
+        return
+    code, _ = git(root, "merge-base", "--is-ancestor", "origin/main", "HEAD")
+    if code != 0:
+        stops.append("this clone does not contain the tip of origin/main (%s): it is behind, so the "
+                     "run would start from stale state. Start from an up to date main" % tip[:10])
+    _, branch = git(root, "rev-parse", "--abbrev-ref", "HEAD")
+    if branch != "main":
+        notes.append(f"the clone is on branch {branch}, not main; the save still goes to main")
+    _, dirty = git(root, "status", "--porcelain", "--", "scripts", "docs", "config", "digest/template.html",
+                   "digest/template.backup.html", ".claude")
+    if dirty:
+        warns.append("uncommitted changes to code, guides or config in this clone (%d file(s)); "
+                     "the run uses them as they are" % len(dirty.splitlines()))
+
+
+def check_files(root, stops, warns, notes):
+    try:
+        config = dl.load_config(root)
+    except dl.ConfigError as e:
+        stops.append(str(e))
+        config = {}
+    sources = None
+    try:
+        sources = dl.load_sources(root)
+    except dl.ConfigError as e:
+        stops.append(str(e))
+    if sources is not None:
+        import fetch_transcripts as ft
+        shows = dl.shows(sources)
+        if not shows:
+            stops.append("config/sources.yaml lists no podcast or tech shows")
+        seen = set()
+        for s in shows:
+            if not s["name"] or s["name"] in seen:
+                stops.append(f"config/sources.yaml: show name missing or used twice ({s['name']!r})")
+            seen.add(s["name"])
+            if not s["urls"]:
+                stops.append(f"config/sources.yaml: {s['name']} has no url")
+            for u in s["urls"]:
+                try:
+                    ft.feed_url(u)
+                except ft.ListingError as e:
+                    stops.append(f"config/sources.yaml: {s['name']}: {e}")
+            try:
+                ft.resolve_destination(s["destination"])
+            except ft.DestinationError as e:
+                stops.append(f"config/sources.yaml: {s['name']}: {e}")
+            if s["cutoff"] and not (len(s["cutoff"]) == 8 and s["cutoff"].isdigit()):
+                stops.append(f"config/sources.yaml: {s['name']}: cutoff must be YYYYMMDD in quotes")
+        titles = dl.newsletters(sources)
+        if not titles:
+            warns.append("config/sources.yaml lists no newsletters")
+        for t in titles:
+            if not t.get("name") or not (t.get("sender") or t.get("search")):
+                stops.append(f"config/sources.yaml: a newsletter needs a name and a sender ({t.get('name')!r})")
+    site = (config.get("site") or {}) if config else {}
+    if config and not site.get("repo"):
+        stops.append("config/config.yaml: site.repo is missing")
+
+    digest = (config.get("digest") or {}) if config else {}
+    tpl = os.path.join(root, digest.get("template", "digest/template.html"))
+    bak = os.path.join(root, digest.get("template_backup", "digest/template.backup.html"))
+    try:
+        if open(tpl, "rb").read() != open(bak, "rb").read():
+            stops.append("the template is not intact: digest/template.html and its backup differ "
+                         "(docs/FIXES.md says how to tell which is right)")
+    except OSError as e:
+        stops.append(f"the template or its backup cannot be read ({e})")
+
+    for name in SCRIPTS:
+        if not os.path.isfile(os.path.join(root, "scripts", name)):
+            stops.append(f"scripts/{name} is missing")
+    for name in BRIEFS:
+        if not os.path.isfile(os.path.join(root, ".claude", "agents", name + ".md")):
+            stops.append(f"the helper brief .claude/agents/{name}.md is missing")
+    for name in GUIDES:
+        if not os.path.isfile(os.path.join(root, "docs", name)):
+            stops.append(f"docs/{name} is missing")
+
+    try:
+        int(open(os.path.join(root, "digest", "version.txt"), encoding="utf-8").read().strip())
+    except (OSError, ValueError):
+        stops.append("digest/version.txt is missing or is not a number")
+    rows = dl.read_featured_log(root)
+    if not rows:
+        stops.append("digest/featured-log.tsv is missing or empty: nothing would stop items repeating")
+    else:
+        code, text = git(root, "show", "origin/main:digest/featured-log.tsv")
+        if code == 0:
+            committed = sum(1 for l in text.splitlines() if l.strip() and not l.startswith("#")
+                            and dl.parse_date(l.split("\t")[0]))
+            if len(rows) < committed:
+                stops.append(f"digest/featured-log.tsv has {len(rows)} rows here and {committed} on "
+                             f"origin/main: it looks wiped or cut. Restore it before anything is selected")
+    return site
+
+
+def check_site(site, stops):
+    repo = site.get("repo")
+    if not repo:
+        return
+    if not shutil.which("gh"):
+        stops.append("the gh command is not installed, so the site repo cannot be read or proposed to")
+        return
+    try:
+        r = subprocess.run(["gh", "api", f"repos/{repo}", "--jq", ".full_name"],
+                           capture_output=True, text=True, timeout=45)
+        if r.returncode != 0 or repo.lower() not in r.stdout.lower():
+            stops.append(f"gh api cannot read the site repo {repo}: "
+                         f"{(r.stderr or r.stdout).strip().splitlines()[-1][:160] if (r.stderr or r.stdout).strip() else 'no answer'}")
+    except (OSError, subprocess.TimeoutExpired) as e:
+        stops.append(f"gh api did not answer for the site repo {repo} ({e})")
+
+
+def check_transcripts(warns, notes):
+    """One request with no video named. Any answer from the service, even a
+    refusal of the empty request, shows the host is reachable."""
+    try:
+        req = urllib.request.Request(TRANSCRIPT_PROBE, headers={"User-Agent": "TheRecLab-digest/1.0 (preflight)"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            notes.append(f"TranscriptAPI answered (HTTP {r.status})")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 402, 403, 407):
+            warns.append(f"TranscriptAPI answered HTTP {e.code} to an empty request. If every episode "
+                         f"fails the same way, the key is missing or the plan has run out (docs/FIXES.md)")
+        elif e.code >= 500:
+            warns.append(f"TranscriptAPI answered HTTP {e.code}: the service is having trouble; "
+                         f"episodes that fail are tried again next week")
+        else:
+            notes.append(f"TranscriptAPI answered (HTTP {e.code} to an empty request, as expected)")
+    except Exception as e:
+        warns.append(f"TranscriptAPI did not answer ({type(e).__name__}: {str(e)[:100]}): no new "
+                     f"episodes can be fetched if this holds; the rest of the run goes on")
+
+
+def optional_tools(notes):
+    missing = [t for t in ("pdftoppm", "tesseract") if not shutil.which(t)]
+    if missing:
+        notes.append("optional tools not installed: " + ", ".join(missing)
+                     + " (a scanned report PDF will be a recorded gap)")
+    try:
+        import bs4  # noqa: F401
+    except ImportError:
+        notes.append("the bs4 module is not installed (only scripts/build_email.py needs it, "
+                     "in a send session)")
+    notes.append("connectors are not visible to a script. The run expects: Gmail (to read "
+                 "newsletters and to email the report to Jamie), Slack (to send the report), and "
+                 "web fetch and search (reports, launches, news). Resend is optional (two "
+                 "read-only tools, for delivery figures). If the session lacks Gmail or Slack, "
+                 "log it and say so first in the report")
+
+
+def open_run(root, today):
+    """Start today's run: clear what an earlier run's gather steps left, then
+    write _state/run.json. Returns the list of things cleared."""
+    state = os.path.join(root, "_state")
+    os.makedirs(state, exist_ok=True)
+    run = dl.read_run(root)
+    iso = today.isoformat()
+    cleared, kept = [], 0
+    if run.get("run_date") != iso:
+        import collect_evidence as ce
+        for rel, _, why in ce.clear_leftovers(root, today, dl.window_days(root)):
+            cleared.append(f"{rel} ({why})")
+        kept = len(glob.glob(os.path.join(state, "evidence", "items", "*.json")))
+        for path in glob.glob(os.path.join(state, "evidence", "tsv", "*.tsv")):
+            os.remove(path)
+            cleared.append(os.path.relpath(path, root))
+        for name in ("fetch-summary.json", "run-report.json", "evidence/sweep.json", "evidence/reports.json"):
+            path = os.path.join(state, name)
+            if not os.path.exists(path):
+                continue
+            try:
+                same_day = json.load(open(path, encoding="utf-8")).get("date") == iso
+            except (OSError, ValueError, AttributeError):
+                same_day = False
+            if not same_day:
+                os.remove(path)
+                cleared.append(os.path.relpath(path, root))
+        for name in ("to-grab.md",):
+            path = os.path.join(state, name)
+            if os.path.exists(path):
+                os.remove(path)
+                cleared.append(os.path.relpath(path, root))
+        events = os.path.join(state, "run-events.jsonl")
+        if os.path.exists(events) and os.path.getsize(events):
+            open(events, "w").close()
+            cleared.append("_state/run-events.jsonl (emptied)")
+        _, head = git(root, "rev-parse", "HEAD")
+        run = {"run_date": iso, "edition_date": dl.monday_for(today).isoformat(),
+               "opened_at": datetime.datetime.now().isoformat(timespec="seconds"),
+               "head": head if len(head) == 40 else None, "handovers_carried": kept}
+        with open(os.path.join(state, "run.json"), "w", encoding="utf-8") as f:
+            json.dump(run, f, indent=1)
+            f.write("\n")
+    for sub in ("evidence/items", "evidence/tsv"):
+        os.makedirs(os.path.join(state, sub), exist_ok=True)
+    return cleared, run
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--check", action="store_true", help="check only: do not open the run or clear anything")
+    ap.add_argument("--offline", action="store_true",
+                    help="skip everything that needs the network or git (tests)")
+    ap.add_argument("--date", default=None, help="override today, YYYY-MM-DD (tests)")
+    ap.add_argument("--root", default=dl.ROOT, help="repo root (tests)")
+    a = ap.parse_args()
+    today = dl.today(a.date)
+    stops, warns, notes = [], [], []
+    real = os.path.realpath(a.root) == os.path.realpath(dl.ROOT)
+
+    if not a.offline:
+        check_git(a.root, stops, warns, notes, network=True)
+    site = check_files(a.root, stops, warns, notes)
+    if not a.offline:
+        check_site(site, stops)
+        check_transcripts(warns, notes)
+    else:
+        notes.append("offline: the git, site repo and TranscriptAPI checks were skipped")
+    optional_tools(notes)
+
+    go = not stops
+    cleared, run = [], {}
+    if go and not a.check:
+        cleared, run = open_run(a.root, today)
+    if real and not a.check:
+        runlog.record("preflight", outcome="go" if go else "stop", stops=stops, warnings=warns)
+        for s in stops:
+            dl.log_row("preflight", s, severity="blocked", phase="0 preflight", date=today.isoformat(), root=a.root)
+        for w in warns:
+            dl.log_row("preflight", w, severity="degraded", phase="0 preflight", date=today.isoformat(), root=a.root)
+
+    edition = dl.monday_for(today)
+    print(f"Preflight for the run of {today.isoformat()} "
+          f"(edition date {dl.ordinal_date(edition)}; window from "
+          f"{(today - datetime.timedelta(days=dl.window_days(a.root))).isoformat()} to {today.isoformat()}).")
+    for s in stops:
+        print(f"  STOP: {s}")
+    for w in warns:
+        print(f"  warning: {w}")
+    for n in notes:
+        print(f"  note: {n}")
+    if go and not a.check:
+        if cleared:
+            print(f"  opened today's run and cleared {len(cleared)} file(s) left by earlier runs:")
+            for c in cleared[:12]:
+                print(f"    {c}")
+            if len(cleared) > 12:
+                print(f"    and {len(cleared) - 12} more")
+        else:
+            print(f"  today's run is open (opened at {run.get('opened_at')}); nothing to clear")
+        if run.get("handovers_carried"):
+            print(f"  {run['handovers_carried']} handover(s) from earlier weeks are kept: their items are still "
+                  f"in the window and have not been featured. Do not read those sources again")
+    if go:
+        print("GO." + (" Warnings above go first in the report." if warns else ""))
+        sys.exit(0)
+    print(f"STOP: {len(stops)} reason(s) above. Do only the save and the report, with these reasons first.")
+    sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -15,7 +15,7 @@ figure; only record what the source states.
 - **URL:** <canonical report URL>
 - **Fetched:** <YYYY-MM-DD>
 - **Sample:** <sample size / dataset, e.g. "109M applications across 247k jobs at 1,200+ startups">
-- **Extraction:** <full | partial — say why if partial, e.g. "summary page only; PDF gated">
+- **Extraction:** <complete | partial — say why if partial, e.g. "summary page only; PDF gated">
 
 ## Key figures
 - <one stat per line, with the number, quoted faithfully from the report>
@@ -28,8 +28,8 @@ capture as much as the source allows.>
 ```
 
 ## Extraction rules
-- Aim for the FULL text. Try mcp__workspace__web_fetch first; on a 403 or a
-  JS-only shell, use the Claude-in-Chrome tools (navigate + get_page_text). For
+- Aim for the FULL text. Fetch the page; never use a browser. A 403 or a
+  JS-only shell is a gap, handled by the fallback below. For
   a PDF, download it and extract with the pdf skill.
 - FALLBACK: if the full report cannot be reached (e.g. the real PDF is gated and
   only a summary/landing page is accessible), store the best text you can get,

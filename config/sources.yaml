@@ -5,8 +5,8 @@
 # means library/podcasts/transcripts.
 #
 # Facts only. No verbs. This file says WHAT we look at, never what to do with
-# it. If a line tells you to do something, it belongs in REFRESH.md,
-# SELECTION.md or STYLE.md instead.
+# it. If a line tells you to do something, it belongs in docs/GATHER.md,
+# docs/SELECT.md or docs/STYLE.md instead.
 #
 # YouTube URLs must be the /channel/<UC id>/videos, /playlist?list=<id> or
 # /user/<name>/videos form. The fetcher turns them into the channel's RSS feed,
@@ -166,7 +166,7 @@ newsletters:
 
 # ---------------------------------------------------------------------------
 # PRODUCT LAUNCH VENDORS
-# tier: a is favoured over b. What that means in practice is in SELECTION.md.
+# tier: a is favoured over b. What that means in practice is in docs/SELECT.md.
 # type: rss is cleaner than page where both exist.
 # search: no usable feed or page, so found by search instead.
 # ---------------------------------------------------------------------------
@@ -240,7 +240,7 @@ launches:
   - name: Pin
     tier: a
     # blog.pin.com 404s and its backup served a stale 2024 cache. Verified
-    # 11 Sep 2026: the live blog is www.pin.com/blog, which has no RSS feed and
+    # 11 Sep 2026: the working blog is www.pin.com/blog, which has no RSS feed and
     # is a general content hub, not a product-updates listing. Pointed at the
     # page that demonstrably works. NEEDS A FIX: find Pin's actual
     # product-updates section, do not guess a category URL.

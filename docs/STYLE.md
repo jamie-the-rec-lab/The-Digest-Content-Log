@@ -1,436 +1,146 @@
 # STYLE: how the digest is written
 
-This file is the single source of truth for the words. If anything else
-disagrees with it, including the comment at the top of the template, this file
-wins.
+This guide owns every word on the page. `docs/SELECT.md` decides which items go in, `docs/READER.md` who reads them. The page is built by script from `_state/edition.json`, so nothing here is about layout. Examples marked "rewrite" are from the Version 14 rewrite Jamie chose as the standard on 22 December 2026. The rest are from published editions.
 
-It covers HOW things are written. Which items get picked is `SELECTION.md`.
-How the page is built and published is `PUBLISH.md`.
-
----
+**The standard** is Jamie's, quoted in full in `docs/READER.md`: an entry lets a recruiter see what they would learn and decide to open it, and hands over something to use where the source has it. "Written with human love" means careful with the reader's time, a person in it, and exact.
 
 ## 1. Voice
 
-Write like a sharp, warm colleague. Not a model, not a thought leader.
+Write like a sharp, warm colleague telling one recruiter about something they have just read or heard. If you would not say a line out loud, rewrite it. The habits are listed under "Voice" in `docs/READER.md`. On the page they look like this:
 
-**Banned words.** These are the giveaways that AI wrote it:
-delve, leverage, harness, landscape, dive deep, seamless, unlock, empower,
-robust, crucial, pivotal, realm, tapestry, testament, navigate, foster, and
-filler like "it's worth noting".
+- "You", with contractions. No sentence over 30 words.
+- The pain as they would say it: "if you can't find good recruiters", not "a shortage of TA talent".
+- Their word for a thing only where the source plainly means the same thing.
+- Jargon in plain words: "the UK data regulator". Recruiting terms (ATS, req, sourcing) need no gloss. Engineering terms (API, webhook, schema) do.
+- A comparison only when it is the source's own.
 
-**Banned tics.** These creep in even when the banned words are gone:
-"quietly", "leans into", "a reckoning", "stacking up", "hollowing out", "a rare
-bit of", and the "not X, but Y" seesaw.
+<!-- BANNED-LIST: scripts/page_check.py reads the entries between these two markers, one between each comma -->
+**Banned words:** delve, leverage, harness, landscape, dive deep, seamless, unlock, empower, robust, crucial, pivotal, realm, tapestry, testament, navigate, foster, it's worth noting
 
-**Banned shapes.** The giveaways are often structural rather than vocabulary,
-and these four are the ones that show up in a digest:
+**Banned tics:** quietly, leans into, a reckoning, stacking up, hollowing out, a rare bit of
 
-- **The rule of three.** "Practical, useful and actionable." Three adjectives
-  where one would do. Pick the one that carries meaning and cut the others.
-- **The closing summary sentence.** A final line that restates the paragraph
-  without adding anything. Delete it. The bullet ends on its last real point.
-- **Vague attribution.** "Industry reports suggest", "experts say", "research
-  shows". Name the report, the person or the number, or drop the claim.
-- **Importance claiming.** "Marks a significant shift", "a major development".
-  Show why it matters instead of asserting that it does.
+**Vendor adjectives:** powerful new, revolutionary, game-changing, next-generation, supercharge, cutting-edge
+<!-- /BANNED-LIST -->
 
-**If a phrase sounds like AI wrote it, rewrite it plainer.** Say it the way you
-would say it out loud to a smart colleague.
+**Banned shapes:**
 
-**Reference:** Wikipedia's AI Cleanup team maintain a thorough list at
-https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing. Worth reading when
-refreshing the lists above. Do NOT have the weekly job fetch it: it runs to
-about 15,000 words and most of it is about encyclopedia articles.
+- The "not X, but Y" seesaw.
+- The rule of three ("practical, useful and actionable").
+- The closing sentence that restates what was just said.
+- Vague attribution ("experts say", "research shows"). Name who, or drop the claim.
+- Importance claiming ("marks a significant shift").
+- The stock tail ("worth a look if", "free to read").
+- The caveat that only protects us ("That is one anecdote, with no wider data behind it"). Keep one that changes how to take the line, in a few words ("says a working paper").
 
-**British English.** Spelling throughout. But avoid UK-only shorthand that will
-not travel, because the list is UK, US and Europe. See `READER.md`.
+Never an em dash or an en dash: use a comma, or restructure.
 
-**Never an em dash or an en dash.** Use a comma, or restructure the sentence.
-The only exception is the page title in the head, which keeps its dash.
+## 2. The entry
 
-**Write for a recruiting professional, not an engineer.** That is the line, and
-it is about which vocabulary the reader already owns.
+An entry is a title, an optional who line, an optional meta line, then one to three plain bullets. No labels ("Try this:") and no paragraph.
 
-- **Recruiting language needs no explanation.** ATS, CRM, req, sourcing, silver
-  medallist, time to hire, boolean, TA ops. They live in this world. Do not
-  talk down to them.
-- **AI language that has crossed over is fine too.** Prompt, agent, model,
-  automation, workflow, MCP. They have been using these tools for a while.
-- **Engineering language is where it breaks.** API, endpoint, webhook, repo,
-  vector database, RAG, fine-tuning, inference, deployment, schema. If a word
-  belongs to someone who writes code for a living, either say the same thing in
-  plain English or explain it in one clause.
+- **Bullet 1 says what this piece is and why you would care**: who is talking and why they would know, what it is about, what you will come away with, by name.
+- **Bullet 2 is the best specific**: a number with its market, a method, a scene, or a line in the speaker's exact words.
+- **Bullet 3 is something to use this week**, only when the handover's `takeaway` is not null. It is a natural sentence to "you": "Before your next role opens, ask everyone on the interview panel what matters most in it."
 
-> BAD: "Hit the Greenhouse API from a webhook to sync your scorecards."
-> GOOD: "Connect it to Greenhouse so scorecards sync across on their own."
+A bullet is one or two sentences, 45 words at most. In a two-bullet entry the second is whichever is stronger, the specific or the thing to use.
 
-The test is not "is this word technical", it is "would a recruiter use this word
-in a meeting".
+> BAD bullet 1 (rewrite): 52 words of Eitan Sheer's back story before saying what the episode is.
+> FIX: "The recruiters Eitan Sheer messaged wanted fully remote and something like a 50k sign-on bonus, so he trained new graduates instead. In this episode he explains how he finds them, interviews them and runs their first two weeks."
 
----
+**Say what is inside. Never hint.** "Three buckets" is a hint. "Build it, buy it, or never touch it" tells you. If the piece announces its contents (seven trends, six predictions), give the count and name at least two of them in the entry.
 
-## 2. The bullets
+> GOOD (rewrite): "House of Visionaries posts two talent leaders some voting paddles and makes them vote on six predictions for recruiting in 2030. Both think LinkedIn will have lost its place as recruiters' number one tool."
 
-This is the value of the digest. Everything else is packaging.
+**Every bullet stands alone.** Cover everything but one bullet: no title, no who line, no other bullet. Can a recruiter tell who or what it is about?
 
-**Three bullets per item by default.** Aim for exactly three. Drop to two only
-when the source genuinely cannot support a third real, distinct insight. Never
-pad and never invent to reach three.
+> BAD (Jamie rejected it): "Nobody goes near a candidate for the first two weeks."
+> GOOD (rewrite): "New recruiters at Applied Intuition's graduate academy didn't go near a candidate for their first two weeks."
 
-A grouped vendor launch block is the exception: one bullet per release.
+How to pass without sounding like a wire report:
 
-Every bullet carries an actual practical insight. A specific tactic, a number, a
-framework, a named tool, or a sharp claim the reader could act on or quote. Not
-a description of what the episode was about.
+- **Name the subject once in each bullet, in its plainest form**: the full name the first time in the entry, the surname after that, a show or newsletter by the name readers see. "He", "she", "it" or "they" may then point back inside that bullet. A named person is enough: do not say again who they are.
+- **The subject need not be the speaker.** Make it the academy, the finding, the tool or the reader, and the bullets stop reading "X says, X adds, X argues". Role and company sit in the who line, and at most once in the bullets.
+- **Advice to "you"** names what it is about ("a one-way interview", not "it"). The source's own advice needs no "he says". A fact, figure or opinion always carries its owner inside the bullet.
+- **A company, product, body or law** gets two or three plain words from the source when the sentence does not already show what kind of thing it is: "one platform, Flowmingo".
+- **"The show", "the issue", "this episode"** only after the bullet has named it.
+- **Never invent a description to avoid repeating a name.**
 
-### The bullets are a way in, not a replacement
+> BAD (rewrite): "Applied Intuition's former head of talent once argued with one for about 15 minutes".
+> FIX: "Sheer once argued with a candidate for about 15 minutes over whether a place in Berkeley sells pizza or flatbread."
 
-Three bullets should do two things at once: give the reader something usable
-without leaving the page, and leave them able to decide whether the source itself
-is worth their time. See `READER.md`.
+**No two entries open alike.** A device that works once ("that's only half the story", "everyone else can skip this one", opening on a question) is used once a page.
 
-Give the sharpest thing in the piece, and make it clear that this is the KIND of
-thing behind the link. The reader should finish an item knowing what they would
-be clicking into and roughly what more is there.
+**Size.** `docs/SELECT.md` gives each item a size. Lead: up to three bullets, about 110 words. Standard: two bullets, about 70 words. Brief: one bullet of 30 to 50 words. Nothing is padded to three. What else is in an issue goes in a clause, and only when it is a reason to open.
 
-Two ways to get this wrong:
+> BAD (rewrite, a third bullet that could go with no loss): "If you're after a RecOps job, the RecOps Roundup newsletter lists openings at Mistral, Gong and Anduril."
 
-- **Over-summarised.** The bullets say everything the source says, so there is no
-  reason to click. Usually a sign the item was thin and should not have run.
-- **Under-sold.** The bullets are so compressed the reader cannot tell what they
-  would get. They skip something good.
+### Bullet 1 by kind
 
-**This is not permission to hold detail back.** Rule 2 below still stands: no
-teasing. A vague bullet is not a snippet, it is just a worse bullet. The way to
-make someone click is a bullet so specific they want the rest, never one so
-guarded they have to click to find out what you meant.
+- **Podcast interview:** the guest's problem and what they did about it.
+- **Panel, recap or long show:** the format, and what it announces by name. Then the best part by timecode, never a summary of 100 minutes.
+- **Newsletter:** what the lead piece argues or found, and whose it is. If the reader cannot open the issue, the bullets carry the substance.
+- **Report:** what changed, in words, then the figure that proves it, with its market and what it is compared with. For a regular market figure: the figure, which part moved, who it matters to.
+- **Launch:** what you can now do.
+- **News and regulation:** who it applies to, then the date and what they would have to do, attributed. Never state the law on our own authority.
+- **Tech episode:** what they tried and what happened, then what a recruiter would do differently.
 
-### The seven hard rules
+### The who line and the meta line
 
-**1. Lead with the specific.** Open on the number, the named tool or the tactic.
-No wind-up clause.
+**Who line** (optional): who is talking, and their stake, from the handover's `who` and `interest`. One guest: `Name · Title @ Company`. A panel or hosts only, said as such: "Hung Lee and five guests". A stake, said plainly: "His own product sponsors the issue", "vendor survey". A report's evidence: "Survey with YouGov in eight countries". A launch: who can get it. A name found only in captions is never used: say the firm, or "one panellist". Nothing true to say: null.
 
-> BAD: "Zapier's framework for assessing AI fluency."
-> GOOD: "Zapier tests whether candidates reach for AI unprompted in a live task,
-> because asking 'how would you use AI here?' is too easy to fake."
+**Meta line** (optional): the handover's `running_time` and `where_to_start` ("36 min, how he interviews starts at 11:44"). Never a reading time, or the publication's own claim about its length. One case is required: when the link does not open the piece itself, the meta line says so ("Email only, so the link opens his sign-up page").
 
-**2. No teasing.** Name the payload or drop the bullet.
+## 3. The opening
 
-> BAD: "The research names the two areas where TA teams most consistently
-> struggle before adding AI."
-> GOOD: "The two things teams botch most are intake alignment and structured
-> scoring, so fix those before adding AI."
+"This week in the world of recruiting" is what a recruiter should know even if they open nothing. Write it last, in 70 to 130 words.
 
-**3. Be as specific as the source allows.** Use the real figure or named tool
-when there is one. A bullet with no number can still stay if it carries a real
-specific insight. Do not drop a bullet just for lacking a stat.
+- **Lead sentence**, optional: the week's thread, as a question or claim a recruiter would repeat, with no figures, and only when three or more items honestly share it. GOOD (rewrite): "Last digest before Christmas, and one question keeps coming up: could you tell a rejected candidate why you said no?"
+- **Up to three points.** Each is a bold first sentence that makes a claim, then one or two sentences on what happened and why a recruiter should care or what to do. Each names its item.
+- **AI point**, optional and last, opening "And in the world of AI,". The test: would this still be a story if no recruiter ever used it? A story about a recruiting team is a point above.
 
-> BAD: "How AI agents change sourcing, nurture and pipeline."
-> GOOD: "Talent CRMs now re-engage your past silver medallists automatically,
-> instead of sitting there waiting to be searched."
+> BAD (Version 14 as published, a label and a figure with no reason to care): "**Early careers:** Only 18% of UK jobseekers aged 18 to 24 are confident they could find a new job within the next month".
+> GOOD (rewrite): "**UK candidates must be able to challenge an AI's no.** Using AI to rank applicants can count as a decision in itself, says the UK data regulator's final guidance, so "a human makes the final decision" may not cover you."
 
-**4. One idea per bullet.** If you are joining two thoughts with "and" or
-"plus", split them or drop the weaker one.
+- **Choose** what one recruiter would bring up with another this week. A regular market figure only when it has turned, and never a figure the last three editions led on.
+- **A date to act on goes first**, and only if it is still ahead four days after the run date (the email goes out after Jamie's review).
+- **At most one point ends in advice.**
+- **A figure appears in its entry and at most once more on the page**, so never in both the opening and a pick.
+- **Over 130 words: drop the weakest point.** Never trim every point evenly.
 
-> BAD (40 words, three ideas): "'Selfish software' means building for the
-> problems you touch daily, and Nguyen built a recruiting-benchmark MCP solo
-> plus an enriched, searchable map of his own network that he queries to win
-> exec debates."
-> GOOD (split, one idea each): "Nguyen built his own recruiting benchmark tool
-> solo, for the problems he hits every day." / "He turned his contacts into a
-> searchable database he queries to win exec debates with data."
+## 4. The picks
 
-**5. Keep it short and plain.** 15 to 35 words. Read-aloud test: if you would
-run out of breath saying it, it is two bullets.
+"Standout content from this week": up to three, labelled Listen, Read and Try in that order. `docs/SELECT.md` chooses them.
 
-**6. No ambiguity.** A first-time reader must never guess what a word points to.
-Replace vague pronouns with the actual noun.
+Each is 25 to 50 words. It says why to open this one and who it is for, and adds something its entry does not say: how it opens, what the host said about it, what you walk away with. Listen says how long the episode is.
 
-> BAD: "Nguyen built a benchmark tool and a map of his network, then queries
-> them to win exec debates." (queries which one? how?)
-> GOOD: "Nguyen built a searchable database of his own contacts, and searches it
-> for evidence to win exec debates."
+> GOOD (rewrite, Listen): "If you can't find good recruiters, grow your own. Eitan Sheer trained five graduates as recruiters, expecting one to stick, and all five are still doing it. The episode's 36 minutes long."
+> BAD (rewrite, Read): "The issue only went out by email, so the best of it is below." A pick must open the piece itself. Choose another or drop the pick.
 
-**7. Every bullet works on a blank page.** Imagine the bullet written on its own,
-with nothing around it. No title, no guest line, no other bullets, no digest.
-Read as a single sentence, does it still make complete sense?
+## 5. Numbers
 
-That is the bar. It means naming the subject rather than pointing at it, and
-saying the whole thought rather than half of it.
+Cite a number as the source gives it. Never convert, recalculate or round it: "more than two thirds (69%)" is 69%, never "two thirds".
 
-> BAD: "He also warns the same approach falls apart once you pass 50 hires a
-> year." (who? which approach?)
-> GOOD: "Structured scorecards fall apart past about 50 hires a year, so build
-> for the volume you will have, not the one you have now."
+- **Say what a number means, then give the number.** GOOD (rewrite): "Young UK jobseekers used to be the hopeful ones, surer than the country as a whole of finding a job within a month. Now only 18% of them are confident". BAD (Version 14 as published): "Only 18% of active UK jobseekers aged 18 to 24 are confident".
+- **Name the market** in every bullet, point or pick that carries a market figure: "UK vacancies", "38% of US candidates".
+- **Say whose number it is** when that changes how to read it: a vendor's own data, a survey with no sample size, a working paper.
+- **Use the speaker's own gloss of a statistic**: "no link between", not "a correlation of negative .02".
+- **Percentages, money and any figure of 10 or more go in digits**, as the source has them, so the quote check can find them.
+- **A hedge travels with its number**: "about 15 minutes".
+- **A quote is exact**, copied from the source text, never from a summary block, a description or memory. If the exact words are clumsy, paraphrase without quote marks.
 
-> BAD: "This is why most teams get it wrong."
-> GOOD: "Most teams write the job advert before agreeing what good looks like,
-> which is why the shortlist argument happens at offer stage."
+## 6. Launches are not press releases
 
-No bullet opens with "he also", "this means", or "the second point is". If a
-bullet needs the one above it to make sense, the two are really one thought and
-should be rewritten as one bullet, or the weaker one dropped.
+Say what the thing does and who can get it, in plain words. Never the vendor's adjectives (the banned list has them). A vendor's figure is the vendor's. A beta is a beta, and "coming soon" is not released. If you cannot tell from the announcement what a release does, leave it out.
 
-### Numbers
+## 7. Where errors come from
 
-**Cite the source's number as the source gives it. Never convert it, never
-recalculate it, never round it into something the source did not say.**
+The quoted facts in a handover are almost always right. Errors arrive while they are polished into copy, and none shows on a reread: a cause nobody stated ("which is the main reason"), a number tightened, a flourish ("the first serious route"), a plan written as done, a promise the piece does not keep ("he explains how", for twenty seconds of talk).
 
-If a UK report says £45,000, write £45,000. If a US survey says $60,000, write
-$60,000. Two items in the same issue can carry different currencies and that is
-correct, because each is reporting its own market. A converted figure is a
-figure the source never published, and it cannot be fact-checked.
+When a sentence needs one more clause to land, that clause is where the error will be. Check it against the source or cut it. `docs/REVIEW.md` lists every kind with its standard fix.
 
-The same applies to percentages, time periods and sample sizes. Use what the
-source says. If it says "down for a 45th consecutive month", do not turn that
-into "nearly four years".
+## 8. Titles, names and what the script fills in
 
-Always name the market the number belongs to. See `READER.md`.
-
-### Launches are not press releases
-
-Launch bullets come from the vendor's own release notes, which are written to
-sell. Rewrite them lightly and their sales language comes with it.
-
-**Say what the thing actually does and who it helps, in plain words. Never the
-vendor's adjectives.** Powerful, seamless, revolutionary, game-changing,
-next-generation, supercharged and cutting-edge do not appear in the digest.
-
-> THEIRS: "Ashby unveils powerful new AI-driven scorecard capabilities to
-> supercharge your interview process."
-> OURS: "Ashby now drafts the interview scorecard from the job intake, so the
-> questions match what you agreed with the hiring manager."
-
-If you cannot work out what a release actually does from its announcement, that
-is a reason to leave it out, not a reason to repeat the vendor's description of
-it.
-
-### Do not repeat a framing
-
-Across the whole issue, no two items should open the same way or lean on the
-same phrase. If three items touch AI in interviews, they get three different
-angles, not three variations of the same sentence.
-
-Read the finished bullets top to bottom before publishing. If a phrase or a
-sentence shape appears twice, rewrite one of them. This is what makes an issue
-feel written rather than assembled.
-
-### Where the errors actually come from
-
-Worth knowing before writing a single bullet. On 27 August a full digest was
-fact-checked and came back with 16 mismatches across 17 items. The helpers'
-quote-backed facts were accurate. **Every error was introduced while polishing
-those facts into bullets.**
-
-Three patterns, all of which read perfectly well:
-
-- **Invented causation.** "Half of hires come through referrals, which is the
-  main reason a small team can absorb 20 hires a week." Nobody said the second
-  half.
-- **A number tightened until it broke.** "Filled within a week", when the source
-  said within a week of a two month target.
-- **An editorial flourish.** "The first serious route to asking your ATS
-  questions in plain English." Nobody said "first".
-
-None of these would be caught by rereading. Only checking against the source
-finds them. So when a bullet feels like it needs one more clause to land, that
-clause is exactly where the error will be.
-
-### Never
-
-Never invent a statistic, a tactic or a claim. If the source does not support
-it, it does not go in. Everything is checked against the source before
-publishing.
-
----
-
-## 3. This week in the world of recruiting
-
-A short preview that sits above the standouts, roughly 50 to 110 words, under
-the label "This week in the world of recruiting".
-
-**What it is:** a taste of the TOPICS this week, written to make someone want to
-read on. It is not a list of the standouts and not a headline-by-headline
-recap. Group several items under one theme where they share one.
-
-**The shape is fixed: recruiting first, general AI last.**
-
-Everything with a recruiting angle goes first, grouped together, in two or three
-sentences. The hiring market, what is changing for recruiters, what the reports
-say, what the newsletters are arguing about, **and any AI story whose subject is
-a recruiting team**.
-
-That exception is narrow on purpose. It covers stories about recruiters doing
-something: SpaceX's head of recruiting running a sourcing agent is a recruiting
-story, because the story is about a recruiting team. It does NOT cover a general
-AI release that a recruiter could point at. A new model that can drive software
-is a general AI story even when one of its example tasks is updating a CRM, and
-it belongs in the closing sentence.
-
-The test: **would this still be a story if no recruiter ever used it?** If yes,
-it is general AI. If the recruiting team IS the story, it goes up top. Read the
-exception any wider and everything qualifies, the closing sentence never has
-anything left in it, and the split stops meaning anything.
-
-Then ONE closing sentence for the AI that has NO recruiting angle at all,
-opening "And in the world of AI, ". General model releases, how other companies
-are building with AI, the tech shows' non-hiring material.
-
-**The AI sentence is its own paragraph** (Jamie's call, 22 November 2026). On the
-page it is a second `<p class="brief-text">` straight after the recruiting
-paragraph, never the tail of the first one. The template shows the two lines,
-`scripts/final_check.py` flags it if they are merged, and `build_email.py` carries
-both paragraphs into the email.
-
-**The split is by SUBJECT, not by section.** This is the part that is easy to get
-wrong. An item can sit in Section 4 and still belong in the recruiting sentences,
-because the sections sort content by type and the preview sorts it by what the
-reader cares about. Ask "is this about hiring, recruiters or talent teams?" and
-let the answer decide, no matter which section the item ended up in.
-
-If the closing sentence would only repeat a recruiting point in AI clothing,
-drop it.
-
-> UK permanent hiring rose for the first time since 2022, only just. Entry level
-> hiring bars are jumping a step, now junior staff must judge AI output the way a
-> manager once judged a task, and a polished CV stops proving much once every
-> application is AI-assisted. Camunda's five minute recruiting kickoff and
-> SpaceX's always-on sourcing agent show what real workflow builds look like.
->
-> And in the world of AI, OpenAI's new GPT-6 Astra can now fill in forms and update
-> records for you, while Stripe runs an in-house AI assistant for 10,000 staff a
-> week on a team of under ten.
-
-Note where the two AI-side items landed. SpaceX went up top, because the story is
-a recruiting team running a sourcing agent. GPT-6 Astra stayed in the closing
-sentence, because a model launch is a model launch whoever ends up using it, and
-the CRM angle is a use case rather than the subject. Both sit in Section 4 of the
-digest itself. The section and the sentence are answering different questions.
-
-If a week has no non-recruiting AI material at all, drop the closing sentence
-rather than padding it. If a week has nothing but AI material, the preview has
-not earned its place: see "Earn it or drop it" below.
-
-**Every point must stand alone.** Each thing it names has to make sense on its
-own, without reading the rest of the digest to decode it.
-
-> BAD: "Brussels pushing back its AI hiring deadline." (deadline for what?)
-> GOOD: "the EU delaying its new rules for AI in hiring"
-
-**Name things.** The concrete noun beats the vague umbrella. Name the actual
-tools, the actual skills, what the data actually shows.
-
-> BAD: "fresh jobs data, new tools that plug your ATS into AI"
-> GOOD: "UK permanent hiring steadying after a 45 month decline while US
-> openings run ahead of hires, and new releases from Greenhouse and Juicebox
-> that plug your recruiting tools into ChatGPT and Claude"
-
-**Grounded, never invented.** Every topic it names must actually appear in this
-week's items. It describes the week's content, it never adds new facts.
-
-**Keep it simple.** Short, punchy sentences someone skims in seconds. This is
-where AI tells show up most, so keep it plain.
-
-**Earn it or drop it.** If the week is too scattered to preview honestly, delete
-both the label and the preview and leave just the standouts heading. A forced,
-vague preview is worse than none.
-
----
-
-## 4. Standout rows
-
-The heading is exactly **"Standout content from this week"**. Never reword it.
-
-Up to five rows, always in this order: **Podcast, Newsletter, Report, Launch,
-AI pick.** Which item fills each slot, and when a row gets dropped, is in
-`SELECTION.md`. This section is only about how the row reads.
-
-**Each row is 25 to 50 words**, item name and reason together. Not a bare
-one-liner, not a paragraph.
-
-**The reason must carry a hard specific plus a "so what".** A real number, a
-named tool or a concrete tactic, and something the reader can act on or feel.
-Never a topic label, never a truism.
-
-> BAD: "the real barrier to AI is adoption, not the tools"
-> GOOD: "point your first AI agents at low-risk admin tasks where 'done' is
-> obvious, the Uber playbook that sticks"
-
-Every standout is a different item. Same voice rules as everything else.
-
----
-
-## 5. Names and labels
-
-**The four section labels**, used exactly as written, never reworded:
-
-1. Recruiting Podcasts
-2. Recruiting Newsletters
-3. Recruiting reports, product updates, and more
-4. AI & Tech Picks
-
-**Display names.** Two sources are called one thing in the library and another
-on the page. Readers always see the display name. The library name is only ever
-used for remembering what has been featured.
-
-| Library | On the page |
-|---|---|
-| PromptMates | PromptMates Live |
-| RecOps Collective | RecOps Roundup |
-
-**Brand credits.** Some shows are produced by a notable brand, and the credit
-appears after the show name in a muted style. Only these:
-
-| Show | Credit |
-|---|---|
-| 10x Recruiting | by Metaview |
-| Offer Accepted | by Ashby |
-| House of Visionaries | by Bond Global |
-| Recruiting Roadshow | by Greenhouse |
-| How I AI | by Lenny's Podcast |
-| AI & I | by Every |
-
-Everything else stays plain. PromptMates Live is its own brand and gets no
-credit. Nor do Brainfood, Recruiting Future, The Debrief, Building the Talent
-Machine, Lenny's Podcast or AI For Humans.
-
-**Guest lines** (podcasts and tech picks only):
-
-> Name · Title @ Company
-
-An @ between the job title and the company, not a comma. For example
-"Jackson Lynch · Founder @ Talent Sherpa".
-
-Taken from the episode description only. Omit it entirely for panel shows and
-host-only episodes. The Debrief is a panel show, so it only gets a guest line
-when the description names someone.
-
-**Titles.** Strip episode numbers, so "Ep 805:" and "Episode 039:" both go. Trim
-a trailing "with <name>". For newsletters, use the issue title only, never
-repeated with the newsletter name. Never invent a title.
-
-**Dates on items.** "DD Mon YYYY" when the day is known, "Mon YYYY" when only
-the month is. Only if both fail, "Found <run date>".
-
-**The edition line** in the header reads:
-
-> Version 3 (26th August 2026)
-
-The number increments each edition. The date is the Wednesday the job runs,
-written out with an ordinal and the full month.
-
----
-
-## 6. Section three sources
-
-Items in "Recruiting reports, product updates, and more" carry a type after the
-source name, so the reader knows what they are looking at:
-
-> Greenhouse · launch &nbsp;&nbsp; REC · report &nbsp;&nbsp; RecOps Roundup · event
-
-Types in use: launch, report, event, essay. The title does not repeat the
-source name.
-
-There is no "news" type here any more. AI news and AI regulation items moved to
-Section 4 on 10 September 2026. They carry the same `source · news` marker there,
-so the reader can tell a headline from an episode at a glance.
+- **Titles and dates** come from the handover (`docs/READING.md`). Never retype, invent or improve a title.
+- **Section labels**, exactly: "Recruiting Podcasts", "Recruiting Newsletters", "Recruiting reports, product updates, and more", "AI & Tech Picks".
+- **Never type** the edition date, a display date, a display name, a brand credit ("by Metaview") or a "· report", "· launch" or "· news" marker: the build script derives them from `config/sources.yaml`. `source` holds the library name.
+- **In the copy**, call a source what readers see ("the RecOps Roundup newsletter", never "RecOps Collective"): the `display` lines in `config/sources.yaml`.

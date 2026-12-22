@@ -9,6 +9,19 @@ Format: date, what changed, why.
 
 ---
 
+## 2026-12-22
+
+The instructions and set-up were rewritten end to end. Why: three independent reviews and a blind test found the digest accurate but flat because of how the job was wired, not how it was worded. The incidents behind every rule are now in `docs/WHY.md`.
+
+- pipeline: the main thread only orchestrates. Readers hand over one file per item with draft bullets, one editor (Opus, extra high effort) writes the page with the sources open, and four reviewers (fact-checker, cold reader, standalone, standards) feed a fix loop of two rounds at most. Why: whoever read never wrote, and nobody read the page as a reader before Jamie.
+- page shape (Jamie's calls): an opening of points, up to three picks (Listen, Read, Try), entries of one to three plain bullets with no labels, best first. Replaces three bullets an item, five standouts and the two-paragraph brief.
+- models: a table of model and effort for each helper in `docs/RUN.md` replaces "everything on Fable 5.2". Why: he picked the Opus-written page blind, and effort had never been set.
+- documents: the weekly path falls from about 21,000 words to about 12,000, split so that no helper reads all of it. `GATHER.md` replaces `REFRESH.md`, `READING.md` replaces `SUMMARY_SPEC.md`, `SELECT.md` replaces `SELECTION.md`, `FIXES.md` replaces `TROUBLESHOOTING.md`; `REVIEW.md`, `PREFERENCES.md` and `WHY.md` are new; helper briefs are in `.claude/agents/`.
+- removed: `TOKEN_RULES.md` (its habits are in `RUN.md`), `SCHEDULE_PROMPT.md` and `GLOSSARY.md` (what was still true is in `README.md`), `NEXT_STEPS.md` (the summary backlog is in `README.md`, the rest in `WHY.md`).
+- scripts: the page is built from `_state/edition.json` by `build_page.py`. New `preflight.py`, `reconcile.py`, `fetch_all.py`, `collect_evidence.py`, `quote_check.py`, `page_check.py` (replaces `final_check.py`, `publish_check.py` and `check_duplicates.py`), `shuffle_bullets.py`, `record_edition.py` and `log_decision.py`. The fetcher skips an episode it already holds by video id.
+- memory: `docs/PREFERENCES.md` keeps what Jamie has said he wants, dated and in his words, saved with the run state. Why: every preference had been a one-off patch to one edition.
+- `CLAUDE.md`: cut to the non-negotiables, the standing decisions and where to start. The reset of the site's `digest-review` branch is now stated as the one exception to "never force-push". Text about the old run day and the old machine is gone from every guide.
+
 ## 2026-12-13
 
 - new recruiting podcast source: House of Visionaries, the Bond Global YouTube channel (`config/sources.yaml`, the health report's recurring list, the sources overlay in the template and its backup, `STYLE.md` no-credit list). Treated as a panel show, credited "by Bond Global" (`publish_check.py` brand list too). First fetched on the next weekly run. Why: Jamie asked for the channel to be added.
