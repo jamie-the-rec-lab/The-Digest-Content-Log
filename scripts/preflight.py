@@ -21,13 +21,16 @@ What stops the run:
   * digest/version.txt or digest/featured-log.tsv is missing, or the featured
     log has lost rows that are on origin/main (it looks wiped). Rows of the
     newest edition there may be gone, because reconcile.py, an edit or a roll
-    back takes those out; any older row missing stops the run
+    back takes those out, and so may any row those scripts recorded removing
+    (`removed_rows` in _state/run-events.jsonl); any other row missing stops
+    the run
   * `gh api` cannot read the site repo, so nothing could be proposed
 
 What is only a warning (printed, logged, and the run goes on):
   * the TranscriptAPI host does not answer. One request is made to its
     transcript address with no video named, which cannot return a transcript
-    and so cannot use a credit.
+    and so cannot use a credit. --offline skips it, with everything else
+    that needs the network or git (tests use it; the weekly run does not).
   * the clone is not on `main`, or has uncommitted changes outside run state
   * the site repo is not cloned beside this one, where docs/PUBLISH.md expects it
   * optional tools that are missing (OCR for scanned PDFs, bs4 for the email)
@@ -50,6 +53,10 @@ behind, so nothing from last week can be taken for this week's:
     `"carried": true`, and the editor sees it again without the source being
     read twice. (The items of an edition still waiting for review keep theirs
     until its pull request is settled.)
+  * in _state/evidence/rejected/, where collect_evidence.py puts a handover
+    that failed its checks: those whose item is featured or out of the
+    window, or that were rejected more than 8 weeks ago
+  * last week's _state/run-check.json
 Running it twice on one day clears nothing the second time. It never touches
 _state/edition.json, _state/review/ or the publish records.
 """
@@ -194,7 +201,7 @@ def check_files(root, stops, warns, notes):
     else:
         code, text = git(root, "show", "origin/main:digest/featured-log.tsv")
         if code == 0:
-            stop, note = featured_log_shortfall(rows, text)
+            stop, note = featured_log_shortfall(rows, text, removed_by_scripts(root))
             if stop:
                 stops.append(stop)
             if note:
@@ -202,15 +209,37 @@ def check_files(root, stops, warns, notes):
     return site
 
 
-def featured_log_shortfall(rows, committed_text):
+def removed_by_scripts(root):
+    """(date, item id) of every featured-log row that reconcile.py or
+    record_edition.py says it took out, from _state/run-events.jsonl."""
+    out = set()
+    try:
+        lines = open(os.path.join(root, "_state", "run-events.jsonl"), encoding="utf-8").read().splitlines()
+    except OSError:
+        return out
+    for line in lines:
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        for row in (e.get("removed_rows") or []) if isinstance(e, dict) else []:
+            p = row.split("\t") if isinstance(row, str) else []
+            if len(p) >= 3:
+                out.add((p[0], p[2]))
+    return out
+
+
+def featured_log_shortfall(rows, committed_text, removed=()):
     """Compare the featured log here with the copy on origin/main. Returns
     (stop message or None, note or None).
 
-    Rows may legitimately be missing only from the newest edition on main: that
-    is what reconcile.py does when its pull request was closed unmerged, and
-    what an edit with --removed or a roll back does. Any other row gone means
-    the log was wiped or cut, and nothing may be selected until it is restored."""
-    here = {(r["date"], r["item_id"]) for r in rows}
+    Rows may legitimately be missing in two cases: a script recorded taking
+    them out (`removed`, from the run events), or they belong to the newest
+    edition on main, which is what reconcile.py does when its pull request was
+    closed unmerged and what an edit with --removed or a roll back does. Any
+    other row gone means the log was wiped or cut, and nothing may be selected
+    until it is restored."""
+    here = {(r["date"], r["item_id"]) for r in rows} | set(removed)
     committed = []
     for line in committed_text.splitlines():
         p = line.split("\t")
@@ -329,14 +358,19 @@ def open_run(root, today):
                 gone = bool(ce.leftover_reason(h, today, dl.window_days(root), settled))
             except (OSError, ValueError):
                 h, on, gone = None, None, False
-            if on is None:
-                on = datetime.date.fromtimestamp(os.path.getmtime(path))
-            if gone or (today - on).days > dl.window_days(root):
+            if on is None:                    # not JSON: the date is in the note written beside it
+                try:
+                    on = dl.parse_date(open(path + ".reason.txt", encoding="utf-8").read()[len("Rejected on "):][:10])
+                except OSError:
+                    on = None
+            # (never the file's own timestamp: a fresh clone makes every file new)
+            if gone or on is None or (today - on).days > dl.window_days(root):
                 for victim in (path, path + ".reason.txt"):
                     if os.path.exists(victim):
                         os.remove(victim)
                 cleared.append(os.path.relpath(path, root))
-        for name in ("fetch-summary.json", "run-report.json", "evidence/sweep.json", "evidence/reports.json"):
+        for name in ("fetch-summary.json", "run-report.json", "run-check.json", "evidence/sweep.json",
+                     "evidence/reports.json"):
             path = os.path.join(state, name)
             if not os.path.exists(path):
                 continue

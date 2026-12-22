@@ -484,14 +484,23 @@ def find_held(ep, held, skip_ids):
         if vid and h["id"] == vid:
             return "same-video", h
     slug, full = slugify(title), _slug(title)
-    for h in held:
-        # File names keep 80 characters of the title, so two long titles can
-        # share a name without being the same title: compare the whole of both.
-        if slug and h["slug"] == slug and (not h["title"] or _slug(h["title"]) == full):
-            return "same-title", h
+
+    def nearest_first(files):
+        """A show can reuse a title ("Office Hours"): judge against the held
+        file closest in date, not whichever sorts first."""
+        def gap(h):
+            apart = _days_apart(ep.get("date"), h["date"])
+            return 10 ** 6 if apart is None else apart
+        return sorted(files, key=gap)
+
+    # File names keep 80 characters of the title, so two long titles can
+    # share a name without being the same title: compare the whole of both.
+    same = [h for h in held if slug and h["slug"] == slug and (not h["title"] or _slug(h["title"]) == full)]
+    if same:
+        return "same-title", nearest_first(same)[0]
     core, number = core_title(title), episode_number(title)
     if len(core) >= 8 and ep.get("date"):
-        for h in held:
+        for h in nearest_first(held):
             if h["teaser"] or not h["date"]:
                 continue        # a clip can share its episode's title; never match on it
             apart = _days_apart(ep["date"], h["date"])

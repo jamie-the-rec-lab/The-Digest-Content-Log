@@ -139,8 +139,9 @@ Then tell Jamie the test is in both inboxes, and wait.
   already there, with its broadcast id and send date and its figures `null`.
   Fill in the previous edition's figures as section 5 says.
 - If `business.email_notice` in `config/config.yaml` was set for this send,
-  set it back to `""`, or the same note goes out every week. "Saving" in
-  `CLAUDE.md` says how that one change is saved.
+  set it back to `""`, or the same note goes out every week. Add
+  `config/config.yaml` to this one save: it is the only change to a setting
+  that goes straight to `main` (`CLAUDE.md`, "Saving").
 - Remove the run's two report files, so no later run can mistake them for its
   own:
 
@@ -148,8 +149,8 @@ Then tell Jamie the test is in both inboxes, and wait.
   git rm -q --ignore-unmatch _state/run-report.json _state/publish-report.json
   ```
 
-- Log the test and the broadcast with `scripts/log_decision.py`, then save the
-  run state as "Saving" in `CLAUDE.md` says.
+- Log the test and the broadcast with `scripts/log_decision.py`, then save
+  with the commands under "Saving" in `CLAUDE.md`.
 
 ## 5. Email figures (read-only)
 

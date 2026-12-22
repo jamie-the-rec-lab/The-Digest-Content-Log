@@ -12,13 +12,16 @@
 # with DIGEST_TODAY, and one whole run is then played through its scripts with
 # the fetcher and the reviewers stubbed.
 #
-# Covers: the config reader; duplicate detection against the library's real
+# Covers: the config reader and the date rule; duplicate detection against the library's real
 # files (the Lenny's Podcast and How I AI retitles and the Recruiting Future
 # EP 844 double upload from _state/RUN_LOG.tsv); the fetcher and fetch_all with
 # the network stubbed; index titles; preflight and the handovers it carries
 # over; collect_evidence; quote_check and page_check on
 # tests/fixtures/edition-v14.json; log_decision; run_check before and after
 # recording; health_report from that sample state; check_summaries.
+#
+# The tests marked "(review)" replay the reproductions in the three review
+# files of 22 December 2026, as the reviewers wrote them.
 #
 # Exit 0 when every test passes, 1 otherwise.
 
@@ -89,10 +92,14 @@ python3 - <<'EOF'
 import os, glob
 SB = os.environ["SB"]
 log = os.path.join(SB, "digest", "featured-log.tsv")
-rows = [l for l in open(log, encoding="utf-8") if not l.startswith("2026-12-20\t")]
+rows = [l for l in open(log, encoding="utf-8") if l.startswith("#") or l[:10] < "2026-12-20"]
 open(log, "w", encoding="utf-8").write("".join(rows))
 open(os.path.join(SB, "digest", "version.txt"), "w").write("13\n")
-for p in glob.glob(os.path.join(SB, "digest", "published", "*-v14.*")) + glob.glob(os.path.join(SB, "digest", "builds", "*.html")):
+gone = glob.glob(os.path.join(SB, "digest", "builds", "*.html"))
+for p in glob.glob(os.path.join(SB, "digest", "published", "**", "*-v*.*"), recursive=True):
+    if os.path.basename(p)[:10] > "2026-12-14":      # Version 14 and anything later, wherever it was filed
+        gone.append(p)
+for p in gone:
     os.remove(p)
 EOF
 echo "Working copy ready (state as it was before the 20 December 2026 run)."
@@ -112,6 +119,12 @@ except ImportError:
     print("NOTE: PyYAML not installed, comparison with it skipped"); sys.exit(0)
 for rel in ("config/sources.yaml", "config/config.yaml"):
     check(dl._load(rel) == yaml.safe_load(open(rel, encoding="utf-8")), rel + " differs from PyYAML")
+EOF
+
+py "config reader (review M-f): a comment after a name with an apostrophe is not part of the name" <<'EOF'
+import digestlib as dl
+d = dl.parse_yaml("shows:\n  - name: Lenny's Podcast   # note\n    url: https://x.example/a#b\n  - name: 'A # B'  # c\n", "t.yaml")
+check(d == {"shows": [{"name": "Lenny's Podcast", "url": "https://x.example/a#b"}, {"name": "A # B"}]}, d)
 EOF
 
 py "config reader: a line it cannot place is an error naming the line" <<'EOF'
@@ -148,13 +161,18 @@ v, h = ft.find_held(ep, ft.held_episodes(d, d + "-none"), {})
 check(v == "same-video" and h["file"] == "2026-11-16-how-i-fight-token-fraud-as-an-ai-founder.md", (v, h and h["file"]))
 EOF
 
-py "duplicates: Recruiting Future EP 844 second upload is caught by title and date, and by the skip list" <<'EOF'
+py "duplicates: Recruiting Future EP 844 second upload: only one title is numbered, so the transcript decides; then the skip list" <<'EOF'
 import fetch_transcripts as ft
 d = os.path.join(SB, "library/podcasts/transcripts/Recruiting Future")
 ep = {"id": "sFua-mYgnFo", "title": "EP 844 What AI Is Really Doing In Recruiting", "date": "2026-12-04"}
 held = ft.held_episodes(d, d + "-none")
 v, h = ft.find_held(ep, held, {})
-check(v == "same-recording" and h["id"] == "BsCE77MujvA", (v, h and h["id"]))
+check(v == "check-recording" and h["id"] == "BsCE77MujvA", (v, h and h["id"]))
+body = open(h["path"], encoding="utf-8").read().split("## Transcript", 1)[1]
+paras = [(0, t) for t in re.sub(r"\*\*\[[\d:]+\]\([^)]*\)\*\*", "\n", body).split("\n") if t.strip()]
+check(ft.same_recording(paras, h.get("duration"), h), "the same words and length must be recognised as the same recording")
+check(not ft.same_recording([(0, "a different talk entirely about something else " * 400)], h.get("duration"), h), "different words are a different recording")
+check(not ft.same_recording(paras, (h.get("duration") or 1800) + 600, h) or not h.get("duration"), "ten minutes longer is a different recording")
 v, h = ft.find_held(ep, held, ft.read_skip_ids())
 check(v == "skip-list", "the seeded _state/skip-ids.txt should list sFua-mYgnFo, got %r" % v)
 EOF
@@ -169,9 +187,17 @@ check(ft.core_title("Brainfood Live On Air - Ep423 - Recruitment in 2026, The Ve
 check(ft.core_title("7 Recruiting Trends and Lessons That Defined 2026").startswith("7-recruiting"), "a number that is part of the title stays")
 EOF
 
-py "fetcher (network stubbed): held episodes cost no request; a second upload is skipped and recorded; descriptions keep their chapters" <<'EOF'
+py "fetcher (network stubbed): held episodes cost no request; a second upload is compared once, skipped and recorded; descriptions keep their chapters" <<'EOF'
 import fetch_transcripts as ft
 ft.PAUSE = 0
+def held_transcript(rel):
+    """The transcript of a file already in the library, as TranscriptAPI would return it."""
+    text = read(rel)
+    paras = [t.strip() for t in re.sub(r"\*\*\[[\d:]+\]\([^)]*\)\*\*", "\n", text.split("## Transcript", 1)[1]).split("\n") if t.strip()]
+    secs = 0
+    for part in re.search(r"^- \*\*Duration:\*\*\s*([\d:]+)", text, re.M).group(1).split(":"):
+        secs = secs * 60 + int(part)
+    return [{"text": t, "start": i * 30} for i, t in enumerate(paras)], secs, "en"
 desc = "Intro text. " * 150 + "\nChapters\n00:00 Intro\n11:44 Interviews start\n35:10 Wrap up\n"
 E = lambda i, t, d, desc="": {"id": i, "title": t, "date": d, "published": d + "T09:00:00+00:00", "channel": "Recruiting Future", "description": desc}
 feed = [E("NEWNEWNEW01", "Ep 849: Hiring In 2027", "2026-12-19", desc),
@@ -182,17 +208,20 @@ feed = [E("NEWNEWNEW01", "Ep 849: Hiring In 2027", "2026-12-19", desc),
         E("TRAILER0005", "Trailer: next week", "2026-12-19"),
         E("FAILFAIL006", "Ep 850: One That Fails", "2026-12-18")]
 calls = []
-def transcript(vid):
+def transcript(vid, attempts=2):
     calls.append(vid)
     if vid == "FAILFAIL006":
         raise ft.TranscriptError("http_408: Request failed, please retry", 408, "")
+    if vid == "DUPDUPDUP03":          # the same recording as the held Ep 847, uploaded again under a bare title
+        return held_transcript("library/podcasts/transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md")
     n = 60 if vid == "TRAILER0005" else 900
     return [{"text": "word " * 8 + ".", "start": i * 4} for i in range(n)], n * 4, "en"
-ft.list_episodes_with_retry = lambda url, limit=10: feed[:limit]
+ft.list_episodes_with_retry = lambda url, limit=10, attempts=2: feed[:limit]
 ft.get_transcript = transcript
 res = ft.fetch_show("https://www.youtube.com/user/mattalder1/videos", "Recruiting Future", "podcasts/transcripts", "20240101", "10")
-check(calls == ["NEWNEWNEW01", "PREVIEW0004", "TRAILER0005", "FAILFAIL006"], f"transcripts requested for {calls}")
+check(sorted(calls) == sorted(["NEWNEWNEW01", "DUPDUPDUP03", "PREVIEW0004", "TRAILER0005", "FAILFAIL006"]), f"transcripts requested for {calls}")
 check(len(res["saved"]) == 2 and len(res["teasers"]) == 1 and len(res["duplicates"]) == 3 and len(res["failed"]) == 1, res)
+check(res["failed"][0]["retry"] is True, "a timeout is worth the one more try the sweep gives it")
 check(any("job-preview" in p for p in res["saved"]), "a full episode with 'preview' in its title must not be filed as a teaser")
 kept = read(res["saved"][0]).split("## Episode description\n\n")[1].split("\n\n## Transcript")[0]
 check(len(kept) > 1500 and "11:44 Interviews start" in kept, f"description kept {len(kept)} characters")
@@ -214,15 +243,157 @@ py "fetcher: the warning for a full listing with nothing held fires even when on
 import fetch_transcripts as ft
 ft.PAUSE = 0
 feed = [{"id": "T%010d" % i, "title": "Brand new %d" % i, "date": "2026-12-%02d" % (i + 1), "published": "2026-12-01T00:00:00+00:00", "channel": "t", "description": ""} for i in range(10)]
-def transcript(vid):
+def transcript(vid, attempts=2):
     if vid.endswith("3"):
         raise ft.TranscriptError("http_500: boom", 500, "")
     return [{"text": "word " * 8 + ".", "start": i * 4} for i in range(900)], 3600, "en"
-ft.list_episodes_with_retry = lambda url, limit=10: feed[:limit]
+ft.list_episodes_with_retry = lambda url, limit=10, attempts=2: feed[:limit]
 ft.get_transcript = transcript
 res = ft.fetch_show("https://www.youtube.com/user/x/videos", "Test Show", "podcasts/transcripts", None, "10")
 shutil.rmtree(os.path.join(SB, "library/podcasts/transcripts/Test Show")); write("_state/run-events.jsonl", "")
 check(len(res["saved"]) == 9 and len(res["failed"]) == 1 and res["hit_limit"] is True, res)
+EOF
+
+py "fetcher (review S4, decision 11): EP 7 and EP 8 of one title are different episodes; a clip never costs the full episode" <<'EOF'
+import fetch_transcripts as ft
+ft.PAUSE = 0
+show = "Test Show S4"; d = os.path.join(SB, "library/podcasts/transcripts", show)
+E = lambda i, t, day: {"id": i, "title": t, "date": day, "published": day + "T09:00:00+00:00", "channel": show, "description": ""}
+def run(feed, sizes=None):
+    calls = []
+    def transcript(vid, attempts=2):
+        calls.append(vid)
+        n = (sizes or {}).get(vid, 900)
+        return [{"text": (vid[:5] + " word ") * 4 + ".", "start": i * 4} for i in range(n)], n * 4, "en"
+    ft.list_episodes_with_retry = lambda url, limit=10, attempts=2: feed[:limit]
+    ft.get_transcript = transcript
+    return ft.fetch_show("https://www.youtube.com/user/x/videos", show, "podcasts/transcripts", None, "10"), calls
+skip_before = dict(ft.read_skip_ids())
+seven = E("EPSEVEN0007", "EP 7 Live Questions and Answers", "2026-12-10")
+res, calls = run([seven])
+check(len(res["saved"]) == 1, res)
+res, calls = run([E("EPEIGHT0008", "EP 8 Live Questions and Answers", "2026-12-13"), seven])
+check(calls == ["EPEIGHT0008"] and len(res["saved"]) == 1 and not res["duplicates"], f"EP 8 must be fetched and saved: {calls} {res}")
+check(sorted(os.listdir(d)) == ["2026-12-10-ep-7-live-questions-and-answers.md", "2026-12-13-ep-8-live-questions-and-answers.md"], os.listdir(d))
+check(ft.read_skip_ids() == skip_before, "nothing may go on the skip list for a different episode number")
+v, h = ft.find_held(E("EPSEVENB007", "Episode 7: Live Questions and Answers", "2026-12-11"), ft.held_episodes(d, d + "-none"), {})
+check(v == "same-recording" and h["id"] == "EPSEVEN0007", f"the same number and title a day apart is still a second upload, got {v}")
+# a highlight clip of 700+ words saved first, then the full episode under "Ep 41: <same title>"
+res, calls = run([E("CLIPCLIP041", "How We Hire Engineers", "2026-12-14")], {"CLIPCLIP041": 120})
+check(len(res["saved"]) == 1, res)
+res, calls = run([E("FULLFULL041", "Ep 41: How We Hire Engineers", "2026-12-15")], {"FULLFULL041": 1500})
+check(calls == ["FULLFULL041"] and len(res["saved"]) == 1 and not res["duplicates"] and "FULLFULL041" not in ft.read_skip_ids(),
+      f"the full episode must be saved beside its clip: {res}")
+shutil.rmtree(d); write("_state/run-events.jsonl", "")
+write("_state/RUN_LOG.tsv", "".join(l for l in open(os.path.join(REPO, "_state/RUN_LOG.tsv")) if l.startswith("#")))
+EOF
+
+py "fetcher (review S5, S6): a held file is never overwritten by a different video, and a reused title is fetched and recorded" <<'EOF'
+import fetch_transcripts as ft
+ft.PAUSE = 0
+show = "Test Show S5"; rel_dir = "library/podcasts/transcripts/" + show; d = os.path.join(SB, rel_dir)
+E = lambda i, t, day: {"id": i, "title": t, "date": day, "published": day + "T09:00:00+00:00", "channel": show, "description": ""}
+def run(feed):
+    calls = []
+    def transcript(vid, attempts=2):
+        calls.append(vid)
+        return [{"text": (vid[:5] + " word ") * 4 + ".", "start": i * 4} for i in range(900)], 3600, "en"
+    ft.list_episodes_with_retry = lambda url, limit=10, attempts=2: feed[:limit]
+    ft.get_transcript = transcript
+    return ft.fetch_show("https://www.youtube.com/user/x/videos", show, "podcasts/transcripts", None, "10"), calls
+# S5: held 2026-09-01-ask-me-anything.md, no &t= links, with a summary block; the same title, a new id, on 18 Dec
+old = rel_dir + "/2026-09-01-ask-me-anything.md"
+for variant, header_url in (("the held file names its video", "- **URL:** https://www.youtube.com/watch?v=OLDOLDOLD01\n"), ("the held file names no video", "")):
+    text = ("<!--SUMMARY-->\n## Actionable summary\nThe September session.\n<!--/SUMMARY-->\n\n# Ask Me Anything\n\n"
+            "- **Podcast:** " + show + "\n- **Date:** 2026-09-01\n- **Duration:** 45:00\n" + header_url +
+            "\n## Transcript\n\n" + "the september words " * 400 + "\n")
+    write(old, text)
+    res, calls = run([E("NEWNEWAMA02", "Ask Me Anything", "2026-12-18")])
+    check(read(old) == text, f"{variant}: the September file was rewritten")
+    new = rel_dir + "/2026-12-18-ask-me-anything.md"
+    check(calls == ["NEWNEWAMA02"] and res["saved"] == [new] and "NEWNEWAMA02" in read(new) and "September session" not in read(new),
+          f"{variant}: the December episode must be its own file with no borrowed summary: {res}")
+    os.remove(os.path.join(SB, new))
+os.remove(os.path.join(SB, old))
+# S6: hold "Office Hours" (5 Oct); the feed gives "Office Hours", a new id, on 18 Dec
+write("_state/run-events.jsonl", "")
+res, _ = run([E("OFFICEHRS01", "Office Hours", "2026-10-05")])
+res, calls = run([E("OFFICEHRS02", "Office Hours", "2026-12-18"), E("OFFICEHRS01", "Office Hours", "2026-10-05")])
+check(calls == ["OFFICEHRS02"] and res["saved"] == [rel_dir + "/2026-12-18-office-hours.md"], f"a reused title must be fetched: {res}")
+ev = [json.loads(l) for l in read("_state/run-events.jsonl").splitlines()]
+check(any(e["kind"] == "title_reused" and e["id"] == "OFFICEHRS02" and e["earlier_id"] == "OFFICEHRS01" for e in ev), "the reuse is not in the run record")
+# the same title two days later under a new id is a second upload: skipped, but recorded where it can be seen
+res, calls = run([E("OFFICEHRS03", "Office Hours", "2026-12-20")])
+check(calls == [] and len(res["duplicates"]) == 1 and "OFFICEHRS03" in ft.read_skip_ids() and "OFFICEHRS03" in read("_state/RUN_LOG.tsv"), res)
+# two long titles that share their first 80 characters, on one day: the second is saved under a name ending in its id
+long_ = "A Very Long Episode Title About Hiring Engineers In A Market That Will Not Sit Still For Anyone, "
+res, _ = run([E("LONGLONG001", long_ + "Part One", "2026-12-19")])
+first = res["saved"][0]; kept = read(first)
+res, _ = run([E("LONGLONG002", long_ + "Part Two", "2026-12-19"), E("LONGLONG001", long_ + "Part One", "2026-12-19")])
+check(len(res["saved"]) == 1 and res["saved"][0].endswith("-LONGLONG002.md") and read(first) == kept, f"name clash: {res}")
+ev = [json.loads(l) for l in read("_state/run-events.jsonl").splitlines()]
+check(any(e["kind"] == "name_clash" and e["id"] == "LONGLONG002" and e["held_id"] == "LONGLONG001" for e in ev), "the name clash is not in the run record")
+shutil.rmtree(d); write("_state/run-events.jsonl", "")
+shutil.copy(os.path.join(REPO, "_state/skip-ids.txt"), os.path.join(SB, "_state/skip-ids.txt"))
+write("_state/RUN_LOG.tsv", "".join(l for l in open(os.path.join(REPO, "_state/RUN_LOG.tsv")) if l.startswith("#")))
+EOF
+
+py "fetcher (review S8): nothing is asked for more than twice, a rate limit is asked once, and a video gone for good is never asked again" <<'EOF'
+import io, urllib.error
+import fetch_all as fa, fetch_transcripts as ft
+ft.PAUSE = 0; ft.RETRY_WAIT = 0; ft.time.sleep = lambda s: None; fa.time.sleep = lambda s: None
+show = {"name": "Test Show S8", "collection": "podcasts", "destination": "podcasts/transcripts", "cutoff": None,
+        "urls": ["https://www.youtube.com/user/x/videos"]}
+feed = [{"id": "RATELIMIT01", "title": "A new episode", "date": "2026-12-18", "published": "2026-12-18T09:00:00+00:00", "channel": "t", "description": ""}]
+hits = {"transcript": 0, "feed": 0}
+def api(status, body):
+    def get(url, timeout=60):
+        hits["transcript"] += 1
+        raise urllib.error.HTTPError(url, status, "x", {}, io.BytesIO(body.encode()))
+    return get
+def whole_run(listing_error=None):
+    """One address through fetch_all: the first pass, then the sweep if it was parked."""
+    hits.update(transcript=0, feed=0)
+    def listing(url, limit=10):
+        hits["feed"] += 1
+        if listing_error:
+            raise ft.ListingError(listing_error)
+        return feed[:limit]
+    ft.list_episodes = listing
+    entry, parked = fa.fetch_show(show, 0)
+    for url in parked:
+        res, problem = fa.one_pass(show, url, ft.SCAN_LIMIT)
+        fa.absorb(entry, url, res, problem, first=False)
+    return entry, parked
+ft._get = api(429, '{"detail": "rate limit exceeded"}')
+entry, parked = whole_run()
+check(hits["transcript"] == 1 and not parked and entry["failed"] == 1, f"a 429 must be asked once and not parked: {hits} {parked}")
+ft._get = api(503, '{"detail": "try later"}')
+entry, parked = whole_run()
+check(hits["transcript"] == 2 and len(parked) == 1, f"a server error gets exactly one more try, in the sweep: {hits}")
+ft._get = api(503, '{"detail": "try later"}')
+hits["transcript"] = 0
+try:
+    ft.get_transcript("RATELIMIT01")
+except ft.TranscriptError:
+    pass
+check(hits["transcript"] == 2, f"run on its own, the fetcher tries twice and no more: {hits}")
+entry, parked = whole_run("feed returned HTTP 503")
+check(hits["feed"] == 2 and entry["status"] == "listing failed", f"a feed that errors is listed twice in all: {hits} {entry['status']}")
+entry, parked = whole_run("feed returned HTTP 404")
+check(hits["feed"] == 1 and not parked and entry["status"] == "listing refused", f"a 404 feed is not tried again: {hits} {entry['status']}")
+skip_before = dict(ft.read_skip_ids())
+ft._get = api(404, '{"detail": "Video unavailable", "code": "video_unavailable"}')
+entry, parked = whole_run()
+gone = "RATELIMIT01" in ft.read_skip_ids()
+entry2, _ = whole_run()
+check(gone and hits["transcript"] == 0 and not parked, f"a video that is gone goes on the skip list and costs no request next time: {hits} {entry}")
+shutil.copy(os.path.join(REPO, "_state/skip-ids.txt"), os.path.join(SB, "_state/skip-ids.txt"))
+write("_state/run-events.jsonl", "")
+write("_state/RUN_LOG.tsv", "".join(l for l in open(os.path.join(REPO, "_state/RUN_LOG.tsv")) if l.startswith("#")))
+d = os.path.join(SB, "library/podcasts/transcripts/Test Show S8")
+if os.path.isdir(d):
+    shutil.rmtree(d)
 EOF
 
 # ---------------------------------------------- preflight and carry-over ---
@@ -246,10 +417,16 @@ left("podcast--carried.json")                                                   
 left("podcast--featured.json", id="Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md", date="2026-12-09")
 left("podcast--too-old.json", id="10x Recruiting/2026-09-30-an-episode-nobody-featured.md", date="2026-09-30")
 left("launch--featured-url.json", kind="launch", id="https://www.ashbyhq.com/product-updates/people-workflows/", date="2026-12-08")
-write("_state/evidence/tsv/podcasts--old.tsv", "x|||y|||z|||t\n")
+# (review, code S10) a side file an earlier run never merged: its line must reach the index before the file is cleared
+tsv = "library/podcasts/episode_summaries.tsv"
+lines = read(tsv).splitlines()
+taken = [l for l in lines if l.startswith("10x Recruiting/2026-12-17")][0]
+write(tsv, "\n".join(l for l in lines if l != taken) + "\n")
+write("_state/evidence/tsv/podcasts--old.tsv", "x|||y|||z|||t\n" + taken + "\n")
 write("_state/run-events.jsonl", '{"at": "2026-12-13T10:00:00", "kind": "fetch"}\n')
 code, out = script("preflight.py", "--offline")
 check(code == 0 and "GO." in out, out)
+check(taken in read(tsv).splitlines() and "merged 1 index line" in out, "the unmerged side-file line was thrown away\n" + out)
 left_now = sorted(os.path.basename(p) for p in glob.glob(os.path.join(SB, "_state/evidence/items/*.json")))
 check(left_now == ["podcast--carried.json"], f"left after opening: {left_now}\n{out}")
 check("was featured on 2026-12-13" in out and "has left the 8 week window" in out and "1 handover(s) from earlier weeks are kept" in out, out)
@@ -259,6 +436,58 @@ code, out = script("preflight.py", "--offline")
 check(code == 0 and os.path.exists(os.path.join(SB, "_state/evidence/items/podcast--this-week.json")), "a second call the same day cleared this week's work")
 os.remove(os.path.join(SB, "_state/evidence/items/podcast--this-week.json"))
 pin_events()
+EOF
+
+py "preflight (review, code S7 and walkthrough S10): rows a reconcile or an edit took out are not a wiped log; older rows missing still stop the run" <<'EOF'
+import preflight as pf, digestlib as dl
+committed = open(os.path.join(REPO, "digest/featured-log.tsv"), encoding="utf-8").read()
+rows = dl.read_featured_log(REPO)
+newest = max(r["date"] for r in rows)
+stop, note = pf.featured_log_shortfall(rows, committed)
+check(stop is None and note is None, (stop, note))
+after_reconcile = [r for r in rows if r["date"] != newest]            # exit 11: the newest edition's rows are removed
+stop, note = pf.featured_log_shortfall(after_reconcile, committed)
+check(stop is None and note and "not yet saved" in note, f"a legitimate reconcile was taken for a wiped log: {stop}")
+cut = after_reconcile[:-30]                                            # rows of older editions gone as well
+stop, note = pf.featured_log_shortfall(cut, committed)
+check(stop and "wiped or cut" in stop, "a cut log must stop the run")
+# rows a script recorded taking out (record_edition.py --edit --removed, a roll back) are allowed whatever their date
+old_row = rows[5]
+write("_state/run-events.jsonl.test", json.dumps({"kind": "record", "outcome": "edited", "removed_rows": ["\t".join((old_row["date"], old_row["source"], old_row["item_id"], old_row["title"]))]}) + "\n")
+os.makedirs(os.path.join(WORK, "pf/_state"), exist_ok=True)
+shutil.move(os.path.join(SB, "_state/run-events.jsonl.test"), os.path.join(WORK, "pf/_state/run-events.jsonl"))
+removed = pf.removed_by_scripts(os.path.join(WORK, "pf"))
+check(removed == {(old_row["date"], old_row["item_id"])}, removed)
+stop, note = pf.featured_log_shortfall([r for r in rows if r is not old_row], committed, removed)
+check(stop is None, f"a row the record script says it removed must not stop the run: {stop}")
+stop, note = pf.featured_log_shortfall([r for r in rows if r is not old_row], committed)
+check(stop and "wiped or cut" in stop, "without that record, an older row missing is a stop")
+# the site clone PUBLISH.md pushes from: said at step 0, not found out at step 6
+warns = []
+pf.check_site_clone(os.path.join(WORK, "pf"), {"repo": "jamie-the-rec-lab/thereclab-site"}, warns)
+check(len(warns) == 1 and "thereclab-site" in warns[0], warns)
+EOF
+
+py "dates (review, walkthrough minor 16): a run that crosses midnight keeps its date; preflight itself always takes the clock's" <<'EOF'
+import datetime, digestlib as dl
+os.environ.pop("DIGEST_TODAY", None)
+now = datetime.datetime.now()
+root = os.path.join(WORK, "midnight"); os.makedirs(root + "/_state", exist_ok=True)
+y = (now.date() - datetime.timedelta(days=1)).isoformat()
+def opened(hours_ago, run_date=y):
+    json.dump({"run_date": run_date, "opened_at": (now - datetime.timedelta(hours=hours_ago)).isoformat(timespec="seconds")},
+              open(root + "/_state/run.json", "w"))
+keep_root, keep_run = dl.ROOT, dl.RUN_FILE
+dl.ROOT, dl.RUN_FILE = root, root + "/_state/run.json"
+try:
+    opened(3)                                                # opened yesterday evening, three hours ago
+    check(dl.today().isoformat() == y, f"a run opened yesterday evening should keep its date, got {dl.today()}")
+    check(dl.today(follow_run=False) == now.date(), "preflight must take the clock's date")
+    check(dl.today("2026-12-27").isoformat() == "2026-12-27", "--date wins")
+    opened(40)                                               # last week's run file, in effect
+    check(dl.today() == now.date(), "a run opened long ago must not hold the date back")
+finally:
+    dl.ROOT, dl.RUN_FILE = keep_root, keep_run
 EOF
 
 py "carry-over: the items of an edition still waiting for review keep their handovers until it is settled" <<'EOF'
@@ -286,8 +515,8 @@ check('"Brainfood" podcasts/transcripts 20240101 10' in out and '"AI & I" tech/t
 check(not os.path.exists(os.path.join(SB, "_state/fetch-summary.json")), "dry run wrote a summary")
 EOF
 
-py "fetch_all (fetcher stubbed): a failed show is tried once more, a full new listing is rerun at 15, and it ends with the two reading lists" <<'EOF'
-import fetch_all as fa, fetch_transcripts as ft
+py "fetch_all (fetcher stubbed): a failure worth it is tried once more and a refusal is not; a full new listing is rerun at 15; it ends with the reading lists" <<'EOF'
+import fetch_all as fa, fetch_transcripts as ft, digestlib as dl
 calls = []
 OLD = "library/podcasts/transcripts/House of Visionaries/2026-03-01-an-older-episode.md"
 UNREAD = "library/podcasts/transcripts/The Debrief/2026-12-10-left-unread-by-an-earlier-run.md"
@@ -296,7 +525,8 @@ for rel, date in ((OLD, "2026-03-01"), (UNREAD, "2026-12-10")):
 SAVED = {"10x Recruiting": ["library/podcasts/transcripts/10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md"],
          "AI For Humans": ["library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md"],
          "House of Visionaries": [OLD]}
-def fake(url, name, dest, cutoff, limit, backfill=False):
+def fake(url, name, dest, cutoff, limit, backfill=False, attempts=2):
+    check(attempts == 1, "fetch_all must ask the fetcher for one try each: its sweep is the second")
     limit = int(limit); calls.append((name, limit))
     n = sum(1 for c in calls if c[0] == name)
     base = {"source": name, "url": url, "outcome": "ok", "listed": limit, "saved": [], "teasers": [], "skipped": limit,
@@ -305,10 +535,14 @@ def fake(url, name, dest, cutoff, limit, backfill=False):
         raise ft.ListingError("feed returned HTTP 503")
     if name == "The Debrief":
         raise ft.ListingError("feed returned HTTP 404")
+    if name == "Recruiting Roadshow":
+        raise ft.ListingError("feed returned HTTP 503")
     if name == "House of Visionaries" and limit == 10:
         base.update(skipped=0, hit_limit=True)
     if name == "Offer Accepted":
-        base.update(skipped=9, failed=[{"title": "An episode", "id": "XXXXXXXXXXX", "detail": "http_408", "permanent": False}])
+        base.update(skipped=9, failed=[{"title": "An episode", "id": "XXXXXXXXXXX", "detail": "http_408", "permanent": False, "retry": True}])
+    if name == "Building the Talent Machine":
+        base.update(skipped=9, failed=[{"title": "Rate limited", "id": "YYYYYYYYYYY", "detail": "http_429: slow down", "permanent": False, "retry": False}])
     if name == "Lenny's Podcast":
         base.update(skipped=8, duplicates=[{"title": "Renamed", "id": "19qrLchbQEc", "why": "same video"}, {"title": "Renamed 2", "id": "Xa6rrKzNTIg", "why": "same video"}])
     if name in SAVED and n == 1:
@@ -324,18 +558,36 @@ s = load("_state/fetch-summary.json")
 by = {x["name"]: x for x in s["shows"]}
 check(s["date"] == TODAY and len(by) == 13, (s["date"], len(by)))
 check(by["Brainfood"]["status"] == "ok" and by["Brainfood"]["swept"], by["Brainfood"])
-check(by["The Debrief"]["status"] == "listing failed" and by["The Debrief"]["swept"], by["The Debrief"])
-check(sum(1 for c in calls if c[0] == "The Debrief") == 2, "a failed show is tried twice in all, no more")
+check(by["Recruiting Roadshow"]["status"] == "listing failed" and by["Recruiting Roadshow"]["swept"], by["Recruiting Roadshow"])
+check(sum(1 for c in calls if c[0] == "Recruiting Roadshow") == 2, "a failed show is tried twice in all, no more")
+check(by["The Debrief"]["status"] == "listing refused" and not by["The Debrief"]["swept"]
+      and sum(1 for c in calls if c[0] == "The Debrief") == 1, "a feed that answers 404 will not change by waiting: asked once")
+check(by["Building the Talent Machine"]["failed"] == 1 and not by["Building the Talent Machine"]["swept"]
+      and sum(1 for c in calls if c[0] == "Building the Talent Machine") == 1, "a rate limit is not parked for the sweep")
 check(("House of Visionaries", 15) in calls and by["House of Visionaries"]["reran_at_ceiling"], "no rerun at the ceiling")
 check(by["Offer Accepted"]["failed"] == 1 and by["Offer Accepted"]["swept"], by["Offer Accepted"])
 check(by["Lenny's Podcast"]["duplicates"] == 2 and by["Lenny's Podcast"]["saved"] == 0, by["Lenny's Podcast"])
 check(by["10x Recruiting"]["saved"] == 1 and by["10x Recruiting"]["saved_files"] == SAVED["10x Recruiting"], by["10x Recruiting"])
 check(set(by["PromptMates"]) >= {"saved", "skipped", "duplicates", "failed", "pending", "saved_files"}, "per-show fields")
-check(s["read_now"] == [UNREAD] and s["read_now_left_by_earlier_runs"] == [UNREAD] and s["read_later"] == [OLD], (s["read_now"], s["read_later"]))
+# the reading lists (review, walkthrough B1): read_now is today's saves in the window plus anything in the window
+# that could still be featured and that nobody has written a handover for, with a summary block or without
+new_today, carried = SAVED["AI For Humans"][0], SAVED["10x Recruiting"][0]
+check(UNREAD in s["read_now"] and UNREAD in s["read_now_left_by_earlier_runs"] and new_today in s["read_now"]
+      and new_today not in s["read_now_left_by_earlier_runs"] and s["read_later"] == [OLD], (s["read_now"], s["read_later"]))
+check(carried not in s["read_now"], "an item whose handover was carried over must not be read again")
+featured = {r["item_id"] for r in dl.read_featured_log()}
+check(not [p for p in s["read_now"] if p.split("/transcripts/")[1] in featured], "a featured item is on the reading list")
+check(all("2026-10-25" <= os.path.basename(p)[:10] <= TODAY for p in s["read_now"] + s["hand_to_gatherers"]), "outside the window")
+check(s["hand_to_gatherers"] and all(p.startswith(("library/newsletters/", "library/reports/")) for p in s["hand_to_gatherers"])
+      and all(p.startswith(("library/podcasts/", "library/tech/", "library/adhoc/")) for p in s["read_now"]), "wrong helper for a collection")
+save("_state/evidence/rejected/podcast--was-rejected.json", {"id": "The Debrief/" + os.path.basename(UNREAD), "source_file": UNREAD, "rejected": {"on": "2026-12-13", "errors": ["x"]}})
+again = fa.reading_lists(s["shows"], dl.parse_date(TODAY))
+check(UNREAD not in again[0] and len(again) == 4, "a file whose handover was rejected is not handed out again and again")
+shutil.rmtree(os.path.join(SB, "_state/evidence/rejected"))
 log = read("_state/RUN_LOG.tsv")
-check("The Debrief" in log and "Offer Accepted" in log, "problems not logged")
-# the unread episode would be read at step 2; here it is simply taken away again
-os.remove(os.path.join(SB, UNREAD)); s["read_now"] = []; s["read_now_left_by_earlier_runs"] = []
+check("The Debrief" in log and "Offer Accepted" in log and "Recruiting Roadshow" in log, "problems not logged")
+# the other unread episodes would be read at step 2; here they are simply taken off the list again
+os.remove(os.path.join(SB, UNREAD)); s["read_now"] = [new_today]; s["read_now_left_by_earlier_runs"] = []; s["hand_to_gatherers"] = []
 save("_state/fetch-summary.json", s)
 pin_events()
 EOF
@@ -385,7 +637,7 @@ check("Gem Newsletter" in r["sources_with_nothing_new"] and all(r["gather_log"].
 check(r["index"]["podcasts"]["warnings"] == [] and len(r["unsummarised"]["archive"]) == 1 and not r["unsummarised"]["in_window"], r["unsummarised"])
 EOF
 
-py "collect_evidence: refuses bad handovers, naming the file and the field" <<'EOF'
+py "collect_evidence (decision 1): a bad handover is rejected with the file and the field named, moved aside, and the run goes on" <<'EOF'
 base = glob.glob(os.path.join(SB, "_state/evidence/items/podcast--*.json"))[0]
 good = json.load(open(base))
 for k in ("collected", "first_collected", "carried"):
@@ -396,8 +648,17 @@ def variant(name, change):
 os.rename(base, base + ".aside")                      # so each variant is the only handover for this item
 variant("kind", lambda h: h.update(kind="webinar"))
 code, out = script("collect_evidence.py", "--no-index")
-check(code == 1 and "REFUSED _state/evidence/items/podcast--zz-kind.json" in out and "kind: must be one of" in out, out)
-os.remove(os.path.join(SB, "_state/evidence/items/podcast--zz-kind.json"))
+moved = "_state/evidence/rejected/podcast--zz-kind.json"
+check(code == 0 and "REJECTED _state/evidence/items/podcast--zz-kind.json" in out and "kind: must be one of" in out, out)
+check(not os.path.exists(os.path.join(SB, "_state/evidence/items/podcast--zz-kind.json")) and load(moved)["rejected"]["on"] == TODAY
+      and any(e["field"] == "kind" for e in load(moved)["rejected"]["errors"]), "the rejected handover was not moved aside with its reason")
+r = load("_state/run-report.json")
+check(len(r["refused_handovers"]) == 1 and r["refused_handovers"][0]["moved_to"] == moved and len(r["handovers"]) == 3, r["refused_handovers"])
+check("podcast--zz-kind.json" in read("_state/RUN_LOG.tsv"), "the rejection is not in the run log")
+code, out = script("collect_evidence.py", "--no-index")
+check(code == 0 and "podcast--zz-kind.json" in out and len(load("_state/run-report.json")["refused_handovers"]) == 1,
+      "a second collect the same day must still report the rejection it made earlier\n" + out)
+shutil.rmtree(os.path.join(SB, "_state/evidence/rejected"))
 cases = {"date": (lambda h: h.update(date="17 Dec 2026"), "date: must be the item's date"),
          "window": (lambda h: h.update(in_window=False), "in_window: says false"),
          "noquote": (lambda h: h["points"][0].pop("quote"), "points[0].quote: every point needs"),
@@ -409,13 +670,59 @@ cases = {"date": (lambda h: h.update(date="17 Dec 2026"), "date: must be the ite
 for name, (change, want) in cases.items():
     variant(name, change)
     code, out = script("collect_evidence.py", "--no-index")
-    os.remove(os.path.join(SB, "_state/evidence/items/podcast--zz-" + name + ".json"))
-    check(code == 1 and f"podcast--zz-{name}.json" in out and want in out, f"{name}: wanted '{want}'\n{out}")
+    check(code == 0 and f"podcast--zz-{name}.json" in out and want in out and "REJECTED" in out, f"{name}: wanted '{want}'\n{out}")
+    check(os.path.exists(os.path.join(SB, f"_state/evidence/rejected/podcast--zz-{name}.json")), name + " not moved aside")
+    shutil.rmtree(os.path.join(SB, "_state/evidence/rejected"))
 write("_state/evidence/items/news--zz-broken.json", "{not json")
 code, out = script("collect_evidence.py", "--no-index")
-os.remove(os.path.join(SB, "_state/evidence/items/news--zz-broken.json"))
-check(code == 1 and "not valid JSON" in out, out)
+check(code == 0 and "not valid JSON" in out and os.path.exists(os.path.join(SB, "_state/evidence/rejected/news--zz-broken.json"))
+      and "not valid JSON" in read("_state/evidence/rejected/news--zz-broken.json.reason.txt"), out)
+shutil.rmtree(os.path.join(SB, "_state/evidence/rejected"))
 os.rename(base + ".aside", base)
+write("_state/RUN_LOG.tsv", "".join(l for l in read("_state/RUN_LOG.tsv").splitlines(True) if "podcast--zz-" not in l and "news--zz-" not in l))
+code, out = script("collect_evidence.py", "--no-index")
+check(code == 0 and not load("_state/run-report.json")["refused_handovers"] and len(load("_state/run-report.json")["handovers"]) == 4, out)
+EOF
+
+py "collect_evidence (review, code B2b): a broken handover is rejected once and never comes back, whatever the week" <<'EOF'
+# the reviewer's reproduction: {"id":"x/y.md", broken in _state/evidence/items/podcast--broken.json, then
+# preflight and collect for 2026-12-27, 2027-01-03 and 2027-03-07
+keep = {f: read(f) for f in ("_state/run.json", "_state/run-report.json", "_state/RUN_LOG.tsv", "_state/run-events.jsonl", "_state/fetch-summary.json")}
+items = os.path.join(SB, "_state/evidence/items"); shutil.copytree(items, os.path.join(WORK, "items-kept"))
+write("_state/evidence/items/podcast--broken.json", '{"id":"x/y.md", broken')
+seen = []
+for day in ("2026-12-27", "2027-01-03", "2027-03-07"):
+    code, out = script("preflight.py", "--offline", "--date", day)
+    check(code == 0, out)
+    code, out = script("collect_evidence.py", "--date", day, "--no-index")
+    seen.append("podcast--broken.json" in out and "REJECTED" in out)
+    check(not os.path.exists(os.path.join(items, "podcast--broken.json")), "the broken file is still among the handovers on " + day)
+    check(code in (0, 1) and "Traceback" not in out, out)
+check(seen == [True, False, False], f"rejected on: {seen} (wanted the first week only)")
+check(not glob.glob(os.path.join(SB, "_state/evidence/rejected/*")), "preflight should clear an old rejected file once it can no longer matter")
+shutil.rmtree(items); shutil.copytree(os.path.join(WORK, "items-kept"), items)
+for f, text in keep.items():
+    write(f, text)
+EOF
+
+py "collect_evidence (review, consistency 1): an episode whose reader wrote could_not_read counts as read and is carried, not asked for again" <<'EOF'
+import collect_evidence as ce, digestlib as dl
+ep = "library/podcasts/transcripts/The Debrief/2026-12-12-garbled-captions.md"
+write(ep, "# Garbled\n\n- **Podcast:** The Debrief\n- **Date:** 2026-12-12\n- **Duration:** 30:00\n- **URL:** https://www.youtube.com/watch?v=GARBLED0001\n- **Fetched:** 2026-12-20\n\n## Transcript\n\n**[0:00](https://www.youtube.com/watch?v=GARBLED0001&t=0s)** zxq zxq zxq\n")
+fs = load("_state/fetch-summary.json"); keep = copy.deepcopy(fs); fs["read_now"].append(ep); save("_state/fetch-summary.json", fs)
+code, out = script("collect_evidence.py", "--no-index")
+check(code == 0 and "NO SUMMARY " + ep in out and 'log_decision.py --problem "2026-12-12-garbled-captions.md"' in out, out)
+save("_state/evidence/items/podcast--the-debrief--2026-12-12-garbled-captions.json",
+     {"id": "The Debrief/2026-12-12-garbled-captions.md", "kind": "podcast", "source": "The Debrief", "title": "Garbled", "date": "2026-12-12",
+      "source_file": ep, "in_window": True, "could_not_read": "garbled captions"})
+code, out = script("collect_evidence.py", "--no-index")
+r = load("_state/run-report.json")
+check(code == 0 and "NO SUMMARY" not in out and "NO HANDOVER" not in out and not r["unsummarised"]["in_window"] and not r["no_handover"], out)
+check(any(h.get("could_not_read") for h in r["handovers"]), "the run report should say which item could not be read")
+os.remove(os.path.join(SB, ep)); os.remove(os.path.join(SB, "_state/evidence/items/podcast--the-debrief--2026-12-12-garbled-captions.json"))
+save("_state/fetch-summary.json", keep)
+code, out = script("collect_evidence.py", "--no-index")
+check(code == 0 and len(load("_state/run-report.json")["handovers"]) == 4, out)
 EOF
 
 py "collect_evidence: side files are merged without duplicating a path, and a second run changes nothing" <<'EOF'
@@ -467,6 +774,31 @@ e = copy.deepcopy(base)
 it(e, 1, 1)["bullets"][0] = it(e, 1, 1)["bullets"][0].replace('"which was very rude of the evidence"', "\u201cWhich was very rude of the evidence,\u201d")
 it(e, 0, 5)["bullets"][2] = it(e, 0, 5)["bullets"][2].replace("product manager used to be a recruiter", "product manager ... be a recruiter")
 check(qc.check_edition(e)[0] == [], "curly quotes, a capital, a comma inside or an ellipsis should not fail a real quote")
+EOF
+
+py "quote_check (review, M-a and M-b): a swapped currency is a must; '90s is not a quotation; a wrong type is a finding, not a crash" <<'EOF'
+import quote_check as qc
+src = qc.Source("x", "The grant is \u00a350,000 a year, and we raised $3m. In the '90s the recruiters' jobs changed.")
+fig = lambda text: qc.extract_figures(text, "bullet")[0]
+ok, sev, problem = qc.check_figure(fig("The grant is $50,000 a year."), src)
+check(not ok and sev == "must" and "currency" in problem and "pounds" in problem, (ok, sev, problem))
+check(qc.check_figure(fig("The grant is \u00a350,000 a year."), src)[0], "the same currency must pass")
+check(qc.check_figure(fig("They raised $3 million."), src)[0] and not qc.check_figure(fig("They raised \u20ac3 million."), src)[0], "scaled amounts")
+plain = qc.Source("y", "It costs fifty thousand a year, about 30k more than before.")
+check(qc.check_figure(fig("It costs $50,000 a year."), plain)[0], "a spoken amount with no currency named cannot contradict the page")
+check(qc.extract_quotes("In the '90s the recruiters' jobs changed") == ([], False), qc.extract_quotes("In the '90s the recruiters' jobs changed"))
+check(qc.extract_quotes("He said 'hire slowly' and \u00abfire fast\u00bb.")[0] == ["fire fast", "hire slowly"], "single quotes and guillemets")
+base = load("tests/fixtures/edition-v14.json")
+for name, change in (("id is a list", lambda e: e["sections"][0]["items"][0].__setitem__("id", ["a"])),
+                     ("pick.item is an object", lambda e: e["picks"][0].__setitem__("item", {})),
+                     ("source_file is a list", lambda e: e["sections"][0]["items"][0].__setitem__("source_file", ["x"]))):
+    e = copy.deepcopy(base); change(e); save("_state/tmp/wrong-type.json", e)
+    out_file = os.path.join(WORK, "wrong-q.json")
+    code, out = script("quote_check.py", "_state/tmp/wrong-type.json", "--out", out_file)
+    check("Traceback" not in out and code in (0, 1) and json.load(open(out_file))["edition"]["sha256"], f"{name}: {out[-400:]}")
+    if name != "pick.item is an object":
+        check(code == 1 and any(f["severity"] == "must" for f in json.load(open(out_file))["findings"]), f"{name}: should be a must\n{out}")
+shutil.rmtree(os.path.join(SB, "_state/tmp"))
 EOF
 
 # --------------------------------------------------------------- page_check ---
@@ -533,6 +865,90 @@ it(e, 2, 3)["kind"] = "event"; it(e, 2, 4)["kind"] = "essay"      # the two olde
 e["sections"][0]["items"].reverse()                               # oldest first
 new = [f for f in pc.check_edition(e)[0] if (f["code"], f["where"], f["problem"]) not in known and f["severity"] == "must"]
 check(not new, f"commas, order, names, quoted words and the event and essay kinds must not block: {[(f['code'], f['problem']) for f in new]}")
+EOF
+
+py "page_check (review S3; decisions 7 and 10; M-a, M-c, M-e, M-h): exact featured keys, the agreed sizes, wrong types, a same-day second edition" <<'EOF'
+import page_check as pc, digestlib as dl
+base = load("tests/fixtures/edition-v14.json")
+base["picks"].pop(1)
+start, _ = pc.check_edition(base)
+known = {(f["code"], f["where"], f["problem"]) for f in start}
+check(not [f for f in start if f["code"] == "E8"], f"the benchmark page (opening 188 words, longest entry 138, longest bullet 55) must draw no size advisory: {[f['problem'] for f in start if f['code'] == 'E8']}")
+it = lambda e, s, i: e["sections"][s]["items"][i]
+def new(change, public=None, root=None):
+    e = copy.deepcopy(base); change(e)
+    return [f for f in pc.check_edition(e, root, public=public)[0] if (f["code"], f["where"], f["problem"]) not in known]
+has = lambda fs, code, sev: any(f["code"] == code and f["severity"] == sev for f in fs)
+# --- S3: the featured log tells three Greenhouse releases apart by anchor. A fourth anchor on that page is a new item
+page = "https://support.greenhouse.io/hc/en-us/articles/54903667366299-Release-Notes-August-2026"
+check(sum(1 for r in dl.read_featured_log() if r["item_id"].startswith(page)) == 3, "the three rows the reviewer named")
+def launch(e, iid):
+    it(e, 2, 3).update(id=iid, url=iid, title="Brand New Feature", date="2026-12-15")
+check(not has(new(lambda e: launch(e, page + "#brand-new-feature")), "M5", "must"), "a new anchor on a featured page was taken for the featured item")
+check(not has(new(lambda e: launch(e, page + "?page=2")), "M5", "must"), "a query string was stripped")
+check(has(new(lambda e: launch(e, page + "#talent-matching-assistant")), "M5", "must"), "the very anchor already featured must still be caught")
+check(has(new(lambda e: launch(e, page.replace("https://support.greenhouse.io", "HTTPS://Support.Greenhouse.io") + "/")), "M5", "must"), "scheme and host case and one trailing slash are not differences")
+check(dl.featured_key("Recruiting Future/2026-12-09-Ep.md") == "Recruiting Future/2026-12-09-Ep.md" and dl.featured_key(page + "/#a") == page + "/#a", "library paths and anchors are kept as written")
+import collect_evidence as ce
+h = {"id": page + "#brand-new-feature", "date": "2026-12-15", "collected": "2026-12-13"}
+day = dl.parse_date(TODAY)
+check(ce.leftover_reason(h, day, 56, ce.settled_featured(SB, day)) is None, "collect would have deleted the new release's handover as already featured")
+# --- decision 7: opening over 200, bullet over 60, entry over 140. Advisory only
+words = lambda n: " ".join(["word"] * n)
+check(not has(new(lambda e: it(e, 2, 1)["bullets"].__setitem__(0, words(60))), "E8", "should"), "a 60 word bullet is inside the limit")
+check(has(new(lambda e: it(e, 2, 1)["bullets"].__setitem__(0, words(61))), "E8", "should"), "a 61 word bullet")
+check(not has(new(lambda e: it(e, 0, 3).__setitem__("bullets", [words(50), words(50), words(40)])), "E8", "should"), "a 140 word entry is inside the limit")
+check(has(new(lambda e: it(e, 0, 3).__setitem__("bullets", [words(50), words(50), words(41)])), "E8", "should"), "a 141 word entry")
+check(not has(new(lambda e: e["opening"]["points"][0].__setitem__("text", e["opening"]["points"][0]["text"] + " " + words(12))), "E8", "should"), "a 200 word opening is inside the limit")
+f = new(lambda e: e["opening"]["points"][0].__setitem__("text", e["opening"]["points"][0]["text"] + " " + words(13)))
+check(has(f, "E8", "should") and not has(f, "E8", "must"), "a 201 word opening is an advisory, never a block")
+# --- M-c: a Gmail link is a Gmail link whatever its capitals
+check(has(new(lambda e: it(e, 1, 0).__setitem__("url", "https://Mail.Google.com/mail/u/0/#all/1a27")), "M4", "must"), "Mail.Google.com in an entry's url")
+pub = os.path.join(WORK, "public-caps.html")
+open(pub, "w").write('<a HREF="HTTPS://MAIL.GOOGLE.COM/mail/u/0/#all/1a27">x</a>')
+check(has(new(lambda e: None, public=pub), "M4", "must"), "MAIL.GOOGLE.COM in the public copy")
+# --- M-e: the check and scripts/build_page.py accept and refuse the same openings
+import build_page as bp
+for name, change in (("opening: null", lambda e: e.__setitem__("opening", None)),
+                     ("ai_point.item: null", lambda e: e["opening"]["ai_point"].__setitem__("item", None))):
+    e = copy.deepcopy(base); change(e); save("_state/tmp/shape.json", e)
+    built = script("build_page.py", "_state/tmp/shape.json", "--out-dir", os.path.join(WORK, "shape-out"))[0] == 0
+    blocked = has(new(change), "M2", "must")
+    check(built != blocked, f"{name}: build_page.py {'builds' if built else 'refuses'} it and page_check.py {'blocks' if blocked else 'passes'} it")
+shutil.rmtree(os.path.join(SB, "_state/tmp"))
+# --- M-a: wrong types are M2 findings in the findings file, never a crash
+for name, change in (("id is a list", lambda e: it(e, 0, 0).__setitem__("id", ["a"])),
+                     ("pick.item is an object", lambda e: e["picks"][0].__setitem__("item", {})),
+                     ("label is a list", lambda e: e["picks"][0].__setitem__("label", ["Listen"])),
+                     ("url is a number", lambda e: it(e, 0, 0).__setitem__("url", 5)),
+                     ("sections is an object", lambda e: e.__setitem__("sections", {"a": 1})),
+                     ("bullets is an object", lambda e: it(e, 0, 0).__setitem__("bullets", {"a": 1}))):
+    e = copy.deepcopy(base); change(e); save("_state/tmp/wrong-type.json", e)
+    out_file = os.path.join(WORK, "wrong-p.json")
+    code, out = script("page_check.py", "_state/tmp/wrong-type.json", "--out", out_file)
+    got = json.load(open(out_file))
+    check(code == 1 and "Traceback" not in out and any(f["code"] == "M2" and f["severity"] == "must" for f in got["findings"]), f"{name}: {out[-500:]}")
+shutil.rmtree(os.path.join(SB, "_state/tmp"))
+# --- M-h: a second edition on the day another was recorded and merged
+root = os.path.join(WORK, "sameday"); os.makedirs(root + "/digest")
+for d in ("config", "docs", "library"):
+    os.symlink(os.path.join(SB, d), os.path.join(root, d))
+log = read("digest/featured-log.tsv")
+first_ids = [it(base, 0, 0)["id"], it(base, 0, 1)["id"]]
+open(root + "/digest/featured-log.tsv", "w").write(log + "".join(f"{TODAY}\tx\t{i}\tt\n" for i in first_ids))
+open(root + "/digest/version.txt", "w").write("14\n")
+def second(e, version):
+    e["version"] = version
+    e["sections"][0]["items"] = e["sections"][0]["items"][2:]          # none of the items the first edition logged today
+    e["picks"] = [p for p in e["picks"] if p["item"] not in first_ids]
+    e["opening"]["points"] = [p for p in e["opening"]["points"] if p["item"] not in first_ids]
+vf = lambda fs: [f["problem"] for f in fs if f["where"] == "version"]
+check(vf(new(lambda e: second(e, 15), root=root)) == [], f"a new edition after a same-day merge is Version 15: {vf(new(lambda e: second(e, 15), root=root))}")
+got = vf(new(lambda e: second(e, 14), root=root))
+check(len(got) == 1 and "should be 15" in got[0], f"it must not be told to reuse the published Version 14: {got}")
+check(has(new(lambda e: e.__setitem__("version", 15), root=root), "M5", "must"), "the first edition's items are featured: a second edition cannot run them again")
+check(vf(new(lambda e: e.__setitem__("version", 14), root=root)) == [] and not has(new(lambda e: e.__setitem__("version", 14), root=root), "M5", "must"),
+      "the recorded edition itself (same version, its own rows) must still pass when checked again")
 EOF
 
 py "page_check --links (requests stubbed): 404 is a dead link, 403 is only 'could not verify', YouTube is never requested" <<'EOF'
@@ -618,6 +1034,122 @@ code, out = script("run_check.py", "--pre")
 check(code == 0, out)
 EOF
 
+py "run_check --pre (decision 1; review, code B2a): a rejected handover, an unread episode and a failed gather helper are warnings once logged, never a stop" <<'EOF'
+keep = {f: read(f) for f in ("_state/run-report.json", "_state/RUN_LOG.tsv", "_state/fetch-summary.json")}
+# the reviewer's reproduction: in a passing --pre state, add one entry to run-report.json refused_handovers
+r = load("_state/run-report.json")
+r["refused_handovers"].append({"file": "_state/evidence/items/podcast--bad.json", "id": "x/y.md", "source_file": None,
+                               "errors": [{"field": "kind", "message": "must be one of podcast, tech, newsletter"}]})
+save("_state/run-report.json", r)
+code, out = script("run_check.py", "--pre")
+check(code == 0 and "[handover rejected]" in out and "podcast--bad.json" in out and "None stops the edition" in out, out)
+rc = load("_state/run-check.json")
+check(rc["date"] == TODAY and rc["mode"] == "pre" and rc["pass"] is True and rc["failed"] == []
+      and [w["what"] for w in rc["warnings"]].count("handover rejected") == 1, rc)
+import digestlib as dl
+check(rc["edition_sha256"] == dl.file_hash(os.path.join(SB, "_state/edition.json")), "the run check must record which edition it looked at")
+# an in-window episode whose reader failed ("saved but no handover"): the failure names its own way out
+ep = "library/podcasts/transcripts/The Debrief/2026-12-12-reader-failed.md"
+write(ep, "# Reader failed\n\n- **Podcast:** The Debrief\n- **Date:** 2026-12-12\n- **Duration:** 30:00\n- **URL:** https://www.youtube.com/watch?v=READFAIL001\n\n## Transcript\n\n**[0:00](https://www.youtube.com/watch?v=READFAIL001&t=0s)** words\n")
+fs = load("_state/fetch-summary.json"); fs["read_now"].append(ep); save("_state/fetch-summary.json", fs)
+code, out = script("run_check.py", "--pre")
+check(code == 1 and "[episode not read]" in out and 'log_decision.py --problem "2026-12-12-reader-failed.md"' in out, out)
+check(load("_state/run-check.json")["pass"] is False, "a failed check must say so in _state/run-check.json")
+check(script("log_decision.py", "--problem", "2026-12-12-reader-failed.md", "The reader failed twice on this file; left out this week.")[0] == 0, "log")
+code, out = script("run_check.py", "--pre")
+check(code == 0 and "[episode left out]" in out, out)
+# a gather helper that never wrote its "ran:" row (a missing Gmail connector, say)
+r["gather_log"]["newsletters"] = None; save("_state/run-report.json", r)
+code, out = script("run_check.py", "--pre")
+check(code == 1 and "[gather step missing]" in out and 'log_decision.py --problem "newsletters"' in out, out)
+check(script("log_decision.py", "--problem", "newsletters", "The Gmail connector was not attached to this session.")[0] == 0, "log")
+code, out = script("run_check.py", "--pre")
+check(code == 0 and "[gather step failed]" in out and len(load("_state/run-check.json")["warnings"]) >= 3, out)
+os.remove(os.path.join(SB, ep))
+for f, text in keep.items():
+    write(f, text)
+code, out = script("run_check.py", "--pre")
+check(code == 0, out)
+EOF
+
+py "run_check --pre (decision 13; review, code B1): a declined \"must\" stays open until its reviewer withdraws it; MUST is a must; a file with no findings list is not a pass" <<'EOF'
+rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-13"); shutil.copytree(rdir, kept)
+F = lambda i, code, sev: {"id": i, "where": "sections[0].items[0].bullets[1]", "line": "x", "code": code, "severity": sev, "problem": "p", "evidence": "e", "fix": "f"}
+R = lambda name, rnd, findings, **more: save(f"_state/review/{name}-r{rnd}.json", dict({"reviewer": name, "round": rnd, "pass": not findings, "findings": findings}, **more))
+def pre():
+    return script("run_check.py", "--pre")
+# round 2: the standards reviewer raises a must, and the editor declines it with a reason
+R("standards-reviewer", 2, [F("ST101", "E2", "must")])
+save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "ST101", "action": "declined", "new": "", "why": "the source says exactly this"}]})
+code, out = pre()
+check(code == 1 and "ST101 (declined, and the reviewer has not withdrawn it)" in out, out)
+R("standards-reviewer", 3, [])                                   # it came back and said nothing about ST101
+code, out = pre()
+check(code == 1 and "ST101" in out, "a later file that neither withdraws nor repeats the finding does not close it\n" + out)
+R("standards-reviewer", 3, [], withdrawn=["ST101"])               # the reviewer withdraws it
+code, out = pre()
+check(code == 0, "withdrawn by the reviewer who raised it: closed\n" + out)
+R("standards-reviewer", 3, [F("ST101", "E2", "must")])            # or keeps it: listed again under its old id
+code, out = pre()
+check(code == 1 and "ST101" in out, "kept by the reviewer: open\n" + out)
+R("standards-reviewer", 3, [], withdrawn=["ST101"])
+# a must from the cold reader cannot be declined, and no later file can withdraw it for the editor
+R("cold-reader", 2, [F("CR101", "R1", "must")])
+save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "ST101", "action": "declined", "new": "", "why": "w"}, {"id": "CR101", "action": "declined", "new": "", "why": "I like it"}]})
+R("cold-reader", 3, [], withdrawn=["CR101"])
+code, out = pre()
+check(code == 1 and "CR101 (declined, and a \"must\" from the cold reader cannot be declined" in out, out)
+save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "ST101", "action": "declined", "new": "", "why": "w"}, {"id": "CR101", "action": "fixed", "new": "n", "why": "w"}]})
+code, out = pre()
+check(code == 0, "fixed, and a fresh cold reader has read the page since: closed\n" + out)
+# the review's second route to a false pass: severities written by a model
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+R("cold-reader", 2, [F("CR101", "R1", "MUST")])
+code, out = pre()
+check(code == 1 and "must still open" in out and "CR101" in out, "\"MUST\" is a must\n" + out)
+save("_state/review/cold-reader-r2.json", {"reviewer": "cold-reader", "round": 2, "pass": False, "issues": [F("CR101", "R1", "must")]})
+code, out = pre()
+check(code == 1 and "[review file unusable]" in out and "cold-reader-r2.json" in out, "a file with \"issues\" and no \"findings\" is not a pass\n" + out)
+save("_state/review/cold-reader-r2.json", {"reviewer": "cold-reader", "round": 2, "pass": False, "findings": []})
+code, out = pre()
+check(code == 1 and "must still open" in out and "\"pass\": false" in out, "pass: false with nothing listed is not a pass\n" + out)
+# a script's must cannot be declined either
+page = load("_state/review/scripts-page.json"); keep_page = copy.deepcopy(page)
+page["findings"].append(F("P901", "E6", "must")); page["pass"] = False; save("_state/review/scripts-page.json", page)
+shutil.copy(os.path.join(kept, "cold-reader-r1.json"), rdir); os.remove(os.path.join(rdir, "cold-reader-r2.json"))
+save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "P901", "action": "declined", "new": "", "why": "w"}]})
+code, out = pre()
+check(code == 1 and "[check failed]" in out and "cannot be declined" in out, out)
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+code, out = pre()
+check(code == 0, out)
+EOF
+
+py "run_check --pre (decision 14): no fact-check, nothing proposed; another review that did not happen is logged, the edition goes on, and the report says which" <<'EOF'
+rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-14"); shutil.copytree(rdir, kept)
+keep_log = read("_state/RUN_LOG.tsv")
+for f in glob.glob(os.path.join(rdir, "standalone-reviewer-r*.json")):
+    os.remove(f)
+code, out = script("run_check.py", "--pre")
+check(code == 1 and "[review missing]" in out and "Resume it once" in out and "start one fresh helper" in out
+      and 'log_decision.py --problem "standalone-reviewer"' in out, out)
+check(script("log_decision.py", "--problem", "standalone-reviewer", "wrote no findings file after a resume and a fresh start")[0] == 0, "log")
+code, out = script("run_check.py", "--pre")
+check(code == 0 and "[review did not happen]" in out and "standalone reviewer" in out and "3 of four reviewers" in out, out)
+code, rep = script("health_report.py", "--no-git")
+check("standalone reviewer wrote no findings file" in rep and "**Status:** Healthy" not in rep, rep)
+for f in glob.glob(os.path.join(rdir, "fact-checker-r*.json")):
+    os.remove(f)
+code, out = script("run_check.py", "--pre")
+check(code == 1 and "[fact-check missing]" in out and "nothing is proposed" in out, out)
+script("log_decision.py", "--problem", "fact-checker", "wrote no findings file after a resume and a fresh start")
+code, out = script("run_check.py", "--pre")
+check(code == 1 and "[fact-check missing]" in out, "logging it cannot stand in for the fact-check\n" + out)
+shutil.rmtree(rdir); shutil.copytree(kept, rdir); write("_state/RUN_LOG.tsv", keep_log)
+code, out = script("run_check.py", "--pre")
+check(code == 0, out)
+EOF
+
 py "run_check: clean only after build, record and archive reading; an item missing from the featured log fails it" <<'EOF'
 code, out = script("run_check.py")
 check(code == 1 and "not recorded" in out and "archive reading not finished" in out, out)
@@ -644,6 +1176,12 @@ open(log, "w", encoding="utf-8").write("\n".join(keep.splitlines()[:-1]) + "\n")
 code, out = script("run_check.py")
 open(log, "w", encoding="utf-8").write(keep)
 check(code == 1 and "items not logged as featured" in out, out)
+check(load("_state/run-check.json")["pass"] is False and load("_state/run-check.json")["failed"][0]["what"] == "items not logged as featured", "the failure is not on record")
+code, out = script("run_check.py")
+import digestlib as dl
+rc = load("_state/run-check.json")
+check(code == 0 and rc["mode"] == "final" and rc["pass"] is True and rc["date"] == TODAY
+      and rc["edition_sha256"] == dl.file_hash(os.path.join(SB, "_state/edition.json")), (out, rc))
 EOF
 
 # ------------------------------------------------------------ health_report ---
@@ -656,11 +1194,13 @@ for want in ("**Status:** Needs attention", "Version 14 (21st December 2026)", "
              "Listen: How to Build an Elite Recruiting Team From Scratch", "Try: AI In TA Without The Noise",
              "2 rounds", "Fact-checker 2 findings (2 must, none left open)", "fixed 2, cut 1, declined 1",
              "10x Recruiting 1", "3 complete, 0 partial, 2 blocked", "waiting to be fetched by hand",
-             "The Debrief: could not be fetched (listing failed)", "Offer Accepted: 1 episode had no transcript",
+             "Recruiting Roadshow: could not be fetched (listing failed)", "The Debrief: could not be fetched (listing refused)",
+             "Offer Accepted: 1 episode had no transcript", "Building the Talent Machine: 1 episode had no transcript",
              "Lever: Release notes returned 401", "Decisions made (1)", "Skipped as duplicates:** 2 episodes",
              "Carried over:** 1 item", "Gem Newsletter (nothing ever received)", "Last email:"):
     check(want in out, f"missing: {want}\n{out}")
 check("Lenny's Podcast 2" not in out and "+2" not in out, "duplicates must not be counted as new")
+check(out.index("**Needs you first") < out.index("**New in the library") < out.index("**Decisions made"), "what needs Jamie comes before the library lines")
 code, mail = script("health_report.py", "--no-git", "--format", "email")
 check(mail.startswith("To: jamie@thereclab.ai\nSubject: Digest report, Version 14, NEEDS ATTENTION\n") and "**" not in mail, mail[:300])
 check(before == hashlib.md5(open(os.path.join(SB, "_state/RUN_LOG.tsv"), "rb").read()).hexdigest(), "running the report twice changed the run log")
@@ -677,11 +1217,77 @@ save("_state/fetch-summary.json", fs)
 write("_state/RUN_LOG.tsv", "".join(l for l in keep["_state/RUN_LOG.tsv"].splitlines(True) if "\tdegraded\t" not in l))
 code, out = script("health_report.py", "--no-git")
 check("**Status:** Healthy" in out, "with every problem removed the sample run should read Healthy\n" + out)
+script("log_decision.py", "--problem", "Lever", "Release notes returned 401 again.")
 script("log_decision.py", "--blocked", "newsletters", "no newsletters were read this week")
 code, out = script("health_report.py", "--no-git")
 check("**Status:** Needs attention" in out and "newsletters: no newsletters were read this week" in out, out)
+first = out.split("**Needs you first")[1].splitlines()[1]
+check(first.startswith("- newsletters: no newsletters were read"), "(review, walkthrough S15) a row logged with --blocked goes first in the list, got: " + first)
 for f, text in keep.items():
     write(f, text)
+EOF
+
+py "health_report (review, code B1; decision 8): Healthy is earned from the run check, on the edition exactly as it stands" <<'EOF'
+files = ("_state/RUN_LOG.tsv", "_state/fetch-summary.json", "_state/edition.json", "_state/run-check.json", "_state/run-events.jsonl")
+keep = {f: read(f) for f in files}
+rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-b1"); shutil.copytree(rdir, kept)
+fs = load("_state/fetch-summary.json")
+for sh_ in fs["shows"]:
+    sh_.update(status="ok", failed=0, failed_detail=[], more_beyond_feed=False)
+save("_state/fetch-summary.json", fs)
+write("_state/RUN_LOG.tsv", "".join(l for l in keep["_state/RUN_LOG.tsv"].splitlines(True) if "\tdegraded\t" not in l))
+report = lambda: script("health_report.py", "--no-git")[1]
+first = lambda out: out.split("**Needs you first")[1].splitlines()[1]
+check(script("run_check.py")[0] == 0 and "**Status:** Healthy" in report(), "the starting point: everything passed\n" + report())
+# the reviewer's reproduction: change one bullet, and append a run_check event with failed: 3
+ed = load("_state/edition.json"); ed["sections"][0]["items"][0]["bullets"][0] += " Changed after every check had passed."
+save("_state/edition.json", ed)
+open(os.path.join(SB, "_state/run-events.jsonl"), "a").write(json.dumps({"at": TODAY + "T16:00:00", "kind": "run_check", "failed": 3,
+     "what": ["items not logged as featured", "check out of date", "public copy not checked"]}) + "\n")
+out = report()
+check("**Status:** Healthy" not in out and "**Status:** Needs attention" in out and "The edition was changed after the run check last looked at it" in first(out), out)
+code, chk = script("run_check.py", "--date", TODAY)
+check(code == 1 and chk.count("check out of date") == 2 and "edition changed since it was recorded" in chk, chk)
+out = report()
+check("**Status:** Needs attention" in out and first(out).startswith("- Run check failed, check out of date"), out)
+check("Subject: Digest report, Version 14, NEEDS ATTENTION" in script("health_report.py", "--no-git", "--format", "email")[1], "the email must say so too")
+write("_state/edition.json", keep["_state/edition.json"])
+# no run check at all today, and then only the check before proposing
+os.remove(os.path.join(SB, "_state/run-check.json"))
+out = report()
+check("**Status:** Needs attention" in out and "The run check did not run today" in first(out), out)
+check(script("run_check.py", "--pre")[0] == 0, "pre")
+out = report()
+check("**Status:** Needs attention" in out and "Only the check before proposing ran" in first(out), out)
+# a must written as "MUST", and a file with "issues" in place of "findings"
+F = {"id": "CR101", "where": "opening.lead", "line": "x", "code": "R1", "severity": "MUST", "problem": "p", "evidence": "e", "fix": "f"}
+for body in ({"findings": [F]}, {"issues": [dict(F, severity="must")]}):
+    save("_state/review/cold-reader-r2.json", dict({"reviewer": "cold-reader", "round": 2, "pass": False}, **body))
+    check(script("run_check.py")[0] == 1, f"run_check passed a cold reader file with {list(body)[0]} and pass: false")
+    out = report()
+    check("**Status:** Healthy" not in out and "cold" in out.split("**Needs you first")[1].lower(), out)
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+check(script("run_check.py")[0] == 0 and "**Status:** Healthy" in report(), "put back as it was, it is healthy again\n" + report())
+for f, text in keep.items():
+    write(f, text)
+check(script("run_check.py")[0] == 0, "the sample run's own check")
+EOF
+
+py "health_report (review, code S11): with 25 sources a collection and 40 rejected handovers the list of what needs Jamie is still there, under 3,000" <<'EOF'
+keep = read("_state/run-report.json")
+r = load("_state/run-report.json")
+for coll in r["collections"]:
+    r["collections"][coll] = {f"A Source With A Fairly Long Name {i:02d}": 2 for i in range(25)}
+r["refused_handovers"] = [{"file": f"_state/evidence/items/podcast--refused-{i:02d}.json", "id": None, "source_file": None,
+                           "errors": [{"field": "kind", "message": "must be one of podcast, tech"}]} for i in range(40)]
+save("_state/run-report.json", r)
+code, out = script("health_report.py", "--no-git")
+check(len(out) < 3000, f"{len(out)} characters")
+check("**Status:** Needs attention" in out and "**Needs you first (" in out and "podcast--refused-00.json" in out
+      and "more in _state/run-check.json" in out, out)
+check(out.index("**Needs you first") < out.index("**New in the library") and "more sources (" in out, "the library lines must be capped and come after\n" + out)
+write("_state/run-report.json", keep)
+print(f"NOTE: ({len(out)} characters with 150 sources and 40 rejected handovers; the needs list is kept)")
 EOF
 
 py "health_report: says plainly when a step did not run and when nothing was proposed, and fits one message with 41 decisions" <<'EOF'
@@ -697,6 +1303,7 @@ check(len(out) < 3000, f"{len(out)} characters")
 for want in ("**Status:** Stopped", "NOTHING PROPOSED. page_check.py could not be cleared", "The fetch did not run",
              "Newsletters did not run or did not finish", "Decisions made (41)", "more in the run log"):
     check(want in out, f"missing: {want}\n{out}")
+check("selection 39:" in out and "selection 0:" not in out, "(review, walkthrough minor 13) the newest decisions are the ones shown\n" + out)
 os.remove(os.path.join(SB, "_state/publish-report.json")); os.remove(os.path.join(SB, "_state/run.json"))
 code, out = script("health_report.py", "--no-git")
 check("Preflight did not open today's run" in out and "NOTHING PROPOSED" in out and "**Status:** Stopped" in out, out)
@@ -725,6 +1332,21 @@ write(f, keep.replace("**Big idea:**", "**Big idea:** Offer acceptance rose 437%
 code, out = script("check_summaries.py", f)
 write(f, keep)
 check(code == 1 and "figure not in the transcript: 437" in out, out)
+code, out = script("check_summaries.py", "--help")
+check(code == 0 and out.startswith("Quality check on the summary blocks") and "transcripts have a summary block" not in out, "(review, walkthrough minor 4) --help must print help, not run the check\n" + out[:300])
+check(script("check_summaries.py", "--fixx")[0] == 2, "an option it does not know must not run the default check")
+EOF
+
+py "preflight --new-edition (review, walkthrough S9): clears the last edition's working files whatever git thinks; refuses once today's is recorded" <<'EOF'
+write("_state/edit-notes.md", "notes"); write("_state/page.txt", "page")
+code, out = script("preflight.py", "--new-edition", "--offline")
+check(code == 1 and "was recorded today" in out and os.path.exists(os.path.join(SB, "_state/edition.json"))
+      and os.path.exists(os.path.join(SB, "_state/review/response-r1.json")), out)
+os.remove(os.path.join(SB, "_state/pending-review.json"))            # as on the Sunday after: nothing recorded today
+code, out = script("preflight.py", "--new-edition", "--offline")
+check(code == 0 and os.listdir(os.path.join(SB, "_state/review")) == [], out)
+check(not [f for f in ("edition.json", "edit-notes.md", "page.txt", "public.html") if os.path.exists(os.path.join(SB, "_state", f))], "working files left behind")
+check(script("preflight.py", "--new-edition", "--offline")[0] == 0, "a second call with nothing to clear is fine")
 EOF
 
 echo

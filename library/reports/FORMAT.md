@@ -38,6 +38,7 @@ capture as much as the source allows.>
   the original is one click away.
 - Never fabricate: if a number cannot be read from the source, omit it.
 
-Then add a tagged one-line summary to `reports/episode_summaries.tsv`:
-`<Source>/<file>.md|||one-line summary|||<Publisher>|||tag1, tag2, ...` (6-10 tags from reports/TAXONOMY.md),
-and run `python3 build_index.py reports`.
+Then write a tagged one-line summary to a side file, `_state/evidence/tsv/reports--<name>.tsv`:
+`<Source>/<file>.md|||one-line summary|||<Publisher>|||tag1, tag2, ...` (6-10 tags from reports/TAXONOMY.md).
+Do not edit `episode_summaries.tsv` or rebuild the index yourself: `scripts/collect_evidence.py` merges the
+side files and rebuilds every index (`docs/GATHER.md`).

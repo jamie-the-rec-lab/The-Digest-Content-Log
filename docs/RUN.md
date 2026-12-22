@@ -78,14 +78,17 @@ again.
 
 **2b. Gather the rest**, at the same time: one each of `digest-newsletters`,
 `digest-reports`, `digest-launches` and `digest-news`, with the run date
-(`docs/GATHER.md`).
+(`docs/GATHER.md`). If the summary lists files under `hand_to_gatherers`, give
+each to the helper for its kind: it writes the missing handover from the
+library file.
 
 **2c. Collect.** `python3 scripts/collect_evidence.py` writes
 `_state/run-report.json`. Retry each fault it prints once: a rejected handover
 goes back to the helper that wrote it with the script's message, an unread
 file to a new reader, and a gather helper with no row logged today is started
-again. Collect again. What is still wrong is logged with `--problem` and left
-out: one bad source never stops the edition. Exit 1 (nothing at all was
+again. Collect again. What is still wrong is left out and logged with
+`--problem`, naming the file or the helper: one bad source never stops the
+edition. Exit 1 (nothing at all was
 collected) or 2: `docs/FIXES.md`.
 
 **3. Edit.** If the collect accepted no handover in the window, record
@@ -118,7 +121,7 @@ the four reviewers together, each with only its input:
 Each writes `_state/review/<reviewer>-r1.json` (`docs/REVIEW.md`). If one wrote
 no file, resume it once and ask for it, then start one new helper of that type.
 Still nothing from the fact-checker: a hard stop. Still nothing from another:
-go on, and log with `--problem` which review did not happen. Then run
+go on, and log with `--problem` which reviewer wrote no file. Then run
 `python3 scripts/shuffle_bullets.py --resolve _state/review/standalone-reviewer-r1.json`.
 
 **5. Fix.** Skip to step 6 only if no file in `_state/review/` holds a finding

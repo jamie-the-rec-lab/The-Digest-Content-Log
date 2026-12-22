@@ -17,6 +17,8 @@ For every entry on the page it opens that entry's `source_file` and checks:
     money, counts of three digits or more ("704,000", "50k", "100M"), timecodes
     ("11:44") and lengths of time ("36 min", "1 hr 40"). "18%" is satisfied by
     "18 percent" or "eighteen per cent"; "$30,000" by "30k" or "thirty thousand".
+    An amount the source gives in one currency and the page in another
+    ("$50,000" where the source says "\u00a350,000") is a "must".
     A running time must agree with the file's Duration line to the minute. A
     timecode must be one the file carries: a paragraph's own, or one from the
     episode description.
@@ -25,7 +27,8 @@ The summary block at the top of a library file is our own writing, not the
 source, so it is left out of the comparison.
 
 Findings go to _state/review/scripts-quotes.json in the common format
-(docs/REVIEW.md), all with code M1. "must" means the words or the number are
+(docs/REVIEW.md), with code M1 (M2 only when the edition's data is the wrong
+shape, e.g. an id that is a list). "must" means the words or the number are
 not in the source at all. "should" means the number is there but not in the
 form the page gives it (the page says 34%, the source only has a bare 34).
 
@@ -59,6 +62,10 @@ SCALES = {"hundred": 100, "thousand": 1_000, "million": 1_000_000, "billion": 1_
 SUFFIX = {"k": 1_000, "m": 1_000_000, "mn": 1_000_000, "mm": 1_000_000, "bn": 1_000_000_000,
           "b": 1_000_000_000, "thousand": 1_000, "grand": 1_000, "million": 1_000_000,
           "billion": 1_000_000_000, "trillion": 1_000_000_000_000}
+CURRENCY_WORDS = {"pound": "\u00a3", "pounds": "\u00a3", "quid": "\u00a3", "gbp": "\u00a3", "sterling": "\u00a3",
+                  "dollar": "$", "dollars": "$", "bucks": "$", "usd": "$",
+                  "euro": "\u20ac", "euros": "\u20ac", "eur": "\u20ac"}
+CURRENCY_NAMES = {"\u00a3": "pounds", "$": "dollars", "\u20ac": "euros"}
 PERCENT_WORDS = r"(?:%|percent\b|per cent\b|percentage\b|pct\b)"
 MINUTE_WORDS = r"(?:min\b|mins\b|minute\b|minutes\b)"
 HOUR_WORDS = r"(?:hr\b|hrs\b|hour\b|hours\b)"
@@ -124,6 +131,7 @@ class Source:
         self.norm = _norm(clean)
         self.loose = _loose(clean)
         self.values, self.percents, self.minutes = set(), set(), set()
+        self.money = {}                 # {amount: {currency signs the source gives it in}}
         self._read_numbers()
 
     def _read_numbers(self):
@@ -132,6 +140,16 @@ class Source:
         months = ("jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
                   "sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?")
         t = re.sub(r"https?://\S+", " ", self.norm)
+        for m in re.finditer(r"([\u00a3$\u20ac])\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?"
+                             r"(?:\s?(k|m|mn|mm|bn|b)\b|\s(thousand|grand|million|billion|trillion)\b)?", t):
+            v = _num(m.group(2) + (m.group(3) or ""))
+            for value in {v, round(v * SUFFIX.get(m.group(4) or m.group(5) or "", 1), 4)}:
+                self.money.setdefault(value, set()).add(m.group(1))
+        for m in re.finditer(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?(k|m|mn|mm|bn|b)\b|"
+                             r"\s(thousand|grand|million|billion|trillion)\b)?\s(%s)\b" % "|".join(CURRENCY_WORDS), t):
+            v = _num(m.group(1) + (m.group(2) or ""))
+            for value in {v, round(v * SUFFIX.get(m.group(3) or m.group(4) or "", 1), 4)}:
+                self.money.setdefault(value, set()).add(CURRENCY_WORDS[m.group(5)])
         t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", " ", t)
         t = re.sub(r"(?<![\d:])\d{1,2}:\d{2}(?::\d{2})?(?![\d:])", " ", t)
         t = re.sub(r"\b\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?(?:%s)\b" % months, " ", t)
@@ -156,6 +174,8 @@ class Source:
         for v, j in _word_numbers(words):
             self.values.add(round(v, 4))
             nxt = words[j] if j < len(words) else ""
+            if nxt in CURRENCY_WORDS:
+                self.money.setdefault(round(v, 4), set()).add(CURRENCY_WORDS[nxt])
             nxt2 = " ".join(words[j:j + 2])
             if (nxt in ("percent", "pct") or nxt2 == "per cent") or \
                     (nxt == "percentage" and not nxt2.startswith("percentage point")):
@@ -193,11 +213,14 @@ def _loose(text):
 def extract_quotes(text):
     """Every quoted string in a line of page text, double quotes first, then
     single quotes that are not apostrophes. Returns (quotes, unbalanced)."""
-    t = dl.straighten(text)
+    t = dl.straighten(text).replace("\u00ab", '"').replace("\u00bb", '"')
     doubles = re.findall(r'"([^"]+)"', t)
     unbalanced = t.count('"') % 2 == 1
     rest = re.sub(r'"[^"]*"', " ", t)
-    singles = re.findall(r"(?:^|(?<=[\s(\[{,;:]))'(\S(?:.*?\S)?)'(?=$|[\s.,;:!?)\]}])", rest)
+    # An apostrophe that opens a decade or a clipped word ('90s, 'em, 'til) is
+    # not an opening quotation mark.
+    singles = re.findall(r"(?:^|(?<=[\s(\[{,;:]))'(?!\d0s\b|em\b|til\b|cause\b|tis\b|twas\b|n'\s)"
+                         r"(\S(?:.*?\S)?)'(?=$|[\s.,;:!?)\]}])", rest)
     return [q.strip() for q in doubles + singles if q.strip()], unbalanced
 
 
@@ -285,7 +308,7 @@ def extract_figures(text, role):
     for m in re.finditer(r"[\u00a3$\u20ac]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?(k|m|mn|bn|b)\b|\s(thousand|million|billion|trillion)\b)?", t, re.I):
         if free(m):
             mult = SUFFIX.get((m.group(3) or m.group(4) or "").lower(), 1)
-            add(m, "money", _num(m.group(1) + (m.group(2) or "")) * mult)
+            add(m, "money", _num(m.group(1) + (m.group(2) or "")) * mult, currency=m.group(0)[0])
     for m in re.finditer(r"(?<![\w.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:(k|m|mn|bn)\b|\s(thousand|million|billion|trillion)\b)", t, re.I):
         if free(m):
             mult = SUFFIX.get((m.group(3) or m.group(4) or "").lower(), 1)
@@ -335,6 +358,13 @@ def check_figure(fig, source):
             return False, "should", ("the source has the number %s but not as a percentage: check "
                                      "the page has not turned a count or a score into a share" % fig["shown"].rstrip("% "))
         return False, "must", "figure %s is not in the source in any written form" % fig["shown"]
+    if kind == "money" and v in source.values:
+        said, cur = source.money.get(v, set()), fig.get("currency")
+        if cur and said and cur not in said:
+            return False, "must", ("the page gives %s in %s, and the source gives that amount in %s: "
+                                   "the currency was changed" % (
+                                       fig["shown"], CURRENCY_NAMES.get(cur, cur),
+                                       " and ".join(sorted(CURRENCY_NAMES.get(c, c) for c in said))))
     if v in source.values:
         return True, None, ""
     return False, "must", ("figure %s is not in the source in any written form: check it was not "
@@ -344,6 +374,8 @@ def check_figure(fig, source):
 # ------------------------------------------------------------------- main ---
 
 def load_source(rel_path, root, cache):
+    if not isinstance(rel_path, str):
+        return None
     if rel_path in cache:
         return cache[rel_path]
     src = None
@@ -370,13 +402,37 @@ def review_round(out_path):
 
 def check_edition(edition, root=None, rnd=1):
     """Return (findings, stats) for an edition dict. Finding ids carry the
-    round (Q1, Q2 in round 1; Q101 in round 2) so none is reused later."""
-    root = root or dl.ROOT
-    cache, findings = {}, []
+    round (Q1, Q2 in round 1; Q101 in round 2) so none is reused later.
+
+    Edition data is written by a model. A value of the wrong type (a list
+    where an id belongs) comes back as an M2 finding, never as a crash that
+    would leave the previous findings file standing."""
+    findings = []
+    stats = {"quotes": 0, "figures": 0, "exact": 0, "by_words": 0, "lines": 0, "items": 0}
+    try:
+        _check(edition, root or dl.ROOT, rnd, findings, stats)
+    except Exception as e:                    # noqa: BLE001 - deliberate: see above
+        findings.append(dl.finding(
+            "Q%d" % ((rnd - 1) * 100 + len(findings) + 1), "edition", "", "M2", "must",
+            "the quote check could not finish on this edition (%s: %s), so its quotes and figures are "
+            "not all checked" % (type(e).__name__, str(e)[:120]), "",
+            "a field holds the wrong kind of value (a list or a number where text belongs). Mend the "
+            "edition's shape, then run the check again"))
+    return findings, stats
+
+
+def _check(edition, root, rnd, findings, stats):
+    cache = {}
     by_id = {}
     for _, _, where, item in dl.iter_items(edition):
-        by_id[item.get("id")] = (where, item)
-    stats = {"quotes": 0, "figures": 0, "exact": 0, "by_words": 0, "lines": 0, "items": len(by_id)}
+        if isinstance(item.get("id"), str):
+            by_id[item["id"]] = (where, item)
+        else:
+            findings.append(dl.finding(
+                "Q%d" % ((rnd - 1) * 100 + len(findings) + 1), where + ".id", str(item.get("id"))[:120],
+                "M2", "must", "this entry's id is not text, so nothing in the entry can be checked against "
+                "its source", "", "set id to the library path or web address of the item"))
+    stats["items"] = len(by_id)
 
     def new(where, line, severity, problem, evidence, fix):
         findings.append(dl.finding("Q%d" % ((rnd - 1) * 100 + len(findings) + 1), where, line,
@@ -389,7 +445,7 @@ def check_edition(edition, root=None, rnd=1):
             sources = [s for s in (load_source(i.get("source_file"), root, cache)
                                    for _, i in by_id.values()) if s]
             label = "any source on the page"
-        elif item_id in by_id:
+        elif isinstance(item_id, str) and item_id in by_id:
             w, item = by_id[item_id]
             s = load_source(item.get("source_file"), root, cache)
             if s is None:
@@ -430,7 +486,6 @@ def check_edition(edition, root=None, rnd=1):
             ok, sev, problem = min(results, key=lambda r: order.get(r[1], 2))
             new(where, text, sev, problem + (" (%s)" % label if len(sources) == 1 else ""),
                 "", "give the figure as the source writes it, or cut it")
-    return findings, stats
 
 
 def main():
@@ -452,7 +507,7 @@ def main():
     findings, stats = check_edition(edition, a.root, rnd)
     dl.write_findings(a.out, "scripts-quotes", findings, a.edition, edition, rnd,
                       extra={"stats": stats})
-    musts = [f for f in findings if f["severity"] == "must"]
+    musts = [f for f in findings if dl.is_must(f["severity"])]
     if a.out == OUT and a.root == dl.ROOT:      # a test run elsewhere leaves no trace in the run record
         runlog.record("quote_check", quotes=stats["quotes"], figures=stats["figures"],
                       must=len(musts), should=len(findings) - len(musts))

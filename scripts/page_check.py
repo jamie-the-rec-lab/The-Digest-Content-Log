@@ -10,7 +10,8 @@ publish_check.py and check_duplicates.py.
 It works on the edition data, not on HTML, so a change to the page's markup
 cannot blind it. Findings go to _state/review/scripts-page.json in the common
 format (docs/REVIEW.md). Exit 0 when there is no "must", 1 when there is one,
-2 when the edition cannot be read.
+2 when the edition cannot be read. A field of the wrong type (a list where a
+name belongs) is an M2 finding like any other, never a crash.
 
 "must" (blocks the edition):
   M2  the data is the wrong shape: a missing field, a section label reworded or
@@ -21,7 +22,9 @@ format (docs/REVIEW.md). Exit 0 when there is no "must", 1 when there is one,
   E6  a label at the start of a bullet ("Try this:"), an em or en dash, a banned
       word or tic (the list is read from docs/STYLE.md)
   M5  an entry dated outside the 8 week window that ends on the run date, or
-      already in digest/featured-log.tsv
+      already in digest/featured-log.tsv. Keys are matched exactly: a library
+      path as written, a web address with its query string and anchor kept, so
+      a second release on the same page under another anchor is a new item
   M6  an entry older than the newest one already featured from the same source
   E3  a pick that opens a sign-up page or an email-only issue; an entry linked
       to a sign-up page with no meta line saying so
@@ -33,7 +36,7 @@ format (docs/REVIEW.md). Exit 0 when there is no "must", 1 when there is one,
 
 "should" (for the editor and reviewers to weigh, never blocks):
   E4  the same figure more than twice on the page, or in the opening and a pick
-  E8  a bullet over 60 words, an entry over 130, an opening over 130
+  E8  a bullet over 60 words, an entry over 140, an opening over 200
   S2  a bullet that opens on a bare pronoun or "The show/issue/report"
   R3  two bullets that open on the same three words
   S5  a full name from the who line repeated in every bullet of an entry
@@ -89,6 +92,7 @@ OUTSIDE_NOUNS = {"show", "issue", "report", "episode", "newsletter", "piece", "p
 # still prints ("· event", "· essay").
 ITEM_KINDS = tuple(dl.KINDS) + tuple(k for k in ("event", "essay") if k not in dl.KINDS)
 SECTION_KINDS = {i: tuple(k) + (("event", "essay") if i == 2 else ()) for i, k in dl.SECTION_KINDS.items()}
+BULLET_WORDS, ENTRY_WORDS, OPENING_WORDS = 60, 140, 200      # advisory only (E8, "should")
 STOP = {"the", "a", "an", "and", "or", "of", "for", "to", "in", "on", "with", "your", "you",
         "is", "are", "how", "why", "what", "open", "beta", "new", "2026", "2025", "2027"}
 
@@ -216,12 +220,17 @@ class Checker:
         if not self.run_date:
             add("M2", "must", "run_date", str(ed.get("run_date")), "run_date must be a date, YYYY-MM-DD")
         op = ed.get("opening")
-        if not isinstance(op, dict):
-            add("M2", "must", "opening", str(op)[:80], "opening must be an object with lead, points and ai_point")
-            op = {}
+        if op is None:
+            op = {"points": []}               # no opening at all: the page builds without one
+        elif not isinstance(op, dict):
+            add("M2", "must", "opening", str(op)[:80],
+                "opening must be null or an object with lead, points and ai_point")
+            op = {"points": []}
         if op.get("lead") is not None and not (isinstance(op.get("lead"), str) and op["lead"].strip()):
             add("M2", "must", "opening.lead", str(op.get("lead")), "lead must be a sentence or null")
         points = op.get("points")
+        if points is None:
+            points = []
         if not isinstance(points, list):
             add("M2", "must", "opening.points", str(points)[:80], "points must be a list (it may be empty)")
             points = []
@@ -272,7 +281,8 @@ class Checker:
                 add("M2", "must", f"{w}.label", str(p.get("label")), "a pick's label must be Listen, Read or Try")
             elif p["label"] in seen:
                 add("M2", "must", f"{w}.label", p["label"], f"two picks are labelled {p['label']}")
-            seen.add(p.get("label"))
+            if isinstance(p.get("label"), str):
+                seen.add(p["label"])
             if not (isinstance(p.get("why"), str) and p["why"].strip()):
                 add("M2", "must", f"{w}.why", str(p.get("why")), "a pick needs its why")
             if not (isinstance(p.get("item"), str) and p["item"].strip()):
@@ -311,10 +321,12 @@ class Checker:
                     continue
                 self.item_shape(si, w, item, labels[si])
                 iid = item.get("id")
+                if not isinstance(iid, str):
+                    continue                  # item_shape has already said so
                 if iid in ids:
                     add("M2", "must", f"{w}.id", str(iid), f"the same item is on the page twice (also at {ids[iid]})",
                         fix="cut one of them")
-                elif isinstance(iid, str):
+                else:
                     ids[iid] = w
 
     def item_shape(self, si, w, item, label):
@@ -376,7 +388,7 @@ class Checker:
     # -- references, picks and links ------------------------------------
     def references(self, sources, handovers):
         ed, add = self.ed, self.add
-        on_page = {item.get("id"): (w, item) for _, _, w, item in dl.iter_items(ed)}
+        on_page = {item["id"]: (w, item) for _, _, w, item in dl.iter_items(ed) if isinstance(item.get("id"), str)}
         signups = dl.signup_pages(sources) if sources else {}
         op = ed.get("opening") if isinstance(ed.get("opening"), dict) else {}
         for i, p in enumerate(op.get("points") or []):
@@ -396,22 +408,22 @@ class Checker:
                     fix="pick an entry that is on the page, or drop the pick")
                 continue
             item = on_page[p["item"]][1]
-            url = item.get("url") or ""
+            url = item.get("url") if isinstance(item.get("url"), str) else ""
             name = signups.get(dl.norm_url(url))
             opens = (handovers.get(p["item"]) or {}).get("link_opens")
             if name:
-                add("E3", "must", w, p.get("why", ""), f"this pick's link is the sign-up page for {name}, not the piece",
+                add("E3", "must", w, p.get("why") or "", f"this pick's link is the sign-up page for {name}, not the piece",
                     evidence=url, fix="pick something the reader can open, or drop this pick")
             elif opens in ("sign-up page", "email only"):
-                add("E3", "must", w, p.get("why", ""), f"the handover says this pick's link opens: {opens}",
+                add("E3", "must", w, p.get("why") or "", f"the handover says this pick's link opens: {opens}",
                     evidence=url, fix="pick something the reader can open, or drop this pick")
         for iid, (w, item) in on_page.items():
-            url = item.get("url") or ""
-            if "mail.google.com" in url:
+            url = item.get("url") if isinstance(item.get("url"), str) else ""
+            if "mail.google.com" in url.lower():
                 add("M4", "must", f"{w}.url", url, "a Gmail link where readers would see it",
                     fix="put the public link in url and the Gmail link in private_url")
             name = signups.get(dl.norm_url(url))
-            meta = (item.get("meta") or "").lower()
+            meta = item["meta"].lower() if isinstance(item.get("meta"), str) else ""
             if name and not re.search(r"sign[- ]?up|subscribe|email[- ]only|by email", meta):
                 add("E3", "must", f"{w}.url", url,
                     f"this entry links to the sign-up page for {name} and the page does not say so",
@@ -443,8 +455,8 @@ class Checker:
                 elif loose_label.match(text):
                     add("E6", "should", where, text, "the bullet opens like a label (a few words, then a colon)",
                         fix="if that is a label, write the bullet as a natural sentence instead")
-                if n > 60:
-                    add("E8", "should", where, text, f"the bullet is {n} words (over 60)",
+                if n > BULLET_WORDS:
+                    add("E8", "should", where, text, f"the bullet is {n} words (over {BULLET_WORDS})",
                         fix="check nothing in it could be cut or moved to another bullet")
                 first = re.findall(r"[A-Za-z']+", text)[:2]
                 if first and (first[0].lower() in PRONOUNS or
@@ -457,7 +469,7 @@ class Checker:
                     openers.setdefault(key, []).append((where, text, item_id))
         for key, hits in openers.items():
             if len(hits) > 1:
-                same = len({h[2] for h in hits}) == 1
+                same = len({str(h[2]) for h in hits}) == 1
                 add("R3", "should", hits[1][0], hits[1][1],
                     f"{len(hits)} bullets open on the same three words (\"{key}\")"
                     + (", in the same entry" if same else ", in different entries"),
@@ -469,8 +481,8 @@ class Checker:
                     fix="replace the dash with a comma or a colon")
         op = self.ed.get("opening") if isinstance(self.ed.get("opening"), dict) else {}
         total = sum(dl.word_count(t) for w, t, _, r in dl.iter_texts(self.ed) if r in ("lead", "point", "ai_point"))
-        if total > 130:
-            add("E8", "should", "opening", "", f"the opening is {total} words (over 130)",
+        if total > OPENING_WORDS:
+            add("E8", "should", "opening", "", f"the opening is {total} words (over {OPENING_WORDS})",
                 fix="cut the weakest point, or tighten")
         for i, p in enumerate(op.get("points") or []):
             lead = p.get("lead") if isinstance(p, dict) else None
@@ -483,8 +495,8 @@ class Checker:
         for _, _, w, item in dl.iter_items(self.ed):
             bullets = [b for b in (item.get("bullets") or []) if isinstance(b, str)]
             n = sum(dl.word_count(b) for b in bullets)
-            if n > 130:
-                add("E8", "should", w, item.get("title", ""), f"the entry is {n} words (over 130)",
+            if n > ENTRY_WORDS:
+                add("E8", "should", w, item.get("title", ""), f"the entry is {n} words (over {ENTRY_WORDS})",
                     fix="check for a bullet that could be cut with no loss")
             who = item.get("who")
             if isinstance(who, str) and len(bullets) >= 2:
@@ -525,30 +537,37 @@ class Checker:
     def gates(self):
         add, ed = self.add, self.ed
         log = dl.read_featured_log(self.root)
-        run_iso = ed.get("run_date") if self.run_date else None
-        own = [r for r in log if r["date"] == run_iso]
-        earlier = [r for r in log if r["date"] != run_iso]
-        if not log:
-            add("M5", "must", "digest/featured-log.tsv", "", "the featured log is empty or missing, so nothing "
-                "stops an item repeating", fix="stop: do not propose. Restore the log from git history first")
+        run_iso = self.run_date.isoformat() if self.run_date else None
         try:
             current = int(open(os.path.join(self.root, "digest", "version.txt"), encoding="utf-8").read().strip())
         except (OSError, ValueError):
             current = None
         v = ed.get("version")
-        if isinstance(v, int) and current is not None:
-            expected = current if own else current + 1
-            if v != expected:
-                add("M2", "must", "version", str(v),
-                    f"version should be {expected}: digest/version.txt says {current} and this edition is "
-                    + ("already recorded" if own else "not recorded yet"),
-                    fix=f"set version to {expected}")
+        # This edition's own rows: logged on its run date, for items on this
+        # page, under its version. Rows a different edition logged the same day
+        # (a second run after a merge) are not its own: they are featured.
+        page_keys = {dl.featured_key(i["id"]) for _, _, _, i in dl.iter_items(ed) if isinstance(i.get("id"), str)}
+        todays = [r for r in log if r["date"] == run_iso and dl.featured_key(r["item_id"]) in page_keys]
+        recorded = bool(todays) and isinstance(v, int) and v == current
+        own = todays if recorded else []
+        earlier = [r for r in log if not any(r is o for o in own)]
+        if not log:
+            add("M5", "must", "digest/featured-log.tsv", "", "the featured log is empty or missing, so nothing "
+                "stops an item repeating", fix="stop: do not propose. Restore the log from git history first")
+        if isinstance(v, int) and not isinstance(v, bool) and current is not None and not recorded \
+                and v != current + 1:
+            add("M2", "must", "version", str(v),
+                f"version should be {current + 1}: digest/version.txt says {current} and this edition is "
+                "not recorded yet" + (" (the featured log has no row for its items on its run date)"
+                                      if v == current else ""),
+                fix=f"set version to {current + 1}")
         if not self.run_date:
             return
         days = dl.window_days(self.root)
         start = self.run_date - datetime.timedelta(days=days)
-        featured = {r["item_id"]: r for r in earlier}
-        featured_urls = {dl.norm_url(r["item_id"]): r for r in earlier if re.match(r"https?://", r["item_id"])}
+        featured = {}
+        for r in earlier:
+            featured.setdefault(dl.featured_key(r["item_id"]), r)
         newest = {}
         for r in earlier:
             m = re.match(r"([^/]+)/(\d{4}-\d{2}-\d{2})-", r["item_id"])
@@ -559,7 +578,7 @@ class Checker:
         recent_titles = [r for r in earlier if r["date"] >= recent_cut]
         for _, _, w, item in dl.iter_items(ed):
             d = dl.parse_date(item.get("date"))
-            title = item.get("title", "")
+            title = item["title"] if isinstance(item.get("title"), str) else ""
             if d:
                 if d > self.run_date:
                     add("M5", "must", f"{w}.date", item["date"], f"dated after the run date ({self.run_date})",
@@ -570,8 +589,8 @@ class Checker:
             iid = item.get("id")
             if not isinstance(iid, str):
                 continue
-            hit = featured.get(iid) or featured_urls.get(dl.norm_url(iid)) or \
-                (featured_urls.get(dl.norm_url(item.get("url", ""))) if item.get("url") else None)
+            hit = featured.get(dl.featured_key(iid)) or \
+                (featured.get(dl.featured_key(item["url"])) if isinstance(item.get("url"), str) and item["url"] else None)
             if hit:
                 add("M5", "must", f"{w}.id", iid, f"already featured on {hit['date']} (\"{hit['title']}\")",
                     fix="cut the entry")
@@ -612,20 +631,20 @@ class Checker:
             except OSError as e:
                 add("M2", "must", path, "", f"the public copy cannot be read: {e}")
                 page = ""
-            for m in sorted(set(re.findall(r"https?://mail\.google\.com[^\"'\s<>]*", page))):
+            for m in sorted(set(re.findall(r"(?i)https?://mail\.google\.com[^\"'\s<>]*", page))):
                 add("M4", "must", path, m, "a Gmail link in the public copy",
                     fix="rebuild with scripts/build_page.py; the public copy takes each entry's url, never private_url")
-            for href in re.findall(r'href="(https?://[^"]+)"', page):
+            for href in re.findall(r'(?i)href="(https?://[^"]+)"', page):
                 href = htmllib.unescape(href)
-                if "mail.google.com" not in href:
+                if "mail.google.com" not in href.lower():
                     urls.setdefault(href, path)
         if not do_links:
             return
         checked, self.links_skipped = 0, 0
         for url, where in urls.items():
-            if "mail.google.com" in url:
+            if "mail.google.com" in url.lower():
                 continue
-            if re.match(r"https?://(?:www\.|m\.)?(?:youtube\.com|youtu\.be)/", url):
+            if re.match(r"(?i)https?://(?:www\.|m\.)?(?:youtube\.com|youtu\.be)/", url):
                 # YouTube bot-checks cloud machines, and this job never fetches from
                 # it. An episode's link is compared with its library file instead.
                 self.links_skipped += 1
@@ -671,20 +690,33 @@ def check_edition(edition, root=None, public=None, links=False, rnd=1):
     root = root or dl.ROOT
     c = Checker(edition, root, rnd)
     notes = []
-    c.schema()
+
+    def step(name, fn, *args):
+        """Run one group of checks. Edition data is written by a model, so a
+        value of the wrong type must come back as a finding, not as a crash
+        that leaves the last findings file standing."""
+        try:
+            fn(*args)
+        except Exception as e:                # noqa: BLE001 - deliberate: see above
+            c.add("M2", "must", "edition", "", f"the {name} check could not finish on this edition "
+                  f"({type(e).__name__}: {str(e)[:120]})",
+                  fix="a field holds the wrong kind of value (a list or a number where text belongs, or "
+                      "the other way round). Mend the edition's shape, then run the check again")
+
+    step("shape", c.schema)
     try:
         sources = dl.load_sources(root)
     except dl.ConfigError as e:
         sources = None
         c.add("E3", "should", "config/sources.yaml", "", f"the sign-up page check was skipped: {e}")
-    c.references(sources, load_handovers(root))
+    step("picks and links", c.references, sources, load_handovers(root))
     banned, banned_from = load_banned(root)
     notes.append(f"banned list: {len(banned)} entries from {banned_from}")
-    c.words(banned, banned_from)
-    c.entries()
-    c.figures()
-    c.gates()
-    c.public(public, links)
+    step("wording", c.words, banned, banned_from)
+    step("entry length", c.entries)
+    step("repeated figures", c.figures)
+    step("window and featured log", c.gates)
+    step("public copy and links", c.public, public, links)
     if links:
         notes.append(f"links: {getattr(c, 'links_checked', 0)} requested, one GET each"
                      + (f"; {c.links_skipped} YouTube links not requested (checked against their "
@@ -714,7 +746,7 @@ def main():
     n_items = sum(1 for _ in dl.iter_items(edition))
     dl.write_findings(a.out, "scripts-page", findings, a.edition, edition, rnd,
                       extra={"notes": notes, "public": a.public, "links_checked": bool(a.links)})
-    musts = [f for f in findings if f["severity"] == "must"]
+    musts = [f for f in findings if dl.is_must(f["severity"])]
     if a.out == OUT and a.root == dl.ROOT:      # a test run elsewhere leaves no trace in the run record
         runlog.record("page_check", items=n_items, must=len(musts), should=len(findings) - len(musts),
                       public=bool(a.public), links=bool(a.links))

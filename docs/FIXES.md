@@ -9,9 +9,10 @@ thing more than twice. One bad source never stops the edition.
 
 **`preflight.py` says this clone does not contain the tip of `origin/main`.**
 Cause: the session's copy of the repo is older than `main`.
-Fix: `git merge --ff-only origin/main` (preflight has already fetched it), then
-run it once more. If git refuses, the clone holds commits that are not on
-`main`: stop.
+Fix: `git merge --no-edit origin/main` (preflight has already fetched it).
+Then `git log --oneline origin/main..HEAD` must print nothing: if it lists
+commits, the clone holds work that is not on `main`, so stop. Otherwise run
+preflight once more.
 
 **`preflight.py` says the template is not intact.**
 Cause: `digest/template.html` and its backup differ. One was changed without
@@ -103,10 +104,12 @@ Fix: resume the helper that wrote it, once, with the script's message
 (`docs/RUN.md` step 2c). Rejected again: leave the item out and log it. Never
 mend a handover yourself.
 
-**`collect_evidence.py` exits 1.**
-Cause: nothing at all was collected: no fetch today, no gather row, no usable
-handover. Steps 1 to 2b did not happen.
-Fix: do them, then collect again.
+**`collect_evidence.py` exits 1 or 2.**
+Cause: 1 means nothing at all was collected: no fetch today, no gather row, no
+usable handover, so steps 1 to 2b did not happen. 2 means
+`config/sources.yaml` could not be read.
+Fix: for 1, do those steps and collect again. For 2, see "`fetch_all.py` exits
+1 or 2".
 
 **`collect_evidence.py` says a gather job logged no row today.**
 Cause: that helper did not run, or stopped before it finished.

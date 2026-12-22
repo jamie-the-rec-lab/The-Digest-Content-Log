@@ -175,8 +175,16 @@ def read_baseline():
 
 
 if __name__ == "__main__":
-    flags = {a for a in sys.argv[1:] if a.startswith("--")}
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    flags = {a for a in sys.argv[1:] if a.startswith("-")}
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    if flags & {"--help", "-h"}:
+        print(__doc__.strip())
+        sys.exit(0)
+    unknown = flags - {"--list", "--all", "--baseline", "--fix"}
+    if unknown:
+        print(f"check_summaries.py: unknown option {', '.join(sorted(unknown))}. "
+              f"Known: --list, --all, --baseline, --fix, --help. Nothing was checked or changed.")
+        sys.exit(2)
     paths, named = files_for(args)
     if "--fix" in flags:
         n = collections.Counter()

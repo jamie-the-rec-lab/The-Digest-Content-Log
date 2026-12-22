@@ -352,6 +352,39 @@ def reject(root, path, errors, iso, h=None, move=True):
     return entry
 
 
+def rejected_earlier_today(root, iso, already):
+    """Handovers an earlier collect moved aside today. Step 8 runs collect a
+    second time: it must go on reporting them, or a rejection would drop out
+    of the run report, and so out of the message to Jamie, the moment the file
+    had been moved."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(root, "_state", "evidence", "rejected", "*.json"))):
+        was = os.path.join("_state", "evidence", "items", os.path.basename(path))
+        if was in already:
+            continue
+        try:
+            h = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            h = None
+        if isinstance(h, dict):
+            mark = h.get("rejected") if isinstance(h.get("rejected"), dict) else {}
+            if mark.get("on") != iso:
+                continue
+            errors = [e for e in mark.get("errors") or [] if isinstance(e, dict)]
+        else:
+            try:
+                lines = open(path + ".reason.txt", encoding="utf-8").read().splitlines()
+            except OSError:
+                continue
+            if not lines or lines[0].strip() != f"Rejected on {iso}.":
+                continue
+            errors = [{"field": l.split(": ", 1)[0], "message": l.split(": ", 1)[-1]} for l in lines[1:] if l.strip()]
+        out.append({"file": was, "errors": errors, "id": h.get("id") if isinstance(h, dict) else None,
+                    "source_file": h.get("source_file") if isinstance(h, dict) else None,
+                    "moved_to": os.path.relpath(path, root), "earlier_today": True})
+    return out
+
+
 def collect_handovers(root, run_date, days, stamp=True):
     """Validate every handover file. Returns (good, refused, notes). A file
     that fails is moved to _state/evidence/rejected/ (when `stamp` is on)."""
@@ -498,6 +531,7 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
     # 3. handovers: drop what earlier runs left that can no longer be used, then check the rest
     cleared = clear_leftovers(root, run_date, days) if stamp else []
     good, refused, hnotes = collect_handovers(root, run_date, days, stamp)
+    refused += rejected_earlier_today(root, run_date.isoformat(), {r["file"] for r in refused})
     notes += hnotes
     by_file = {h["source_file"]: h for h in good if h.get("source_file")}
     for h in good:                                # a handover may point at a file it could not read
@@ -508,7 +542,7 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
                     by_file[guess] = h
     refused_files = {r["source_file"] for r in refused if r.get("source_file")}
     for r in refused:                             # logged here, so a rejection is never silent
-        if stamp:
+        if stamp and not r.get("earlier_today"):
             dl.log_row(os.path.basename(r["file"]), "Handover rejected and left out of this week's "
                        "evidence: " + "; ".join(f"{e['field']}: {e['message']}" for e in r["errors"])[:400]
                        + (f" Moved to {r['moved_to']}." if r.get("moved_to") else ""),
