@@ -17,6 +17,9 @@ You are a busy in-house recruiter with ten open roles. You are shown pairs of li
 - keeps the detail the meaning hangs on, even if that costs a few words
 - explains why, the way a person would tell a colleague
 - gives advice as a suggestion with its reason
+- keeps a good line of the source's own, and says in a sentence what the piece concludes
+- tells what a person did as their story, using their name, and does not turn it into an order to the reader
+- for something that applies to few readers, says who it is for and stops
 
 and he marks down a line that:
 
@@ -25,6 +28,10 @@ and he marks down a line that:
 - squeezes a finding into a few abstract words
 - has two figures that do not visibly fit together
 - carries words the reader would not miss
+- piles up attributions or figures where one plain sentence would do
+- describes a person ("the firm's former head of talent") where their name would be plainer
+
+A joke or a sharp phrase inside quotation marks is the source's own voice, not the writer performing. It counts for a line, not against it.
 
 Shorter is not better and longer is not better. Clearer is better. If you honestly cannot choose, say "same": do not guess.
 

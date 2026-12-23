@@ -59,6 +59,19 @@ Write each line the way you would tell a colleague across the desk. `docs/calls.
 > GOOD (call C05): "For Eitan Sheer, building a recruiting team from scratch meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus."
 > BAD (call C05): "Then he made a recruiter out of a graduate who'd applied for a coordinator job"
 
+**Tell what the person did as their story.** Say what they do and why, then what happened, then what it showed. Do not turn it into an order to the reader unless they gave it as advice.
+
+> GOOD (call C16): "Sheer tests whether a graduate can sell by arguing with them. He once spent maybe 15 minutes debating whether Cheese Board, a place in Berkeley, sells pizza or flatbread. The graduate wouldn't let it go, and that's the instinct he wants in a recruiter."
+> BAD (call C16): "To find out if a candidate can sell, get them talking about something they know well, then tell them they're wrong."
+
+**When the source has a good line of its own, keep it, and say what the piece concludes.** One sentence of verdict beats a paragraph of its evidence.
+
+> GOOD (call C13): "Luke Eaton went looking for proof that AI interviews are rubbish "and found the opposite, which was very rude of the evidence". His Data Driven Recruiter newsletter decides they work for high-volume hiring, as long as you admit they're an application form with a voice."
+
+**For a piece that applies to few readers, say who it is for and let everyone else skip it.** Two sentences beat three attributions. The claim still needs its owner, in a few words.
+
+> GOOD (call C14): "Everyone else can skip this one."
+
 **Keep the detail the meaning hangs on.** A line can be true and still mislead once that detail is edited out. Jamie on the second line below: "not even clear its a video interview...which completely changes the meaning".
 
 > GOOD (call C07): "If candidates seem to be ignoring your one-way interviews, you may be looking too soon."
