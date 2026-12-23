@@ -113,6 +113,7 @@ The editor answers every finding in `_state/review/response-r<round>.json`:
 - **Never clear a finding by going vague** ("some", "many"), by dropping a specific that new wording would save, or by moving items around.
 - **A fix obeys `docs/STYLE.md`.** A fix that makes a line vaguer or harder to say back is no fix: decline the "should", or for a "must" cut.
 - **After a cut,** the entry, title and who line included, must still tell a reader what the piece is. If an item goes, remove its point at the top and add it to `dropped`.
+- **A line that draws the same finding twice:** go back to the source and say it the plainest way it can be said truthfully. If a figure cannot be made plain, one figure is better than two, and no figure is better than one nobody can follow.
 - **When findings pull apart:** true first, then clear, then short.
 - **An entry the cold reader would skip** is not a finding. It is a reason to look at that entry again.
 
