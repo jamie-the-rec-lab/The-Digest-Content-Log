@@ -9,6 +9,32 @@ Format: date, what changed, why.
 
 ---
 
+## 2026-12-23
+
+The writing rules and the review checks were rebuilt from Jamie's own line-by-line calls. Why: a rehearsal of the rewrite produced an accurate page he liked less than the one he had picked, and a line he called gibberish had passed three review rounds.
+
+- `docs/calls.json`, new: ten pairs of lines he compared, with his words. The standard for the editor, and the test set for any change to the rules (`scripts/calls_check.py`). Why: rules written from our reading of his taste drifted from it. His calls do not.
+- `docs/STYLE.md`, sections 2 to 4: how a line is written, with his calls as the only examples. Plain English in the order it happened, the detail the meaning hangs on kept, advice as a suggestion, no teaser or drama, short lines above the bullets. Over a limit, drop a bullet, never squeeze a line. Why: the old first-bullet formula and its examples produced the stiff openers he marked down.
+- the top of the page: one list of up to five linked points in place of an opening and three picks, as a try. Why: he asked whether the two were "the same concept just two flavours". On the rehearsal page they flagged seven of 13 items between them.
+- `docs/REVIEW.md` and the reviewers' briefs: the reader, standalone and tone checks replaced by his seven. New: the page contradicting itself (A11), true but misleading (A12), a join that jars (R6), tone (R4). The standalone check no longer asks for names recruiters know to be explained, or forbids "this episode". Why: run on the page he preferred, the old checks raised 32 findings, most of them against lines he liked.
+- "should" findings: advice, six at most from each reviewer, taken only when the line is plainer afterwards. Why: the editor took 35 of 37 in the rehearsal, and one fix made a clear line worse.
+- old line against new, new step and helper (`scripts/judge_lines.py`, `digest-line-judge`): after each fix round a fresh reader sees each changed line beside the one it replaced, unlabelled, and the old line goes back when it was clearer and no "must" forced the change.
+- a sponsor is disclosed in a few words inside a bullet, never in the who line, and a "starts at" timecode is given only for an episode over 40 minutes. Why: his call on the lines above the bullets.
+
+## 2026-12-22
+
+The instructions and set-up were rewritten end to end. Why: three independent reviews and a blind test found the digest accurate but flat because of how the job was wired, not how it was worded. The incidents behind every rule are now in `docs/WHY.md`.
+
+- pipeline: the main thread only orchestrates. Readers hand over one file per item with draft bullets, one editor (Opus, extra high effort) writes the page with the sources open, and four reviewers (fact-checker, cold reader, standalone, standards) feed a fix loop of two rounds at most. Why: whoever read never wrote, and nobody read the page as a reader before Jamie.
+- page shape (Jamie's calls): an opening of points, up to three picks (Listen, Read, Try), entries of one to three plain bullets with no labels, best first. Replaces three bullets an item, five standouts and the two-paragraph brief.
+- models: a table of model and effort for each helper in `docs/RUN.md` replaces "everything on Fable 5.2". Why: he picked the Opus-written page blind, and effort had never been set.
+- documents: the weekly path falls from about 21,000 words to about 12,000, split so that no helper reads all of it. `GATHER.md` replaces `REFRESH.md`, `READING.md` replaces `SUMMARY_SPEC.md`, `SELECT.md` replaces `SELECTION.md`, `FIXES.md` replaces `TROUBLESHOOTING.md`; `REVIEW.md`, `PREFERENCES.md` and `WHY.md` are new; helper briefs are in `.claude/agents/`.
+- removed: `TOKEN_RULES.md` (its habits are in `RUN.md`), `SCHEDULE_PROMPT.md` and `GLOSSARY.md` (what was still true is in `README.md`), `NEXT_STEPS.md` (the summary backlog is in `README.md`, the rest in `WHY.md`).
+- scripts: the page is built from `_state/edition.json` by `build_page.py`. New `preflight.py`, `reconcile.py`, `fetch_all.py`, `collect_evidence.py`, `quote_check.py`, `page_check.py` (replaces `final_check.py`, `publish_check.py` and `check_duplicates.py`), `shuffle_bullets.py`, `changed_lines.py`, `record_edition.py` and `log_decision.py`. The fetcher skips an episode it already holds by video id.
+- memory: `docs/PREFERENCES.md` keeps what Jamie has said he wants, dated and in his words, saved with the run state. Why: every preference had been a one-off patch to one edition.
+- after three independent reviews of the rewrite: handovers are carried over until an item is featured or leaves the window, one bad source never stops the edition, the run saves twice (once as soon as the edition is recorded), changed lines are computed by script for each re-check, and the cold reader is started fresh each round.
+- `CLAUDE.md`: cut to the non-negotiables, the standing decisions and where to start. The reset of the site's `digest-review` branch is now stated as the one exception to "never force-push". Text about the old run day and the old machine is gone from every guide.
+
 ## 2026-12-13
 
 - new recruiting podcast source: House of Visionaries, the Bond Global YouTube channel (`config/sources.yaml`, the health report's recurring list, the sources overlay in the template and its backup, `STYLE.md` no-credit list). Treated as a panel show, credited "by Bond Global" (`publish_check.py` brand list too). First fetched on the next weekly run. Why: Jamie asked for the channel to be added.

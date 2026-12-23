@@ -1,0 +1,383 @@
+{
+ "version": 14,
+ "run_date": "2026-12-20",
+ "opening": {
+  "lead": "One question runs through this week: could you tell a candidate why you turned them down?",
+  "points": [
+   {
+    "lead": "Colorado's new rules on AI in hiring start on 14 January.",
+    "text": "If AI helps you reject someone there, they must be able to contest inaccurate data and ask for a human review, Bloomberg Law reports. The Attorney General won't enforce the rules for the first three months.",
+    "item": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
+   },
+   {
+    "lead": "In the UK, ranking applicants with AI can count as a decision in itself.",
+    "text": "The data regulator's final guidance means saying \"a human makes the final decision\" may not be enough, warns Martyn Redstone, head of responsible AI at Warden AI.",
+    "item": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md"
+   },
+   {
+    "lead": "Where recruiters use AI has nothing to do with where it's any good.",
+    "text": "That's from recruiters' own answers on 396 tasks, says consultancy Veris Insights. When shown an adoption figure, ask how well the AI works.",
+    "item": "Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md"
+   }
+  ],
+  "ai_point": {
+   "text": "And in the world of AI, OpenAI's Skydive can run your computer by voice, and doesn't always ask first. On the AI For Humans podcast it sent a tweet and pressed pay on a test order, so picture it loose in your ATS.",
+   "item": "AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md"
+  }
+ },
+ "jamie_says": null,
+ "picks": [
+  {
+   "label": "Listen",
+   "item": "10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md",
+   "why": "This 36 minute episode of the 10x Recruiting podcast is for anyone who can't find good recruiters, or can't afford them. Eitan Sheer hired five graduates expecting one to stick, and all five still work in recruiting. He messages final year students outside computer science, because he says nobody else does."
+  },
+  {
+   "label": "Read",
+   "item": "Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md",
+   "why": "If you've ever downloaded your LinkedIn data and given up, Jan of Full Stack Recruiter shows you the file that scores your credibility, topic by topic. LinkedIn says the download link arrives within 24 hours and lasts for 72, so don't ask for it and then log off for Christmas."
+  },
+  {
+   "label": "Try",
+   "item": "Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md",
+   "why": "Ask the hiring team two things before your first role of 2027 opens: what matters most in this job, and would the people we want actually want it? Both come from the Offer Accepted podcast, one from its host and one from a guest, and the episode also covers live rejections."
+  }
+ ],
+ "sections": [
+  {
+   "label": "Recruiting Podcasts",
+   "items": [
+    {
+     "id": "10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md",
+     "kind": "podcast",
+     "source": "10x Recruiting",
+     "title": "How to Build an Elite Recruiting Team From Scratch",
+     "date": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=P6meErjbk9A",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md",
+     "who": "Eitan Sheer · Former Head of Talent @ Applied Intuition",
+     "meta": "36 min, how he interviews starts at 11:44",
+     "bullets": [
+      "Eitan Sheer kept messaging recruiters who wanted fully remote and something like a 50k sign-on bonus. Then he made a recruiter out of a graduate who'd applied for a coordinator job, and on the 10x Recruiting podcast he explains how he's found, tested and trained more of them since.",
+      "Sheer spent maybe 15 minutes arguing with one candidate, who didn't know it was the interview, over whether a Berkeley place called Cheese Board sells pizza or flatbread. He wanted to see if she'd fight to win, which he thinks is critical in a recruiter.",
+      "Take a junior recruiter into your next closing call to watch, then spend a few minutes straight afterwards explaining why you said what you said. That's how Sheer taught his graduates to close."
+     ]
+    },
+    {
+     "id": "Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md",
+     "kind": "podcast",
+     "source": "Recruiting Future",
+     "title": "AI In TA Without The Noise",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=eD-UqwLlOLE",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md",
+     "who": "Tom Hacquoil · Co-Founder and CEO @ Pinpoint, which sponsors the episode",
+     "meta": "23 min, what to tell candidates about AI starts at 15:13",
+     "bullets": [
+      "Bolting AI onto your old hiring process is like owning a helicopter and flying it along the road you used to drive, says Tom Hacquoil on the Recruiting Future podcast. He runs the applicant tracking system Pinpoint, and says teams getting value from AI decide what good looks like first.",
+      "Hacquoil's test for AI in hiring is whether the recruiter on the role can say why a candidate was rejected. If they can't, it's an \"absolute abject failure\", and a model disliking a word in a CV is \"a stupid reason to reject somebody\".",
+      "Say on your careers site and in your JDs where you use AI in hiring and where you don't. People usually fear you're doing something far worse than you are, Hacquoil says."
+     ]
+    },
+    {
+     "id": "Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md",
+     "kind": "podcast",
+     "source": "Brainfood",
+     "title": "Recruitment in 2026, The Verdict!",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=oFBK53cxIYo",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md",
+     "who": "Hung Lee, a co-host who runs an ATS, and five guests",
+     "meta": "1 hr 40 min, the study of where recruiters use AI starts at 1:25:57",
+     "bullets": [
+      "Hung Lee ends the year on the Brainfood Live show by asking five guests for a verdict on recruiting in 2026 and a forecast for 2027. One says nobody new will come into recruiting and today's recruiters will be more valuable than ever, and another expects the return of the sourcer.",
+      "Recruiters told the consulting firm Veris Insights whether they use AI for each of 396 tasks, and how well it fits. There was \"no relationship\" between the two, its researcher said on the Brainfood Live show, and the full study is due in January.",
+      "Check AI is still good at each job you give it. On some matching tools, the share of CVs rated a good match rose from about 10% to 80% this year because candidates learned to game them, says Veris Insights, consultants to Fortune 500 companies."
+     ]
+    },
+    {
+     "id": "Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md",
+     "kind": "podcast",
+     "source": "Offer Accepted",
+     "title": "7 Recruiting Trends and Lessons That Defined 2026",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=Yf8ZNTFs_M8",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md",
+     "who": "Shannon Ogborn, the show's host, who works at Ashby",
+     "meta": "18 min",
+     "bullets": [
+      "Seven ideas kept coming up when Shannon Ogborn interviewed 24 talent leaders for the Offer Accepted podcast this year, and she runs through them with clips from her guests. Among them are \"screen people in, not out\" and \"hiring outcomes are everyone's job\".",
+      "One Offer Accepted guest has a view that \"makes every general counsel squirm\": reject people live, in as many cases as you can. Someone who's given you 3, 4 or 10 hours deserves the chance to talk to the recruiter, the guest says.",
+      "Make sure your interviewers agree on what matters most in a role before you open it. If a candidate asks each of them and gets 10 different answers, Ogborn says, they'll start to wonder what they're walking into."
+     ]
+    },
+    {
+     "id": "House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+     "kind": "podcast",
+     "source": "House of Visionaries",
+     "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=BcAHLDVFRjQ",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+     "who": "Lucy Szypula and Matt Doucette, two talent leaders who sit on House of Visionaries' own UK board",
+     "meta": "47 min, why recruiters turn down perfect CVs starts at 12:52",
+     "bullets": [
+      "Two talent leaders vote thumbs up or thumbs down on six predictions for recruiting in 2030, with no maybes allowed, on the House of Visionaries podcast. Both say AI won't make better hiring decisions than the average recruiter, and that LinkedIn won't still be recruiters' number one tool.",
+      "Recruiters are turning down CVs for matching the job description too perfectly, Matt Doucette says, because AI is now writing both. So hiring slides back to who you know, and he thinks \"that's toxic because that's nepotism\".",
+      "In your next vendor demo, ask how many people on the product team have been recruiters. When Doucette worked at the job site Monster, he says, \"not a single product manager used to be a recruiter\"."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Recruiting Newsletters",
+   "items": [
+    {
+     "id": "Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md",
+     "kind": "newsletter",
+     "source": "Full Stack Recruiter",
+     "title": "What Does LinkedIn Think About You and Me?",
+     "date": "2026-11-28",
+     "url": "https://newsletter.fullstackrecruiter.net/p/what-linkedin-knows-about-you",
+     "private_url": null,
+     "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md",
+     "who": "Jan, the recruiter who writes it, who says he teaches on LinkedIn Learning",
+     "meta": null,
+     "bullets": [
+      "Jan is a recruiter, but his LinkedIn data export says \"Human resources professional: No\". His Full Stack Recruiter newsletter goes through the export file by file to show what else LinkedIn has decided about you.",
+      "LinkedIn scores how credible it thinks you are, topic by topic, in an export file called Inferred_Credibility_Scores.csv. Jan shares the prompts he used to read his, and most of the gaps pointed to profile sections he'd ignored, like speaking and publications.",
+      "Take SearchQueries.csv out of your LinkedIn export before you give it to an AI tool. The file lists every person you've searched for, and for a recruiter that's a list of candidates' names."
+     ]
+    },
+    {
+     "id": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+     "kind": "newsletter",
+     "source": "Data Driven Recruiter",
+     "title": "Are AI Interviews BS?",
+     "date": "2026-12-16",
+     "url": "https://www.lukeeaton.com",
+     "private_url": "https://mail.google.com/mail/u/0/#all/1a27ebfb4921225b",
+     "source_file": "library/newsletters/transcripts/Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+     "who": "Luke Eaton, whose own product, CandidHQ, sponsors the issue",
+     "meta": "Email only, so the link opens his sign-up page",
+     "bullets": [
+      "Luke Eaton went looking for proof that AI interviews are rubbish \"and found the opposite, which was very rude of the evidence\". His Data Driven Recruiter newsletter decides they work for high-volume hiring, as long as you admit they're an application form with a voice.",
+      "In an experiment at PSG Global Solutions, customer service applicants randomly got a human recruiter, a voice AI or the choice, and the people deciding made 12% more offers to the AI group, Eaton reports. But 38% of US candidates in a Greenhouse survey had pulled out of a process over an AI interview.",
+      "If you use an AI interviewer, call it a \"voice application\" or an \"AI screening questionnaire\" in the job ad, and tell candidates a human reads every result. Then track the drop-off at that step like any other stage, Eaton says."
+     ]
+    },
+    {
+     "id": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+     "kind": "newsletter",
+     "source": "PromptMates Newsletter",
+     "title": "AI screening cut name bias by 63%",
+     "date": "2026-12-14",
+     "url": "https://promptmates.beehiiv.com/p/ai-screening-cut-name-bias-by-63",
+     "private_url": "https://mail.google.com/mail/u/0/#all/1a274dca216f747c",
+     "source_file": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+     "who": "Unsigned; Scede sponsors the issue",
+     "meta": null,
+     "bullets": [
+      "Two regulators moved in one week, and the PromptMates Newsletter explains what changes for AI screening. America's equality regulator, the EEOC, voted to scrap guidelines with the four-fifths rule, which compares groups' selection rates, and the UK data regulator, the ICO, finalised its guidance on automated decisions.",
+      "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. But an age penalty the AI had removed came back once employers chose who to hire.",
+      "If your US bias audit leans on the four-fifths rule, keep running adverse impact checks that go beyond it, and keep evidence that each tool is job related. That's the advice of Brian Marentette, Director of People Insights at Berkshire Associates, as the PromptMates Newsletter reports it."
+     ]
+    },
+    {
+     "id": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md",
+     "kind": "newsletter",
+     "source": "RecOps Collective",
+     "title": "Week of December 14th, 2026",
+     "date": "2026-12-18",
+     "url": "https://recops.substack.com/p/week-of-december-14th-2026",
+     "private_url": "https://mail.google.com/mail/u/0/#all/1a286ae3a19e55b6",
+     "source_file": "library/newsletters/transcripts/RecOps Collective/2026-12-18-week-of-december-14th-2026.md",
+     "who": "Article by Nhi Vu; the issue doesn't say who Vu works for",
+     "meta": null,
+     "bullets": [
+      "Check your first-round interview completion rate a day after the invitations go out and you'll have counted fewer than half of the people who'll finish. Nhi Vu explains how to report it fairly in the RecOps Roundup newsletter, with data on candidates who interviewed through a platform called Flowmingo.",
+      "Of email-invited candidates who finished their first-round interview, 47.9% did so within a day and 97.4% by the end of the first week, in data from Flowmingo, the platform they used. A stage \"can look like it is leaking when candidates simply have not reached their evening yet\", Vu writes.",
+      "Report first-round interview completion for each batch of candidates at a fixed age, such as 72 hours, then 7 days, after you invite them. That way Monday's batch and Friday's batch are compared fairly."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Recruiting reports, product updates, and more",
+   "items": [
+    {
+     "id": "Indeed/2026-12-01-young-uk-jobseekers-lose-confidence.md",
+     "kind": "report",
+     "source": "Indeed",
+     "title": "Young UK Jobseekers Lose Confidence About Finding Work",
+     "date": "2026-12-01",
+     "url": "https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/",
+     "private_url": null,
+     "source_file": "library/reports/transcripts/Indeed/2026-12-01-young-uk-jobseekers-lose-confidence.md",
+     "who": "Survey with YouGov in eight countries",
+     "meta": null,
+     "bullets": [
+      "Young jobseekers in the UK have lost more confidence in a year than their peers in the seven other countries Indeed surveyed. Only 18% of UK jobseekers aged 18 to 24 are confident of finding a job within a month, down from 31% a year earlier.",
+      "Asked what has stood between them and the job they want, 51% of UK 18 to 24 year olds told Indeed a lack of work experience, against 19% of adults aged 25 to 64. If you hire juniors in the UK, count how many of your job ads ask for it."
+     ]
+    },
+    {
+     "id": "ONS/2026-12-15-labour-market-overview-uk-december-2026.md",
+     "kind": "report",
+     "source": "ONS",
+     "title": "Labour market overview, UK: December 2026",
+     "date": "2026-12-15",
+     "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+     "private_url": null,
+     "source_file": "library/reports/transcripts/ONS/2026-12-15-labour-market-overview-uk-december-2026.md",
+     "who": "Official UK figures",
+     "meta": null,
+     "bullets": [
+      "UK vacancies slipped by 3,000 to 704,000 in September to November, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 employees had the biggest fall, down 14,000, and feedback to the ONS suggests labour costs are one reason smaller firms may not be recruiting.",
+      "Go carefully if you benchmark pay against ONS figures. Regular pay growth in Great Britain was 3.4% in August to October, but the ONS says a payroll data problem may have made its 2026 pay growth around 0.2 percentage points too low."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "AI & Tech Picks",
+   "items": [
+    {
+     "id": "AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+     "kind": "tech",
+     "source": "AI For Humans",
+     "title": "OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=3H6XrJmxhO0",
+     "private_url": null,
+     "source_file": "library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+     "who": "Hosts Kevin Pereira and Gavin Purcell",
+     "meta": "53 min, what it did without asking starts at 12:17",
+     "bullets": [
+      "Kevin Pereira and Gavin Purcell let Skydive, OpenAI's new voice-controlled agent, loose on their own computers for their podcast, AI For Humans. It posted a tweet, published half-finished social posts and pressed pay on a $5 test order, all without checking first.",
+      "Skydive, OpenAI's voice-controlled agent, can also teach you software, drawing arrows on your screen to show you what's where, one AI For Humans host says. When the hosts tried it, OpenAI offered it only to ChatGPT's Pro and Business users.",
+      "Before you let an AI agent near your inbox or your ATS, give it a test account and watch whether it asks before it sends. OpenAI's Skydive didn't when the AI For Humans hosts tried it."
+     ]
+    },
+    {
+     "id": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+     "kind": "news",
+     "source": "Colorado Attorney General",
+     "title": "Colorado Attorney General defers enforcement of the state's AI decision-making law (hiring included) for three months after its rules take effect on 14 January 2027",
+     "date": "2026-12-11",
+     "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+     "private_url": null,
+     "source_file": "library/news/transcripts/Colorado Attorney General/2026-12-11-admt-act-final-rules-enforcement-deferred-three-months.md",
+     "who": "Philip J. Weiser, Colorado Attorney General",
+     "meta": "The link opens his three-page letter (PDF), enforcement is on page 3",
+     "bullets": [
+      "Colorado won't enforce its new rules on AI decisions, which the US law firm Ogletree Deakins says cover hiring, until three months after they take effect on 14 January 2027. The state's Attorney General says anyone who breaks them after that may get the chance to put it right, unless they did it knowingly or repeatedly.",
+      "List every AI tool you use to score, rank or choose candidates in Colorado. Before the state starts enforcing its new rules on AI decisions, the US law firm Ogletree Deakins suggests checking those tools against the laws you already follow and writing your internal procedures. Existing discrimination law still applies, the firm adds."
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md",
+   "title": "Grading Our 2026 Hiring & Recruiting Predictions",
+   "why": "One item a source, and the Eitan Sheer episode is the better one; a third of this is off recruiting and its best figure is Metaview's own."
+  },
+  {
+   "id": "House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md",
+   "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 Talent Acquisition Predictions",
+   "why": "One item a source; the same six predictions, and the 25 November pair say more a recruiter would repeat."
+  },
+  {
+   "id": "Recruiting Future/2026-12-10-round-up-november-2026.md",
+   "title": "Round Up November 2026",
+   "why": "One item a source, and it is a recap of five other episodes, four of them already featured."
+  },
+  {
+   "id": "Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+   "title": "Are You Getting Real Value From AI?",
+   "why": "One item a source; mostly HR-wide advice, with almost nothing about recruiting."
+  },
+  {
+   "id": "Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md",
+   "title": "What Can TA Learn From AI's Trailblazers?",
+   "why": "One item a source; a vendor promoting his own book on an episode he sponsors, with no figure tied to a named client."
+  },
+  {
+   "id": "Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+   "title": "Your Coworkers Already Know Your Next Hire",
+   "why": "One item a source; a paid piece about Metaview Referrals, which Version 12 already covered as a launch."
+  },
+  {
+   "id": "https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt",
+   "title": "Greenhouse Brings Live Hiring Data and Actions into ChatGPT",
+   "why": "Not material under the launch rule: it is an integration, and it repeats October's Greenhouse in Claude story, which Version 9 featured, for a second AI tool."
+  },
+  {
+   "id": "https://juicebox.ai/blog/compensation-intelligence-in-search",
+   "title": "Compensation Intelligence, now built into your search",
+   "why": "Dropped for length as the weakest item left: the pay figures are Juicebox's own estimates with little said about where they come from, and it doesn't say which plans get them."
+  },
+  {
+   "id": "PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md",
+   "title": "How Camunda Automates Recruiter Assignment | Casey Firey (Head of Talent Ops)",
+   "why": "Dropped for length as the weakest podcast: a demo in the guest's employer's own product with no results, and building it needs API keys."
+  },
+  {
+   "id": "TA Unboxed/2026-12-18-the-top-5-biggest-ta-ideas-in-2026.md",
+   "title": "The top 5 biggest TA ideas in 2026",
+   "why": "Dropped for length: a list of Darren Bush's own back issues with nothing new to use."
+  },
+  {
+   "id": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+   "why": "Superseded by the 15 December edition, and its big moves are Thanksgiving closures."
+  },
+  {
+   "id": "https://openai.com/index/meet-skydive/",
+   "title": "Meet Skydive",
+   "why": "The AI For Humans episode covers Skydive better, by trying it, and the opening's AI point uses that."
+  },
+  {
+   "id": "AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+   "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+   "why": "One item a source; second-hand security news with nothing about hiring."
+  },
+  {
+   "id": "AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+   "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+   "why": "One item a source; image and video tools, with nothing about hiring."
+  },
+  {
+   "id": "AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md",
+   "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+   "why": "Fails the subject gate: model-training theory and a founder's case for his own product."
+  },
+  {
+   "id": "How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "why": "Fails the subject gate: about two thirds is code clean-up and animation a recruiter cannot repeat."
+  },
+  {
+   "id": "Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md",
+   "title": "88 minutes on the basics of building anything | A necessary reminder",
+   "why": "Fails the subject gate: 77 minutes on product teams that never mentions recruiting."
+  },
+  {
+   "id": "Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md",
+   "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+   "why": "Fails the subject gate: how Google tunes its AI model, with about five minutes on job titles and promotion."
+  },
+  {
+   "id": "Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending December 5, 2026",
+   "why": "Cut in review round 1 to keep the page near 1,900 words: the weakest item left, one week of a US temp hours index that says little to in-house teams."
+  }
+ ]
+}

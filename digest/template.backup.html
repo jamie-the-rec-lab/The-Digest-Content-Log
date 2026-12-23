@@ -1,21 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--
-  CANONICAL DIGEST TEMPLATE. Copy this file, edit the copy, never edit this one.
-  Reuse the CSS and the item structure exactly. Do not restyle.
-
-  The rules are NOT in this comment. They live in the project folder:
-    SELECTION.md   which items make the cut
-    STYLE.md       voice, bullets, standouts, names and labels
-    PUBLISH.md     what to fill in, what never to touch, checks, going live
-    READER.md      who the digest is for
-
-  Strip this comment from your dated copy before the pre-publish checks run.
--->
+<!-- Built by scripts/build_page.py from the edition data. Do not edit a built page by hand. -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TheRecLab Weekly Digest — {{DD Mon 2026}}</title>
+<title>TheRecLab Weekly Digest — {{TITLE_DATE}}</title>
 <meta name="description" content="I got sick of hunting for all my fav recruiting content, so I built a bunch of agents that find it all for me and save it into my 'recruiting brain'. Check out this week's version to stay up to date with the latest.">
 <meta property="og:title" content="TheRecLab Weekly Digest">
 <meta property="og:description" content="I got sick of hunting for all my fav recruiting content, so I built a bunch of agents that find it all for me and save it into my 'recruiting brain'. Check out this week's version to stay up to date with the latest.">
@@ -56,6 +45,20 @@
   .summary .body a{color:#1a1a1a;font-weight:700;text-decoration:none;display:block}
   .summary .body .why{display:block;margin-top:3px;color:#5c544a;font-weight:400}
   .summary li:hover .body a{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  .summary .brief-lead{font-size:15px;color:#1a1a1a;line-height:1.5;margin:0 0 12px}
+  .summary .brief-lead.solo{margin-bottom:22px}
+  .summary .brief-pts{margin:0 0 22px}
+  .summary .brief-pt{position:relative;font-size:14px;color:#4a453d;line-height:1.55;margin:0 0 10px;padding-left:18px}
+  .summary .brief-pt::before{content:"";position:absolute;left:3px;top:.64em;width:5px;height:5px;border-radius:50%;background:#b3411f}
+  .summary .brief-pt:last-child{margin-bottom:0}
+  .summary .brief-pt strong{color:#1a1a1a;font-weight:700}
+  .summary .brief-pt a{color:inherit;text-decoration:none}
+  .summary .brief-pt a:hover,.summary .brief-pt a:hover strong{color:#b3411f}
+  .summary .brief-pt a:hover{text-decoration:underline;text-underline-offset:2px}
+  .summary .jamie{background:#f3ede2;border-left:3px solid #b3411f;border-radius:0 8px 8px 0;padding:12px 16px;margin:0 0 24px}
+  .summary .jamie-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#b3411f;margin:0 0 4px}
+  .summary .jamie-text{font-size:14.5px;color:#33302b;line-height:1.55;margin:0}
+  .summary .jamie-text + .jamie-text{margin-top:8px}
   section{margin-bottom:16px}
   details{margin:32px 0 0}
   summary.sec{font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#f3ede2;font-weight:600;background:#242b38;border-radius:10px;padding:10px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none}
@@ -74,6 +77,7 @@
   a.ttl:hover{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
   .cdate{color:#b0a695;font-size:12px;white-space:nowrap;flex-shrink:0}
   .guest{color:#8a7f70;font-size:13.5px;font-style:italic;margin:5px 0 0}
+  .item .meta{color:#9a8f80;font-size:12px;line-height:1.45;margin:4px 0 0}
   .pts{margin:10px 0 0;padding-left:0;list-style:none;color:#4a453d;font-size:14px}
   .pts li{margin-bottom:6px;line-height:1.5;padding-left:16px;position:relative}
   .pts li::before{content:"•";position:absolute;left:2px;top:0;color:#b3411f;font-size:15px;line-height:1.35}
@@ -153,7 +157,7 @@
   <header>
     <div class="htop">
       <h1 class="kicker">TheRecLab Weekly Digest</h1>
-      <div class="date">Version {{VERSION}} ({{MONDAY DATE}})</div>
+      <div class="date">Version {{VERSION}} ({{EDITION_DATE}})</div>
     </div>
     <p class="subtitle">A weekly digest of high quality recruiting content, built so you can quickly skim what's been going on in recruiting, then making it easy to double click on the content that resonates each week. The sources carefully selected by <a href="https://www.linkedin.com/in/jamiejaylyons/" target="_blank" rel="noopener">Jamie Jay Lyons</a></p>
     <!-- TOP SIGNUP: keep this block as-is on every weekly rebuild. Shares /api/subscribe (Resend). -->
@@ -169,78 +173,12 @@
   </header>
 
   <div class="summary">
-    <p class="brief-label">This week in the world of recruiting</p>
-    <!-- WEEKLY BRIEF: two paragraphs every week. First the recruiting news; then a separate <p class="brief-text"> that starts "And in the world of AI," for the AI news. Never merge them into one paragraph. -->
-    <p class="brief-text">{{ 2-3 cohesive, engaging sentences previewing the recruiting TOPICS covered this week, so a reader knows what to expect; grounded in the items actually featured, no invented specifics. If the week is too thin for a real preview, DELETE the brief-label line above, this line AND the AI line below. }}</p>
-    <p class="brief-text">{{ ONE sentence opening "And in the world of AI, " for the general AI items, in its own paragraph. If there is no general AI item this week, DELETE this line. }}</p>
-    <h2 class="sh">Standout content from this week</h2>
-    <ul>
-      <li><span class="pick">Podcast</span><span class="body"><a href="{{url of the podcast item}}" target="_blank" rel="noopener">{{recruiting show, episode title (guest)}}</a><span class="why">{{the why, 25-50 words for the whole standout}}</span></span></li>
-      <li><span class="pick">Newsletter</span><span class="body"><a href="{{url of the newsletter item, per the NEWSLETTER LINK RULE: gmail permalink in the LOCAL copy, public archive URL in the PUBLIC copy}}" target="_blank" rel="noopener">{{newsletter, issue}}</a><span class="why">{{the why}}</span></span></li>
-      <li><span class="pick">Report</span><span class="body"><a href="{{url of the report item}}" target="_blank" rel="noopener">{{report name}}</a><span class="why">{{the why; DELETE this whole li if no genuine report this week}}</span></span></li>
-      <li><span class="pick">Launch</span><span class="body"><a href="{{url of the launch item}}" target="_blank" rel="noopener">{{launch name}}</a><span class="why">{{the why; DELETE this whole li if no genuine launch this week}}</span></span></li>
-      <li><span class="pick">AI news</span><span class="body"><a href="{{url of the AI news item}}" target="_blank" rel="noopener">{{the one AI development on a recruiter's radar}}</a><span class="why">{{the why; if the AI news item has NO link, drop the <a> and keep just the title text in the body span; DELETE this whole li if nothing clears the bar}}</span></span></li>
-    </ul>
+    {{OPENING}}
+    {{JAMIE_SAYS}}
+    {{PICKS}}
   </div>
 
-  <section>
-    <details open>
-    <summary class="sec"><span class="lbl">Recruiting Podcasts</span><span class="cnt">{{N}}</span><span class="chev" aria-hidden="true">›</span></summary>
-    <div class="sbody">
-    <article class="item last">
-      <div class="chead"><span class="src">{{Recruiting Show}}</span><span class="cdate">{{DD Mon 2026}}</span></div>
-      <a class="ttl" href="{{url}}" target="_blank" rel="noopener">{{clean episode title}}</a>
-      <div class="guest">{{Guest Name}} · {{Job Title}} @ {{Company}}</div>
-      <ul class="pts"><li>{{point one}}</li><li>{{point two}}</li></ul>
-    </article>
-  </div>
-    </details>
-  </section>
-
-  <section>
-    <details open>
-    <summary class="sec"><span class="lbl">Recruiting Newsletters</span><span class="cnt">{{N}}</span><span class="chev" aria-hidden="true">›</span></summary>
-    <div class="sbody">
-    <article class="item last">
-      <div class="chead"><span class="src">{{Newsletter Name}}</span><span class="cdate">{{DD Mon 2026}}</span></div>
-      <a class="ttl" href="{{url}}" target="_blank" rel="noopener">{{issue title}}</a>
-      <ul class="pts"><li>{{point one}}</li><li>{{point two}}</li><li>{{point three, optional}}</li></ul>
-    </article>
-  </div>
-    </details>
-  </section>
-
-  <section>
-    <details open>
-    <summary class="sec"><span class="lbl">Recruiting reports, product updates, and more</span><span class="cnt">{{N}}</span><span class="chev" aria-hidden="true">›</span></summary>
-    <div class="sbody">
-    <article class="item">
-      <div class="chead"><span class="src">{{Source}} · {{report|event|launch|essay}}</span><span class="cdate">{{Mon 2026}}</span></div>
-      <a class="ttl" href="{{url}}" target="_blank" rel="noopener">{{item title}}</a>
-      <ul class="pts"><li>{{point one}}</li><li>{{point two}}</li></ul>
-    </article>
-    <article class="item last">
-      <div class="chead"><span class="src">{{Vendor}} · launches</span><span class="cdate">{{Mon 2026}}</span></div>
-      <div class="vgroup-title">{{GROUPED-VENDOR launch block: use ONLY when one vendor has 2+ material releases this week, collapse them here as ONE block. One-line vendor header, e.g. "Greenhouse ships two". For a SINGLE launch use the normal single-item article above with src "{{Vendor}} · launch" and a linked title, and DELETE this grouped article.}}</div>
-      <ul class="pts"><li><a href="{{release 1 url}}" target="_blank" rel="noopener"><span class="rt">{{release 1 name}}</span> {{what it does + so-what, one line}}</a></li><li><a href="{{release 2 url}}" target="_blank" rel="noopener"><span class="rt">{{release 2 name}}</span> {{what it does + so-what, one line}}</a></li></ul>
-    </article>
-  </div>
-    </details>
-  </section>
-
-  <section>
-    <details open>
-    <summary class="sec"><span class="lbl">AI &amp; Tech Picks</span><span class="cnt">{{N}}</span><span class="chev" aria-hidden="true">›</span></summary>
-    <div class="sbody">
-    <article class="item last">
-      <div class="chead"><span class="src">{{Tech Show, e.g. Lenny's Podcast}}</span><span class="cdate">{{DD Mon 2026}}</span></div>
-      <a class="ttl" href="{{url}}" target="_blank" rel="noopener">{{clean episode title}}</a>
-      <div class="guest">{{Guest Name}} · {{Job Title}} @ {{Company}}</div>
-      <ul class="pts"><li>{{point one}}</li><li>{{point two}}</li></ul>
-    </article>
-  </div>
-    </details>
-  </section>
+  {{SECTIONS}}
 
   <p class="foot">While sources are carefully selected by Jamie Jay Lyons, descriptions are generated by Claude. Please feel free to give me feedback or highlight any sources you think we should add. <a class="sources-link" id="sources-open" role="button" tabindex="0">View the full list of sources</a></p>
   <div class="signoff">

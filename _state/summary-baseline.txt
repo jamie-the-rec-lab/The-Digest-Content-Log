@@ -1,0 +1,162 @@
+# Summary blocks with faults that were accepted as they stood when this list was
+# written. scripts/check_summaries.py does not report these again, so a new
+# fault is not lost among old ones. Rewrite it with --baseline, on purpose.
+library/podcasts/transcripts/10x Recruiting/2025-09-16-ceo-hot-takes-nolans-ai-hacks.md
+library/podcasts/transcripts/10x Recruiting/2026-09-04-airwallexs-richard-yan-on-whats-really-behind-ai-layoffs.md
+library/podcasts/transcripts/10x Recruiting/2026-09-30-inside-metaviews-60m-raise-with-siadhal-magos.md
+library/podcasts/transcripts/10x Recruiting/2026-11-19-ai-in-recruiting-how-moniepoint-raises-the-hiring-bar-with-chloe-seeley.md
+library/podcasts/transcripts/10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md
+library/podcasts/transcripts/Brainfood/2026-07-03-brainfood-live-on-air-ep391-evolution-of-the-talent-crms.md
+library/podcasts/transcripts/Brainfood/2026-07-24-brainfood-live-on-air-ep397-calculating-employee-lifetime-value.md
+library/podcasts/transcripts/Brainfood/2026-09-04-brainfood-live-on-air-ep405-what-the-eu-ai-act-means-for-recruiters.md
+library/podcasts/transcripts/Brainfood/2026-09-17-brainfood-live-on-air-ep408-assessing-the-skillful-use-of-ai.md
+library/podcasts/transcripts/Brainfood/2026-09-18-brainfood-live-on-air-ep409-vibe-coding-your-ta-tech-stack-how-viable-is-it-real.md
+library/podcasts/transcripts/Brainfood/2026-10-02-brainfood-live-on-air-ep411-employer-branding-in-the-era-of-ai-who-owns-the-stor.md
+library/podcasts/transcripts/Brainfood/2026-10-09-brainfood-live-on-air-ep412-how-to-assess-for-human-judgement.md
+library/podcasts/transcripts/Brainfood/2026-10-16-brainfood-live-on-air-ep413-sourcing-dead-or-alive-reviewing-sosu-2026.md
+library/podcasts/transcripts/Brainfood/2026-10-23-brainfood-live-on-air-ep414-new-series-how-ai-is-changing-my-job-as-a-software-e.md
+library/podcasts/transcripts/Brainfood/2026-10-28-brainfood-live-on-air-ep416-the-next-generation-of-background-screening.md
+library/podcasts/transcripts/Brainfood/2026-10-30-brainfood-live-on-air-ep415-how-to-use-claude-for-talent-acquisition.md
+library/podcasts/transcripts/Brainfood/2026-11-06-brainfood-live-on-air-ep417-geo-what-do-we-know.md
+library/podcasts/transcripts/Brainfood/2026-11-13-brainfood-live-on-air-ep418-how-to-hire-in-new-zealand-in-2026.md
+library/podcasts/transcripts/Brainfood/2026-11-20-brainfood-live-on-air-ep419-skill-based-hiring-where-are-we-at-in-2026.md
+library/podcasts/transcripts/Brainfood/2026-12-02-brainfood-live-on-air-ep424-ai-agents-throughout-your-recruiting-ops-candidatefy.md
+library/podcasts/transcripts/Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md
+library/podcasts/transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md
+library/podcasts/transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md
+library/podcasts/transcripts/Building the Talent Machine/2025-12-16-episode-016-the-human-advantage-in-recruiting-w-heather-colvin.md
+library/podcasts/transcripts/Building the Talent Machine/2026-02-27-episode-030-recruiting-like-it-counts-w-daniella-bodansky.md
+library/podcasts/transcripts/Building the Talent Machine/2026-02-28-episode-031-the-hidden-side-of-cleared-hiring-w-stephanie-holman.md
+library/podcasts/transcripts/Building the Talent Machine/2026-03-25-episode-035-the-real-work-of-a-founding-recruiter-w-elena-stefanopol.md
+library/podcasts/transcripts/Building the Talent Machine/2026-07-20-how-geo-shapes-recruitment-marketing-12-part-series-w-maria-christopoulos-katris.md
+library/podcasts/transcripts/Building the Talent Machine/2026-08-26-episode-043-recruiter-enablement-w-molly-sly-brandon-jeffs.md
+library/podcasts/transcripts/Building the Talent Machine/2026-08-27-episode-044-talent-engineering-w-bryan-lee-brandon-jeffs.md
+library/podcasts/transcripts/Building the Talent Machine/2026-08-28-episode-045-what-makes-a-great-hire-w-colby-kennedy-nesbitt-brandon-jeffs.md
+library/podcasts/transcripts/Building the Talent Machine/2026-09-01-episoe-046-the-ai-reckoning-in-hr-tech-w-george-larocque-brandon-jeffs.md
+library/podcasts/transcripts/Building the Talent Machine/2026-10-29-episode-047-talent-engineering-hard-truths-w-brandon-jeffs-dan-mccarthy.md
+library/podcasts/transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md
+library/podcasts/transcripts/House of Visionaries/2026-06-15-get-to-know-alan-cairns-board-of-visionaries-uk.md
+library/podcasts/transcripts/House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md
+library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md
+library/podcasts/transcripts/Offer Accepted/2026-02-24-the-4-pillar-system-behind-a-93-offer-acceptance-rate-with-jordan-trott.md
+library/podcasts/transcripts/Offer Accepted/2026-03-24-rebuilding-engineering-hiring-for-the-rise-of-ai-with-jonathan-durnford-smith-sy.md
+library/podcasts/transcripts/Offer Accepted/2026-04-21-3-steps-to-make-skills-based-hiring-predictable-with-alessandra-pegnim-udemy.md
+library/podcasts/transcripts/Offer Accepted/2026-07-01-the-executive-interview-format-that-reduces-mis-hire-risk-with-cristina-navarro-.md
+library/podcasts/transcripts/Offer Accepted/2026-09-07-building-an-ideal-candidate-profile-from-zero-to-scale-with-maggie-fish-grafana-.md
+library/podcasts/transcripts/Offer Accepted/2026-09-22-what-recruiting-teams-can-learn-from-customer-support-with-natalie-mercuri-plaid.md
+library/podcasts/transcripts/Offer Accepted/2026-10-06-cutting-a-5-round-sales-interview-process-down-to-3-with-mike-clapson-ashby.md
+library/podcasts/transcripts/Offer Accepted/2026-10-20-halving-attrition-with-a-connected-career-framework-with-nic-weatherhead-the-ste.md
+library/podcasts/transcripts/Offer Accepted/2026-11-03-hiring-for-ai-skills-beyond-prompting-with-maksym-dziarmaga-loop-earplugs.md
+library/podcasts/transcripts/Offer Accepted/2026-11-17-training-stronger-interviewers-with-rubrics-and-ai-feedback-with-perpetual-ibe-m.md
+library/podcasts/transcripts/Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md
+library/podcasts/transcripts/PromptMates/2026-02-23-inside-zapier-how-brandon-sammut-uses-cursor-to-build-an-ai-digital-twin.md
+library/podcasts/transcripts/PromptMates/2026-07-16-how-talent-teams-are-using-mcp.md
+library/podcasts/transcripts/PromptMates/2026-09-04-how-to-partner-with-technical-teams.md
+library/podcasts/transcripts/PromptMates/2026-09-07-how-lovable-runs-hiring-debriefs.md
+library/podcasts/transcripts/PromptMates/2026-09-10-ai-talent-operations-at-elevenlabs.md
+library/podcasts/transcripts/PromptMates/2026-09-16-how-to-build-claude-skills-for-recruiting.md
+library/podcasts/transcripts/PromptMates/2026-09-23-how-to-increase-ai-adoption.md
+library/podcasts/transcripts/PromptMates/2026-09-30-chatgpt-for-recruiters.md
+library/podcasts/transcripts/PromptMates/2026-10-04-from-hiring-brief-to-offer-chatgpt-dots-for-recruiting.md
+library/podcasts/transcripts/PromptMates/2026-10-04-if-i-were-recruiting-today-id-use-chatgpt-like-this.md
+library/podcasts/transcripts/PromptMates/2026-10-15-recruiting-at-clay-scaling-the-personal-touch.md
+library/podcasts/transcripts/PromptMates/2026-10-16-building-a-slack-recruiting-agent-with-claude-code.md
+library/podcasts/transcripts/PromptMates/2026-10-21-talent-engineering-sourcing-frameworks.md
+library/podcasts/transcripts/PromptMates/2026-10-29-ai-for-people-operations.md
+library/podcasts/transcripts/PromptMates/2026-10-29-build-an-ai-chief-of-staff-with-claude-and-obsidian.md
+library/podcasts/transcripts/PromptMates/2026-11-02-how-to-automate-hiring-launches-claude-slack.md
+library/podcasts/transcripts/PromptMates/2026-11-04-grok-bot-for-recruiters.md
+library/podcasts/transcripts/PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md
+library/podcasts/transcripts/PromptMates/2026-11-22-how-deepl-runs-engineering-hiring-with-claude-skills.md
+library/podcasts/transcripts/PromptMates/2026-11-26-ai-performance-reviews.md
+library/podcasts/transcripts/PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md
+library/podcasts/transcripts/PromptMates/2026-11-27-ai-interviewers-the-future-of-ats-benjamin-encz-ashby-ceo.md
+library/podcasts/transcripts/PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md
+library/podcasts/transcripts/PromptMates/2026-12-07-2027-hiring-predictions-ai-agents-dan-mccarthy-zapier-senior-talent-engineer.md
+library/podcasts/transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md
+library/podcasts/transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md
+library/podcasts/transcripts/Recruiting Future/2026-03-11-ep-775-what-makes-an-excellent-workplace.md
+library/podcasts/transcripts/Recruiting Future/2026-03-12-round-up-february-2026.md
+library/podcasts/transcripts/Recruiting Future/2026-04-04-ep-782-building-trust-with-employee-generated-content.md
+library/podcasts/transcripts/Recruiting Future/2026-05-20-ep-796-how-hiring-shapes-employee-engagement.md
+library/podcasts/transcripts/Recruiting Future/2026-06-03-ep-799-growing-the-talent-you-cant-hire.md
+library/podcasts/transcripts/Recruiting Future/2026-06-25-ep-802-how-llms-are-redefining-job-search.md
+library/podcasts/transcripts/Recruiting Future/2026-07-17-ep-809-the-data-foundation-for-ai-in-hiring.md
+library/podcasts/transcripts/Recruiting Future/2026-07-24-ep-810-end-to-end-hiring-intelligence.md
+library/podcasts/transcripts/Recruiting Future/2026-07-29-ep-812-who-trains-the-human-in-the-loop.md
+library/podcasts/transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-1-the-thesis.md
+library/podcasts/transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-3-the-money.md
+library/podcasts/transcripts/Recruiting Future/2026-08-20-ep-818-the-new-hiring-decision.md
+library/podcasts/transcripts/Recruiting Future/2026-08-21-ep-819-who-gets-the-biggest-job-in-hr.md
+library/podcasts/transcripts/Recruiting Future/2026-08-28-ep-821-why-every-employer-brand-sounds-the-same.md
+library/podcasts/transcripts/Recruiting Future/2026-09-02-ep-822-how-to-win-investment-for-employer-branding.md
+library/podcasts/transcripts/Recruiting Future/2026-09-09-ep-823-how-ai-is-disrupting-entry-level-jobs.md
+library/podcasts/transcripts/Recruiting Future/2026-09-11-ep-824-is-ai-creating-talent-debt.md
+library/podcasts/transcripts/Recruiting Future/2026-09-18-ep-825-the-real-risks-of-candidate-fraud.md
+library/podcasts/transcripts/Recruiting Future/2026-09-23-ep-826-do-ai-interviews-work.md
+library/podcasts/transcripts/Recruiting Future/2026-09-29-ep-828-managing-career-transitions.md
+library/podcasts/transcripts/Recruiting Future/2026-10-14-recruiting-future-round-up-live.md
+library/podcasts/transcripts/Recruiting Future/2026-10-22-round-up-september-2026.md
+library/podcasts/transcripts/Recruiting Future/2026-10-26-ep-833-deciding-what-not-to-automate-in-hiring.md
+library/podcasts/transcripts/Recruiting Future/2026-11-08-ep-836-continuous-improvement-in-ta.md
+library/podcasts/transcripts/Recruiting Future/2026-11-18-ep-839-recruiting-from-first-principles.md
+library/podcasts/transcripts/Recruiting Future/2026-11-19-ep-840-restoring-trust-in-hiring.md
+library/podcasts/transcripts/Recruiting Future/2026-11-20-ep-841-what-candidate-fraud-looks-like-in-practice.md
+library/podcasts/transcripts/Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md
+library/podcasts/transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md
+library/podcasts/transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-04-07-the-real-work-of-a-founding-recruiter-nicole-sgarlato-momentic-the-recruiting-ro.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-04-14-recops-and-the-candidate-journey-kellie-mccann-cloop-the-recruiting-roadshow-ep-.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-04-28-the-roi-of-recruiting-nicole-cibella-lincoln-property-company-the-recruiting-roa.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-05-05-ta-orchestration-the-future-of-hiring-tracy-stdic-zapier-the-recruiting-roadshow.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-07-28-human-experience-in-hiring-julianne-streff-bw-bacon-group-the-recruiting-roadsho.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-08-03-stop-measuring-quality-of-hire-katie-wagner-tbd-collective-the-recruiting-roadsh.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-08-11-sourcing-is-still-the-job-beth-marceau-fractional-recruiting-co-the-recruiting-r.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-09-16-the-recruiters-judgment-call-stefanie-fackrell-glimpse-the-recruiting-roadshow-s.md
+library/podcasts/transcripts/Recruiting Roadshow/2026-09-22-candidate-fraud-is-a-business-problem-adrian-russo-swish-analytics-the-recruitin.md
+library/podcasts/transcripts/The Debrief/2026-03-12-996-the-reality-of-hard-work-is-it-still-the-only-way-to-win-the-debrief.md
+library/podcasts/transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md
+library/tech/transcripts/AI & I/2026-04-29-getting-agent-ready-with-stripes-head-of-data-and-ai.md
+library/tech/transcripts/AI & I/2026-05-27-how-to-stay-employable-in-the-age-of-agents.md
+library/tech/transcripts/AI & I/2026-10-14-how-hugging-faces-investor-spots-winners.md
+library/tech/transcripts/AI & I/2026-11-11-a-new-vision-for-human-work-after-automation.md
+library/tech/transcripts/AI & I/2026-11-18-notions-founder-on-the-one-thing-your-ai-is-missing.md
+library/tech/transcripts/AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md
+library/tech/transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md
+library/tech/transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md
+library/tech/transcripts/AI For Humans/2026-08-10-the-optimistic-case-for-ai-from-an-ai.md
+library/tech/transcripts/AI For Humans/2026-08-12-zuck-wants-superintelligence-do-people-even-want-ai.md
+library/tech/transcripts/AI For Humans/2026-10-16-gemini-4-argon-meta-muse-wonder-are-good-not-great.md
+library/tech/transcripts/AI For Humans/2026-11-13-claude-just-leveled-up-ai-again-nvidia-ceo-jensen-huang-did-not.md
+library/tech/transcripts/AI For Humans/2026-11-20-openais-new-astra-is-messy-but-gemini-neon-is-good.md
+library/tech/transcripts/AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md
+library/tech/transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md
+library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md
+library/tech/transcripts/How I AI/2026-04-06-claude-code-15-repos-how-a-non-engineer-answers-every-customer-question-al-chen.md
+library/tech/transcripts/How I AI/2026-04-27-how-a-non-technical-founder-built-a-100k-arr-meme-company-jason-levin-memelord-c.md
+library/tech/transcripts/How I AI/2026-09-07-the-enterprise-ai-stack-behind-stripes-company-brain-kai.md
+library/tech/transcripts/How I AI/2026-11-02-the-ai-chief-of-staff-that-this-figma-pm-uses-all-day.md
+library/tech/transcripts/How I AI/2026-11-09-building-a-language-tutor-with-codex-and-zero-mobile-experience.md
+library/tech/transcripts/How I AI/2026-11-16-how-i-fight-token-fraud-as-an-ai-founder.md
+library/tech/transcripts/How I AI/2026-11-30-5-ai-video-workflows-i-actually-use.md
+library/tech/transcripts/How I AI/2026-12-07-we-built-an-ai-basketball-coach-with-claude-code.md
+library/tech/transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md
+library/tech/transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md
+library/tech/transcripts/Lenny's Podcast/2026-06-07-tony-fadell-how-to-build-real-taste-and-why-ai-makes-it-matter-more.md
+library/tech/transcripts/Lenny's Podcast/2026-06-21-what-happens-after-coding-is-solved-fiona-fung-claude-code-cowork.md
+library/tech/transcripts/Lenny's Podcast/2026-07-26-why-ai-is-going-vertical-again-dianne-penn-anthropic.md
+library/tech/transcripts/Lenny's Podcast/2026-08-02-this-cpo-regrets-that-product-management-exists-tom-verrilli-cpo-of-whatnot.md
+library/tech/transcripts/Lenny's Podcast/2026-09-06-why-companies-are-becoming-a-series-of-loops-anish-acharya-a16z.md
+library/tech/transcripts/Lenny's Podcast/2026-09-08-how-we-built-grok-bot-in-a-month-roman-ugarte-spacexai.md
+library/tech/transcripts/Lenny's Podcast/2026-09-27-molly-graham-the-grief-burnout-and-opportunity-hiding-inside-the-ai-transition.md
+library/tech/transcripts/Lenny's Podcast/2026-09-29-context-is-now-the-product-product-leadership-when-software-can-build-itself-kar.md
+library/tech/transcripts/Lenny's Podcast/2026-09-29-stop-planning-for-2027-how-openai-builds-product-90-days-at-a-time-tara-sesha-an.md
+library/tech/transcripts/Lenny's Podcast/2026-09-29-why-claude-cant-be-your-pm-yet-anthropic-cpo-panel.md
+library/tech/transcripts/Lenny's Podcast/2026-10-11-why-every-company-now-needs-to-think-and-operate-like-a-lab-team-josh-woodward-v.md
+library/tech/transcripts/Lenny's Podcast/2026-10-25-an-86-minute-guide-to-finding-pmf-rob-snyder-author-the-power-of-pull.md
+library/tech/transcripts/Lenny's Podcast/2026-11-01-a-ugc-masterclass-from-the-22-year-old-who-built-wispr-flows-growth-machine-hect.md
+library/tech/transcripts/Lenny's Podcast/2026-11-15-metas-muse-inside-the-launch-of-the-most-successful-consumer-product-this-year-m.md
+library/tech/transcripts/Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md
+library/tech/transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md
+library/tech/transcripts/Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md
+library/tech/transcripts/Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md

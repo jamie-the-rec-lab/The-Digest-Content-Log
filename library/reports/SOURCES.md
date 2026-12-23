@@ -1,9 +1,9 @@
 # Reports collection — source list, queries and fetch method
 
 Seed configuration for the automated reports scout. Mirrors the other
-collections: one markdown file per report under `transcripts/<Source>/`, a
-tagged one-line summary in `episode_summaries.tsv`, index rebuilt with
-`python3 build_index.py reports`.
+collections: one markdown file per report under `transcripts/<Source>/`, and a
+tagged one-line summary written to a side file that `scripts/collect_evidence.py`
+merges into `episode_summaries.tsv` before rebuilding the index (`docs/GATHER.md`).
 
 ## Target sources (direct pages to check each run)
 

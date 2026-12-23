@@ -1,0 +1,11 @@
+# YouTube video ids the fetcher never saves. One id per line; anything
+# after a '#' is a note. Delete a line to let that video be fetched again.
+#
+# scripts/fetch_transcripts.py reads this before every episode, and adds to it
+# itself when it skips a second upload of a recording already held.
+#
+# Seeded 22 Dec 2026 from _state/RUN_LOG.tsv. Three other ids named there
+# (19qrLchbQEc, ZDpP7JXPlhc, Xa6rrKzNTIg) are not listed because their files are
+# still held: the fetcher now recognises a held video by its id, whatever
+# YouTube calls it, so they need no entry.
+sFua-mYgnFo  # Recruiting Future: "EP 844 What AI Is Really Doing In Recruiting" (2026-12-04), a second upload of 2026-12-05-what-ai-is-really-doing-in-recruiting.md (video BsCE77MujvA). Removed by hand on 13 and 20 Dec 2026.

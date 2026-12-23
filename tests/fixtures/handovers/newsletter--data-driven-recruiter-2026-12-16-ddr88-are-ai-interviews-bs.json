@@ -1,0 +1,60 @@
+{
+ "id": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+ "kind": "newsletter",
+ "source": "Data Driven Recruiter",
+ "title": "Are AI Interviews BS?",
+ "date": "2026-12-16",
+ "url": "https://www.lukeeaton.com",
+ "private_url": "https://mail.google.com/mail/u/0/#all/1a27ebfb4921225b",
+ "source_file": "library/newsletters/transcripts/Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+ "in_window": true,
+ "what_it_is": "A newsletter issue in which recruiter Luke Eaton weighs the evidence for and against AI interviews.",
+ "who": "Luke Eaton, who recruits for niche tech roles",
+ "who_source": "byline",
+ "interest": "CandidHQ, the author's own product, sponsors the issue",
+ "for_whom": "You are deciding whether to use AI interviews.",
+ "announces": [],
+ "best_moment": {
+  "text": "A field experiment with about 70,000 applicants at PSG Global Solutions found the voice AI group got 12% more offers and 18% more starts, and 80% chose the AI when given the choice.",
+  "quote": "The AI group got 12% more job offers, 18% more job starts, and were 17% more likely to still be employed after 30 days. When given the choice, 80% picked the AI.",
+  "where": null
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "sign-up page",
+ "market": null,
+ "cautions": [
+  "By Luke Eaton. No usable public link: the only link in the email has a slug for a different issue (ddr83-are-recruiters-ruining-forward-deployed-engineering-...) and returned 404; the issue is not on the public archive page. Sponsor CandidH"
+ ],
+ "points": [
+  {
+   "point": "A field experiment with about 70,000 applicants at PSG Global Solutions found the voice AI group got 12% more offers and 18% more starts, and 80% chose the AI when given the choice.",
+   "quote": "The AI group got 12% more job offers, 18% more job starts, and were 17% more likely to still be employed after 30 days. When given the choice, 80% picked the AI.",
+   "where": null
+  },
+  {
+   "point": "The catch: humans still made the decisions from the transcripts, so the AI was doing the structured, form-like part of the process.",
+   "quote": "Humans made the hiring decisions, mostly by reading the AI’s transcripts. The roles were high volume and everyone got the same questions.",
+   "where": null
+  },
+  {
+   "point": "Greenhouse's survey (2,950 job seekers; US figures) shows the candidate cost: 38% have pulled out over an AI interview and 70% were not clearly told beforehand.",
+   "quote": "38% have pulled out of a hiring process because it included an AI interview",
+   "where": null
+  },
+  {
+   "point": "His practical advice: rename it, put it in the job ad, offer a human route, send everyone an outcome and track drop-off at that stage.",
+   "quote": "Name it a “voice application” or an “AI screening questionnaire” and put that in the job ad. Frame it as an elevated application rather than a diminished interview.",
+   "where": null
+  }
+ ],
+ "draft_bullets": [
+  "Are AI interviews rubbish? Recruiter Luke Eaton went looking for proof that they are and found the opposite, \"which was very rude of the evidence\". In one big experiment, 80% of applicants given the choice picked an AI interviewer over a human.",
+  "For a small hotel chain's seasonal staff, recruiter Luke Eaton would let AI run every interview. With only three candidates in the pipeline he'd never use one, because 38% of US candidates in a Greenhouse survey have quit a hiring process over an AI interview.",
+  "An AI interview is \"an application form with branching logic and a lovely speaking voice\", says the Data Driven Recruiter newsletter, so call it an \"AI screening questionnaire\" in your job ad. Tell candidates a person reads every result, and give anyone who asks a human route."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "Funny, and it changes its own mind on the evidence.",
+ "could_not_read": null
+}

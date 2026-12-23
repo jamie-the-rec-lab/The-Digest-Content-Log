@@ -15,7 +15,7 @@ figure; only record what the source states.
 - **URL:** <canonical report URL>
 - **Fetched:** <YYYY-MM-DD>
 - **Sample:** <sample size / dataset, e.g. "109M applications across 247k jobs at 1,200+ startups">
-- **Extraction:** <full | partial — say why if partial, e.g. "summary page only; PDF gated">
+- **Extraction:** <complete | partial — say why if partial, e.g. "summary page only; PDF gated">
 
 ## Key figures
 - <one stat per line, with the number, quoted faithfully from the report>
@@ -28,8 +28,8 @@ capture as much as the source allows.>
 ```
 
 ## Extraction rules
-- Aim for the FULL text. Try mcp__workspace__web_fetch first; on a 403 or a
-  JS-only shell, use the Claude-in-Chrome tools (navigate + get_page_text). For
+- Aim for the FULL text. Fetch the page; never use a browser. A 403 or a
+  JS-only shell is a gap, handled by the fallback below. For
   a PDF, download it and extract with the pdf skill.
 - FALLBACK: if the full report cannot be reached (e.g. the real PDF is gated and
   only a summary/landing page is accessible), store the best text you can get,
@@ -38,6 +38,7 @@ capture as much as the source allows.>
   the original is one click away.
 - Never fabricate: if a number cannot be read from the source, omit it.
 
-Then add a tagged one-line summary to `reports/episode_summaries.tsv`:
-`<Source>/<file>.md|||one-line summary|||<Publisher>|||tag1, tag2, ...` (6-10 tags from reports/TAXONOMY.md),
-and run `python3 build_index.py reports`.
+Then write a tagged one-line summary to a side file, `_state/evidence/tsv/reports--<name>.tsv`:
+`<Source>/<file>.md|||one-line summary|||<Publisher>|||tag1, tag2, ...` (6-10 tags from reports/TAXONOMY.md).
+Do not edit `episode_summaries.tsv` or rebuild the index yourself: `scripts/collect_evidence.py` merges the
+side files and rebuilds every index (`docs/GATHER.md`).

@@ -7,6 +7,40 @@ episode's transcript from TranscriptAPI, and writes one markdown file per
 episode into a per-show folder. Re-running skips episodes already saved, so
 it's safe to run on a schedule to catch new episodes.
 
+How it knows an episode is already held:
+  1. its YouTube video id is on the skip list, _state/skip-ids.txt
+  2. its video id is in the header link of a file already saved for the show,
+     whatever the video is called now (shows rename episodes on YouTube)
+  3. a saved file has exactly the same title, and either names no video or was
+     published within three days of this one (the same recording put up again)
+  4. a saved file has the same title once the episode number is taken off, was
+     published within three days of this one, and
+       - both titles carry the same episode number, or
+       - only one of them carries a number ("EP 844 What AI..." against "What
+         AI...") and the two transcripts turn out to match. This is the one
+         case that costs a transcript request before deciding.
+A second upload skipped under 3 or 4 is recorded as a `duplicate_skipped`
+event and a run log row with both titles and ids, and its id is added to the
+skip list, so a wrong skip can be seen and undone by deleting the line.
+
+What it never does, so that no real episode is lost:
+  * treat two titles with different episode numbers as one episode ("EP 7 Live
+    Q&A" and "EP 8 Live Q&A" are two episodes, whatever else matches)
+  * skip a new video because an old one had the same title months ago ("Office
+    Hours"): it is fetched, and saved under its own date
+  * overwrite a saved file with a different video. If the file name is taken,
+    the new episode is saved beside it under a name ending in its video id.
+
+A failing request is made twice at most. A rate limit, a missing key or an
+exhausted plan is never retried. An episode that is unavailable for good goes
+on the skip list so it is not asked for again.
+
+To make the fetcher take an episode it is skipping, remove its id from
+_state/skip-ids.txt. To make it leave one alone for good, add the id there.
+
+The weekly run calls this through scripts/fetch_all.py, which reads the shows
+from config/sources.yaml.
+
 Transcripts include a clickable YouTube timecode at the start of every
 paragraph, and a new paragraph wherever the captions mark a change of speaker.
 
@@ -64,13 +98,26 @@ SCAN_CEILING = 15    # the RSS feed only ever lists the newest 15 entries
 PAUSE = 1.5          # seconds between transcript requests; nothing here is urgent
 FRESH_HOURS = 12     # captions can lag a new upload by hours; younger than this
                      # with no transcript is "pending", not a failure
+DESC_CAP = 6000      # characters of the episode description kept. It was 1,500,
+                     # which cut the chapter list off the end of most episodes.
+TEASER_WORDS = 700          # shorter than this is a clip, whatever it is called
+MARKED_TEASER_WORDS = 2500  # "trailer" or "preview" in the title only counts
+                            # below this: a full episode can be about a job preview
+DUP_DAYS = 3         # same title without its episode number, this close in date,
+                     # is the same recording uploaded twice
+SKIP_FILE = os.path.join(BASE_DIR, "_state", "skip-ids.txt")
 
 # The only collections build_index.py walks. A destination outside them is
 # invisible to the rest of the pipeline, so writing there loses the episodes
 # silently, which is exactly what happened on 3 Sep 2026.
 KNOWN_COLLECTIONS = ("podcasts", "tech", "newsletters", "reports", "news", "adhoc")
-LIST_RETRIES = 3     # a failed listing is usually a blip, so wait and retry
-RETRY_WAIT = 20      # seconds, doubled each attempt
+TRIES = 2            # a failing request is made twice at most, here or anywhere.
+                     # fetch_all.py asks for one, because its sweep at the end of
+                     # the fetch is the second
+RETRY_WAIT = 20      # seconds before the second try
+RETRY_STATUS = (408, 500, 502, 503, 504)   # a blip: worth the second try
+NOT_RETRIED = (401, 402, 403, 429)         # a key, a plan or a rate limit: waiting
+                                           # is not ours to get round
 
 # Failures that waiting will never fix. Retrying these just burns the run's
 # time, so fail fast and say why.
@@ -124,9 +171,21 @@ def resolve_destination(raw_root):
         f"A bare show name is not a destination.")
 
 
-def slugify(text):
+def _slug(text):
     text = re.sub(r"[^\w\s-]", "", text.lower())
-    return re.sub(r"[\s_-]+", "-", text).strip("-")[:80]
+    return re.sub(r"[\s_-]+", "-", text).strip("-")
+
+
+def slugify(text):
+    return _slug(text)[:80]
+
+
+def rel(path):
+    """A path as the rest of the pipeline writes it: relative to the repo."""
+    try:
+        return os.path.relpath(path, BASE_DIR)
+    except ValueError:
+        return path
 
 
 # ---------------------------------------------------------------- listing ---
@@ -186,32 +245,37 @@ def list_episodes(url, limit=SCAN_LIMIT):
     return episodes[:limit] if limit else episodes
 
 
-def list_episodes_with_retry(url, limit=SCAN_LIMIT):
-    """Speed does not matter here, this runs in the background. So wait and
-    try again rather than reporting a working feed as broken."""
-    wait = RETRY_WAIT
-    for attempt in range(1, LIST_RETRIES + 1):
+def listing_worth_retrying(error):
+    """A feed that is unreachable or answers with a server error may be a blip.
+    A wrong address, a 404, a 403 or a rate limit will not change by waiting."""
+    msg = str(error)
+    if "cannot turn" in msg:
+        return False
+    m = re.search(r"HTTP (\d{3})", msg)
+    return (int(m.group(1)) in RETRY_STATUS) if m else True
+
+
+def list_episodes_with_retry(url, limit=SCAN_LIMIT, attempts=TRIES):
+    """List the feed, trying a second time after a blip. Never more than twice."""
+    for attempt in range(1, max(1, attempts) + 1):
         try:
             return list_episodes(url, limit)
         except ListingError as e:
-            if attempt == LIST_RETRIES or "cannot turn" in str(e):
+            if attempt >= attempts or not listing_worth_retrying(e):
                 raise
-            print(f"  listing failed ({e}), waiting {wait}s then retrying "
-                  f"({attempt}/{LIST_RETRIES - 1})")
-            time.sleep(wait)
-            wait *= 2
+            print(f"  listing failed ({e}), waiting {RETRY_WAIT}s, then one more try")
+            time.sleep(RETRY_WAIT)
 
 
 # ------------------------------------------------------------- transcript ---
 
-def get_transcript(video_id):
-    """Return (segments, length_seconds, language) from TranscriptAPI.
-    Retries once or twice on a rate limit or server error; never on anything
-    permanent."""
+def get_transcript(video_id, attempts=TRIES):
+    """Return (segments, length_seconds, language) from TranscriptAPI. A timeout
+    (408), a server error or an unreachable host gets a second try. A rate
+    limit, a key or plan problem and anything permanent never does."""
     q = urllib.parse.urlencode({"video_url": f"https://www.youtube.com/watch?v={video_id}",
                                 "format": "json"})
-    wait = RETRY_WAIT
-    for attempt in range(1, 4):
+    for attempt in range(1, max(1, attempts) + 1):
         try:
             d = json.loads(_get(f"{TRANSCRIPT_API}?{q}", timeout=120))
             return d.get("transcript") or [], d.get("length_seconds"), d.get("language", "")
@@ -222,18 +286,18 @@ def get_transcript(video_id):
                 info = json.loads(body)
             except Exception:
                 info = {}
+            if not isinstance(info, dict):
+                info = {}
             code = info.get("code") or ""
             detail = info.get("detail") or body[:200] or f"HTTP {e.code}"
-            if e.code in (429, 500, 502, 503, 504) and attempt < 3:
-                print(f"    TranscriptAPI HTTP {e.code}, waiting {wait}s")
-                time.sleep(wait)
-                wait *= 2
+            if e.code in RETRY_STATUS and attempt < attempts:
+                print(f"    TranscriptAPI HTTP {e.code}, waiting {RETRY_WAIT}s, then one more try")
+                time.sleep(RETRY_WAIT)
                 continue
             raise TranscriptError(f"{code or 'http_' + str(e.code)}: {detail}", e.code, code)
         except (urllib.error.URLError, TimeoutError, OSError) as e:
-            if attempt < 3:
-                time.sleep(wait)
-                wait *= 2
+            if attempt < attempts:
+                time.sleep(RETRY_WAIT)
                 continue
             raise TranscriptError(f"unreachable: {e}")
 
@@ -283,65 +347,315 @@ def hours_old(ep):
         return 1e9
 
 
-# ------------------------------------------------------------------ save ---
+# ------------------------------------------------------------ duplicates ---
 
-def already_saved(title, dest_dir, teaser_dir):
-    """Fast skip: the filename is keyed off the title slug, so an episode saved
-    before (by this script or the old yt-dlp one) is found with no network call.
-    Skip only if it already has timecode links; otherwise re-fetch and upgrade.
-    Reads the whole file: a summary block above the title can push the first
-    timecode past any fixed window (the 4 Sep 2026 fault)."""
-    slug = slugify(title)
-    for scan_dir in (dest_dir, teaser_dir):
+def read_skip_ids(path=None):
+    """{video id: note} from _state/skip-ids.txt. One id per line, '#' starts a
+    note. A missing file is an empty list."""
+    out = {}
+    try:
+        lines = open(path or SKIP_FILE, encoding="utf-8").read().splitlines()
+    except OSError:
+        return out
+    for line in lines:
+        body, _, note = line.partition("#")
+        vid = body.strip()
+        if re.fullmatch(r"[0-9A-Za-z_-]{11}", vid):
+            out[vid] = note.strip()
+    return out
+
+
+def add_skip_id(vid, note, path=None):
+    """Remember an id the fetcher decided not to take, so the decision is made
+    once and can be undone by deleting the line."""
+    path = path or SKIP_FILE
+    if vid in read_skip_ids(path):
+        return
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    fresh = not os.path.exists(path)
+    note = re.sub(r"\s+", " ", note).strip()
+    with open(path, "a", encoding="utf-8") as f:
+        if fresh:
+            f.write("# YouTube video ids the fetcher never saves. One id per line; anything\n"
+                    "# after a '#' is a note. Delete a line to let that video be fetched again.\n")
+        f.write(f"{vid}  # {note}\n")
+
+
+EP_NUMBER = re.compile(r"(?i)\b(?:s(?:eason)?\s*\d+\s*[,:]?\s*)?(?:ep|eps|episode)\.?\s*#?\s*(\d+)\b")
+LEAD_NUMBER = re.compile(r"^\s*#?(\d+)\s*[:\-|.\u2013\u2014]\s+")
+
+
+def episode_number(title):
+    """The episode number a title carries ("EP 844 ...", "Episode 12: ...",
+    "#12 - ..."), or None. Two titles with different numbers are different
+    episodes, whatever else about them matches."""
+    m = EP_NUMBER.search(title or "") or LEAD_NUMBER.match(title or "")
+    return int(m.group(1)) if m else None
+
+
+def core_title(title):
+    """A title with its episode numbering taken off, as a slug, so that
+    "EP 844 What AI Is Really Doing" and "What AI Is Really Doing" compare equal."""
+    t = EP_NUMBER.sub(" ", title or "")
+    t = LEAD_NUMBER.sub(" ", t)
+    return _slug(t)
+
+
+def _header_date(text, filename):
+    m = re.search(r"^- \*\*Date:\*\* (\d{4}-\d{2}-\d{2})", text, re.M)
+    if m:
+        return m.group(1)
+    m = re.match(r"(\d{4}-\d{2}-\d{2})-", filename)
+    return m.group(1) if m else ""
+
+
+def _file_video_id(text):
+    m = re.search(r"^- \*\*URL:\*\* \S*?[?&]v=([0-9A-Za-z_-]{11})", text, re.M)
+    return m.group(1) if m else None
+
+
+def _seconds(hms):
+    n = 0
+    for part in hms.split(":"):
+        n = n * 60 + int(part)
+    return n
+
+
+def held_episodes(dest_dir, teaser_dir):
+    """Everything already saved for a show: one dict per file with its path,
+    video id (from the header link), title, episode number, date, length,
+    whether it has timecode links and whether it sits in the teaser folder."""
+    out = []
+    for scan_dir, teaser in ((dest_dir, False), (teaser_dir, True)):
         if not os.path.isdir(scan_dir):
             continue
-        for existing in os.listdir(scan_dir):
-            if existing.endswith(f"-{slug}.md"):
-                body = open(os.path.join(scan_dir, existing), encoding="utf-8").read()
-                return "&t=" in body
-    return False
+        for name in sorted(os.listdir(scan_dir)):
+            if not name.endswith(".md"):
+                continue
+            path = os.path.join(scan_dir, name)
+            try:
+                text = open(path, encoding="utf-8").read()
+            except OSError:
+                continue
+            after = text.split("<!--/SUMMARY-->", 1)[-1]
+            head = re.search(r"^# (.+)$", after, re.M)
+            stem = re.match(r"(?:\d{4}-\d{2}-\d{2}|0000)-(.*)\.md$", name)
+            slug = stem.group(1) if stem else name[:-3]
+            title = head.group(1).strip() if head else ""
+            dur = re.search(r"^- \*\*Duration:\*\*\s*([\d:]+)", after, re.M)
+            number = episode_number(title)
+            if number is None:
+                number = episode_number(slug.replace("-", " "))
+            out.append({"path": path, "file": name, "id": _file_video_id(text), "title": title,
+                        "slug": slug, "number": number, "date": _header_date(text, name),
+                        "duration": _seconds(dur.group(1)) if dur else None,
+                        "timecoded": "&t=" in text, "teaser": teaser})
+    return out
 
 
-def fetch_one(ep, dest_dir, min_date=None):
+def _days_apart(a, b):
+    try:
+        return abs((datetime.strptime(a, "%Y-%m-%d") - datetime.strptime(b, "%Y-%m-%d")).days)
+    except (ValueError, TypeError):
+        return None
+
+
+def find_held(ep, held, skip_ids):
+    """Is this feed entry something already held? No network call.
+
+    Returns (verdict, held file or None):
+      "skip-list"        its id is in _state/skip-ids.txt
+      "same-video"       its id is in a saved file's header link (title may differ)
+      "same-title"       a saved file has exactly this title. The caller looks
+                         at the two ids and dates before deciding anything
+      "same-recording"   both titles carry the SAME episode number, the titles
+                         match without it, and the dates are within DUP_DAYS
+      "check-recording"  the titles match without their episode number and the
+                         dates are within DUP_DAYS, but only one of the two is
+                         numbered ("EP 844 What AI..." against "What AI..."). The
+                         title cannot settle that, so the transcript decides
+      None               new. Two titles with different episode numbers are
+                         always different episodes ("EP 7 ..." and "EP 8 ...")
+    """
+    vid, title = ep.get("id"), ep.get("title") or ep.get("id") or ""
+    if vid in skip_ids:
+        return "skip-list", None
+    for h in held:
+        if vid and h["id"] == vid:
+            return "same-video", h
+    slug, full = slugify(title), _slug(title)
+
+    def nearest_first(files):
+        """A show can reuse a title ("Office Hours"): judge against the held
+        file closest in date, not whichever sorts first."""
+        def gap(h):
+            apart = _days_apart(ep.get("date"), h["date"])
+            return 10 ** 6 if apart is None else apart
+        return sorted(files, key=gap)
+
+    # File names keep 80 characters of the title, so two long titles can
+    # share a name without being the same title: compare the whole of both.
+    same = [h for h in held if slug and h["slug"] == slug and (not h["title"] or _slug(h["title"]) == full)]
+    if same:
+        return "same-title", nearest_first(same)[0]
+    core, number = core_title(title), episode_number(title)
+    if len(core) >= 8 and ep.get("date"):
+        for h in nearest_first(held):
+            if h["teaser"] or not h["date"]:
+                continue        # a clip can share its episode's title; never match on it
+            apart = _days_apart(ep["date"], h["date"])
+            if apart is None or apart > DUP_DAYS or \
+                    core not in (core_title(h["title"]), core_title(h["slug"].replace("-", " "))):
+                continue
+            if number is not None and h["number"] is not None:
+                if number == h["number"]:
+                    return "same-recording", h
+                continue        # different episode numbers: different episodes
+            if number is None and h["number"] is None:
+                return "same-title", h          # the same title but for punctuation
+            return "check-recording", h
+    return None, None
+
+
+def _shingles(text):
+    words = re.findall(r"[a-z0-9']+", text.lower())
+    return {tuple(words[i:i + 5]) for i in range(len(words) - 4)}
+
+
+def same_recording(paragraphs, length, h):
+    """Does this transcript match the held file's? Same length to within a few
+    seconds (when both are known) and four fifths of the wording in common."""
+    try:
+        body = open(h["path"], encoding="utf-8").read().split("## Transcript", 1)[-1]
+    except OSError:
+        return False
+    body = re.sub(r"\*\*\[[\d:]+\]\([^)]*\)\*\*", " ", body)
+    old, new = _shingles(body), _shingles(" ".join(t for _, t in paragraphs))
+    if not old or not new:
+        return False
+    if length and h.get("duration") and abs(int(length) - h["duration"]) > 5:
+        return False
+    return len(old & new) >= 0.8 * min(len(old), len(new))
+
+
+def record_duplicate(show, ep, h, reason):
+    """A second upload of a recording already held: record it where it can be
+    seen, and remember the id so the decision is made once."""
+    title = ep["title"] or ep["id"]
+    runlog.record("duplicate_skipped", source=show, new_id=ep["id"], new_title=title,
+                  new_date=ep.get("date", ""), held_id=h["id"], held_title=h["title"],
+                  held_date=h["date"], held_path=rel(h["path"]), reason=reason)
+    add_skip_id(ep["id"], f"{datetime.now():%Y-%m-%d} {show}: \"{title}\" ({ep.get('date', '')}) "
+                          f"is a second upload of {h['file']} (video {h['id']})")
+    try:
+        import digestlib
+        digestlib.log_row(show, f"Skipped \"{title}\" (video {ep['id']}, {ep.get('date', '')}) as a "
+                          f"second upload of {rel(h['path'])} (video {h['id']}, {h['date']}): {reason}. "
+                          f"Its id is now in _state/skip-ids.txt; delete that line if this was a "
+                          f"different recording.", severity="decision", phase="1 fetch")
+    except Exception:
+        pass      # the log is a courtesy here; the event above is the record
+    return ("dup", title, f"second upload of {h['file']}")
+
+
+# ------------------------------------------------------------------ save ---
+
+def fetch_one(ep, dest_dir, min_date=None, held=None, skip_ids=None, attempts=TRIES):
+    """Save one episode unless it is already held. Returns (status, title, detail).
+    Statuses: saved, teaser, skip (held under this title), dup (held under another
+    title or id, or on the skip list), old, upcoming, pending, failed (worth one
+    more try), refused (a rate limit or a key or plan problem: not retried),
+    gone (unavailable for good), nosubs (no captions)."""
     # Teasers, trailers and short promo clips live in a sibling "_teasers/<Show>"
     # folder that build_index ignores, so they never flag as missing summaries.
     teaser_dir = os.path.join(os.path.dirname(dest_dir), "_teasers", os.path.basename(dest_dir))
+    show = os.path.basename(dest_dir)
     title = ep["title"] or ep["id"]
+    if held is None:
+        held = held_episodes(dest_dir, teaser_dir)
+    if skip_ids is None:
+        skip_ids = read_skip_ids()
 
-    if already_saved(title, dest_dir, teaser_dir):
-        return ("skip", title, None)
+    upgrade_path, check = None, None
+    verdict, h = find_held(ep, held, skip_ids)
+    if verdict == "skip-list":
+        return ("dup", title, "on the skip list, _state/skip-ids.txt")
+    if verdict == "same-video":
+        if h["timecoded"]:
+            if h["slug"] != slugify(title):
+                # YouTube shows a new name for a video we hold. Keep our file and
+                # its name: the featured log remembers items by that path.
+                runlog.record("retitled", source=show, id=ep["id"], path=rel(h["path"]),
+                              held_title=h["title"], new_title=title)
+                return ("dup", title, f"same video as {h['file']}, renamed on YouTube")
+            return ("skip", title, None)
+        upgrade_path = h["path"]      # the same video, held without timecode links
+    elif verdict == "same-title":
+        apart = _days_apart(ep.get("date"), h["date"])
+        close = apart is not None and apart <= DUP_DAYS
+        if h["id"] and h["id"] != ep["id"]:
+            if close:
+                return record_duplicate(show, ep, h, f"same title, dates within {DUP_DAYS} days")
+            # A new episode under a title the show has used before ("Office
+            # Hours"). It is fetched; its file name carries its own date.
+            runlog.record("title_reused", source=show, id=ep["id"], title=title,
+                          date=ep.get("date", ""), earlier=rel(h["path"]), earlier_id=h["id"])
+        elif h["timecoded"]:
+            return ("skip", title, None)          # the held file names no video: take it as held
+        elif close:
+            upgrade_path = h["path"]              # the same episode, held without timecode links
+    elif verdict == "same-recording":
+        return record_duplicate(show, ep, h, f"same title and episode number, dates within {DUP_DAYS} days")
+    elif verdict == "check-recording":
+        check = h
+
     # Date gate before spending a transcript request.
     if min_date and ep["date"] and ep["date"].replace("-", "") < min_date:
         return ("old", title, None)
 
     try:
-        segments, length, lang = get_transcript(ep["id"])
+        segments, length, lang = get_transcript(ep["id"], attempts)
     except TranscriptError as e:
         if e.code in ("live_not_started", "live_in_progress", "upcoming"):
             return ("upcoming", title, "live stream not aired yet")
         if hours_old(ep) < FRESH_HOURS:
             return ("pending", title, f"released {hours_old(ep):.0f}h ago, captions not ready")
-        status = "gone" if is_permanent(str(e)) else "failed"
-        return (status, title, str(e))
+        if is_permanent(str(e)):
+            add_skip_id(ep["id"], f"{datetime.now():%Y-%m-%d} {show}: \"{title}\" is unavailable for "
+                                  f"good ({str(e)[:80]})")
+            return ("gone", title, str(e))
+        if e.status in NOT_RETRIED:
+            return ("refused", title, str(e))
+        return ("failed", title, str(e))
     paragraphs = segments_to_paragraphs(segments)
     if not paragraphs:
         if hours_old(ep) < FRESH_HOURS:
             return ("pending", title, f"released {hours_old(ep):.0f}h ago, captions not ready")
-        return ("nosubs", title, None)
+        return ("nosubs", title, "no captions returned")
+    if check is not None and same_recording(paragraphs, length, check):
+        return record_duplicate(show, ep, check, "same title without the episode number, dates within "
+                                f"{DUP_DAYS} days, and the two transcripts match")
 
     url = f"https://www.youtube.com/watch?v={ep['id']}"
     date = ep["date"]
     fname = f"{date or '0000'}-{slugify(title)}.md"
     wordcount = sum(len(t.split()) for _, t in paragraphs)
     lt = title.lower()
-    is_teaser = ("trailer" in lt) or ("preview" in lt) or ("#shorts" in lt) or (wordcount < 700)
+    marked = ("trailer" in lt) or ("preview" in lt) or ("#shorts" in lt)
+    is_teaser = wordcount < TEASER_WORDS or (marked and wordcount < MARKED_TEASER_WORDS)
     target_dir = teaser_dir if is_teaser else dest_dir
     os.makedirs(target_dir, exist_ok=True)
-    fpath = os.path.join(target_dir, fname)
-    if not is_teaser:
-        # run_check uses this to confirm everything saved this run also got
-        # summarised.
-        runlog.record("saved", path=fpath)
+    fpath = upgrade_path or os.path.join(target_dir, fname)
+
+    # A file is never overwritten by a different video. If the name is taken by
+    # another episode, this one is saved beside it under a name ending in its id.
+    if not upgrade_path and os.path.exists(fpath):
+        prior_id = _file_video_id(open(fpath, encoding="utf-8").read())
+        if prior_id != ep["id"]:
+            taken = fpath
+            fpath = os.path.join(target_dir, f"{date or '0000'}-{slugify(title)[:68]}-{ep['id']}.md")
+            runlog.record("name_clash", source=show, id=ep["id"], title=title,
+                          wanted=rel(taken), held_id=prior_id, saved_as=rel(fpath))
 
     # A rewrite must never destroy hand-written archive work. If this file
     # already exists and carries a SUMMARY block, lift it out first and put it
@@ -352,12 +666,12 @@ def fetch_one(ep, dest_dir, min_date=None):
         m = re.search(r"<!--SUMMARY-->.*?<!--/SUMMARY-->", prior, re.S)
         if m:
             preserved_summary = m.group(0) + "\n\n"
-            runlog.record("summary_preserved", path=fpath)
+            runlog.record("summary_preserved", path=rel(fpath))
 
     # A record with no date is invisible to every date-based rule. Still save
     # it, never throw work away, but say so.
     if not date:
-        runlog.record("missing_date", path=fpath, title=title, url=url)
+        runlog.record("missing_date", path=rel(fpath), title=title, url=url)
 
     duration = _fmt_ts(length) if length else _fmt_ts(segments[-1].get("start", 0) if segments else 0)
     with open(fpath, "w", encoding="utf-8") as f:
@@ -373,37 +687,47 @@ def fetch_one(ep, dest_dir, min_date=None):
         f.write(f"- **Source:** YouTube captions via TranscriptAPI ({lang})\n\n")
         desc = ep.get("description", "")
         if desc:
-            f.write("## Episode description\n\n" + desc[:1500] + "\n\n")
+            f.write("## Episode description\n\n" + desc[:DESC_CAP] + "\n\n")
         f.write("## Transcript\n\n")
         f.write("Each paragraph starts with a timecode linking to that moment on YouTube. "
                 "A new paragraph marks a change of speaker where the captions show one "
                 "(speaker names are not available).\n\n")
         for start, text in paragraphs:
             f.write(f"**[{_fmt_ts(start)}]({url}&t={start}s)** {text}\n\n")
-    return (("teaser" if is_teaser else "saved"), title, None)
+    in_teasers = os.path.dirname(fpath) == teaser_dir
+    if not in_teasers:
+        # run_check uses this to confirm everything saved this run also got
+        # summarised. Recorded once the file exists, as a path from the repo root.
+        runlog.record("saved", path=rel(fpath), source=show, id=ep["id"], date=date)
+    # The new file is now held: a second feed entry for it in the same listing
+    # must not fetch it again.
+    stem = re.match(r"(?:\d{4}-\d{2}-\d{2}|0000)-(.*)\.md$", os.path.basename(fpath))
+    held.append({"path": fpath, "file": os.path.basename(fpath), "id": ep["id"], "title": title,
+                 "slug": stem.group(1) if stem else slugify(title), "number": episode_number(title),
+                 "date": date, "duration": int(length) if length else None, "timecoded": True,
+                 "teaser": in_teasers})
+    return (("teaser" if in_teasers else "saved"), title, rel(fpath))
 
 
-# ------------------------------------------------------------------ main ---
+# ------------------------------------------------------------------ show ---
 
-def main():
-    if len(sys.argv) < 3:
-        print(__doc__)
-        sys.exit(1)
-    argv = [a for a in sys.argv[1:] if a != "--backfill"]
-    backfill = "--backfill" in sys.argv[1:]
-    url, podcast = argv[0], argv[1]
-    raw_root = argv[2] if len(argv) > 2 else "podcasts/transcripts"
+def fetch_show(url, podcast, raw_root="podcasts/transcripts", min_date=None,
+               raw_limit=None, backfill=False, attempts=TRIES):
+    """Fetch one show from one feed address. Returns a dict describing what
+    happened (scripts/fetch_all.py builds its summary from these) and records
+    the same facts to _state/run-events.jsonl. Raises DestinationError or
+    ListingError, after recording them, for the two failures that stop a show.
+    `attempts` is how many times a failing request is made: two here, one when
+    fetch_all.py calls, because its sweep at the end is the second try."""
+    raw = str(raw_limit) if raw_limit not in (None, "") else str(SCAN_LIMIT)
     # GUARD 1: refuse anything that is not a known collection's transcripts
-    # folder. Exit non-zero, write nothing, do not fall back to the default.
+    # folder. Write nothing, do not fall back to the default.
     try:
         root = resolve_destination(raw_root)
     except DestinationError as e:
         runlog.record("fetch", source=podcast, outcome="bad_destination",
                       destination=raw_root, detail=str(e)[:300])
-        print(f"{podcast}: REFUSED, {e}")
-        sys.exit(3)
-    min_date = argv[3] if len(argv) > 3 and argv[3] not in ("", "-") else None
-    raw = argv[4] if len(argv) > 4 else str(SCAN_LIMIT)
+        raise
     scan_limit = SCAN_CEILING if raw.lower() in ("all", "0") else int(raw)
     # GUARD 2: the feed only goes back 15 episodes. Anything more, including a
     # backfill, is clamped and recorded so the health report can see it.
@@ -420,44 +744,84 @@ def main():
     os.makedirs(dest, exist_ok=True)
 
     try:
-        eps = list_episodes_with_retry(url, scan_limit)
+        eps = list_episodes_with_retry(url, scan_limit, attempts)
     except ListingError as e:
         # A failed listing is NOT the same as an empty source.
         runlog.record("fetch", source=podcast, outcome="listing_failed", detail=str(e)[:200])
-        print(f"{podcast}: LISTING FAILED, retry before assuming it is broken. {e}")
-        sys.exit(2)
+        raise
     print(f"{podcast}: found {len(eps)} videos")
     if not eps:
         print(f"{podcast}: the feed read cleanly and is genuinely empty. "
               f"Likely a renamed or private channel.")
-    counts, failures, pending = {}, [], []
+    teaser_dir = os.path.join(os.path.dirname(dest), "_teasers", os.path.basename(dest))
+    held, skip_ids = held_episodes(dest, teaser_dir), read_skip_ids()
+    counts, failures, pending, saved, duplicates, teasers = {}, [], [], [], [], []
     for i, ep in enumerate(eps, 1):
-        status, title, detail = fetch_one(ep, dest, min_date=min_date)
+        status, title, detail = fetch_one(ep, dest, min_date=min_date, held=held, skip_ids=skip_ids,
+                                          attempts=attempts)
         counts[status] = counts.get(status, 0) + 1
-        print(f"  [{i}/{len(eps)}] {status:6} {title[:60]}" + (f"  ({detail[:80]})" if detail else ""))
-        if status == "pending":
-            pending.append(title)
+        shown = detail if status not in ("saved", "teaser") else None
+        print(f"  [{i}/{len(eps)}] {status:6} {title[:60]}" + (f"  ({shown[:80]})" if shown else ""))
+        if status == "saved":
+            saved.append(detail)
+        elif status == "teaser":
+            teasers.append(detail)
+        elif status == "dup":
+            duplicates.append({"title": title[:120], "id": ep["id"], "why": detail})
+        elif status == "pending":
+            pending.append({"title": title[:120], "id": ep["id"]})
             runlog.record("captions_pending", source=podcast, title=title[:80], id=ep["id"],
                           published=ep.get("published", ""))
-        if status in ("failed", "gone"):
+        elif status in ("failed", "refused", "gone", "nosubs"):
             failures.append({"title": title[:80], "id": ep["id"], "detail": (detail or "")[:160],
-                             "permanent": status == "gone"})
-        if status not in ("skip", "old", "upcoming"):
+                             "permanent": status == "gone", "retry": status == "failed"})
+        if status not in ("skip", "dup", "old", "upcoming"):
             time.sleep(PAUSE)
-    # If nothing was skipped, every episode listed was new, so there may be
-    # more beyond the list. Say so loudly rather than let it pass.
-    hit_limit = bool(scan_limit and counts.get("saved", 0) >= scan_limit)
+    # If the listing was full and nothing in it was already held or older than
+    # the cutoff, the list ran out before reaching known ground, so there may be
+    # more beyond it. (It used to need every episode to SAVE, so one failed
+    # transcript switched the warning off.)
+    known = counts.get("skip", 0) + counts.get("dup", 0) + counts.get("old", 0)
+    hit_limit = bool(scan_limit and len(eps) >= scan_limit and known == 0)
     if hit_limit:
-        print(f"{podcast}: WARNING, all {scan_limit} listed episodes were new. "
+        print(f"{podcast}: WARNING, none of the {len(eps)} listed episodes was already held. "
               f"There may be more past what the feed shows.")
     for fl in failures:
         runlog.record("transcript_failed", source=podcast, **fl)
-    runlog.record("fetch", source=podcast, outcome="ok" if eps else "listed_empty",
-                  saved=counts.get("saved", 0), skipped=counts.get("skip", 0),
-                  failed=len(failures), pending=len(pending), destination=raw_root, scan_limit=scan_limit,
-                  backfill=backfill, clamped=clamped,
+    outcome = "ok" if eps else "listed_empty"
+    runlog.record("fetch", source=podcast, outcome=outcome,
+                  saved=len(saved), skipped=counts.get("skip", 0), duplicates=len(duplicates),
+                  failed=len(failures), pending=len(pending), destination=raw_root,
+                  scan_limit=scan_limit, backfill=backfill, clamped=clamped,
                   more_beyond_limit=hit_limit, hit_limit=hit_limit)
     print(f"Done. {dict(counts)}")
+    return {"source": podcast, "url": url, "outcome": outcome, "listed": len(eps),
+            "saved": saved, "teasers": teasers, "skipped": counts.get("skip", 0),
+            "duplicates": duplicates, "old": counts.get("old", 0),
+            "upcoming": counts.get("upcoming", 0), "failed": failures, "pending": pending,
+            "hit_limit": hit_limit, "scan_limit": scan_limit, "clamped": clamped}
+
+
+# ------------------------------------------------------------------ main ---
+
+def main():
+    if len(sys.argv) < 3:
+        print(__doc__)
+        sys.exit(1)
+    argv = [a for a in sys.argv[1:] if a != "--backfill"]
+    backfill = "--backfill" in sys.argv[1:]
+    url, podcast = argv[0], argv[1]
+    raw_root = argv[2] if len(argv) > 2 else "podcasts/transcripts"
+    min_date = argv[3] if len(argv) > 3 and argv[3] not in ("", "-") else None
+    raw = argv[4] if len(argv) > 4 else str(SCAN_LIMIT)
+    try:
+        fetch_show(url, podcast, raw_root, min_date, raw, backfill)
+    except DestinationError as e:
+        print(f"{podcast}: REFUSED, {e}")
+        sys.exit(3)
+    except ListingError as e:
+        print(f"{podcast}: LISTING FAILED, retry before assuming it is broken. {e}")
+        sys.exit(2)
 
 
 if __name__ == "__main__":

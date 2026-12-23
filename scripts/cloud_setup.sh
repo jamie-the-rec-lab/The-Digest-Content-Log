@@ -9,11 +9,12 @@
 # the environment's secrets, and does not need to.
 #
 # Kept deliberately small and forgiving: a missing optional tool must never stop
-# the Wednesday run. Only the essentials fail loudly.
+# the weekly run. Only the essentials fail loudly.
 
 set -u
 
-# Essential: the email builder parses the live page.
+# Essential: the email builder (scripts/build_email.py) parses the digest page
+# with beautifulsoup4. Nothing else in the weekly run needs a package.
 # python3 -m pip, not bare pip: the image has two Pythons and bare pip can install
 # into the other one (this stopped the 15 and 16 Nov 2026 runs before they began).
 python3 -m pip install -q --break-system-packages "beautifulsoup4>=4.12" || python3 -m pip install -q "beautifulsoup4>=4.12"

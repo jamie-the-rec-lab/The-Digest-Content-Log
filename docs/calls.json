@@ -1,0 +1,191 @@
+{
+ "about": "Jamie's calls: pairs of lines for the same part of the page where he said which he preferred, in his words. The test set for the writing rules and the reviewers (docs/REVIEW.md, 'Jamie's calls'). Add a call only from his own words in a session, the same day. Never infer one from an edit he made or a line he left alone. 'better' and 'worse' are null when he chose neither or was split. 'judge' is false for a call the line judge is not asked about (layout, a split call, or a call with no pair). Calls C11 to C16 were made blind, on 23 December 2026, from three unlabelled versions of each line: 'others' holds a version he did not choose and 'also_better' a second he did. Of the whole page those came from he said: \"this looks like the best version yet... this is it\".",
+ "calls": [
+  {
+   "id": "C01",
+   "date": "2026-12-22",
+   "part": "bullet",
+   "judge": true,
+   "better": "New recruiters at Applied Intuition's graduate academy didn't go near a candidate for their first two weeks.",
+   "worse": "Nobody goes near a candidate for the first two weeks.",
+   "his_words": "I think its missing a point that each sentence alone makes sense. like this point for example, left alone would be unclear. every sentence needs to be very clear standalone",
+   "lesson": "A line says who or what it is about. A reader who sees only this line can tell."
+  },
+  {
+   "id": "C02",
+   "date": "2026-12-23",
+   "part": "opening point",
+   "judge": true,
+   "better": "Recruiters use AI on tasks it's bad at as readily as tasks it's good at. Veris Insights, a consulting firm, asked recruiters about 396 tasks: do you use AI for this, and how well does AI suit it? It found \"no relationship\" between the two answers.",
+   "worse": "Where recruiters use AI has nothing to do with where it's any good. That's from recruiters' own answers on 396 tasks, says consultancy Veris Insights. When shown an adoption figure, ask how well the AI works.",
+   "his_words": "for me this is gibberish... The plain version is defo better.",
+   "lesson": "Say who did what, then what it showed, one idea a sentence. Never squeeze a finding into a link between two abstractions. This line was made worse by a fix that shortened it to fit a word limit."
+  },
+  {
+   "id": "C03",
+   "date": "2026-12-23",
+   "part": "opening point",
+   "judge": true,
+   "better": "UK candidates must be able to challenge an AI's no. Using AI to rank applicants can count as a decision in itself, says the UK data regulator's final guidance, so \"a human makes the final decision\" may not cover you. Colorado's rules on AI in hiring give rejected candidates a similar right from 14 January.",
+   "worse": "In the UK, ranking applicants with AI can count as a decision in itself. The data regulator's final guidance means saying \"a human makes the final decision\" may not be enough, warns Martyn Redstone, head of responsible AI at Warden AI.",
+   "his_words": "picked, it feels clearer, the way it pivots fairly abruptly to Colorado is not ideal though, but its OK",
+   "lesson": "Open on a plain claim the reader can act on. When a point carries a second subject, join it properly or give it its own point.",
+   "fact_note": "The better line states the law on our own authority and gives a commentator's reading to the regulator. It is here for its clarity only, and would not pass the fact check as written."
+  },
+  {
+   "id": "C04",
+   "date": "2026-12-23",
+   "part": "pick",
+   "judge": false,
+   "better": null,
+   "worse": null,
+   "pair": [
+    "If you can't find good recruiters, grow your own. Eitan Sheer trained five graduates as recruiters, expecting one to stick, and all five are still doing it. The episode's 36 minutes long.",
+    "This 36 minute episode of the 10x Recruiting podcast is for anyone who can't find good recruiters, or can't afford them. Eitan Sheer hired five graduates expecting one to stick, and all five still work in recruiting. He messages final year students outside computer science, because he says nobody else does."
+   ],
+   "his_words": "I like the picked version for how snappy it is while still covering the same value. but i like the fact the new is a bit more prescriptive, like if you're finding it hard to hire good recruiters kind of thing.",
+   "lesson": "Short, and it says who it is for by naming their problem."
+  },
+  {
+   "id": "C05",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "For Eitan Sheer, building a recruiting team from scratch meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the academy he explains in this episode.",
+   "worse": "Eitan Sheer kept messaging recruiters who wanted fully remote and something like a 50k sign-on bonus. Then he made a recruiter out of a graduate who'd applied for a coordinator job, and on the 10x Recruiting podcast he explains how he's found, tested and trained more of them since.",
+   "his_words": "picked is better it feels more useful and human instead of being overly snappy and dramatic",
+   "lesson": "Explain why something happened, in the order it happened, the way you would tell a colleague. No scene-setting and no drama. 'This episode' is fine for the piece the line sits under."
+  },
+  {
+   "id": "C06",
+   "date": "2026-12-23",
+   "part": "bullet",
+   "judge": true,
+   "better": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. But an age penalty the AI had removed came back once employers chose who to hire.",
+   "worse": "Somebody's going to tell you AI screening cuts bias, and that's only half the story. On an Italian job site, says a working paper, AI screening cut the penalty for immigrant-sounding names and removed an age penalty too. When employers made the final hire, the age penalty came back.",
+   "his_words": "new is better, its much clearer to understand what actually happened in simple english",
+   "lesson": "Say what happened, in plain English, in the order it happened. A teaser in front of the facts makes them harder to follow."
+  },
+  {
+   "id": "C07",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finished had done so a day after the invitation, and about 85% had by day three.",
+   "worse": "Check your first-round interview completion rate a day after the invitations go out and you'll have counted fewer than half of the people who'll finish. Nhi Vu explains how to report it fairly in the RecOps Roundup newsletter, with data on candidates who interviewed through a platform called Flowmingo.",
+   "his_words": "picked is better, new is not even clear its a video interview...which completely changes the meaning",
+   "lesson": "Keep the detail the meaning hangs on. A line can be true and still mislead once that detail is edited out. Name the reader's problem in the reader's words."
+  },
+  {
+   "id": "C08",
+   "date": "2026-12-23",
+   "part": "bullet with figures",
+   "judge": false,
+   "better": null,
+   "worse": null,
+   "pair": [
+    "UK vacancies have barely moved: 704,000 in September to November, down 3,000 on the quarter. If you hire for small firms and it's gone quiet, though, it isn't just you. Only firms with 1 to 9 staff had fewer vacancies, and the ONS says labour costs may be part of it.",
+    "UK vacancies slipped by 3,000 to 704,000 in September to November, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 employees had the biggest fall, down 14,000, and feedback to the ONS suggests labour costs are one reason smaller firms may not be recruiting."
+   ],
+   "his_words": "i'm not even fully sure what either of them mean, it says 3,000 then 14,000? picked is maybe a tad better on that front, new is probably better on the copy",
+   "lesson": "Two figures in one line must visibly fit together. If the reader cannot explain a number back, say in words how the figures relate, or use one figure."
+  },
+  {
+   "id": "C09",
+   "date": "2026-12-23",
+   "part": "something to use",
+   "judge": true,
+   "better": "Make sure your interviewers agree on what matters most in a role before you open it. If a candidate asks each of them and gets 10 different answers, Ogborn says, they'll start to wonder what they're walking into.",
+   "worse": "Before your next role opens, ask everyone on the interview panel what matters most in it. Offer Accepted's host pictures a candidate who asks every interviewer that question and gets 10 different answers.",
+   "his_words": "new is better, less invasive but still very clear and feels personal",
+   "lesson": "Advice is a suggestion with its reason, not an order. Say what happens if you don't."
+  },
+  {
+   "id": "C10",
+   "date": "2026-12-23",
+   "part": "the lines above the bullets",
+   "judge": false,
+   "better": "Tom Hacquoil · Co-Founder and CEO @ Pinpoint\n23 min",
+   "worse": "Tom Hacquoil · Co-Founder and CEO @ Pinpoint, which sponsors the episode\n23 min, what to tell candidates about AI starts at 15:13",
+   "his_words": "picked wins here",
+   "lesson": "The lines above the bullets stay short: a name, a job, a running time. A sponsor is disclosed in a few words inside a bullet. Our reading, not his words: he gave no reason."
+  },
+  {
+   "id": "C11",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "Lots of employers are trying AI in hiring, but very few are getting the big change they were sold. That's what Tom Hacquoil sees at Pinpoint, which sells an ATS and sponsors this episode. Many never write down what success would look like before they start, he says.",
+   "worse": "Bolting AI onto your old hiring process is like owning a helicopter and flying it along the road you used to drive, says Tom Hacquoil on the Recruiting Future podcast. He runs the applicant tracking system Pinpoint, and says teams getting value from AI decide what good looks like first.",
+   "others": [
+    "Take away the noise about AI in hiring and most teams are still dabbling, says Tom Hacquoil, whose ATS has served about a thousand employers. So if you feel behind on AI, worry a bit less: you can start late and still catch up, he says, if your data's decent."
+   ],
+   "his_words": "B wins",
+   "lesson": "Chosen blind from three unlabelled versions of the same bullet. He gave no reason. Our reading: open on what the guest has seen, in plain words. The stake sits in the middle of the line in a few words. No metaphor up front, and no \"on the X podcast\"."
+  },
+  {
+   "id": "C12",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "Shannon Ogborn interviewed 24 talent leaders this year, and this episode is the seven things she kept hearing from them. They include screening people in instead of out, and treating candidate experience as something that affects the bottom line.",
+   "worse": "Save this 18 minute episode of Offer Accepted for planning January: it rounds up the seven ideas that kept coming up when Shannon Ogborn interviewed 24 talent leaders this year.",
+   "others": [
+    "Seven ideas kept coming up when Shannon Ogborn interviewed 24 talent leaders for the Offer Accepted podcast this year, and she runs through them with clips from her guests. Among them are \"screen people in, not out\" and \"hiring outcomes are everyone's job\"."
+   ],
+   "his_words": "C is the best",
+   "lesson": "Chosen blind from three unlabelled versions of the same bullet. He gave no reason. Our reading: say what the episode is and name two of the things in it. No instruction about when to listen."
+  },
+  {
+   "id": "C13",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "Luke Eaton went looking for proof that AI interviews are rubbish \"and found the opposite, which was very rude of the evidence\". His Data Driven Recruiter newsletter decides they work for high-volume hiring, as long as you admit they're an application form with a voice.",
+   "worse": "Luke Eaton went looking for evidence that AI interviews are rubbish, and found the opposite. In an experiment with about 70,000 applicants for customer service jobs, the group given a voice AI got 12% more job offers than the group given a human recruiter. People still made the hiring decisions.",
+   "others": [
+    "Are AI interviews rubbish? Recruiter Luke Eaton went looking for proof that they are and found the opposite, \"which was very rude of the evidence\". In one big experiment, 80% of applicants given the choice picked an AI interviewer over a human."
+   ],
+   "his_words": "C wins",
+   "lesson": "Chosen blind from three unlabelled versions of the same bullet. He gave no reason. Our reading: when the source has a good line of its own, keep it, and give the piece's verdict in one sentence. He chose this over a version that swapped the writer's joke and conclusion for a study's figures."
+  },
+  {
+   "id": "C14",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "If you hire in Colorado, the state's rules on AI in hiring start on 14 January, though the Attorney General won't enforce them for the first three months. Everyone else can skip this one.",
+   "worse": "New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools. That matters if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
+   "others": [
+    "Colorado won't enforce its new rules on AI decisions, which the US law firm Ogletree Deakins says cover hiring, until three months after they take effect on 14 January 2027. The state's Attorney General says anyone who breaks them after that may get the chance to put it right, unless they did it knowingly or repeatedly."
+   ],
+   "his_words": "B wins",
+   "lesson": "Chosen blind from three unlabelled versions of the same bullet. He gave no reason. Our reading: for a piece that applies to few readers, say who it is for, the one date, and that everyone else can skip it. Two sentences beat three attributions.",
+   "fact_note": "The better line calls them \"rules on AI in hiring\" on our own authority. The fact check needs that reading given to its owner, in a few words."
+  },
+  {
+   "id": "C15",
+   "date": "2026-12-23",
+   "part": "first bullet",
+   "judge": true,
+   "better": "This episode covers TA budgets, inaccurate job descriptions and why sourcers could matter more in 2027. The part to skip to is near the end, when a researcher from the consulting firm Veris Insights explains his study of where recruiters use AI and whether it's any good there.",
+   "worse": "The verdict on recruitment in 2026 is that it was worse than 2025: 65% said so in a small live poll on Hung Lee's Brainfood show. There's better news 1 hr 15 into the show, from a Kyle Lagunas survey where teams who rate themselves ahead on AI are getting more budget and more people.",
+   "also_better": "Hung Lee ends the year on the Brainfood Live show by asking five guests for a verdict on recruiting in 2026 and a forecast for 2027. One says nobody new will come into recruiting and today's recruiters will be more valuable than ever, and another expects the return of the sourcer.",
+   "his_words": "A and B wins",
+   "lesson": "Chosen blind from three unlabelled versions of the same bullet. He gave no reason. Our reading: for a long show, either say what it covers and where to skip to, or say how it is set up and two things guests said. Not a poll figure and a second survey from the middle of the show."
+  },
+  {
+   "id": "C16",
+   "date": "2026-12-23",
+   "part": "bullet",
+   "judge": true,
+   "better": "Sheer tests whether a graduate can sell by arguing with them. He once spent maybe 15 minutes debating whether Cheese Board, a place in Berkeley, sells pizza or flatbread. The graduate wouldn't let it go, and that's the instinct he wants in a recruiter.",
+   "worse": "To find out if a candidate can sell, get them talking about something they know well, then tell them they're wrong. The good ones won't let it go: Applied Intuition's former head of talent once argued with one for about 15 minutes over whether a place in Berkeley sells pizza or flatbread.",
+   "others": [
+    "Sheer spent maybe 15 minutes arguing with one candidate, who didn't know it was the interview, over whether a Berkeley place called Cheese Board sells pizza or flatbread. He wanted to see if she'd fight to win, which he thinks is critical in a recruiter."
+   ],
+   "his_words": "B wins",
+   "lesson": "Chosen blind from three unlabelled versions of the same bullet. He gave no reason. Our reading: say what he does and why, then the story, then what it showed. Use the name, not a description of the person."
+  }
+ ]
+}

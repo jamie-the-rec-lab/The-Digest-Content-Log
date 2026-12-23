@@ -8,3 +8,4 @@ _to_delete/
 # Local secrets, should never exist here
 .env
 .env.*
+_state/calls/

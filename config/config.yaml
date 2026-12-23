@@ -6,7 +6,7 @@
 
 site:
   repo: jamie-the-rec-lab/thereclab-site
-  branch: main                 # live. The job never pushes here; Jamie merges.
+  branch: main                 # the public site. The job never pushes here; Jamie merges.
   review_branch: digest-review # the job pushes each edition here and opens a PR
   page: digest/index.html
   live_url: https://thereclab.ai/digest
@@ -19,7 +19,7 @@ slack:
   dm: U0B5GMDT8AG
 
 schedule:
-  day: Sunday          # since Nov 2026; was Wednesday
+  day: Sunday          # the run day. The edition is dated the Monday after.
   time: "14:20"        # UK time
 
 digest:
