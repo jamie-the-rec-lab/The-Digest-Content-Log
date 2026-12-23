@@ -1102,6 +1102,22 @@ check(code == 1 and "CR101 (declined, and a \"must\" from the cold reader cannot
 save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "ST101", "action": "declined", "new": "", "why": "w"}, {"id": "CR101", "action": "fixed", "new": "n", "why": "w"}]})
 code, out = pre()
 check(code == 0, "fixed, and a fresh cold reader has read the page since: closed\n" + out)
+# the last round: no reviewer runs again, so a "must" closes only when the editor took the reviewer's own line word for word
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+on_page = load("_state/edition.json")["sections"][0]["items"][0]["bullets"][1]
+G = lambda fix: dict(F("ST201", "E10", "must"), fix=fix)
+R("standards-reviewer", 3, [G(on_page)])
+save("_state/review/response-r3.json", {"round": 3, "responses": [{"id": "ST201", "action": "fixed", "new": on_page, "why": "your fix, word for word"}]})
+code, out = pre()
+check(code == 0, "the reviewer's own fix, word for word, and on the page: closed\n" + out)
+save("_state/review/response-r3.json", {"round": 3, "responses": [{"id": "ST201", "action": "fixed", "new": on_page + " And one more thing.", "why": "improved it"}]})
+code, out = pre()
+check(code == 1 and "ST201 (answered \"fixed\", but the reviewer has not checked it again)" in out, "a line the editor wrote itself in the last round is unchecked\n" + out)
+R("standards-reviewer", 3, [G("A line that is not on the page at all, whatever the response says.")])
+save("_state/review/response-r3.json", {"round": 3, "responses": [{"id": "ST201", "action": "fixed", "new": "A line that is not on the page at all, whatever the response says.", "why": "w"}]})
+code, out = pre()
+check(code == 1 and "ST201" in out, "the fix must be on the page, not only in the response\n" + out)
+os.remove(os.path.join(rdir, "response-r3.json"))
 # the review's second route to a false pass: severities written by a model
 shutil.rmtree(rdir); shutil.copytree(kept, rdir)
 R("cold-reader", 2, [F("CR101", "R1", "MUST")])

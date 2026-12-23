@@ -76,7 +76,7 @@ Its first job is to answer five questions for the editor: what is this piece, wh
 
 - `id`: the featured-log key. The library path `Folder/file.md`, or the URL for a launch or news item.
 - `source`: the library name in `config/sources.yaml`, which is also the folder.
-- `title`: the source's real title, less episode numbers ("Ep 805:"), a trailing "with <name>" or "| <name> (<role>)" and a repeated newsletter name, with any em or en dash turned into a comma or colon. Never invented or improved. If it has no topic, the guests' names as the description gives them.
+- `title`: the source's real title, less episode numbers ("Ep 805:"), a trailing "with <name>", any "|" part that only repeats the show's name or names the guests, and a repeated newsletter name, with any em or en dash turned into a comma or colon. Never invented or improved. If it has no topic, the guests' names as the description gives them.
 - `date`: from the file header. `in_window`: true when it falls in the 8 weeks ending on the run date.
 - `url`: the link for readers. `private_url`: a newsletter's Gmail permalink, otherwise null.
 

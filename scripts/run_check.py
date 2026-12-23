@@ -52,6 +52,9 @@ When a "must" is closed (docs/REVIEW.md):
   * the editor's answer was "cut"; or
   * the answer was "fixed" and the same reviewer has written a later round
     without listing the finding again; or
+  * the answer was "fixed", the editor's new line is the reviewer's own "fix"
+    word for word, and that line is on the page (the last round, when no
+    reviewer runs again); or
   * the answer was "declined" and a later file from that reviewer names its id
     in "withdrawn". A finding the reviewer keeps is listed again under its old
     id, and is then judged by the answer to that later round.
@@ -120,6 +123,25 @@ def logged_today(rows, *names, problems_only=True):
     return False
 
 
+def squash(v):
+    """A line with its white space evened out, or "" when it is not text."""
+    return " ".join(v.split()) if isinstance(v, str) else ""
+
+
+def page_strings(node, out=None):
+    """Every string in the edition, white space evened out."""
+    out = set() if out is None else out
+    if isinstance(node, str):
+        out.add(squash(node))
+    elif isinstance(node, dict):
+        for v in node.values():
+            page_strings(v, out)
+    elif isinstance(node, list):
+        for v in node:
+            page_strings(v, out)
+    return out
+
+
 def review_state(root):
     """What the review folder says. Returns a dict:
     {reviewers: {name: {rounds, findings, must, should, open_must: [ids], open_why: {id: why}}},
@@ -127,7 +149,8 @@ def review_state(root):
      rounds, responses: {fixed, cut, declined},
      scripts: {name: {pass, must, should, sha256, public, links}}}"""
     rdir = os.path.join(root, "_state", "review")
-    responses, counts = {}, {"fixed": 0, "cut": 0, "declined": 0}
+    responses, counts, new_lines = {}, {"fixed": 0, "cut": 0, "declined": 0}, {}
+    on_page = page_strings(read_json(os.path.join(root, "_state", "edition.json")))
     for path in glob.glob(os.path.join(rdir, "response-r*.json")):
         m = re.search(r"response-r(\d+)\.json$", path)
         data = read_json(path)
@@ -136,6 +159,7 @@ def review_state(root):
             if isinstance(r, dict) and r.get("id"):
                 action = str(r.get("action", "")).strip().lower()
                 responses.setdefault(int(m.group(1)), {})[str(r["id"])] = action
+                new_lines.setdefault(int(m.group(1)), {})[str(r["id"])] = squash(r.get("new"))
                 if action in counts:
                     counts[action] += 1
     reviewers, missing, unusable, rounds = {}, [], [], 0
@@ -160,13 +184,14 @@ def review_state(root):
             continue
         last = max(files)
         rounds = max(rounds, last)
-        seen = {}                                   # id -> (latest round it is listed in, is it a must)
+        seen, fixes = {}, {}                        # id -> (latest round it is listed in, is it a must)
         total = {}
         for rnd in sorted(files):
             for n, f in enumerate(files[rnd]):
                 fid = str(f.get("id") or f"{name}-r{rnd}#{n + 1}")
                 must = dl.is_must(f.get("severity"))
                 seen[fid] = (rnd, must)
+                fixes[fid] = squash(f.get("fix"))
                 total.setdefault(fid, must)
         open_must, why = [], {}
         for fid, (rnd, must) in seen.items():
@@ -177,6 +202,9 @@ def review_state(root):
                 continue
             if action == "fixed" and any(r > rnd for r in files):
                 continue          # the reviewer has been back since and did not list it again
+            if action == "fixed" and len(fixes.get(fid, "")) > 20 and \
+                    fixes[fid] == new_lines.get(rnd, {}).get(fid) and fixes[fid] in on_page:
+                continue          # the reviewer's own line, word for word, and it is on the page
             open_must.append(fid)
             why[fid] = ("answered \"fixed\", but the reviewer has not checked it again" if action == "fixed"
                         else ("declined, and a \"must\" from the cold reader cannot be declined: fix it or cut it"
