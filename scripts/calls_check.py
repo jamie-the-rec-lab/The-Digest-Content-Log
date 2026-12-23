@@ -36,8 +36,9 @@ findings file with each "where" a line id ("L03"). It prints a table: each
 call, which line the judge chose, whether that matches Jamie, and any "must"
 the standalone reviewer raised on a line he preferred. It passes when:
 
-  * the judge agrees with Jamie on every judged call but at most one ("same"
-    or no verdict counts as not agreeing);
+  * the judge agrees with Jamie on at least 80% of the judged calls. The
+    misses allowed are 20% of the judged calls, rounded down: 1 miss in 7
+    calls, 2 in 13. "same" or no verdict counts as a miss;
   * the judge never prefers the "worse" line of call C02, the line a fix made
     worse and Jamie called gibberish; and
   * the standalone reviewer raised no "must" on any "better" line.
@@ -73,7 +74,7 @@ import digestlib as dl
 
 SEED = "jamies-calls"                # fixed: the same files every time
 NEVER_WORSE = ("C02",)               # the judge must never prefer the worse line of these
-ALLOWED_MISSES = 1
+AGREE_PERCENT = 80                   # the judge must agree with Jamie on at least this share of the judged calls
 GUIDES = ("docs/STYLE.md", "docs/REVIEW.md", ".claude/agents/*.md")
 MARKER = re.compile(r"\b(GOOD|BAD)\s*\(\s*call\s+(C\d+)\s*\)\s*:")
 ANSWERS = ("judge.json", "standalone.json", "result.json")
@@ -154,6 +155,17 @@ def prepare(a):
 
 # ------------------------------------------------------------------ score ---
 
+def misses_allowed(judged_calls):
+    """How many judged calls the judge may get wrong: 20% of them, rounded
+    down, so the bar does not rise as docs/calls.json grows. 7 calls allow 1,
+    13 allow 2."""
+    return judged_calls * (100 - AGREE_PERCENT) // 100
+
+
+def plural(misses):
+    return "no miss" if misses == 0 else "1 miss" if misses == 1 else f"{misses} misses"
+
+
 def standalone_musts(path, lines):
     """{call id: ["S1 (SA2)", ...]} for every "must" raised on a preferred
     line. None when the reviewer's file is not there."""
@@ -204,9 +216,10 @@ def score(a):
                      "chose": chose, "agrees": chose == "better",
                      "standalone_must": (musts or {}).get(call, [])})
     misses = [r["call"] for r in rows if not r["agrees"]]
-    if len(misses) > ALLOWED_MISSES:
+    allowed = misses_allowed(len(rows))
+    if len(misses) > allowed:
         failed.append(f"the judge disagreed with Jamie on {len(misses)} calls ({', '.join(misses)}); "
-                      f"{ALLOWED_MISSES} is allowed")
+                      f"{allowed} allowed, which is {100 - AGREE_PERCENT}% of {len(rows)} rounded down")
     for r in rows:
         if r["call"] in NEVER_WORSE and r["chose"] == "worse":
             failed.append(f"the judge preferred the worse line of {r['call']}, which it must never do")
@@ -232,17 +245,21 @@ def score(a):
     for note in notes:
         print(f"note: {note}")
     agreed = len(rows) - len(misses)
+    percent = agreed * 100 // len(rows) if rows else 100
+    tally = (f"the judge agreed with Jamie on {agreed} of {len(rows)} calls ({percent}%; at least "
+             f"{AGREE_PERCENT}% needed, so {plural(allowed)} allowed)")
     if failed:
-        print(f"FAIL: the judge agreed with Jamie on {agreed} of {len(rows)} calls.")
+        print(f"FAIL: {tally}.")
         for f in failed:
             print(f"  - {f}")
     else:
-        print(f"PASS: the judge agreed with Jamie on {agreed} of {len(rows)} calls"
+        print(f"PASS: {tally}"
               + ("" if musts is None else ", and the standalone reviewer raised no \"must\" on a line he preferred")
               + ".")
     if a.json:
         write(os.path.join(folder, "result.json"),
-              {"pass": not failed, "judged": len(rows), "agreed": agreed, "calls": rows, "failed": failed,
+              {"pass": not failed, "judged": len(rows), "agreed": agreed, "agreed_percent": percent,
+               "needed_percent": AGREE_PERCENT, "misses_allowed": allowed, "calls": rows, "failed": failed,
                "standalone_scored": musts is not None, "notes": notes})
         print(f"Result written to {shown(os.path.join(folder, 'result.json'), a.root)}.")
     return 1 if failed else 0

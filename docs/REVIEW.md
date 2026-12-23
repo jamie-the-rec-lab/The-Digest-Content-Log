@@ -132,7 +132,7 @@ python3 scripts/calls_check.py prepare
 
 `examples` checks that every example marked with a call in the guides and briefs quotes that call, one quotation to a marker. `prepare` names two helpers to run, then `python3 scripts/calls_check.py score`. It passes when all three hold:
 
-1. the line judge agrees with Jamie on every judged call but at most one
+1. the line judge agrees with Jamie on at least 80% of the judged calls (1 miss allowed in 7 calls, 2 in 13)
 2. the judge never prefers the worse line of call C02, the line he called gibberish
 3. the standalone reviewer raises no "must" on a line he preferred
 

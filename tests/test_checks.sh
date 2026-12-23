@@ -21,7 +21,10 @@
 # recording; health_report from that sample state; check_summaries; then
 # judge_lines (old line against new line after a fix round) and calls_check
 # (Jamie's calls as a test set, and the guides' examples against them), each
-# in its own folder under the temporary one.
+# in its own folder under the temporary one. docs/calls.json keeps growing, so
+# the tests that need a fixed set of calls use tests/fixtures/calls-first-ten.json,
+# and only two checks read the live file: its examples in the guides, and that
+# prepare writes one pair for each of its judged calls.
 #
 # The tests marked "(review)" replay the reproductions in the three review
 # files of 22 December 2026, as the reviewers wrote them.
@@ -1850,10 +1853,10 @@ check(run().returncode == 2 and run(c["changed"], "--apply", c["judge"]).returnc
 check(json.load(open(c["edition"], encoding="utf-8")) == c["new"] and not os.path.exists(c["restored"]), "nothing is written on the way out")
 EOF
 
-py "judge_lines: a bullet cut above a rewritten one is not taken for its earlier wording; every pair Jamie compared counts as one line reworded" <<'EOF'
+py "judge_lines: a bullet cut above a rewritten one is not taken for its earlier wording; every pair in Jamie's first ten calls counts as one line reworded" <<'EOF'
 import judge_lines as jl, digestlib as dl
-calls = [x for x in load("docs/calls.json")["calls"] if x.get("judge") and x.get("better") and x.get("worse")]
-check(len(calls) >= 7 and all(jl.likeness(x["better"], x["worse"]) >= jl.SAME_LINE for x in calls), [(x["id"], round(jl.likeness(x["better"], x["worse"]), 2)) for x in calls])
+calls = [x for x in load("tests/fixtures/calls-first-ten.json")["calls"] if x.get("judge") and x.get("better") and x.get("worse")]
+check(len(calls) == 7 and all(jl.likeness(x["better"], x["worse"]) >= jl.SAME_LINE for x in calls), [(x["id"], round(jl.likeness(x["better"], x["worse"]), 2)) for x in calls])
 b = load("tests/fixtures/edition-v14.json")["sections"][0]["items"][2]["bullets"]
 check(all(jl.likeness(x, y) < jl.SAME_LINE for i, x in enumerate(b) for y in b[i + 1:]), "three different bullets of one entry must not look like rewrites of each other")
 row = lambda where, old, new, role="bullet", item="X/1.md": {"where": where, "old": old, "new": new, "role": role, "item": item}
@@ -1881,13 +1884,18 @@ check(dl.set_line(e, "sections[1].items[0].bullets[1]", "A new line.") and e["se
 EOF
 
 # ------------------------------------------------ Jamie's calls (calls_check) ---
-# Each test works in its own copy of docs/ under $WORK, given with --root, so
-# _state/calls/ is never written in the sandbox or in the repo.
+# Each test works in its own folder under $WORK, given with --root, so
+# _state/calls/ is never written in the sandbox or in the repo. Its
+# docs/calls.json is the frozen first ten calls unless the test says "live".
 cat > "$WORK/calls_case.py" <<'EOF'
-def calls_case(name):
+FROZEN_CALLS = os.path.join(SB, "tests", "fixtures", "calls-first-ten.json")
+def calls_case(name, calls_file=FROZEN_CALLS):
     root = os.path.join(WORK, "calls-" + name)
     shutil.rmtree(root, ignore_errors=True); os.makedirs(os.path.join(root, "docs"))
-    shutil.copy(os.path.join(SB, "docs", "calls.json"), os.path.join(root, "docs", "calls.json"))
+    if isinstance(calls_file, str):
+        shutil.copy(calls_file, os.path.join(root, "docs", "calls.json"))
+    else:
+        json.dump(calls_file, open(os.path.join(root, "docs", "calls.json"), "w", encoding="utf-8"))
     out = os.path.join(root, "_state", "calls")
     run = lambda *args: subprocess.run([sys.executable, "scripts/calls_check.py", *args, "--root", root], cwd=SB, capture_output=True, text=True)
     def answers(wrong=(), same=(), standalone=None):
@@ -1910,9 +1918,10 @@ EOF
 py "calls_check prepare: writes the pairs and the preferred lines, hides Jamie's answer, and a rerun writes the same files" <<'EOF'
 exec(open(os.path.join(WORK, "calls_case.py")).read())
 root, out, run, answers = calls_case("prepare")
-calls = {c["id"]: c for c in load("docs/calls.json")["calls"]}
+calls = {c["id"]: c for c in json.load(open(FROZEN_CALLS, encoding="utf-8"))["calls"]}
+check(list(calls) == ["C%02d" % n for n in range(1, 11)], "the frozen copy holds the first ten calls")
 asked = [c for c in calls.values() if c.get("judge") is True and isinstance(c.get("better"), str) and isinstance(c.get("worse"), str)]
-check(len(asked) >= 7 and "C02" in [c["id"] for c in asked] and not any(c["id"] in ("C04", "C08", "C10") for c in asked), [c["id"] for c in asked])
+check([c["id"] for c in asked] == ["C01", "C02", "C03", "C05", "C06", "C07", "C09"], [c["id"] for c in asked])
 r = run("prepare")
 steps = r.stdout.splitlines()
 check(r.returncode == 0 and len(steps) == 3 and "digest-line-judge" in steps[0] and "pairs.txt" in steps[0] and "judge.json" in steps[0]
@@ -1944,7 +1953,7 @@ check(r2.stdout == r.stdout and {n: open(os.path.join(out, n), "rb").read() for 
 check(not os.path.exists(os.path.join(SB, "_state", "calls")), "with --root, nothing is written to the sandbox's own _state/")
 EOF
 
-py "calls_check score: passes when the judge agrees with Jamie; one miss is allowed, two are not, C02's worse line never; a standalone \"must\" on a preferred line fails; no judge file is exit 2" <<'EOF'
+py "calls_check score: passes when the judge agrees with Jamie on at least 80% of the calls (one miss in 7, two in 13); C02's worse line never; a standalone \"must\" on a preferred line fails; no judge file is exit 2" <<'EOF'
 exec(open(os.path.join(WORK, "calls_case.py")).read())
 root, out, run, answers = calls_case("score")
 check(run("prepare").returncode == 0, "prepare")
@@ -1952,22 +1961,26 @@ r = run("score")
 check(r.returncode == 2 and "judge.json is not there" in r.stderr, f"no judge file: {r.returncode} {r.stderr}")
 answers()                                                        # a perfect judge, no standalone file
 r = run("score")
-check(r.returncode == 0 and "PASS" in r.stdout and "7 of 7" in r.stdout and "standalone reviewer was not scored" in r.stdout and not os.path.exists(os.path.join(out, "result.json")), r.stdout + r.stderr)
+check(r.returncode == 0 and "PASS: the judge agreed with Jamie on 7 of 7 calls (100%; at least 80% needed, so 1 miss allowed)." in r.stdout
+      and "standalone reviewer was not scored" in r.stdout and not os.path.exists(os.path.join(out, "result.json")), r.stdout + r.stderr)
 table = [l for l in r.stdout.splitlines() if re.match(r"C\d\d\s", l)]
 check(len(table) == 7 and all("Jamie's line" in l and "yes" in l for l in table) and r.stdout.splitlines()[0].startswith("call"), r.stdout)
 answers(standalone=[("C05", "should"), ("C01", "should")])       # shoulds on preferred lines do not fail it
 r = run("score", "--json")
 res = json.load(open(os.path.join(out, "result.json"), encoding="utf-8"))
-check(r.returncode == 0 and "raised no \"must\"" in r.stdout and res["pass"] is True and res["agreed"] == res["judged"] == 7 and res["failed"] == [] and res["standalone_scored"] is True, r.stdout + str(res))
+check(r.returncode == 0 and "PASS: the judge agreed with Jamie on 7 of 7 calls (100%; at least 80% needed, so 1 miss allowed), and the standalone reviewer raised no \"must\" on a line he preferred." in r.stdout, r.stdout)
+check(res["pass"] is True and res["agreed"] == res["judged"] == 7 and res["failed"] == [] and res["standalone_scored"] is True
+      and (res["agreed_percent"], res["needed_percent"], res["misses_allowed"]) == (100, 80, 1), res)
 answers(wrong=["C07"])                                            # one miss is allowed
 r = run("score")
-check(r.returncode == 0 and "6 of 7" in r.stdout and re.search(r"C07 .*the other line\s+NO", r.stdout), r.stdout)
+check(r.returncode == 0 and "PASS: the judge agreed with Jamie on 6 of 7 calls (85%; at least 80% needed, so 1 miss allowed)" in r.stdout and re.search(r"C07 .*the other line\s+NO", r.stdout), r.stdout)
 answers(same=["C02"])                                             # "same" on C02 is a miss, not a preference for the worse line
 check(run("score").returncode == 0, "same on C02 counts as the one miss allowed")
 answers(wrong=["C07", "C09"])                                     # two misses
 r = run("score", "--json")
 res = json.load(open(os.path.join(out, "result.json"), encoding="utf-8"))
-check(r.returncode == 1 and "FAIL" in r.stdout and "disagreed with Jamie on 2 calls (C07, C09)" in r.stdout and res["pass"] is False and res["agreed"] == 5
+check(r.returncode == 1 and "FAIL: the judge agreed with Jamie on 5 of 7 calls (71%; at least 80% needed, so 1 miss allowed)." in r.stdout
+      and "disagreed with Jamie on 2 calls (C07, C09); 1 allowed, which is 20% of 7 rounded down" in r.stdout and res["pass"] is False and res["agreed"] == 5
       and [c["call"] for c in res["calls"] if not c["agrees"]] == ["C07", "C09"], r.stdout + str(res))
 answers(wrong=["C07"], same=["C09"])
 check(run("score").returncode == 1, "a miss and a 'same' are two calls not agreed")
@@ -1984,18 +1997,61 @@ r = run("score")
 check(r.returncode == 0 and "6 of 7" in r.stdout and "no verdict" in r.stdout and "P55 is not a pair in the key" in r.stdout, r.stdout + r.stderr)
 open(os.path.join(out, "judge.json"), "w").write("{not json")
 check(run("score").returncode == 2, "a judge file that cannot be read is exit 2")
+# the rule as the set grows: 20% of the judged calls, rounded down, may be missed
+import calls_check as cc
+check([cc.misses_allowed(n) for n in (0, 1, 4, 5, 7, 9, 10, 13, 14, 15, 20)] == [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 4], [cc.misses_allowed(n) for n in (0, 1, 4, 5, 7, 9, 10, 13, 14, 15, 20)])
+made = {"about": "thirteen made-up calls, with a field the script has never seen", "calls": [
+    {"id": "C%02d" % n, "date": "2026-12-23", "part": "bullet", "judge": True, "better": f"The clear line of call {n}.", "worse": f"The muddled line of call {n}.",
+     "his_words": "w", "lesson": "l", "others": ["a third line"], "also_better": None, "something_new": {"a": 1}} for n in range(1, 14)]}
+root, out, run, answers = calls_case("thirteen", made)
+check(run("prepare").returncode == 0 and len(json.load(open(os.path.join(out, "pairs-key.json")))["pairs"]) == 13, "prepare on thirteen calls")
+answers(wrong=["C05", "C11"])
+r = run("score")
+check(r.returncode == 0 and "PASS: the judge agreed with Jamie on 11 of 13 calls (84%; at least 80% needed, so 2 misses allowed)." in r.stdout, r.stdout + r.stderr)
+answers(wrong=["C05", "C11"], same=["C13"])
+r = run("score")
+check(r.returncode == 1 and "FAIL: the judge agreed with Jamie on 10 of 13 calls (76%; at least 80% needed, so 2 misses allowed)." in r.stdout
+      and "disagreed with Jamie on 3 calls (C05, C11, C13); 2 allowed, which is 20% of 13 rounded down" in r.stdout, r.stdout)
+answers(wrong=["C02"])
+check(run("score").returncode == 1, "C02's worse line fails it however many misses are allowed")
+four = dict(made, calls=made["calls"][:4])
+root, out, run, answers = calls_case("four", four)
+check(run("prepare").returncode == 0, "prepare on four calls")
+answers(wrong=["C03"])
+r = run("score")
+check(r.returncode == 1 and "3 of 4 calls (75%; at least 80% needed, so no miss allowed)" in r.stdout, f"with four calls one miss is 75%: {r.stdout}")
 EOF
 
-py "guides and calls: every example marked GOOD or BAD with a call id quotes that call's line in docs/calls.json" <<'EOF'
+py "the live docs/calls.json: every example in the guides marked GOOD or BAD with a call id quotes that call's line; prepare writes one pair for each judged call" <<'EOF'
+exec(open(os.path.join(WORK, "calls_case.py")).read())
 import calls_check as cc
+# the only two checks that read the live file. Neither knows how many calls it holds or which ids
 count, faults = cc.example_faults(SB)
 check(not faults, "an example in the guides is not as docs/calls.json has it:\n  " + "\n  ".join(faults))
-print(f"NOTE: ({count} marked example(s) in docs/STYLE.md, docs/REVIEW.md and the briefs, each found in its call)")
 code, out = script("calls_check.py", "examples")
 check(code == 0 and f"{count} example(s)" in out, out)
-# proof on a small copy: none marked, then a right one and a wrong one of each kind
+live = load("docs/calls.json")["calls"]
+asked = [c for c in live if isinstance(c, dict) and c.get("judge") is True and isinstance(c.get("better"), str) and c["better"].strip()
+         and isinstance(c.get("worse"), str) and c["worse"].strip()]
+root, out, run, answers = calls_case("live", os.path.join(SB, "docs", "calls.json"))
+r = run("prepare")
+key = json.load(open(os.path.join(out, "pairs-key.json"), encoding="utf-8"))["pairs"] if r.returncode == 0 else {}
+blocks = re.findall(r"\[(P\d+)\]\nA: (.+)\nB: (.+)\n\n", open(os.path.join(out, "pairs.txt"), encoding="utf-8").read()) if r.returncode == 0 else []
+check(r.returncode == 0 and len(r.stdout.splitlines()) == 3 and [k["call"] for k in key.values()] == [c["id"] for c in asked] and [p for p, _, _ in blocks] == list(key), r.stdout + r.stderr)
+by_id = {c["id"]: c for c in asked}
+check(all({"A": a, "B": b}[key[p]["better_is"]] == " ".join(by_id[key[p]["call"]]["better"].split()) and {"A": b, "B": a}[key[p]["better_is"]] == " ".join(by_id[key[p]["call"]]["worse"].split())
+          for p, a, b in blocks), "each pair is its call's better and worse line")
+check(len(open(os.path.join(out, "winners.txt"), encoding="utf-8").read().splitlines()) == len(asked), "one preferred line for each judged call")
+extra = sorted({k for c in live if isinstance(c, dict) for k in c} - {"id", "date", "part", "judge", "better", "worse", "his_words", "lesson", "pair", "fact_note"})
+print(f"NOTE: ({count} marked example(s) in the guides, each found in its call; {len(live)} calls in the live file, {len(asked)} put to the judge"
+      + (f"; fields the script does not use: {', '.join(extra)}" if extra else "") + ")")
+EOF
+
+py "calls_check examples (proof on the frozen calls): no marked example passes; a right one of each kind passes; a wrong one is named with its file and line" <<'EOF'
+exec(open(os.path.join(WORK, "calls_case.py")).read())
+import calls_check as cc
 root = os.path.join(WORK, "calls-examples"); shutil.rmtree(root, ignore_errors=True); os.makedirs(os.path.join(root, "docs"))
-shutil.copy(os.path.join(SB, "docs", "calls.json"), os.path.join(root, "docs", "calls.json"))
+shutil.copy(FROZEN_CALLS, os.path.join(root, "docs", "calls.json"))
 def guide(name, text):
     open(os.path.join(root, "docs", name), "w", encoding="utf-8").write(text)
 guide("STYLE.md", "# STYLE\n\nNo example here is marked with a call. Both stay short (call C10).\n")
