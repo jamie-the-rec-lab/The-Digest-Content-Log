@@ -16,8 +16,9 @@ The email is built FROM the page it is given, so build it from the page Jamie
 approved and his edits are carried through.
 
 It reads both page shapes: the one scripts/build_page.py writes (opening lead
-and points, optional "Jamie says", up to three picks, entries with a who line,
-a meta line and bullets) and the older editions kept in digest/published/ (two
+and however many points the page has, optional "Jamie says", up to three picks
+or none, entries with a who line, a meta line and bullets; a point's "kind" in
+the edition data is never on the page, so it never reaches the email) and the older editions kept in digest/published/ (two
 paragraph brief or labelled points, five standouts, grouped launch blocks).
 
 The email tracks nothing: links go straight to each page, there is no tracking

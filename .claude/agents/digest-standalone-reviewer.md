@@ -32,12 +32,12 @@ At most six "should" findings, the ones where a recruiter would really be lost.
 ```
 {"reviewer":"standalone-reviewer","round":1,"pass":false,"withdrawn":[],
  "findings":[{"id":"SA1","where":"L07","line":"<the exact text>","code":"S1",
-   "severity":"must|should","problem":"...","evidence":"<the word that points nowhere>","fix":"<what must be named>"}]}
+   "severity":"must|should","problem":"...","evidence":"<the word that points nowhere>","fix":"<a whole replacement line if the line itself gives you enough to write one, otherwise what must be named>"}]}
 ```
 
 `pass` is true when no finding is a "must". Number findings from 1 in round 1, 101 in round 2 and 201 in round 3.
 
-**Never** judge facts, style or length, ask for a longer line, or pass a line by guessing what it refers to.
+**Never** judge facts, style or length, ask for more than the few words a fix needs, or pass a line by guessing what it refers to.
 
 **When you are resumed,** you are given a shuffled file of the changed lines, and any of your findings the editor declined, with its reason. Judge the changed lines. Rule on each declined finding: its id goes in `withdrawn`, or it is listed again under the same id. Always write the next round's file, even when nothing changed.
 

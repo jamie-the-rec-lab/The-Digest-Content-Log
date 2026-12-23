@@ -25,9 +25,15 @@ and config/sources.yaml, so none of them is ever typed.
     --check      check the data only, write nothing
     --out-dir    write all outputs into DIR instead (tests), leave the repo alone
 
-The fixed names (section labels, pick labels, kinds), the config readers and
-the date rules come from scripts/digestlib.py, the one home the other scripts
-share. Other scripts import from here: load_edition, check, build_view,
+The top of the page holds up to five opening points and up to three picks, six
+of the two together at most. Picks are optional: an edition with none builds
+with no "Standout content" heading. The AI point is counted apart. An opening
+point may carry a "kind" (news, listen, read or try). It is accepted and never
+printed: the page is the same with or without it. scripts/page_check.py checks it.
+
+The fixed names (section labels, pick labels, kinds), those three limits, the
+config readers and the date rules come from scripts/digestlib.py, the one home
+the other scripts share. Other scripts import from here: load_edition, check, build_view,
 source_names, record_event, pick_title.
 """
 
@@ -58,7 +64,9 @@ BRAND_KINDS = ["podcast", "tech"]                               # shows carry a 
 # Where each kind normally sits. A mismatch is reported, not refused.
 SECTION_KINDS = {SECTION_LABELS[i]: list(k) for i, k in dl.SECTION_KINDS.items()}
 SECTION_KINDS[SECTION_LABELS[2]] += ["event", "essay"]
-MAX_POINTS, MAX_BULLETS = 3, 3
+# The top of the page: opening points, picks, and the two together (picks are optional).
+MAX_POINTS, MAX_PICKS, MAX_TOP = dl.MAX_POINTS, dl.MAX_PICKS, dl.MAX_TOP
+MAX_BULLETS = 3
 SLOTS = ["TITLE_DATE", "VERSION", "EDITION_DATE", "OPENING", "JAMIE_SAYS", "PICKS", "SECTIONS"]
 TRACKING = re.compile(r"[?&](utm_[a-z]+|mc_cid|mc_eid|fbclid|gclid|igshid|_hsenc|_hsmi|mkt_tok)=", re.I)
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -309,8 +317,12 @@ def check(ed, sources=None):
     if not isinstance(picks, list):
         errors.append("picks: must be a list")
         picks = []
-    if len(picks) > len(PICK_LABELS):
-        errors.append(f"picks: {len(picks)} picks, the most is {len(PICK_LABELS)}")
+    if len(picks) > MAX_PICKS:
+        errors.append(f"picks: {len(picks)} picks, the most is {MAX_PICKS}")
+    n_points = len(op.get("points") or []) if isinstance(op, dict) and isinstance(op.get("points") or [], list) else 0
+    if n_points <= MAX_POINTS and len(picks) <= MAX_PICKS and n_points + len(picks) > MAX_TOP:
+        errors.append(f"picks: {n_points} opening points and {len(picks)} picks, the most is {MAX_TOP} "
+                      "together. Cut a point or a pick (picks are optional)")
     seen, picked = set(), {}
     for pi, p in enumerate(picks):
         w = f"picks[{pi}]"
@@ -374,7 +386,9 @@ def build_view(ed, sources=None):
             sections.append({"label": label, "items": out})
 
     op = ed.get("opening") or {}
-    points = [{"lead": clean(p["lead"]), "text": clean(p["text"]), "item": items[p["item"]]}
+    # "kind" is carried for the record (scripts/record_edition.py) and never printed.
+    points = [{"lead": clean(p["lead"]), "text": clean(p["text"]), "item": items[p["item"]],
+               "kind": p.get("kind") if p.get("kind") in dl.POINT_KINDS else None}
               for p in (op.get("points") or [])]
     ai = op.get("ai_point")
     if ai:

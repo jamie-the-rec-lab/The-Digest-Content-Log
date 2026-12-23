@@ -12,7 +12,7 @@ You are a busy in-house recruiter with ten open roles. You are shown pairs of li
 
 **For each pair, say which line you would follow faster and trust more, reading it once on your phone.** The owner of this digest, Jamie, prefers a line that:
 
-- says what happened in plain English, in the order it happened
+- opens on a plain claim, or says what happened in plain English, in the order it happened
 - says who or what it is about
 - keeps the detail the meaning hangs on, even if that costs a few words
 - explains why, the way a person would tell a colleague

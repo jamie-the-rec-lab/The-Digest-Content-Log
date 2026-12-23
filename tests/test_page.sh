@@ -218,7 +218,14 @@ refuses("a date that is not a date", lambda e: first(e).update(date="17 Dec 2026
 refuses("the same id twice", lambda e: e["sections"][1]["items"][0].update(id=first(e)["id"]), "is already on the page")
 refuses("the page name typed as the source", lambda e: e["sections"][0]["items"][4].update(source="PromptMates Live"), "Write the library name 'PromptMates'")
 refuses("unknown kind", lambda e: first(e).update(kind="webinar"), "unknown kind")
-refuses("four opening points", lambda e: e["opening"]["points"].append(dict(e["opening"]["points"][0])), "the most is 3")
+def more_points(e, n):
+    """Bring the opening to n points, each linked to an entry on the page."""
+    ids = [it["id"] for s in e["sections"] for it in s["items"]]
+    while len(e["opening"]["points"]) < n:
+        k = len(e["opening"]["points"])
+        e["opening"]["points"].append({"lead": f"Point {k + 1} says something plain.", "text": "And a little more about it.", "item": ids[k]})
+refuses("six opening points", lambda e: (more_points(e, 6), e.update(picks=[])), "6 points, the most is 5")
+refuses("four opening points and three picks, seven together", lambda e: more_points(e, 4), "the most is 6 together")
 refuses("an AI point that does not open 'And in the world of AI,'", lambda e: e["opening"]["ai_point"].update(text="Meanwhile in AI, something."), "must open with")
 refuses("two picks with the same label", lambda e: e["picks"][1].update(label="Listen"), "there are two 'Listen' picks")
 refuses("an unknown pick label", lambda e: e["picks"][1].update(label="Watch"), "unknown pick label")
@@ -260,6 +267,22 @@ open(f"{TMP}/broken.json", "w").write('{"version": 14, broken')
 r2 = subprocess.run(["python3", f"{REPO}/scripts/build_page.py", f"{TMP}/broken.json", "--out-dir", f"{TMP}/none"], capture_output=True, text=True)
 check("an edition file that is missing or not JSON: exit 2, as the check scripts do, nothing written",
       r.returncode == 2 and r2.returncode == 2 and "not valid JSON" in r2.stderr and not os.path.exists(f"{TMP}/none"), r.stderr + r2.stderr)
+
+def wide(e): more_points(e, 5); e["picks"] = []
+r, out = build(wide)
+page = read(f"{out}/public.html") if r.returncode == 0 else ""
+sw = BeautifulSoup(page, "html.parser")
+check("five opening points and no picks builds: six lines in the opening with the AI point, and no 'Standout content' heading",
+      r.returncode == 0 and len(sw.select(".summary .brief-pts .brief-pt")) == 6 and not sw.select("h2.sh")
+      and not sw.select("ul.picks") and "Standout content" not in page[page.index("<body"):] and "{{" not in page, r.stderr)
+r = subprocess.run(["python3", f"{REPO}/scripts/build_email.py", f"{out}/public.html", f"{TMP}/wide"], capture_output=True, text=True)
+wt = read(f"{TMP}/wide.txt") if r.returncode == 0 else ""
+check("... and the email carries all five points and the AI point, with no standout heading",
+      r.returncode == 0 and "opening points: 6" in r.stdout and "standouts: 0" in r.stdout
+      and all(f"* Point {k} says something plain. And a little more about it." in wt for k in (4, 5))
+      and "Standout content" not in wt and "Standout content" not in read(f"{TMP}/wide.html"), r.stdout + r.stderr)
+r, out = build(lambda e: (more_points(e, 5), e.update(picks=e["picks"][:1])))
+check("five opening points and one pick builds (six together)", r.returncode == 0 and os.path.exists(f"{out}/public.html"), r.stderr)
 
 def thin(e):
     e["sections"][1]["items"] = []; e["sections"][3]["items"] = []

@@ -84,7 +84,7 @@ session is on (for run state only, this overrides any instruction to stay on a
 side branch):
 
 ```
-git add library digest _state docs/PREFERENCES.md
+git add library digest _state docs/PREFERENCES.md docs/calls.json
 git commit -m "run: <YYYY-MM-DD> <one-line outcome>"
 git push origin HEAD:main
 ```
@@ -104,7 +104,8 @@ other documents go through a pull request.
 
 - **Dates.** The run is on Sunday. The edition is dated the Monday after (a
   run on a Monday keeps that Monday). The 8 week window ends on the run date.
-- **Page shape.** One list of up to five linked points at the top, then
+- **Page shape.** One list of up to five linked points at the top (a try
+  since the Version 14 rewrite, until Jamie says it is standing), then
   plain-bullet entries with no labels: `docs/STYLE.md`, `docs/SELECT.md`.
 - **How it is written.** The lines Jamie compared, with his words, are
   `docs/calls.json`. They are the standard, and the test of any change to the

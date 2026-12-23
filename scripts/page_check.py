@@ -15,10 +15,15 @@ name belongs) is an M2 finding like any other, never a crash.
 
 "must" (blocks the edition):
   M2  the data is the wrong shape: a missing field, a section label reworded or
-      out of order, an entry with no bullets or more than three, more than three
-      picks, a pick or opening point whose item is not on the page, the AI point
-      not opening "And in the world of AI,", a version number that does not
-      follow digest/version.txt
+      out of order, an entry with no bullets or more than three, more than five
+      opening points, more than three picks, more than six points and picks
+      together (the limits are in scripts/digestlib.py; picks are optional),
+      a pick or opening point whose item is not on the page, the AI point not
+      opening "And in the world of AI,", a version number that does not follow
+      digest/version.txt. An opening point's optional "kind": a value that is
+      not news, listen, read or try; more than three news points; two listen,
+      two read or two try points; and, on a page with no picks where any point
+      has a kind, a point without one
   E6  a label at the start of a bullet ("Try this:"), an em or en dash, a banned
       word or tic (the list is read from docs/STYLE.md)
   M5  an entry dated outside the 8 week window that ends on the run date, or
@@ -26,8 +31,9 @@ name belongs) is an M2 finding like any other, never a crash.
       path as written, a web address with its query string and anchor kept, so
       a second release on the same page under another anchor is a new item
   M6  an entry older than the newest one already featured from the same source
-  E3  a pick that opens a sign-up page or an email-only issue; an entry linked
-      to a sign-up page with no meta line saying so
+  E3  a pick, or an opening point whose kind is listen, read or try, that
+      opens a sign-up page or an email-only issue; an entry linked to a sign-up
+      page with no meta line saying so
   M4  a Gmail link where readers would see it (the entry's `url`, or anywhere
       in the --public file)
   M3  with --links: a link that is gone (404 or 410). One polite GET each.
@@ -36,10 +42,12 @@ name belongs) is an M2 finding like any other, never a crash.
 
 "should" (for the editor and reviewers to weigh, never blocks):
   E4  the same figure more than twice on the page, or in the opening and a pick
-  E8  a bullet over 60 words, an entry over 140, an opening over 200
-  S2  a bullet that opens on a bare pronoun or "The show/issue/report"
+  E8  a bullet over 60 words, an entry over 140, an opening over 220
+  S2  a bullet that opens on a bare pronoun ("This", "He", "She", "It", "They")
+      or on "The piece" or "The podcast". "This episode", "The show" and the
+      like (episode, show, issue, report, newsletter) mean the piece the bullet
+      sits under and are allowed
   R3  two bullets that open on the same three words
-  S5  a full name from the who line repeated in every bullet of an entry
   E6  a bullet that opens like a label; a spaced hyphen used as a dash
   E7  a "Jamie says" line is set: confirm the words are his
   M5  a launch or news title close to one featured in the last 8 weeks
@@ -48,8 +56,9 @@ name belongs) is an M2 finding like any other, never a crash.
   M3  with --links: a link that could not be verified (a bot check, a timeout)
 
 It deliberately does not count commas or sentences, does not ask for freshest
-first, and does not ask for a market word in every bullet. Those checks made
-pages flatter. Order and rhythm are the editor's call.
+first, does not ask for a market word in every bullet, and does not mind a name
+written out in every bullet. Those checks made pages flatter. Order and rhythm
+are the editor's call.
 """
 
 import argparse
@@ -87,12 +96,15 @@ LABELS = ["try this", "try it", "try", "good to know", "take away", "takeaway", 
           "the upshot", "one to try", "worth a look"]
 PRONOUNS = {"he", "she", "it", "they", "we", "his", "her", "their", "its", "him", "them",
             "this", "that", "these", "those"}
-OUTSIDE_NOUNS = {"show", "issue", "report", "episode", "newsletter", "piece", "podcast"}
+# "This episode" and "The report" mean the piece the bullet sits under, which is
+# allowed. "The piece" and "The podcast" are still a pointer out of the bullet.
+PIECE_NOUNS = {"episode", "show", "issue", "report", "newsletter"}
+OUTSIDE_NOUNS = {"piece", "podcast"}
 # The spec's six kinds plus the two older section three kinds scripts/build_page.py
 # still prints ("· event", "· essay").
 ITEM_KINDS = tuple(dl.KINDS) + tuple(k for k in ("event", "essay") if k not in dl.KINDS)
 SECTION_KINDS = {i: tuple(k) + (("event", "essay") if i == 2 else ()) for i, k in dl.SECTION_KINDS.items()}
-BULLET_WORDS, ENTRY_WORDS, OPENING_WORDS = 60, 140, 200      # advisory only (E8, "should")
+BULLET_WORDS, ENTRY_WORDS, OPENING_WORDS = 60, 140, 220      # advisory only (E8, "should")
 STOP = {"the", "a", "an", "and", "or", "of", "for", "to", "in", "on", "with", "your", "you",
         "is", "are", "how", "why", "what", "open", "beta", "new", "2026", "2025", "2027"}
 
@@ -234,9 +246,9 @@ class Checker:
         if not isinstance(points, list):
             add("M2", "must", "opening.points", str(points)[:80], "points must be a list (it may be empty)")
             points = []
-        if len(points) > 3:
+        if len(points) > dl.MAX_POINTS:
             add("M2", "must", "opening.points", "%d points" % len(points),
-                "the opening has more than three points", fix="keep the best three")
+                f"the opening has more than {dl.MAX_POINTS} points", fix=f"keep the best {dl.MAX_POINTS}")
         for i, p in enumerate(points):
             w = f"opening.points[{i}]"
             if not isinstance(p, dict):
@@ -247,6 +259,9 @@ class Checker:
                     add("M2", "must", f"{w}.{key}", str(p.get(key)), f"a point needs its {key}")
             if not (isinstance(p.get("item"), str) and p["item"].strip()):
                 add("M2", "must", f"{w}.item", str(p.get("item")), "a point must name the entry it links to")
+            if p.get("kind") is not None and p.get("kind") not in dl.POINT_KINDS:
+                add("M2", "must", f"{w}.kind", str(p.get("kind"))[:80],
+                    "a point's kind must be one of " + ", ".join(dl.POINT_KINDS) + ", or left out")
         ai = op.get("ai_point")
         if ai is not None:
             if not isinstance(ai, dict) or not (isinstance(ai.get("text"), str) and ai["text"].strip()):
@@ -268,9 +283,13 @@ class Checker:
         if not isinstance(picks, list):
             add("M2", "must", "picks", str(picks)[:80], "picks must be a list (it may be empty)")
             picks = []
-        if len(picks) > 3:
-            add("M2", "must", "picks", "%d picks" % len(picks), "more than three picks",
+        if len(picks) > dl.MAX_PICKS:
+            add("M2", "must", "picks", "%d picks" % len(picks), f"more than {dl.MAX_PICKS} picks",
                 fix="keep at most one each of Listen, Read and Try")
+        if len(points) <= dl.MAX_POINTS and len(picks) <= dl.MAX_PICKS and len(points) + len(picks) > dl.MAX_TOP:
+            add("M2", "must", "picks", "%d points and %d picks" % (len(points), len(picks)),
+                f"the top of the page has more than {dl.MAX_TOP} points and picks together",
+                fix=f"cut a point or a pick: at most {dl.MAX_TOP} together, and picks are optional")
         seen = set()
         for i, p in enumerate(picks):
             w = f"picks[{i}]"
@@ -287,6 +306,21 @@ class Checker:
                 add("M2", "must", f"{w}.why", str(p.get("why")), "a pick needs its why")
             if not (isinstance(p.get("item"), str) and p["item"].strip()):
                 add("M2", "must", f"{w}.item", str(p.get("item")), "a pick must name the entry it points at")
+        kinds = [p.get("kind") for p in points if isinstance(p, dict)]
+        if any(k is not None for k in kinds):
+            if not picks:
+                for i, p in enumerate(points):
+                    if isinstance(p, dict) and p.get("kind") is None:
+                        add("M2", "must", f"opening.points[{i}].kind", "none",
+                            "this point has no kind, on a page with no picks where other points have one",
+                            fix="give every point its kind: " + ", ".join(dl.POINT_KINDS))
+            if kinds.count("news") > dl.MAX_NEWS_POINTS:
+                add("M2", "must", "opening.points", "%d news points" % kinds.count("news"),
+                    f"more than {dl.MAX_NEWS_POINTS} news points", fix=f"keep the best {dl.MAX_NEWS_POINTS}")
+            for k in dl.POINT_KINDS:
+                if k != "news" and kinds.count(k) > 1:
+                    add("M2", "must", "opening.points", "%d %s points" % (kinds.count(k), k),
+                        f"more than one {k} point", fix=f"keep one {k} point")
         self.sections()
         if not isinstance(ed.get("dropped", []), list):
             add("M2", "should", "dropped", str(ed.get("dropped"))[:80], "dropped should be a list of {id, title, why}")
@@ -391,10 +425,28 @@ class Checker:
         on_page = {item["id"]: (w, item) for _, _, w, item in dl.iter_items(ed) if isinstance(item.get("id"), str)}
         signups = dl.signup_pages(sources) if sources else {}
         op = ed.get("opening") if isinstance(ed.get("opening"), dict) else {}
+
+        def opens_the_piece(w, line, item_id, what, fix):
+            """E3: a pick, or a point doing a pick's job, must open the piece itself."""
+            url = on_page[item_id][1].get("url")
+            url = url if isinstance(url, str) else ""
+            name = signups.get(dl.norm_url(url))
+            opens = (handovers.get(item_id) or {}).get("link_opens")
+            if name:
+                add("E3", "must", w, line, f"this {what}'s link is the sign-up page for {name}, not the piece",
+                    evidence=url, fix=fix)
+            elif opens in ("sign-up page", "email only"):
+                add("E3", "must", w, line, f"the handover says this {what}'s link opens: {opens}",
+                    evidence=url, fix=fix)
+
         for i, p in enumerate(op.get("points") or []):
             if isinstance(p, dict) and isinstance(p.get("item"), str) and p["item"] not in on_page:
                 add("M2", "must", f"opening.points[{i}].item", p["item"], "this point's item is not an entry on the page",
                     fix="point at an entry that is on the page, or cut the point")
+            elif isinstance(p, dict) and isinstance(p.get("item"), str) and p.get("kind") in ("listen", "read", "try"):
+                opens_the_piece(f"opening.points[{i}]", dl.line_at(ed, f"opening.points[{i}]") or "", p["item"],
+                                f"{p['kind']} point",
+                                "point at something the reader can open, or cut the point")
         ai = op.get("ai_point")
         if isinstance(ai, dict) and isinstance(ai.get("item"), str) and ai["item"] not in on_page:
             add("M2", "must", "opening.ai_point.item", ai["item"], "the AI point's item is not an entry on the page",
@@ -407,16 +459,8 @@ class Checker:
                 add("M2", "must", f"{w}.item", p["item"], "this pick's item is not an entry on the page",
                     fix="pick an entry that is on the page, or drop the pick")
                 continue
-            item = on_page[p["item"]][1]
-            url = item.get("url") if isinstance(item.get("url"), str) else ""
-            name = signups.get(dl.norm_url(url))
-            opens = (handovers.get(p["item"]) or {}).get("link_opens")
-            if name:
-                add("E3", "must", w, p.get("why") or "", f"this pick's link is the sign-up page for {name}, not the piece",
-                    evidence=url, fix="pick something the reader can open, or drop this pick")
-            elif opens in ("sign-up page", "email only"):
-                add("E3", "must", w, p.get("why") or "", f"the handover says this pick's link opens: {opens}",
-                    evidence=url, fix="pick something the reader can open, or drop this pick")
+            opens_the_piece(w, p.get("why") or "", p["item"], "pick",
+                            "pick something the reader can open, or drop this pick")
         for iid, (w, item) in on_page.items():
             url = item.get("url") if isinstance(item.get("url"), str) else ""
             if "mail.google.com" in url.lower():
@@ -458,11 +502,12 @@ class Checker:
                 if n > BULLET_WORDS:
                     add("E8", "should", where, text, f"the bullet is {n} words (over {BULLET_WORDS})",
                         fix="check nothing in it could be cut or moved to another bullet")
-                first = re.findall(r"[A-Za-z']+", text)[:2]
-                if first and (first[0].lower() in PRONOUNS or
-                              (first[0].lower() == "the" and len(first) > 1 and first[1].lower() in OUTSIDE_NOUNS)):
+                opens = re.findall(r"[A-Za-z']+", text)[:2]
+                w0, w1 = ([w.lower() for w in opens] + ["", ""])[:2]
+                the_piece = w0 in ("this", "the") and w1 in PIECE_NOUNS
+                if not the_piece and (w0 in PRONOUNS or (w0 == "the" and w1 in OUTSIDE_NOUNS)):
                     add("S2", "should", where, text,
-                        f"the bullet opens on \"{' '.join(first) if first[0].lower() == 'the' else first[0]}\"",
+                        f"the bullet opens on \"{' '.join(opens) if w0 == 'the' else opens[0]}\"",
                         fix="for the standalone reviewer: fine if the bullet itself names who or what it means")
                 key = " ".join(w.lower() for w in re.findall(r"[A-Za-z0-9']+", text)[:3])
                 if len(key.split()) == 3:
@@ -483,7 +528,7 @@ class Checker:
         total = sum(dl.word_count(t) for w, t, _, r in dl.iter_texts(self.ed) if r in ("lead", "point", "ai_point"))
         if total > OPENING_WORDS:
             add("E8", "should", "opening", "", f"the opening is {total} words (over {OPENING_WORDS})",
-                fix="cut the weakest point, or tighten")
+                fix="drop the weakest point; never squeeze a line to fit")
         for i, p in enumerate(op.get("points") or []):
             lead = p.get("lead") if isinstance(p, dict) else None
             if isinstance(lead, str) and (lead.rstrip().endswith(":") or dl.word_count(lead) < 4):
@@ -498,16 +543,6 @@ class Checker:
             if n > ENTRY_WORDS:
                 add("E8", "should", w, item.get("title", ""), f"the entry is {n} words (over {ENTRY_WORDS})",
                     fix="check for a bullet that could be cut with no loss")
-            who = item.get("who")
-            if isinstance(who, str) and len(bullets) >= 2:
-                names = re.findall(r"\b[A-Z][a-zA-Z'\u2019-]+(?:\s+[A-Z][a-zA-Z'\u2019-]+){1,2}\b", dl.straighten(who))
-                for name in names:
-                    if all(name in dl.straighten(b) for b in bullets):
-                        add("S5", "should", w, item.get("title", ""),
-                            f"\"{name}\" is written out in full in every bullet of this entry",
-                            fix="for the standalone reviewer: each bullet must still name its subject, "
-                                "but a surname or the plainest form is enough after the first")
-                        break
 
     def figures(self):
         add = self.add

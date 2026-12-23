@@ -18,7 +18,10 @@
 # the network stubbed; index titles; preflight and the handovers it carries
 # over; collect_evidence; quote_check and page_check on
 # tests/fixtures/edition-v14.json; log_decision; run_check before and after
-# recording; health_report from that sample state; check_summaries.
+# recording; health_report from that sample state; check_summaries; then
+# judge_lines (old line against new line after a fix round) and calls_check
+# (Jamie's calls as a test set, and the guides' examples against them), each
+# in its own folder under the temporary one.
 #
 # The tests marked "(review)" replay the reproductions in the three review
 # files of 22 December 2026, as the reviewers wrote them.
@@ -852,8 +855,8 @@ case("Gmail in the public copy", lambda e: None, "M4", public=pub)
 case("version", lambda e: e.__setitem__("version", 16), "M2")
 case("figure three times", lambda e: it(e, 2, 0)["bullets"].__setitem__(1, it(e, 2, 0)["bullets"][1] + " Only 18% are confident."), "E4", "should")
 case("pronoun opener", lambda e: it(e, 0, 3)["bullets"].__setitem__(1, "He says turn candidates down live wherever you can."), "S2", "should")
-case("the show opener", lambda e: it(e, 0, 3)["bullets"].__setitem__(1, "The show covers rejection calls."), "S2", "should")
-case("full name in every bullet", lambda e: it(e, 0, 1).__setitem__("bullets", ["Tom Hacquoil says most teams dabble.", "Pinpoint's Tom Hacquoil sponsors it.", "Clean your data, says Tom Hacquoil."]), "S5", "should")
+for opener in ("This is how to turn candidates down.", "She says turn candidates down live.", "It covers rejection calls.", "They cover rejection calls.", "The podcast covers rejection calls."):
+    case("bare opener: " + opener, lambda e: it(e, 0, 3)["bullets"].__setitem__(1, opener), "S2", "should")
 case("long bullet", lambda e: it(e, 0, 0)["bullets"].__setitem__(0, " ".join(["word"] * 70)), "E8", "should")
 case("Jamie's line set", lambda e: e.__setitem__("jamie_says", "I loved this one."), "E7", "should")
 case("launch title seen before", lambda e: it(e, 2, 3).update(id="https://example.com/people-workflows", url="https://example.com/people-workflows", title="People Workflows"), "M5", "should")
@@ -865,6 +868,14 @@ it(e, 2, 3)["kind"] = "event"; it(e, 2, 4)["kind"] = "essay"      # the two olde
 e["sections"][0]["items"].reverse()                               # oldest first
 new = [f for f in pc.check_edition(e)[0] if (f["code"], f["where"], f["problem"]) not in known and f["severity"] == "must"]
 check(not new, f"commas, order, names, quoted words and the event and essay kinds must not block: {[(f['code'], f['problem']) for f in new]}")
+# "This episode" and "The report" mean the piece the bullet sits under: no hint
+for opener in ("This episode", "This show", "This issue", "This report", "This newsletter", "The episode", "The show", "The issue", "The report", "The newsletter"):
+    e = copy.deepcopy(base); it(e, 0, 3)["bullets"][1] = opener + " covers rejection calls."
+    got = [f for f in pc.check_edition(e)[0] if f["code"] == "S2" and (f["code"], f["where"], f["problem"]) not in known]
+    check(not got, f"'{opener}' names the piece the bullet sits under and must draw no S2 hint: {got}")
+# S5 means strained variation. A name written out in every bullet is the opposite, and is not hinted at
+e = copy.deepcopy(base); it(e, 0, 1)["bullets"] = ["Tom Hacquoil says most teams dabble.", "Pinpoint's Tom Hacquoil sponsors it.", "Clean your data, says Tom Hacquoil."]
+check(not [f for f in pc.check_edition(e)[0] if f["code"] == "S5"], "a full name in every bullet must draw no S5 hint")
 EOF
 
 py "page_check (review S3; decisions 7 and 10; M-a, M-c, M-e, M-h): exact featured keys, the agreed sizes, wrong types, a same-day second edition" <<'EOF'
@@ -874,6 +885,7 @@ base["picks"].pop(1)
 start, _ = pc.check_edition(base)
 known = {(f["code"], f["where"], f["problem"]) for f in start}
 check(not [f for f in start if f["code"] == "E8"], f"the benchmark page (opening 188 words, longest entry 138, longest bullet 55) must draw no size advisory: {[f['problem'] for f in start if f['code'] == 'E8']}")
+check((pc.BULLET_WORDS, pc.ENTRY_WORDS, pc.OPENING_WORDS) == (60, 140, 220), "the three sizes")
 it = lambda e, s, i: e["sections"][s]["items"][i]
 def new(change, public=None, root=None):
     e = copy.deepcopy(base); change(e)
@@ -893,15 +905,17 @@ import collect_evidence as ce
 h = {"id": page + "#brand-new-feature", "date": "2026-12-15", "collected": "2026-12-13"}
 day = dl.parse_date(TODAY)
 check(ce.leftover_reason(h, day, 56, ce.settled_featured(SB, day)) is None, "collect would have deleted the new release's handover as already featured")
-# --- decision 7: opening over 200, bullet over 60, entry over 140. Advisory only
+# --- decision 7, and the wider top: opening over 220, bullet over 60, entry over 140. Advisory only
 words = lambda n: " ".join(["word"] * n)
 check(not has(new(lambda e: it(e, 2, 1)["bullets"].__setitem__(0, words(60))), "E8", "should"), "a 60 word bullet is inside the limit")
 check(has(new(lambda e: it(e, 2, 1)["bullets"].__setitem__(0, words(61))), "E8", "should"), "a 61 word bullet")
 check(not has(new(lambda e: it(e, 0, 3).__setitem__("bullets", [words(50), words(50), words(40)])), "E8", "should"), "a 140 word entry is inside the limit")
 check(has(new(lambda e: it(e, 0, 3).__setitem__("bullets", [words(50), words(50), words(41)])), "E8", "should"), "a 141 word entry")
-check(not has(new(lambda e: e["opening"]["points"][0].__setitem__("text", e["opening"]["points"][0]["text"] + " " + words(12))), "E8", "should"), "a 200 word opening is inside the limit")
-f = new(lambda e: e["opening"]["points"][0].__setitem__("text", e["opening"]["points"][0]["text"] + " " + words(13)))
-check(has(f, "E8", "should") and not has(f, "E8", "must"), "a 201 word opening is an advisory, never a block")
+check(not has(new(lambda e: e["opening"]["points"][0].__setitem__("text", e["opening"]["points"][0]["text"] + " " + words(32))), "E8", "should"), "a 220 word opening is inside the limit")
+f = new(lambda e: e["opening"]["points"][0].__setitem__("text", e["opening"]["points"][0]["text"] + " " + words(33)))
+check(has(f, "E8", "should") and not has(f, "E8", "must"), "a 221 word opening is an advisory, never a block")
+fix = [x["fix"] for x in f if x["code"] == "E8" and x["where"] == "opening"]
+check(fix == ["drop the weakest point; never squeeze a line to fit"], f"the hint must never ask for a line to be tightened: {fix}")
 # --- M-c: a Gmail link is a Gmail link whatever its capitals
 check(has(new(lambda e: it(e, 1, 0).__setitem__("url", "https://Mail.Google.com/mail/u/0/#all/1a27")), "M4", "must"), "Mail.Google.com in an entry's url")
 pub = os.path.join(WORK, "public-caps.html")
@@ -977,6 +991,106 @@ write("docs/STYLE.md", "# STYLE\n\nNo list here.\n")
 words, where = pc.load_banned()
 write("docs/STYLE.md", keep)
 check("built-in" in where and "delve" in words, (where, words))
+EOF
+
+py "page_check and build_page (the wider top): five points and no picks pass; six points fail; four points and three picks fail, seven together" <<'EOF'
+import page_check as pc, build_page as bp, digestlib as dl
+check((dl.MAX_POINTS, dl.MAX_PICKS, dl.MAX_TOP) == (5, 3, 6), "the three limits live in digestlib.py")
+base = load("tests/fixtures/edition-v14.json")
+base["picks"].pop(1)                                   # the known E3
+ids = [i["id"] for _, _, _, i in dl.iter_items(base)]
+def top(points, picks):
+    e = copy.deepcopy(base)
+    while len(e["opening"]["points"]) < points:
+        k = len(e["opening"]["points"])
+        e["opening"]["points"].append({"lead": f"Point {k + 1} says something plain.", "text": "And a little more about it.", "item": ids[k]})
+    e["opening"]["points"] = e["opening"]["points"][:points]
+    e["picks"] = (e["picks"] + [{"label": "Read", "item": e["sections"][2]["items"][0]["id"], "why": "A reason to read it."}])[:picks]
+    return e
+def verdict(points, picks):
+    e = top(points, picks)
+    musts = [f for f in pc.check_edition(e)[0] if f["severity"] == "must"]
+    return musts, bp.check(e)[0]
+for points, picks in ((5, 0), (5, 1), (3, 3), (4, 2), (0, 3), (0, 0)):
+    musts, errors = verdict(points, picks)
+    check(not musts and not errors, f"{points} points and {picks} picks should pass: {[(f['where'], f['problem']) for f in musts]} {errors}")
+musts, errors = verdict(6, 0)
+check([(f["code"], f["where"]) for f in musts] == [("M2", "opening.points")] and "more than 5 points" in musts[0]["problem"], musts)
+check(len(errors) == 1 and "6 points, the most is 5" in errors[0], errors)
+musts, errors = verdict(4, 3)
+check([(f["code"], f["where"]) for f in musts] == [("M2", "picks")] and "more than 6 points and picks together" in musts[0]["problem"], musts)
+check(len(errors) == 1 and "4 opening points and 3 picks, the most is 6 together" in errors[0], errors)
+musts, errors = verdict(5, 2)
+check(len(musts) == 1 and len(errors) == 1, f"five points and two picks are seven together: {musts} {errors}")
+e = top(5, 0); save("_state/tmp/wide.json", e)
+code, out = script("build_page.py", "_state/tmp/wide.json", "--out-dir", os.path.join(WORK, "wide-out"))
+page = open(os.path.join(WORK, "wide-out", "public.html"), encoding="utf-8").read() if code == 0 else ""
+check(code == 0 and "0 picks" in out and "Standout content" not in page[page.index("<body"):] and page.count('role="listitem"') == 6, out)
+shutil.rmtree(os.path.join(SB, "_state/tmp"))
+EOF
+
+py "page_check (point kinds): an edition with no kinds still passes; with no picks every point needs one; at most three news and one each of listen, read and try; a listen, read or try point must open the piece; the build ignores the kind" <<'EOF'
+import page_check as pc, build_page as bp, digestlib as dl
+check(dl.POINT_KINDS == ("news", "listen", "read", "try") and dl.MAX_NEWS_POINTS == 3, "the kinds and the limit live in digestlib.py")
+base = load("tests/fixtures/edition-v14.json")
+base["picks"].pop(1)                                   # the known E3
+ids = [i["id"] for _, _, _, i in dl.iter_items(base)]  # the first six are podcasts, which open the piece itself
+check(base["opening"]["points"][1]["item"].startswith("Data Driven Recruiter/"), "the second point links to the issue whose link is a sign-up page")
+def page(kinds, picks=False):
+    e = copy.deepcopy(base)
+    pts = e["opening"]["points"]
+    while len(pts) < len(kinds):
+        pts.append({"lead": f"Point {len(pts) + 1} says something plain.", "text": "And a little more about it.", "item": ids[len(pts)]})
+    del pts[len(kinds):]
+    for p, k in zip(pts, kinds):
+        if k is not None:
+            p["kind"] = k
+    if not picks:
+        e["picks"] = []
+    return e
+def musts(e, root=None):
+    return [(f["code"], f["where"], f["problem"]) for f in pc.check_edition(e, root)[0] if f["severity"] == "must"]
+for kinds, picks in (((None, None, None), True), ((None, None, None), False),               # an old edition: no kinds at all
+                     (("news", "news", "news"), False), (("news", None, "news"), True),        # with picks, a point may go without
+                     (("news", "news", "news", "listen", "try"), False), (("listen", "news", "read", "try"), False)):
+    check(musts(page(kinds, picks)) == [], f"{kinds} with{'' if picks else ' no'} picks should pass: {musts(page(kinds, picks))}")
+got = musts(page(("news", None, "news")))
+check(len(got) == 1 and got[0][:2] == ("M2", "opening.points[1].kind") and "has no kind" in got[0][2], f"no picks, and one point without a kind: {got}")
+got = musts(page(("news", None, None, "listen")))
+check([g[:2] for g in got] == [("M2", "opening.points[1].kind"), ("M2", "opening.points[2].kind")], got)
+got = musts(page(("news", "news", "news", "news")))
+check(len(got) == 1 and got[0][:2] == ("M2", "opening.points") and "more than 3 news points" in got[0][2], got)
+for k in ("listen", "read", "try"):
+    got = musts(page(("news", "news", "news", k, k)))
+    check(len(got) == 1 and got[0][:2] == ("M2", "opening.points") and f"more than one {k} point" in got[0][2], f"two {k} points: {got}")
+got = [g for g in musts(page(("news", "news", "try", "try"), picks=True)) if g[0] == "M2"]
+check(len(got) == 1 and "more than one try point" in got[0][2], f"the counts hold with picks on the page too: {got}")
+got = musts(page(("news", "watch", "news")))
+check(len(got) == 1 and got[0][:2] == ("M2", "opening.points[1].kind") and "news, listen, read, try" in got[0][2], f"a kind that is not one of the four: {got}")
+# a listen, read or try point does a pick's job, so its link must open the piece itself (E3), as a pick's must
+for k in ("listen", "read", "try"):
+    got = musts(page(("news", k, "news")))
+    check(len(got) == 1 and got[0][:2] == ("E3", "opening.points[1]") and f"this {k} point's link is the sign-up page" in got[0][2], f"a {k} point on a sign-up page: {got}")
+check(musts(page(("news", "news", "news"))) == [], "a news point may link to an issue that only went out by email")
+root = os.path.join(WORK, "kinds-root"); os.makedirs(os.path.join(root, "_state", "evidence", "items"))
+for d in ("config", "docs", "library", "digest"):
+    os.symlink(os.path.join(SB, d), os.path.join(root, d))
+json.dump({"id": base["opening"]["points"][2]["item"], "link_opens": "email only"}, open(os.path.join(root, "_state", "evidence", "items", "x.json"), "w"))
+got = musts(page(("news", "news", "try")), root)
+check(len(got) == 1 and got[0][:2] == ("E3", "opening.points[2]") and "the handover says this try point's link opens: email only" in got[0][2], f"a try point whose handover says the link is email only: {got}")
+check(musts(page(("news", "news", "news")), root) == [], "the same link under a news point is fine")
+# build_page.py accepts the kind and never prints it; the email is built from the page, so it never sees it
+check(bp.check(page(("news", "watch", "news")))[0] == [] and bp.check(page(("news", "news", "news", "news")))[0] == [], "the build accepts any kind: the page check is the gate")
+outs = {}
+for name, kinds in (("plain", (None, None, None)), ("kinds", ("news", "read", "news"))):
+    save("_state/tmp/kinds.json", page(kinds, picks=True))
+    code, out = script("build_page.py", "_state/tmp/kinds.json", "--out-dir", os.path.join(WORK, "kinds-" + name))
+    check(code == 0, out)
+    outs[name] = [open(os.path.join(WORK, "kinds-" + name, f), "rb").read() for f in ("public.html", "2026-12-21.html", "page.txt")]
+check(outs["plain"] == outs["kinds"] and b'"kind"' not in outs["kinds"][0], "the page, the build copy and page.txt are the same bytes with or without kinds")
+view = bp.build_view(page(("news", "read", "news")))
+check(dl.count_points([p for p in view["points"] if not p.get("ai")]) == {"count": 3, "kinds": {"news": 2, "read": 1}} and dl.count_points(base["opening"]["points"]) == {"count": 3, "kinds": {}}, "the count the record keeps")
+shutil.rmtree(os.path.join(SB, "_state/tmp"))
 EOF
 
 # ------------------------------------------------- one whole run, in scripts ---
@@ -1166,6 +1280,58 @@ code, out = script("run_check.py", "--pre")
 check(code == 0, out)
 EOF
 
+py "run_check --pre (the last round): a cold reader's \"must\" in round 3 blocks only on a line the second fix changed; on any other line it is a warning and does not block" <<'EOF'
+rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-late"); shutil.copytree(rdir, kept)
+ed = load("_state/edition.json")
+entry = ed["sections"][0]["items"][0]
+changed_line, other_line = entry["bullets"][1], entry["bullets"][0]
+F = lambda i, line, where=None, sev="must": {"id": i, "where": where or entry["title"], "line": line, "code": "R7", "severity": sev, "problem": "p", "evidence": "e", "fix": "cut"}
+R = lambda name, rnd, findings: save(f"_state/review/{name}-r{rnd}.json", {"reviewer": name, "round": rnd, "pass": not findings, "findings": findings})
+pre = lambda: script("run_check.py", "--pre")
+late = lambda out: [l for l in out.splitlines() if "late cold-reader finding, not blocking" in l]
+R("cold-reader", 3, [F("CR201", other_line)])
+code, out = pre()
+check(code == 1 and "must still open" in out and "CR201" in out and not late(out), "with no changed-r2.json nothing is downgraded\n" + out)
+row = lambda line, item=entry["id"]: {"where": "sections[0].items[0].bullets[1]", "old": "The line before the second fix.", "new": line, "role": "bullet", "item": item}
+save("_state/review/changed-r2.json", [row("  " + changed_line.replace(" ", "   ", 2))])               # white space is evened out
+code, out = pre()
+check(code == 0 and "must still open" not in out and len(late(out)) == 1 and "CR201" in late(out)[0], "a line round 2 did not change: a warning, and the edition goes on\n" + out)
+check(load("_state/run-check.json")["pass"] is True and any("late cold-reader finding, not blocking" in json.dumps(w) and "CR201" in json.dumps(w) for w in load("_state/run-check.json")["warnings"]), load("_state/run-check.json"))
+R("cold-reader", 3, [F("CR201", other_line), F("CR202", "* " + changed_line), F("CR203", other_line, sev="should")])
+code, out = pre()
+still_open = out.split("[must still open]")[-1] if "[must still open]" in out else ""
+check(code == 1 and "CR202" in still_open and "CR201" not in still_open and "CR201" in late(out)[0] and "CR202" not in late(out)[0] and "CR203" not in late(out)[0],
+      "a line round 2 changed: the must blocks, as before\n" + out)
+save("_state/review/response-r3.json", {"round": 3, "responses": [{"id": "CR202", "action": "cut", "new": "", "why": "cut, as the last round allows"}]})
+code, out = pre()
+check(code == 0 and "CR201" in late(out)[0], "once the blocking one is cut the edition goes on, and the late one is still reported\n" + out)
+os.remove(os.path.join(rdir, "response-r3.json"))
+R("cold-reader", 3, [F("CR204", "")])                               # no line given: the entry's title decides
+code, out = pre()
+check(code == 1 and "CR204" in out and not late(out), "a must that names no line, on an entry round 2 changed, still blocks\n" + out)
+save("_state/review/changed-r2.json", [row(changed_line, item=ed["sections"][0]["items"][1]["id"])])
+code, out = pre()
+check(code == 0 and "CR204" in late(out)[0], "... and on an entry round 2 left alone it does not\n" + out)
+save("_state/review/changed-r2.json", [])                           # round 2 changed nothing at all
+R("cold-reader", 3, [F("CR201", other_line)])
+code, out = pre()
+check(code == 0 and "CR201" in late(out)[0], "an empty list is still a list: nothing was changed, so nothing blocks\n" + out)
+# only the cold reader, and only the last round
+R("cold-reader", 3, []); R("cold-reader", 2, [F("CR101", other_line)])
+code, out = pre()
+check(code == 1 and "CR101 (not answered)" in out and not late(out), "a round 2 must is never downgraded, whatever line it is on\n" + out)
+save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "CR101", "action": "fixed", "new": "n", "why": "w"}]})
+code, out = pre()
+check(code == 0 and not late(out), "fixed, and the fresh cold reader of round 3 did not raise it again: closed, as before\n" + out)
+os.remove(os.path.join(rdir, "cold-reader-r2.json")); os.remove(os.path.join(rdir, "response-r2.json"))
+R("standards-reviewer", 3, [dict(F("ST201", other_line), code="E6")])
+code, out = pre()
+check(code == 1 and "ST201" in out and not late(out), "another reviewer's last-round must blocks whatever line it is on\n" + out)
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+code, out = pre()
+check(code == 0 and not late(out), out)
+EOF
+
 py "run_check: clean only after build, record and archive reading; an item missing from the featured log fails it" <<'EOF'
 code, out = script("run_check.py")
 check(code == 1 and "not recorded" in out and "archive reading not finished" in out, out)
@@ -1222,6 +1388,34 @@ check(mail.startswith("To: jamie@thereclab.ai\nSubject: Digest report, Version 1
 check(before == hashlib.md5(open(os.path.join(SB, "_state/RUN_LOG.tsv"), "rb").read()).hexdigest(), "running the report twice changed the run log")
 print(f"NOTE: ({len(out)} characters; the message as it would go to Slack:)")
 print("\n".join("NOTE:     | " + l for l in out.rstrip().split("\n")))
+EOF
+
+py "health_report: a page with no picks shows its points at the top, by kind when they have kinds, and never \"Picks: none this week\"" <<'EOF'
+keep = {f: read(f) for f in ("_state/edition.json", "_state/publish-report.json")}
+def report(change):
+    ed = json.loads(keep["_state/edition.json"]); change(ed); save("_state/edition.json", ed)
+    return script("health_report.py", "--no-git")[1]
+check("**Picks:** Listen:" in report(lambda e: None), "with picks, the Picks line as before")
+out = report(lambda e: e.__setitem__("picks", []))
+check("**At the top:** 3 points." in out and "**Picks:**" not in out and "none this week" not in out, out)
+def kinds(e):
+    e["picks"] = []
+    for p, k in zip(e["opening"]["points"], ("news", "read", "news")):
+        p["kind"] = k
+out = report(kinds)
+check("**At the top:** 3 points (2 news, 1 read)." in out and "**Picks:**" not in out, out)
+out = report(lambda e: (e.__setitem__("picks", []), e["opening"].__setitem__("points", e["opening"]["points"][:1])))
+check("**At the top:** 1 point." in out, out)
+out = report(lambda e: (e.__setitem__("picks", []), e["opening"].__setitem__("points", [])))
+check("**At the top:**" not in out and "**Picks:**" not in out and "none this week" not in out and "**In the edition:**" in out, "no picks and no points: neither line\n" + out)
+# when the edition file is not today's, the recorded copy speaks
+pub = json.loads(keep["_state/publish-report.json"]); pub["picks"] = []; pub["points"] = {"count": 5, "kinds": {"news": 3, "listen": 1, "try": 1}}
+save("_state/publish-report.json", pub)
+out = report(lambda e: e.__setitem__("run_date", "2026-12-13"))
+check("**At the top:** 5 points (3 news, 1 listen, 1 try)." in out and "none this week" not in out, out)
+for f, text in keep.items():
+    write(f, text)
+check("**Picks:** Listen:" in script("health_report.py", "--no-git")[1], "restored")
 EOF
 
 py "health_report: a blocked problem can no longer hide behind \"Healthy\"" <<'EOF'
@@ -1363,6 +1557,374 @@ code, out = script("preflight.py", "--new-edition", "--offline")
 check(code == 0 and os.listdir(os.path.join(SB, "_state/review")) == [], out)
 check(not [f for f in ("edition.json", "edit-notes.md", "page.txt", "public.html") if os.path.exists(os.path.join(SB, "_state", f))], "working files left behind")
 check(script("preflight.py", "--new-edition", "--offline")[0] == 0, "a second call with nothing to clear is fine")
+EOF
+
+# ------------------------------------------------- the line judge (judge_lines) ---
+# One fix round to judge, built fresh for each test in its own folder under
+# $WORK: the Version 14 fixture with one wrong figure as the page before the
+# fix, the page the editor saved, the reviewers' round 1 files and the editor's
+# answers. Nothing here touches the sandbox's own _state/.
+cat > "$WORK/judge_case.py" <<'EOF'
+def judge_case(name):
+    J = os.path.join(WORK, "judge-" + name); R = os.path.join(J, "review")
+    shutil.rmtree(J, ignore_errors=True); os.makedirs(R)
+    it = lambda e, s, i: e["sections"][s]["items"][i]
+    dump = lambda path, data: json.dump(data, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    old = load("tests/fixtures/edition-v14.json")
+    it(old, 2, 1)["bullets"][0] = it(old, 2, 1)["bullets"][0].replace("704,000", "740,000")     # a figure the quote check refuses
+    new = copy.deepcopy(old)
+    new["opening"]["lead"] = "The last digest before Christmas keeps coming back to one question: could you tell a rejected candidate why you said no?"
+    new["opening"]["points"][1]["text"] = "He'd use one to hire seasonal hotel staff."           # answers a "should" on the point's text
+    new["picks"][0]["why"] = "If you can't find good recruiters, you can grow your own, as Eitan Sheer did."   # answers nothing
+    new["picks"][1].update(item=it(new, 1, 2)["id"], why="A different issue altogether, picked in its place.")   # the pick now points elsewhere
+    it(new, 0, 0)["bullets"][0] = "Eitan Sheer couldn't hire experienced recruiters, so he trained graduates and built an academy."   # answers a "should"
+    it(new, 0, 0)["bullets"][1] = "New recruiters at Applied Intuition's graduate academy spent their first fortnight reading, listening and being quizzed."   # answers the fact-checker's "must"
+    it(new, 0, 1)["who"] = "Tom Hacquoil of Pinpoint"                                             # a who line and a meta line
+    it(new, 0, 0)["meta"] = "36 minutes"                                                          # are never put to the judge
+    del it(new, 0, 2)["bullets"][0]                                                               # a bullet cut ...
+    it(new, 0, 2)["bullets"][0] = it(new, 0, 2)["bullets"][0].replace("The firm explains", "Veris Insights explains")   # ... above one reworded
+    it(new, 0, 3)["bullets"][2] = "Ask everyone on the interview panel what matters most in the role."   # answers the cold reader's "must" on the entry
+    it(new, 0, 4)["title"] = it(new, 0, 4)["title"] + ", Updated"                                 # a title is not copy
+    it(new, 2, 1)["bullets"][0] = it(new, 2, 1)["bullets"][0].replace("740,000", "704,000").replace("barely moved", "hardly moved")   # answers the quote check's "must"
+    dump(os.path.join(R, "edition-r1.json"), old); dump(os.path.join(J, "edition.json"), new)
+    def findings(reviewer, *rows):
+        dump(os.path.join(R, reviewer + "-r1.json"), {"reviewer": reviewer, "round": 1, "pass": not any(r[3] == "must" for r in rows), "withdrawn": [],
+             "findings": [{"id": i, "where": w, "line": l, "code": c, "severity": s, "problem": "p", "evidence": "", "fix": "f"} for i, w, c, s, l in rows]})
+    findings("fact-checker", ("FC1", "sections[0].items[0].bullets[1]", "A8", "must", it(old, 0, 0)["bullets"][1]))
+    findings("standards-reviewer", ("ST1", "sections[0].items[0].bullets[0]", "E8", "should", ""))
+    findings("standalone-reviewer", ("SA1", "opening.points[1].text", "S3", "should", ""))
+    findings("cold-reader", ("CR1", it(old, 0, 3)["title"], "R7", "must", ""))
+    dump(os.path.join(R, "scripts-quotes.json"), {"reviewer": "scripts-quotes", "round": 2, "pass": True, "findings": []})   # run again since the fix
+    dump(os.path.join(R, "response-r1.json"), {"round": 1, "responses": [
+        {"id": "FC1", "action": "fixed", "new": it(new, 0, 0)["bullets"][1], "why": ""}, {"id": "ST1", "action": "fixed", "new": it(new, 0, 0)["bullets"][0], "why": ""},
+        {"id": "SA1", "action": "fixed", "new": "", "why": ""}, {"id": "CR1", "action": "fixed", "new": it(new, 0, 3)["bullets"][2], "why": ""},
+        {"id": "Q1", "action": "fixed", "new": it(new, 2, 1)["bullets"][0], "why": ""}]})
+    code, out = script("changed_lines.py", os.path.join(R, "edition-r1.json"), os.path.join(J, "edition.json"))
+    check(code == 0, out)
+    case = {"dir": J, "review": R, "edition": os.path.join(J, "edition.json"), "changed": os.path.join(R, "changed-r1.json"),
+            "pairs": os.path.join(R, "pairs-r1.txt"), "key": os.path.join(R, "pairs-r1-key.json"), "judge": os.path.join(R, "judge-r1.json"),
+            "restored": os.path.join(R, "restored-r1.json"), "old": old, "new": new, "it": it, "dump": dump}
+    case["prepare"] = lambda: subprocess.run([sys.executable, "scripts/judge_lines.py", case["changed"], "--edition", case["edition"]], cwd=SB, capture_output=True, text=True)
+    case["apply"] = lambda *more: subprocess.run([sys.executable, "scripts/judge_lines.py", "--apply", case["judge"], "--edition", case["edition"], *more], cwd=SB, capture_output=True, text=True)
+    def verdicts(prefer, **other):
+        """The judge prefers the old line ("old") or the new one ("new") everywhere, except the pairs named."""
+        key = json.load(open(case["key"], encoding="utf-8"))["pairs"]
+        side = lambda row, want: row["old_is"] if want == "old" else ("B" if row["old_is"] == "A" else "A") if want == "new" else want
+        rows = [{"pair": p, "clearer": side(row, other.get(p, prefer)), "why": "why " + p} for p, row in key.items() if other.get(p) != "none"]
+        dump(case["judge"], {"round": 1, "verdicts": rows})
+        return key
+    case["verdicts"] = verdicts
+    return case
+# The eight pairs of the case, by place. P01 the lead, P02 the point, P03 a pick's reason, P04 and P05
+# two bullets of one entry, P06 the bullet reworded under a cut one, P07 and P08 two more bullets.
+PLACES = {"P01": "opening.lead", "P02": "opening.points[1]", "P03": "picks[0].why", "P04": "sections[0].items[0].bullets[0]", "P05": "sections[0].items[0].bullets[1]",
+          "P06": "sections[0].items[2].bullets[0]", "P07": "sections[0].items[3].bullets[2]", "P08": "sections[2].items[1].bullets[0]"}
+EOF
+
+py "judge_lines: eight rewritten lines become eight pairs; the file hides which side is old and a rerun writes the same file" <<'EOF'
+exec(open(os.path.join(WORK, "judge_case.py")).read())
+import digestlib as dl
+c = judge_case("blind")
+r = c["prepare"]()
+check(r.returncode == 0 and r.stdout.count("\n") == 1 and "8 pair(s)" in r.stdout and "pairs-r1.txt" in r.stdout and "3 answered a \"must\"" in r.stdout, r.stdout + r.stderr)
+text, key = open(c["pairs"], encoding="utf-8").read(), json.load(open(c["key"], encoding="utf-8"))
+blocks = re.findall(r"\[(P\d\d)\]\nA: (.+)\nB: (.+)\n\n", text)
+check("".join(f"[{p}]\nA: {a}\nB: {b}\n\n" for p, a, b in blocks) == text, "the pairs file holds blocks of an id, A, B and a blank line, and nothing else")
+check({p: key["pairs"][p]["where"] for p, _, _ in blocks} == PLACES, {p: row["where"] for p, row in key["pairs"].items()})
+for p, a, b in blocks:
+    row = key["pairs"][p]
+    check({"A": a, "B": b}[row["old_is"]] == row["old"] and {"A": b, "B": a}[row["old_is"]] == row["new"] and row["old"] != row["new"], f"{p}: the key does not match the file")
+    check(row["old"] == dl.even(dl.line_at(c["old"], row.get("old_where") or row["where"])) and row["new"] == dl.even(dl.line_at(c["new"], row["where"])),
+          f"{p}: the old line must be the line before the fix and the new line the one on the page now")
+sides = [key["pairs"][p]["old_is"] for p, _, _ in blocks]
+check(sides.count("A") == 4 and sides.count("B") == 4 and sides != sorted(sides), f"the old line must sit under A as often as under B, in no order: {sides}")
+check(not re.search(r"(?im)^(old|new|before|after|was|now)\b\s*:", text) and "sections[" not in text and "FC1" not in text, "the file tells the judge something about which line is which")
+check([l["where"] for l in key["left_out"]] == ["picks[1].why"], f"a pick that now points at another entry is left out, with the reason: {key['left_out']}")
+changed_roles = {x["role"] for x in json.load(open(c["changed"], encoding="utf-8"))}
+check({"who", "meta", "title", "link"} <= changed_roles and {row["role"] for row in key["pairs"].values()} == {"lead", "point", "pick", "bullet"},
+      f"the who line, the meta line, the title and the moved link all changed, and none is put to the judge: {changed_roles}")
+r2 = c["prepare"]()
+check(r2.stdout == r.stdout and open(c["pairs"], encoding="utf-8").read() == text and json.load(open(c["key"], encoding="utf-8")) == key, "a rerun must write the same files")
+EOF
+
+py "judge_lines: which pairs answered a \"must\": by place, by the editor's answer, by the entry's title, and by a script check run again on the page before the fix" <<'EOF'
+exec(open(os.path.join(WORK, "judge_case.py")).read())
+c = judge_case("links")
+r = c["prepare"]()
+key = json.load(open(c["key"], encoding="utf-8"))
+got = {p: (row["must"], sorted(str(f["id"]) for f in row["findings"] if str(f["severity"]).lower() == "must")) for p, row in key["pairs"].items()}
+check(got["P05"] == (True, ["FC1"]), f"the fact-checker's must, at the line's place and in the editor's answer: {got['P05']}")
+check(got["P07"] == (True, ["CR1"]), f"the cold reader's must, which names the entry by its title: {got['P07']}")
+check(got["P08"][0] is True and "M1" in [f["code"] for f in key["pairs"]["P08"]["findings"]], f"the quote check's must on the page before the fix: {key['pairs']['P08']['findings']}")
+check("quote_check was run again on edition-r1.json" in r.stderr and any("quote_check was run again" in n for n in key["notes"]), r.stderr)
+check(not got["P04"][0] and [f["id"] for f in key["pairs"]["P04"]["findings"] if f["id"] == "ST1"] == ["ST1"], f"a should is linked and does not make a must: {key['pairs']['P04']}")
+check(not got["P02"][0] and "SA1" in [f["id"] for f in key["pairs"]["P02"]["findings"]], f"opening.points[1].text is the point opening.points[1]: {key['pairs']['P02']['findings']}")
+check(key["pairs"]["P01"]["must"] is False and key["pairs"]["P01"]["findings"] == [] and key["pairs"]["P03"]["must"] is False, f"a pair linked to nothing is must: false: {key['pairs']['P01']} {key['pairs']['P03']}")
+check(key["pairs"]["P06"].get("old_where") == "sections[0].items[2].bullets[1]", f"the reworded bullet sat one place lower before the cut: {key['pairs']['P06']}")
+# the script files as they stood in round 1 are used as they are, when they are still there
+c["dump"](os.path.join(c["review"], "scripts-quotes.json"), {"reviewer": "scripts-quotes", "round": 1, "pass": False, "findings": [
+    {"id": "Q1", "where": "sections[2].items[1].bullets[0]", "line": "", "code": "M1", "severity": "MUST", "problem": "p", "evidence": "", "fix": "f"}]})
+r = c["prepare"]()
+row = json.load(open(c["key"], encoding="utf-8"))["pairs"]["P08"]
+check(row["must"] is True and [(f["id"], f["from"]) for f in row["findings"] if f["code"] == "M1"] == [("Q1", "scripts-quotes.json")] and "quote_check was run again" not in r.stderr, (row, r.stderr))
+EOF
+
+py "judge_lines --apply: a line changed for a \"must\" is never put back, one changed for a \"should\" or for nothing is; \"same\" and \"the new line is clearer\" change nothing; the check scripts still read the edition" <<'EOF'
+exec(open(os.path.join(WORK, "judge_case.py")).read())
+import digestlib as dl
+c = judge_case("apply"); c["prepare"]()
+key = c["verdicts"]("old", P03="new", P06="same")
+r = c["apply"]()
+check(r.returncode == 0 and "3 old line(s) put back" in r.stdout and "5 new line(s) kept" in r.stdout and "3 where the old line was clearer" in r.stdout, r.stdout + r.stderr)
+now, old, new, it = json.load(open(c["edition"], encoding="utf-8")), c["old"], c["new"], c["it"]
+res = json.load(open(c["restored"], encoding="utf-8"))
+check([x["pair"] for x in res["restored"]] == ["P01", "P02", "P04"] and res["kept"] == 5 and res["blocked_by_must"] == ["P05", "P07", "P08"] and res["skipped"] == [] and res["round"] == 1, res)
+check(all(set(x) == {"pair", "where", "text", "why"} and x["where"] == PLACES[x["pair"]] and x["text"] == key[x["pair"]]["old"] and x["why"] == "why " + x["pair"] for x in res["restored"]), res["restored"])
+check(now["opening"]["points"][1] == old["opening"]["points"][1], f"the point comes back as its own lead, text and item: {now['opening']['points'][1]}")
+check(it(now, 0, 0)["bullets"][0] == it(old, 0, 0)["bullets"][0] and now["opening"]["lead"] == old["opening"]["lead"], "the line changed for a should, and the one changed for nothing, go back")
+for p in ("P05", "P07", "P08"):
+    check(dl.line_at(now, PLACES[p]) == dl.line_at(new, PLACES[p]) != key[p]["old"], f"{p} answered a must: the new line stays although the judge preferred the old one")
+check(now["picks"][0] == new["picks"][0] and it(now, 0, 2)["bullets"] == it(new, 0, 2)["bullets"], "the new line is clearer, or the two are the same: nothing changes")
+check(now["picks"][1] == new["picks"][1] and it(now, 0, 4)["title"] == it(new, 0, 4)["title"] and it(now, 0, 1)["who"] == it(new, 0, 1)["who"] and it(now, 0, 0)["meta"] == it(new, 0, 0)["meta"],
+      "nothing that was not a pair is touched")
+expected = copy.deepcopy(new)
+expected["opening"]["points"][1] = old["opening"]["points"][1]; it(expected, 0, 0)["bullets"][0] = it(old, 0, 0)["bullets"][0]; expected["opening"]["lead"] = old["opening"]["lead"]
+check(now == expected, "the edition differs from the saved one in exactly the three lines put back")
+for name in ("quote_check.py", "page_check.py"):
+    out_file = os.path.join(c["dir"], name + ".json")
+    code, out = script(name, c["edition"], "--out", out_file)
+    got = json.load(open(out_file, encoding="utf-8"))
+    check(code in (0, 1) and "Traceback" not in out and "cannot read" not in out and got["edition"]["sha256"] == hashlib.sha256(open(c["edition"], "rb").read()).hexdigest()
+          and not [f for f in got["findings"] if f["code"] == "M2" and f["severity"] == "must" and "version" not in f["where"]], f"{name} after the restore: {out[-600:]}")
+    if name == "quote_check.py":
+        check(code == 0, f"the restored lines are the fixture's own, which pass the quote check: {out[-600:]}")
+stamp = open(c["edition"], "rb").read()
+r = c["apply"]()
+check(r.returncode == 0 and json.load(open(c["restored"], encoding="utf-8")) == res and open(c["edition"], "rb").read() == stamp and "The edition has changed" not in r.stdout,
+      f"run twice: nothing more is written and the record stays as it was: {r.stdout}")
+EOF
+
+py "judge_lines --apply: --dry-run leaves the edition untouched; an unknown pair, a missing verdict and an unreadable one are skipped with a message; a line edited since is not overwritten" <<'EOF'
+exec(open(os.path.join(WORK, "judge_case.py")).read())
+c = judge_case("dry"); c["prepare"]()
+c["verdicts"]("old", P03="none", P01="the first one")
+j = json.load(open(c["judge"], encoding="utf-8"))
+for v in j["verdicts"]:
+    if v["pair"] == "P02": v.update(pair=" [p2] ", clearer=f" {v['clearer'].lower()}. ")        # capitals, brackets and white space
+j["verdicts"].append({"pair": "P77", "clearer": "A", "why": "no such pair"})
+c["dump"](c["judge"], j)
+before = open(c["edition"], "rb").read()
+r = c["apply"]("--dry-run")
+check(r.returncode == 0 and open(c["edition"], "rb").read() == before and not os.path.exists(c["restored"]), "a dry run must write nothing")
+check("3 old line(s) would be put back" in r.stdout and all(f"would put back  {p}" in r.stdout for p in ("P02", "P04", "P06")) and "Dry run" in r.stdout, r.stdout)
+for pair, why in (("P77", "not in the key"), ("P03", "no verdict"), ("P01", "not A, B or same")):
+    check(re.search(rf"skipped\s+{pair}\s+.*{why}", r.stdout), f"{pair} should be skipped, saying '{why}': {r.stdout}")
+e = json.load(open(c["edition"], encoding="utf-8"))
+e["sections"][0]["items"][0]["bullets"][0] = "The editor has rewritten this line again since the pairs were made."
+c["dump"](c["edition"], e)
+r = c["apply"]()
+now, res = json.load(open(c["edition"], encoding="utf-8")), json.load(open(c["restored"], encoding="utf-8"))
+check(r.returncode == 0 and [x["pair"] for x in res["restored"]] == ["P02", "P06"] and res["kept"] == 6 and res["blocked_by_must"] == ["P05", "P07", "P08"], res)
+check(sorted(s["pair"] for s in res["skipped"]) == ["P01", "P03", "P04", "P77"] and any("no longer holds the new line" in s["why"] for s in res["skipped"]), res["skipped"])
+check(now["sections"][0]["items"][0]["bullets"][0].startswith("The editor has rewritten") and now["opening"]["points"][1] == c["old"]["opening"]["points"][1], "only a line still as the key has it goes back")
+check(now["sections"][0]["items"][2]["bullets"] == c["old"]["sections"][0]["items"][2]["bullets"][1:], "the bullet reworded under a cut one goes back at its new place, and the cut stays cut")
+EOF
+
+py "judge_lines: no rewritten line is an empty pairs file and exit 0; a file that cannot be read is exit 2" <<'EOF'
+exec(open(os.path.join(WORK, "judge_case.py")).read())
+c = judge_case("none")
+rows = [x for x in json.load(open(c["changed"], encoding="utf-8")) if x["role"] in ("title", "link", "who", "meta") or x["old"] is None or x["new"] is None]
+check(len(rows) >= 5, rows)
+c["dump"](c["changed"], rows)
+r = c["prepare"]()
+check(r.returncode == 0 and "nothing to judge" in r.stdout and r.stdout.count("\n") == 1 and open(c["pairs"]).read() == "" and json.load(open(c["key"]))["pairs"] == {}, r.stdout + r.stderr)
+bare = lambda *args: subprocess.run([sys.executable, "scripts/judge_lines.py", *args], cwd=SB, capture_output=True, text=True)
+run = lambda *args: bare(*args, "--edition", c["edition"])
+check(run(os.path.join(c["review"], "changed-r9.json")).returncode == 2, "a missing changed-lines file")
+check(bare(c["changed"], "--edition", os.path.join(c["dir"], "nope.json")).returncode == 2, "a missing edition")
+check(run("--apply", c["judge"]).returncode == 2, "a missing judge file")
+c["dump"](c["judge"], {"round": 1, "verdict": []})
+r = run("--apply", c["judge"])
+check(r.returncode == 2 and "verdicts" in r.stderr, r.stderr)
+c["dump"](c["judge"], {"round": 1, "verdicts": []}); os.remove(c["key"])
+r = run("--apply", c["judge"])
+check(r.returncode == 2 and "pairs-r1-key.json" in r.stderr, r.stderr)
+check(run().returncode == 2 and run(c["changed"], "--apply", c["judge"]).returncode == 2 and run(c["changed"], "--dry-run").returncode == 2, "one mode at a time")
+check(json.load(open(c["edition"], encoding="utf-8")) == c["new"] and not os.path.exists(c["restored"]), "nothing is written on the way out")
+EOF
+
+py "judge_lines: a bullet cut above a rewritten one is not taken for its earlier wording; every pair Jamie compared counts as one line reworded" <<'EOF'
+import judge_lines as jl, digestlib as dl
+calls = [x for x in load("docs/calls.json")["calls"] if x.get("judge") and x.get("better") and x.get("worse")]
+check(len(calls) >= 7 and all(jl.likeness(x["better"], x["worse"]) >= jl.SAME_LINE for x in calls), [(x["id"], round(jl.likeness(x["better"], x["worse"]), 2)) for x in calls])
+b = load("tests/fixtures/edition-v14.json")["sections"][0]["items"][2]["bullets"]
+check(all(jl.likeness(x, y) < jl.SAME_LINE for i, x in enumerate(b) for y in b[i + 1:]), "three different bullets of one entry must not look like rewrites of each other")
+row = lambda where, old, new, role="bullet", item="X/1.md": {"where": where, "old": old, "new": new, "role": role, "item": item}
+reworded = b[1].replace("The firm explains its research", "Veris Insights walks through it")
+# as changed_lines.py lists it: the cut bullet is paired, by position, with the rewrite of the bullet below it
+pairs, left = jl.rewritten([row("s.bullets[0]", b[0], reworded), row("s.bullets[1]", b[1], None)])
+check([(p["where"], p["old"], p["new"]) for p in pairs] == [("s.bullets[0]", " ".join(b[1].split()), " ".join(reworded.split()))], pairs)
+pairs, _ = jl.rewritten([row("s.bullets[0]", b[0], "A bullet about something else entirely, written new."), row("s.bullets[1]", b[1], None)])
+check(pairs == [], f"a cut bullet and an unrelated new one are not a pair: {pairs}")
+pairs, _ = jl.rewritten([row("s.bullets[0]", b[0], "Wholly new words, first."), row("s.bullets[1]", b[1], "Wholly new words, second.")])
+check([(p["old"], p["new"]) for p in pairs] == [(b[0], "Wholly new words, first."), (b[1], "Wholly new words, second.")], "with nothing cut or added, each line is paired where it stood, however much it changed")
+pairs, left = jl.rewritten([row("picks[0].why", "Old reason.", "New reason.", "pick"), row("picks[0].item", "A/1.md", "B/2.md", "link"),
+                            row("sections[0].items[0].title", "Old", "New", "title"), row("opening.lead", "Same  words.", "Same words.", "lead"),
+                            row("sections[0].items[0].meta", "36 min", "36 min, starts at 11:44", "meta"), row("sections[0].items[0].who", "A · B", "A of B", "who"),
+                            row("opening.ai_point.text", "And in the world of AI, one thing.", "And in the world of AI, another thing.", "ai_point")])
+check([p["where"] for p in pairs] == ["opening.ai_point.text"] and [l["where"] for l in left] == ["picks[0].why"], (pairs, left))
+# the shared place helpers
+e = load("tests/fixtures/edition-v14.json")
+check(all(dl.line_at(e, where) == text for where, text, _, _ in dl.iter_texts(e)), "line_at reads every line iter_texts names")
+check(dl.line_where("opening.points[2].lead") == "opening.points[2]" and dl.line_where("picks[1]") == "picks[1].why" and dl.where_steps("7 Recruiting Trends") is None
+      and dl.where_steps("sections[0].items[2].bullets[1]") == ["sections", 0, "items", 2, "bullets", 1], "place names")
+check(dl.set_line(e, "sections[1].items[0].bullets[1]", "A new line.") and e["sections"][1]["items"][0]["bullets"][1] == "A new line."
+      and not dl.set_line(e, "sections[1].items[0].bullets[9]", "x") and not dl.set_line(e, "opening.points[0]", "one string for a point")
+      and dl.set_line(e, "opening.points[0].text", parts={"lead": "L.", "text": "T."}) and dl.line_at(e, "opening.points[0]") == "L. T.", "set_line")
+EOF
+
+# ------------------------------------------------ Jamie's calls (calls_check) ---
+# Each test works in its own copy of docs/ under $WORK, given with --root, so
+# _state/calls/ is never written in the sandbox or in the repo.
+cat > "$WORK/calls_case.py" <<'EOF'
+def calls_case(name):
+    root = os.path.join(WORK, "calls-" + name)
+    shutil.rmtree(root, ignore_errors=True); os.makedirs(os.path.join(root, "docs"))
+    shutil.copy(os.path.join(SB, "docs", "calls.json"), os.path.join(root, "docs", "calls.json"))
+    out = os.path.join(root, "_state", "calls")
+    run = lambda *args: subprocess.run([sys.executable, "scripts/calls_check.py", *args, "--root", root], cwd=SB, capture_output=True, text=True)
+    def answers(wrong=(), same=(), standalone=None):
+        """A judge file that agrees with Jamie except on the calls named, and a standalone file if asked for."""
+        key = json.load(open(os.path.join(out, "pairs-key.json"), encoding="utf-8"))["pairs"]
+        other = {"A": "B", "B": "A"}
+        rows = [{"pair": p, "clearer": "same" if k["call"] in same else other[k["better_is"]] if k["call"] in wrong else k["better_is"], "why": "w"} for p, k in key.items()]
+        json.dump({"round": 1, "verdicts": rows}, open(os.path.join(out, "judge.json"), "w"))
+        if standalone is not None:
+            lines = json.load(open(os.path.join(out, "winners-key.json"), encoding="utf-8"))["lines"]
+            lid = {v["call"]: k for k, v in lines.items()}
+            json.dump({"reviewer": "standalone-reviewer", "round": 1, "pass": not any(s == "must" for _, s in standalone), "withdrawn": [],
+                       "findings": [{"id": f"SA{n}", "where": lid[call], "line": "", "code": "S1", "severity": sev, "problem": "p", "evidence": "", "fix": "f"}
+                                    for n, (call, sev) in enumerate(standalone, 1)]}, open(os.path.join(out, "standalone.json"), "w"))
+        elif os.path.exists(os.path.join(out, "standalone.json")):
+            os.remove(os.path.join(out, "standalone.json"))
+    return root, out, run, answers
+EOF
+
+py "calls_check prepare: writes the pairs and the preferred lines, hides Jamie's answer, and a rerun writes the same files" <<'EOF'
+exec(open(os.path.join(WORK, "calls_case.py")).read())
+root, out, run, answers = calls_case("prepare")
+calls = {c["id"]: c for c in load("docs/calls.json")["calls"]}
+asked = [c for c in calls.values() if c.get("judge") is True and isinstance(c.get("better"), str) and isinstance(c.get("worse"), str)]
+check(len(asked) >= 7 and "C02" in [c["id"] for c in asked] and not any(c["id"] in ("C04", "C08", "C10") for c in asked), [c["id"] for c in asked])
+r = run("prepare")
+steps = r.stdout.splitlines()
+check(r.returncode == 0 and len(steps) == 3 and "digest-line-judge" in steps[0] and "pairs.txt" in steps[0] and "judge.json" in steps[0]
+      and "digest-standalone-reviewer" in steps[1] and "winners.txt" in steps[1] and "standalone.json" in steps[1]
+      and "calls_check.py score" in steps[2], r.stdout + r.stderr)
+check(sorted(os.listdir(out)) == ["pairs-key.json", "pairs.txt", "winners-key.json", "winners.txt"], os.listdir(out))
+text = open(os.path.join(out, "pairs.txt"), encoding="utf-8").read()
+key = json.load(open(os.path.join(out, "pairs-key.json"), encoding="utf-8"))["pairs"]
+blocks = re.findall(r"\[(P\d\d)\]\nA: (.+)\nB: (.+)\n\n", text)
+check("".join(f"[{p}]\nA: {a}\nB: {b}\n\n" for p, a, b in blocks) == text and [p for p, _, _ in blocks] == list(key), "the same block format the line judge reads in a run, and nothing else")
+check(sorted(k["call"] for k in key.values()) == sorted(c["id"] for c in asked), key)
+for p, a, b in blocks:
+    c, better = calls[key[p]["call"]], key[p]["better_is"]
+    check({"A": a, "B": b}[better] == " ".join(c["better"].split()) and {"A": b, "B": a}[better] == " ".join(c["worse"].split()), f"{p}: the key does not match the file")
+sides = [k["better_is"] for k in key.values()]
+check(abs(sides.count("A") - sides.count("B")) <= 1 and sides != sorted(sides) and sides != sorted(sides, reverse=True), f"his line must sit under A about as often as under B: {sides}")
+check(not re.search(r"C\d\d|better|worse|Jamie|picked", text), "the pairs file tells the judge something about which line he preferred")
+win = open(os.path.join(out, "winners.txt"), encoding="utf-8").read()
+lines = json.load(open(os.path.join(out, "winners-key.json"), encoding="utf-8"))["lines"]
+got = re.findall(r"(?m)^\[(L\d\d)\] (.+)$", win)
+check("".join(f"[{l}] {t}\n" for l, t in got) == win and len(got) == len(asked), "one '[L01] text' line for each preferred line, as shuffle_bullets.py writes them")
+check(all(t == " ".join(calls[lines[l]["call"]]["better"].split()) for l, t in got) and sorted(v["call"] for v in lines.values()) == sorted(c["id"] for c in asked), lines)
+check([lines[l]["call"] for l, _ in got] != [c["id"] for c in asked] and not re.search(r"C\d\d", win), "the preferred lines are shuffled and carry no call id")
+snap = {n: open(os.path.join(out, n), "rb").read() for n in os.listdir(out)}
+for n in ("judge.json", "standalone.json", "result.json"):
+    open(os.path.join(out, n), "w").write("{}")
+r2 = run("prepare")
+check(r2.stdout == r.stdout and {n: open(os.path.join(out, n), "rb").read() for n in os.listdir(out)} == snap, "a rerun writes the same four files, and clears the answers to the earlier ones")
+check(not os.path.exists(os.path.join(SB, "_state", "calls")), "with --root, nothing is written to the sandbox's own _state/")
+EOF
+
+py "calls_check score: passes when the judge agrees with Jamie; one miss is allowed, two are not, C02's worse line never; a standalone \"must\" on a preferred line fails; no judge file is exit 2" <<'EOF'
+exec(open(os.path.join(WORK, "calls_case.py")).read())
+root, out, run, answers = calls_case("score")
+check(run("prepare").returncode == 0, "prepare")
+r = run("score")
+check(r.returncode == 2 and "judge.json is not there" in r.stderr, f"no judge file: {r.returncode} {r.stderr}")
+answers()                                                        # a perfect judge, no standalone file
+r = run("score")
+check(r.returncode == 0 and "PASS" in r.stdout and "7 of 7" in r.stdout and "standalone reviewer was not scored" in r.stdout and not os.path.exists(os.path.join(out, "result.json")), r.stdout + r.stderr)
+table = [l for l in r.stdout.splitlines() if re.match(r"C\d\d\s", l)]
+check(len(table) == 7 and all("Jamie's line" in l and "yes" in l for l in table) and r.stdout.splitlines()[0].startswith("call"), r.stdout)
+answers(standalone=[("C05", "should"), ("C01", "should")])       # shoulds on preferred lines do not fail it
+r = run("score", "--json")
+res = json.load(open(os.path.join(out, "result.json"), encoding="utf-8"))
+check(r.returncode == 0 and "raised no \"must\"" in r.stdout and res["pass"] is True and res["agreed"] == res["judged"] == 7 and res["failed"] == [] and res["standalone_scored"] is True, r.stdout + str(res))
+answers(wrong=["C07"])                                            # one miss is allowed
+r = run("score")
+check(r.returncode == 0 and "6 of 7" in r.stdout and re.search(r"C07 .*the other line\s+NO", r.stdout), r.stdout)
+answers(same=["C02"])                                             # "same" on C02 is a miss, not a preference for the worse line
+check(run("score").returncode == 0, "same on C02 counts as the one miss allowed")
+answers(wrong=["C07", "C09"])                                     # two misses
+r = run("score", "--json")
+res = json.load(open(os.path.join(out, "result.json"), encoding="utf-8"))
+check(r.returncode == 1 and "FAIL" in r.stdout and "disagreed with Jamie on 2 calls (C07, C09)" in r.stdout and res["pass"] is False and res["agreed"] == 5
+      and [c["call"] for c in res["calls"] if not c["agrees"]] == ["C07", "C09"], r.stdout + str(res))
+answers(wrong=["C07"], same=["C09"])
+check(run("score").returncode == 1, "a miss and a 'same' are two calls not agreed")
+answers(wrong=["C02"])                                            # the only miss, but it is C02's worse line
+r = run("score")
+check(r.returncode == 1 and "preferred the worse line of C02" in r.stdout and "6 of 7" in r.stdout, r.stdout)
+answers(standalone=[("C05", "MUST")])                             # a perfect judge, but a must on a line he preferred
+r = run("score")
+check(r.returncode == 1 and "raised a \"must\" on a line Jamie preferred: C05 S1 (SA1)" in r.stdout and "7 of 7" in r.stdout, r.stdout)
+j = json.load(open(os.path.join(out, "judge.json")))             # a verdict missing, one for a pair that is not there, odd capitals
+j["verdicts"] = [dict(v, pair=f" [{v['pair'].lower()}] ", clearer=v["clearer"].lower() + " ") for v in j["verdicts"][1:]] + [{"pair": "P55", "clearer": "A"}]
+json.dump(j, open(os.path.join(out, "judge.json"), "w")); os.remove(os.path.join(out, "standalone.json"))
+r = run("score")
+check(r.returncode == 0 and "6 of 7" in r.stdout and "no verdict" in r.stdout and "P55 is not a pair in the key" in r.stdout, r.stdout + r.stderr)
+open(os.path.join(out, "judge.json"), "w").write("{not json")
+check(run("score").returncode == 2, "a judge file that cannot be read is exit 2")
+EOF
+
+py "guides and calls: every example marked GOOD or BAD with a call id quotes that call's line in docs/calls.json" <<'EOF'
+import calls_check as cc
+count, faults = cc.example_faults(SB)
+check(not faults, "an example in the guides is not as docs/calls.json has it:\n  " + "\n  ".join(faults))
+print(f"NOTE: ({count} marked example(s) in docs/STYLE.md, docs/REVIEW.md and the briefs, each found in its call)")
+code, out = script("calls_check.py", "examples")
+check(code == 0 and f"{count} example(s)" in out, out)
+# proof on a small copy: none marked, then a right one and a wrong one of each kind
+root = os.path.join(WORK, "calls-examples"); shutil.rmtree(root, ignore_errors=True); os.makedirs(os.path.join(root, "docs"))
+shutil.copy(os.path.join(SB, "docs", "calls.json"), os.path.join(root, "docs", "calls.json"))
+def guide(name, text):
+    open(os.path.join(root, "docs", name), "w", encoding="utf-8").write(text)
+guide("STYLE.md", "# STYLE\n\nNo example here is marked with a call. Both stay short (call C10).\n")
+check(cc.example_faults(root) == (0, []), "no marked example must pass")
+r = subprocess.run([sys.executable, "scripts/calls_check.py", "examples", "--root", root], cwd=SB, capture_output=True, text=True)
+check(r.returncode == 0 and "0 example(s)" in r.stdout, r.stdout + r.stderr)
+guide("STYLE.md", "\n".join([
+    "> GOOD (call C06): \u201cWhen an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%\u201d",   # curly quotes, part of the line
+    "> BAD (call C06): \"Somebody's going to tell you AI screening cuts bias,   and that's only half the story.\"",                                                # uneven white space
+    "> GOOD (call C02): \"It found \"no relationship\" between the two answers.\"",                                                                                  # quotation marks inside
+    "> GOOD (call C09): \"Make sure your interviewers agree ... before you open it.\" and BAD (call C09): \"Before your next role opens\"",                         # words left out; two on a line
+    "> GOOD (call C04): \"If you can't find good recruiters, grow your own.\"",                                                                                      # better is null: either pair line
+    "> BAD (call C08): \"UK vacancies slipped by 3,000 to 704,000\"", ""]))
+guide("REVIEW.md", "- **S1** GOOD (call C01): \"New recruiters at Applied Intuition's graduate academy didn't go near a candidate\"\n")
+count, faults = cc.example_faults(root)
+check(count == 8 and faults == [], f"eight right examples: {count} {faults}")
+guide("REVIEW.md", "\n".join([
+    "- GOOD (call C01): \"Nobody goes near a candidate for the first two weeks.\"",                    # the worse line, marked good
+    "- BAD (call C06): \"Somebody will tell you AI screening cuts bias\"",                             # reworded
+    "- GOOD (call C99): \"A line from a call that does not exist.\"",
+    "- BAD (call C02): no quotation here", ""]))
+count, faults = cc.example_faults(root)
+check(count == 11 and len(faults) == 4 and all("docs/REVIEW.md line" in f for f in faults), f"four wrong examples, each named with its file and line: {faults}")
+check("C01" in faults[0] and "\"better\"" in faults[0] and "C06" in faults[1] and "\"worse\"" in faults[1] and "no call C99" in faults[2] and "no quoted example" in faults[3], faults)
+r = subprocess.run([sys.executable, "scripts/calls_check.py", "examples", "--root", root], cwd=SB, capture_output=True, text=True)
+check(r.returncode == 1 and "4 not as docs/calls.json has them" in r.stdout and "docs/REVIEW.md line 1" in r.stdout, r.stdout + r.stderr)
 EOF
 
 echo

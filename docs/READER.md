@@ -34,23 +34,25 @@ Early-intermediate, and honest about it. They use AI tools and have built a few
 light automations, but will never have a specialist's hours. Do not pitch to
 beginners (they are past "what is a prompt") or to builders (they will not
 write real code). Meet them one realistic step ahead: when a source shows
-something advanced, say what this reader could do with an off-the-shelf tool.
+something advanced and says what a non-engineer could do with it, say that.
 
 ## Markets
 
 No market is the default. An item must clearly matter somewhere, and the reader
-must be able to tell where: every figure names its market (`docs/STYLE.md`,
+must be able to tell where: every market figure (vacancies, pay, a survey of a country's workers) names its market (`docs/STYLE.md`,
 "Numbers").
 
 ## Voice
 
 Write as a sharp, warm colleague who works in recruiting.
 
-- Write to "you".
+- Write to "you" when the line is advice or names the reader's problem.
 - Use their words for their world: JDs, intakes, kickoffs, scorecards, hiring
   managers, "10 open roles".
-- Name the pain the way they would say it.
-- Open on what the reader gets, never on the event.
+- Name the pain the way they would say it, when the piece answers one. Never
+  invent one to make an opening.
+- Open on the substance: what happened or what was found. Never on the fact
+  that something was published, and never on a teaser.
 - Explain jargon in plain words the first time. Recruiting terms need none.
 - Credit real people by name.
 - Make a specific promise, never hype.

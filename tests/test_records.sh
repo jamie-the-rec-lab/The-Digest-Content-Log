@@ -121,6 +121,7 @@ check("record: publish-report.json keeps today's fields and adds picks and the e
       and rep.get("site_commit") == pend.get("site_commit") and rep.get("problems") == [] and rep.get("edition_sha256") == sha
       and [p["label"] for p in rep.get("picks", [])] == ["Listen", "Read", "Try"]
       and rep["picks"][0] == {"label": "Listen", "item": ids[0], "source": "10x Recruiting", "title": "How to Build an Elite Recruiting Team From Scratch"}
+      and rep.get("points") == {"count": 3, "kinds": {}}
       and rep.get("fact_check") == "not recorded" and rep.get("review") is None, json.dumps(rep)[:600])
 
 r = record(A, *NORMAL, "--preview-built", "yes")

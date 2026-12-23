@@ -66,7 +66,7 @@ Its first job is to answer five questions for the editor: what is this piece, wh
  "interest":null,"for_whom":"...","announces":["..."],
  "best_moment":{"text":"...","quote":"...","where":"..."},
  "takeaway":{"text":"...","quote":"..."},
- "running_time":"36 min","where_to_start":"11:44, how he interviews",
+ "running_time":"1 hr 40 min","where_to_start":"1:25:57, the study of where recruiters use AI",
  "link_opens":"video|article|PDF|sign-up page|email only","market":"UK",
  "cautions":["..."],"points":[{"point":"...","quote":"...","where":"..."}],
  "draft_bullets":["..."],"send_to_a_friend":"yes|maybe|no","why":"...","could_not_read":null}
@@ -83,7 +83,7 @@ Its first job is to answer five questions for the editor: what is this piece, wh
 **What it is.**
 
 - `what_it_is`: one concrete sentence a stranger could follow: the format, who is talking, the subject. "A 36 minute interview in which Eitan Sheer explains how he turned new graduates into recruiters at Applied Intuition."
-- `who`: who is talking and why they would know. The name is spelled as the description or byline spells it. No written name, no name. `who_source` says where the role comes from.
+- `who`: who is talking: name, job title and company, as the description gives them. A stake goes in `interest`, never here. The name is spelled as the description or byline spells it. No written name, no name. `who_source` says where the role comes from.
 - `interest`: a sponsor's or vendor's stake ("Pinpoint, the guest's company, sponsors this episode"), or null.
 - `for_whom`: the recruiter situation it helps, in their words. "You can't find or afford experienced recruiters."
 - `announces`: the contents the piece itself announces, each named as said (all seven trends), checked against the body. An empty list when there are none.
@@ -93,7 +93,7 @@ Its first job is to answer five questions for the editor: what is this piece, wh
 **Practical.**
 
 - `running_time`: the file header's Duration, rounded to the minute. Null for text.
-- `where_to_start`: the timecode a listener short of time should jump to and what is there, only from chapters or timecodes in the file. Null when it starts at the start.
+- `where_to_start`: the timecode a listener short of time should jump to and what is there, only from chapters or timecodes in the file. Null when it starts at the start, and null for an episode of 40 minutes or less.
 - `link_opens`: what `url` really opens. `market`: the market its figures belong to, or null.
 
 **Evidence.**
@@ -103,6 +103,6 @@ Its first job is to answer five questions for the editor: what is this piece, wh
 
 **Your view.**
 
-- `draft_bullets`: one to three bullets, written now, following "The entry" and "Numbers" in `docs/STYLE.md`. The editor may rewrite them, but bullets drafted with the source open are the best material it gets.
+- `draft_bullets`: one to three bullets, written now, following "The entry" and "Numbers" in `docs/STYLE.md`, after reading the lines Jamie compared in `docs/calls.json`. The editor may rewrite them, but bullets drafted with the source open are the best material it gets.
 - `send_to_a_friend` and `why`: would you send this to a recruiter you respect, and one honest sentence of why. "No" is useful.
 - `could_not_read`: null, or what stopped you.

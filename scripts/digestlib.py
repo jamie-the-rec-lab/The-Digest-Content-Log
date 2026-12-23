@@ -9,7 +9,10 @@ One home for the things several scripts need, so they cannot drift apart:
     (the cloud image only guarantees the standard library and bs4)
   * the fixed names: the four section labels, the item kinds, the reviewers
   * dates: the run date, the 8 week window
-  * the edition data (_state/edition.json): loading it, walking its text
+  * the edition data (_state/edition.json): loading it, walking its text,
+    reading and writing one line by its place ("sections[0].items[2].bullets[1]")
+  * blind pairs: two lines shown as A and B so a judge cannot tell which is
+    which, and the verdicts that come back
   * the common findings format every check and reviewer writes
   * the featured log and the run log
 
@@ -24,6 +27,7 @@ import datetime
 import hashlib
 import json
 import os
+import random
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -48,6 +52,15 @@ REVIEWERS = ("fact-checker", "cold-reader", "standalone-reviewer", "standards-re
 COLLECTIONS = ("podcasts", "tech", "newsletters", "reports", "news", "adhoc")
 SEVERITIES = ("blocked", "degraded", "noted", "decision")
 AI_OPENER = "And in the world of AI,"
+# The top of the page: how many opening points, how many picks, and how many of
+# the two together. The AI point is counted apart. Picks are optional.
+MAX_POINTS = 5
+MAX_PICKS = 3
+MAX_TOP = 6
+# An opening point may say what kind it is. The kind is never printed. On a page
+# with no picks the points do the picks' job, so every point then carries one.
+POINT_KINDS = ("news", "listen", "read", "try")
+MAX_NEWS_POINTS = 3                  # and at most one each of listen, read and try
 
 
 # ------------------------------------------------------------------ yaml ---
@@ -394,6 +407,16 @@ def iter_texts(edition):
                 yield f"{where}.bullets[{bi}]", b, item.get("id"), "bullet"
 
 
+def count_points(points):
+    """Opening points as a count: {"count": n, "kinds": {"news": 3, "listen":
+    1}}. "kinds" holds only the kinds some point carries, in the order of
+    POINT_KINDS, so it is empty for a page whose points have none. Give it the
+    list in opening.points: the AI point is not one of them."""
+    points = [p for p in (points if isinstance(points, list) else []) if isinstance(p, dict)]
+    kinds = [p.get("kind") for p in points]
+    return {"count": len(points), "kinds": {k: kinds.count(k) for k in POINT_KINDS if k in kinds}}
+
+
 def word_count(text):
     return len(re.findall(r"\S+", text or ""))
 
@@ -404,6 +427,143 @@ def straighten(text):
                                    0x201C: '"', 0x201D: '"', 0x201E: '"', 0x201F: '"',
                                    0x00A0: " ", 0x2009: " ", 0x202F: " ", 0x2032: "'",
                                    0x2033: '"'})
+
+
+def even(text):
+    """A line with its white space evened out. "" when it is not text."""
+    return " ".join(text.split()) if isinstance(text, str) else ""
+
+
+# ---------------------------------------------------------------- places ---
+
+def where_steps(where):
+    """'sections[0].items[2].bullets[1]' as ['sections', 0, 'items', 2,
+    'bullets', 1]. None when the text is not a place in the edition (the cold
+    reader gives a title, the standalone reviewer a short id)."""
+    w = where.strip() if isinstance(where, str) else ""
+    if not re.fullmatch(r"[A-Za-z_]\w*(?:\[\d+\])*(?:\.[A-Za-z_]\w*(?:\[\d+\])*)*", w):
+        return None
+    return [int(n) if n else name for name, n in re.findall(r"([A-Za-z_]\w*)|\[(\d+)\]", w)]
+
+
+def line_where(where):
+    """A place as iter_texts() and scripts/changed_lines.py name the line
+    there, so two ways of writing it compare equal: 'opening.points[1].text'
+    and 'opening.points[1].lead' are the point 'opening.points[1]', 'picks[0]'
+    is 'picks[0].why', 'opening.ai_point' is 'opening.ai_point.text'. Anything
+    else comes back as it was given, ends trimmed."""
+    w = where.strip() if isinstance(where, str) else ""
+    w = re.sub(r"^(opening\.points\[\d+\])\.(?:lead|text)$", r"\1", w)
+    w = re.sub(r"^(picks\[\d+\])$", r"\1.why", w)
+    return "opening.ai_point.text" if w == "opening.ai_point" else w
+
+
+def _place(edition, where):
+    """(the list or object that holds the line, its key or index), or None."""
+    steps = where_steps(line_where(where))
+    if not steps:
+        return None
+    node = edition
+    try:
+        for step in steps[:-1]:
+            node = node[step]
+        node[steps[-1]]
+    except (KeyError, IndexError, TypeError):
+        return None
+    return node, steps[-1]
+
+
+def value_at(edition, where):
+    """What the edition holds at a place: a line of text, or for an opening
+    point the object with its lead, text and item. None when nothing is there."""
+    got = _place(edition, where)
+    return got[0][got[1]] if got else None
+
+
+def line_at(edition, where):
+    """The words a reader sees at a place, or None when no line is there. For
+    an opening point that is its bold lead and its text together, as on the
+    page, whichever of the three forms names it."""
+    v = value_at(edition, where)
+    if isinstance(v, dict):
+        v = " ".join(x for x in (v.get("lead"), v.get("text")) if isinstance(x, str) and x)
+    return v if isinstance(v, str) and v.strip() else None
+
+
+def set_line(edition, where, text=None, parts=None):
+    """Write a line at a place that already holds one. An opening point is two
+    fields, so it takes parts={"lead": ..., "text": ...} instead of text.
+    Returns True when the line was written, False when the place is not there
+    or was given the wrong kind of value. Nothing else in the edition moves."""
+    got = _place(edition, where)
+    if not got:
+        return False
+    node, key = got
+    if isinstance(node[key], dict):
+        if not (isinstance(parts, dict) and all(isinstance(parts.get(k), str) and parts[k].strip()
+                                                for k in ("lead", "text"))):
+            return False
+        node[key]["lead"], node[key]["text"] = parts["lead"], parts["text"]
+        return True
+    if not (isinstance(node[key], str) and isinstance(text, str) and text.strip()):
+        return False
+    node[key] = text
+    return True
+
+
+# ----------------------------------------------------------- blind pairs ---
+
+def blind_pairs(pairs, seed):
+    """Hide which line of each pair is which. `pairs` is a list of (first,
+    second). Returns [(pair id, the letter the first line sits under, {"A":
+    line, "B": line})]. Half the first lines go under A and half under B, in an
+    order fixed by the seed, so a rerun gives the same answer and "A is usually
+    the first" teaches a judge nothing."""
+    rng = random.Random(str(seed))
+    sides = ["A", "B"] * (len(pairs) // 2) + ([rng.choice("AB")] if len(pairs) % 2 else [])
+    rng.shuffle(sides)
+    width = max(2, len(str(len(pairs))))
+    return [(f"P{i:0{width}d}", side,
+             {"A": even(first if side == "A" else second), "B": even(second if side == "A" else first)})
+            for i, (side, (first, second)) in enumerate(zip(sides, pairs), 1)]
+
+
+def pairs_text(blind):
+    """The judge's whole input: for each pair its id in brackets, then the two
+    lines as "A: ..." and "B: ...", then a blank line. Nothing else."""
+    return "".join(f"[{pid}]\nA: {lines['A']}\nB: {lines['B']}\n\n" for pid, _, lines in blind)
+
+
+def pair_number(raw):
+    """'P01', '[p1]' or 1 as the number 1. None when it is not a pair id."""
+    m = re.fullmatch(r"\[?\s*P?\s*(\d+)\s*\]?", str(raw).strip(), re.I)
+    return int(m.group(1)) if m else None
+
+
+def read_verdicts(data):
+    """A judge's file, {"round": N, "verdicts": [{"pair": "P01", "clearer":
+    "A|B|same", "why": "..."}]}, as ({pair number: (verdict, why)}, [what could
+    not be used]). A verdict is "A", "B" or "same", read whatever its capitals,
+    brackets or white space. One that says anything else is kept as None, so the
+    caller can report it. Raises ValueError when there is no verdicts list."""
+    rows = data.get("verdicts") if isinstance(data, dict) else None
+    if not isinstance(rows, list):
+        raise ValueError('it must be an object with a "verdicts" list')
+    same = ("same", "neither", "equal", "tie", "both", "either", "no difference")
+    out, odd = {}, []
+    for n, row in enumerate(rows, 1):
+        number = pair_number(row.get("pair")) if isinstance(row, dict) else None
+        if number is None:
+            odd.append(f"verdict {n} names no pair")
+            continue
+        if number in out:
+            odd.append(f"P{number:02d} has two verdicts; the first is used")
+            continue
+        said = re.sub(r"[^a-z ]", "", str(row.get("clearer", "")).lower()).strip()
+        m = re.fullmatch(r"(?:line |side |option )?([ab])", said)
+        verdict = m.group(1).upper() if m else "same" if said in same else None
+        out[number] = (verdict, even(row.get("why")) if isinstance(row.get("why"), str) else "")
+    return out, odd
 
 
 # -------------------------------------------------------------- findings ---

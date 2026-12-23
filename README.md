@@ -16,7 +16,7 @@ public site or a subscriber's inbox until he says so.
 | Folder | What is in it |
 |---|---|
 | `docs/` | The guides, listed below. |
-| `.claude/agents/` | One brief for each helper. The brief is the helper's whole job: guides are named in it, never copied into it. The roster, with each helper's model and effort, is in `docs/RUN.md`. |
+| `.claude/agents/` | One brief for each helper. The brief is the helper's whole job: guides are named in it, never copied into it, except the few codes a reviewer who must read nothing else needs. The roster, with each helper's model and effort, is in `docs/RUN.md`. |
 | `config/` | `sources.yaml`: every show, newsletter and vendor tracked, with its display name and credit. `config.yaml`: the site repo, the review address, the Slack target, the schedule. |
 | `scripts/` | The tools, listed below. |
 | `library/` | The archive, in six collections: `podcasts` (recruiting shows), `tech` (AI and tech shows), `newsletters`, `reports`, `news` (launches and AI news) and `adhoc` (one-offs added by hand). Each has `transcripts/`, `INDEX.md`, `TAXONOMY.md` and `episode_summaries.tsv`. |
@@ -70,6 +70,8 @@ row says otherwise.
 | `quote_check.py` | Confirms every quote and figure on the page is in its source file |
 | `page_check.py` | Checks the edition: shape, labels, counts, banned words, the window and featured-log gates, links |
 | `shuffle_bullets.py` | Prints every bullet in shuffled order, for the standalone reviewer |
+| `judge_lines.py` | Lays out each fixed line beside the one it replaced for the line judge, then puts back an old line that was clearer |
+| `calls_check.py` | Tests the line judge and the standalone reviewer against the lines Jamie compared (`docs/calls.json`) |
 | `changed_lines.py` | Lists every line of the page that differs between two copies of the edition, for a re-check |
 | `build_page.py` | Builds the page from `_state/edition.json` and the template: a build copy and a public copy |
 | `record_edition.py` | Writes the version, the featured-log rows, the archive copy and the two review files |

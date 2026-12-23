@@ -58,6 +58,18 @@ When a "must" is closed (docs/REVIEW.md):
   * the answer was "declined" and a later file from that reviewer names its id
     in "withdrawn". A finding the reviewer keeps is listed again under its old
     id, and is then judged by the answer to that later round.
+One "must" never blocks. In the last round a cold reader's "must"
+(cold-reader-r3.json) blocks only when its "line" is the new text of a line
+listed in _state/review/changed-r2.json, the lines the second fix changed. On
+any other line it counts as a "should": two earlier cold readers passed that
+line as it stands, and the last round can only cut. Those findings are reported
+as the warning "late cold-reader finding, not blocking", with their ids. The
+lines are compared with white space evened out, quotation marks straightened
+and a leading bullet mark dropped, and a line quoted in part (20 characters or
+more) counts as that line. A finding that gives no line blocks when its "where"
+names the title of an entry with a line in that list. If changed-r2.json is
+missing or unreadable, nothing is downgraded.
+
 A "must" from the cold reader or from a script cannot be declined: it stays
 open until it is fixed or cut. A findings file that says "pass": false but
 lists no "must" counts as open. A file with no "findings" list is no file.
@@ -80,6 +92,8 @@ import runlog
 
 RESULT = "run-check.json"
 NO_WITHDRAWAL = ("cold-reader",)        # a fresh helper each round: it cannot rule on a decline
+LAST_ROUND = 3                          # two fix rounds at most, then one last look that can only cut
+LATE = "late cold-reader finding, not blocking"
 
 
 def read_json(path):
@@ -142,15 +156,45 @@ def page_strings(node, out=None):
     return out
 
 
+def last_fix_lines(root):
+    """The lines the second fix round changed, from changed-r<N>.json for the
+    round before the last: (their new text, the titles of the entries they
+    sit in). None when that list is missing or unreadable."""
+    changed = read_json(os.path.join(root, "_state", "review", f"changed-r{LAST_ROUND - 1}.json"))
+    if not isinstance(changed, list):
+        return None
+    edition = read_json(os.path.join(root, "_state", "edition.json"))
+    titles = {i.get("id"): squash(i.get("title")).casefold() for _, _, _, i in dl.iter_items(edition)} \
+        if isinstance(edition, dict) else {}
+    rows = [c for c in changed if isinstance(c, dict) and squash(c.get("new"))]
+    return ({squash(dl.straighten(c["new"])) for c in rows},
+            {titles[c.get("item")] for c in rows if isinstance(c.get("item"), str) and titles.get(c.get("item"))})
+
+
+def on_a_changed_line(finding, changed):
+    """Is this finding about a line the last fix changed? `changed` is what
+    last_fix_lines() returned."""
+    lines, titles = changed
+    line = re.sub(r"^[*\u2022-]\s+", "", squash(dl.straighten(finding.get("line") or "")
+                                                  if isinstance(finding.get("line"), str) else ""))
+    if line:
+        return any(line == new or (len(line) >= 20 and line in new) or (len(new) >= 20 and new in line)
+                   for new in lines)
+    where = squash(finding.get("where")).casefold()
+    return any(len(t) >= 8 and t in where for t in titles)
+
+
 def review_state(root):
     """What the review folder says. Returns a dict:
     {reviewers: {name: {rounds, findings, must, should, open_must: [ids], open_why: {id: why}}},
      missing: [reviewers with no usable findings file], unusable: ["file: why"],
      rounds, responses: {fixed, cut, declined},
-     scripts: {name: {pass, must, should, sha256, public, links}}}"""
+     scripts: {name: {pass, must, should, sha256, public, links}},
+     late: [ids of the cold reader's last-round "must" findings that do not block]}"""
     rdir = os.path.join(root, "_state", "review")
     responses, counts, new_lines = {}, {"fixed": 0, "cut": 0, "declined": 0}, {}
     on_page = page_strings(read_json(os.path.join(root, "_state", "edition.json")))
+    changed, late = last_fix_lines(root), []
     for path in glob.glob(os.path.join(rdir, "response-r*.json")):
         m = re.search(r"response-r(\d+)\.json$", path)
         data = read_json(path)
@@ -190,6 +234,10 @@ def review_state(root):
             for n, f in enumerate(files[rnd]):
                 fid = str(f.get("id") or f"{name}-r{rnd}#{n + 1}")
                 must = dl.is_must(f.get("severity"))
+                if must and name == "cold-reader" and rnd == LAST_ROUND and changed is not None \
+                        and not on_a_changed_line(f, changed):
+                    must = False                    # a line two cold readers passed: a "should" now
+                    late.append(fid)
                 seen[fid] = (rnd, must)
                 fixes[fid] = squash(f.get("fix"))
                 total.setdefault(fid, must)
@@ -211,7 +259,7 @@ def review_state(root):
                               if name in NO_WITHDRAWAL else
                               "declined, and the reviewer has not withdrawn it") if action == "declined"
                         else "not answered")
-        if says_failed.get(last) and not any(dl.is_must(f.get("severity")) for f in files[last]):
+        if says_failed.get(last) and not any(dl.is_must(f.get("severity")) for f in files[last]):   # as written, before any downgrade
             fid = f"{name}-r{last}"
             open_must.append(fid)
             why[fid] = "the file says \"pass\": false but lists no \"must\" finding that can be read"
@@ -229,7 +277,7 @@ def review_state(root):
                             "sha256": (data.get("edition") or {}).get("sha256"),
                             "public": data.get("public"), "links": bool(data.get("links_checked"))}
     return {"reviewers": reviewers, "missing": missing, "unusable": unusable, "rounds": rounds,
-            "responses": counts, "scripts": scripts}
+            "responses": counts, "scripts": scripts, "late": late}
 
 
 def edition_due(root, iso, events):
@@ -452,6 +500,10 @@ def check(root, today, pre):
         if r["open_must"]:
             bad.append(("must still open", f"{name}: " + "; ".join(
                 f"{fid} ({r['open_why'].get(fid, 'open')})" for fid in r["open_must"])))
+    if review["late"]:
+        warn.append((LATE, f"cold-reader: {', '.join(review['late'])}. Raised as \"must\" in round {LAST_ROUND} "
+                     f"on a line the second fix did not change (it is not in changed-r{LAST_ROUND - 1}.json). "
+                     f"Two earlier cold readers passed that line, so each counts as a \"should\""))
     if review["reviewers"] and not any(r["open_must"] for r in review["reviewers"].values()):
         total = sum(r["findings"] for r in review["reviewers"].values())
         n = len(review["reviewers"])

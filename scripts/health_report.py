@@ -17,7 +17,8 @@ It says, in this order:
     "Healthy" has to be earned: _state/run-check.json must say the final run
     check passed today, on the edition exactly as it stands now
   * the edition and its two links (preview, pull request)
-  * what is in the edition: items per section and the picks by title
+  * what is in the edition: items per section and the picks by title. On a
+    page with no picks, how many points lead it, and how many of each kind
   * the fact-check and review: rounds, findings, what the editor fixed, cut
     and declined, and any "must" still open
   * what needs Jamie first: a failed run check, anything logged as blocked,
@@ -353,7 +354,13 @@ def build(root, today, check_git=True, save_failed=None):
         if picks:
             L.append("**Picks:** " + " · ".join(f"{a}: {clip(b, 70)}" for a, b in picks))
         else:
-            L.append("**Picks:** none this week.")
+            # A page with no picks leads with its points. Say how many, and of which kinds.
+            top = (dl.count_points((edition.get("opening") or {}).get("points") if isinstance(edition.get("opening"), dict) else None)
+                   if edition_today else pub.get("points"))
+            if isinstance(top, dict) and top.get("count"):
+                kinds = top.get("kinds") if isinstance(top.get("kinds"), dict) else {}
+                L.append(f"**At the top:** {plural(top['count'], 'point')}"
+                         + (" (" + ", ".join(f"{n} {k}" for k, n in kinds.items()) + ")" if kinds else "") + ".")
         dropped = edition.get("dropped") if edition_today else None
         if dropped:
             L.append(f"**Left out by the editor:** {plural(len(dropped), 'item')} "

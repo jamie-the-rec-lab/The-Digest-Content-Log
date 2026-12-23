@@ -40,8 +40,8 @@ the scripts skip what is already saved. If it fails twice, `docs/FIXES.md`.
 - **Resume, never restart.** Keep the agent id each helper returns. For a fix
   or a re-check, message that same agent: it still has its sources in context.
   If it cannot be resumed, start one new helper of that type with the edition
-  and its own earlier files, and log it. The one exception is the cold reader:
-  every re-check starts a new one, so that it reads cold.
+  and its own earlier files, and log it. The exceptions are the cold reader and
+  the line judge: every round starts a new one, so that it reads cold.
 - **No way to start helpers at all:** do steps 0 to 1, then 9 and 10.
 
 Whenever a run will propose nothing, say why before step 9:
@@ -147,6 +147,8 @@ Start a new `digest-line-judge` with `_state/review/pairs-r<N>.txt`, the round
 number and nothing else. It writes `_state/review/judge-r<N>.json`. Then
 `python3 scripts/judge_lines.py --apply _state/review/judge-r<N>.json` puts
 back each old line the judge found clearer, unless a "must" forced the change.
+Log each line it put back (`_state/review/restored-r<N>.json`) with
+`log_decision.py`.
 If the judge writes no file, go on without it and log it with `--problem`.
 
 **5b. Re-check.** Run the first three commands of step 4 again, then:

@@ -303,6 +303,7 @@ def report_core(root, view, site, a, archive_rel, data_rel, review):
         "items": len(items),
         "picks": [{"label": p["label"], "item": p["item"]["id"], "source": p["item"]["display"],
                    "title": p["item"]["title"]} for p in view["picks"]],
+        "points": dl.count_points([p for p in view["points"] if not p.get("ai")]),
         "review": review,
         "build": f"digest/builds/{view['monday'].isoformat()}.html",
         "archive": archive_rel,
@@ -581,6 +582,7 @@ def edit(root, a):
                 "items": len(items),
                 "picks": [{"label": p["label"], "item": p["item"]["id"], "source": p["item"]["display"],
                            "title": p["item"]["title"]} for p in view["picks"]],
+                "points": dl.count_points([p for p in view["points"] if not p.get("ai")]),
                 "launches": list(dict.fromkeys(it["display"] for it in items.values()
                                                if it["kind"] == "launch")),
                 "archive": rel(root, archive), "archive_data": rel(root, data),
