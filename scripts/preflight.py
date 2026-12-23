@@ -4,12 +4,16 @@ Is this session fit to run the weekly job? Step 0 of the run, before any work.
 
     python3 scripts/preflight.py                 check, and on "go" open today's run
     python3 scripts/preflight.py --check         check only, change nothing
-    python3 scripts/preflight.py --new-edition   step 3: clear the last edition's working files
+    python3 scripts/preflight.py --new-edition   clear the last edition's working files
                                                  (_state/review/, edition.json, edit-notes.md,
-                                                 page.txt, public.html), tracked by git or not
+                                                 page.txt, public.html), tracked by git or not.
+                                                 Opening a run already does this, so at step 3
+                                                 it finds nothing to clear and is harmless
 
 Exit 0: go. Exit 1: stop, with each reason printed (do only the save and the
-report, and put the reasons first in the report).
+report, and put the reasons first in the report). With --new-edition: exit 0
+when the files were cleared or none was there, exit 1 when it refuses because
+an edition was recorded today.
 
 What stops the run:
   * this clone does not contain the tip of origin/main (it fetches first), so
@@ -40,25 +44,40 @@ see them. The note at the end lists the ones the run expects, for the main
 thread to check against the tools it has been given.
 
 On "go", unless --check is given, it opens the run: it writes _state/run.json
-with today's date and clears what the gather steps of an earlier run left
-behind, so nothing from last week can be taken for this week's:
+with today's date and clears what an earlier run left behind, so nothing from
+last week can be taken for this week's:
+  * the last edition's working files, everything --new-edition clears:
+    _state/review/ (emptied), _state/edition.json, _state/edit-notes.md,
+    _state/page.txt and _state/public.html. A findings file from last week
+    left in _state/review/ could close a new "must" in scripts/run_check.py,
+    so a new run must never see one. It says what it cleared in one line. The
+    one exception is --new-edition's own: if an edition was recorded today
+    (_state/pending-review.json carries today's run date) these are its
+    working files, so they are kept, the line says so, and the run still
+    opens. Last week's edition is not lost: its data is in digest/published/
+    and docs/PUBLISH.md says how to copy it back for an edit
   * _state/evidence/tsv/ (after merging any index line an earlier run never
     merged), _state/fetch-summary.json, _state/run-report.json,
     _state/run-events.jsonl and the optional sweep.json, reports.json and
     to-grab.md
-  * in _state/evidence/items/, only the handovers that can no longer be used:
-    those whose item a settled edition has featured, or whose item has left
-    the 8 week window. A handover for an item that is still in the window and
-    has not been featured is kept. scripts/collect_evidence.py marks it
-    `"carried": true`, and the editor sees it again without the source being
-    read twice. (The items of an edition still waiting for review keep theirs
-    until its pull request is settled.)
+  * in _state/evidence/items/, only the handovers whose item can never run:
+    one a settled edition has featured, one that has left the 8 week window,
+    or one older than the newest item a settled edition featured from the same
+    source (the rule is collect_evidence.leftover_reason, and the same gates
+    scripts/page_check.py blocks a page on). Each is recorded with its reason
+    under "handovers_cleared" in _state/run.json, and the collect copies that
+    into the run report. A handover for an item that can still run is kept.
+    scripts/collect_evidence.py marks it `"carried": true`, and the editor
+    sees it again without the source being read twice. (The items of an
+    edition still waiting for review keep theirs until its pull request is
+    settled.)
   * in _state/evidence/rejected/, where collect_evidence.py puts a handover
-    that failed its checks: those whose item is featured or out of the
-    window, or that were rejected more than 8 weeks ago
+    that failed its checks: those whose item can never run, or that were
+    rejected more than 8 weeks ago
   * last week's _state/run-check.json
-Running it twice on one day clears nothing the second time. It never touches
-_state/edition.json, _state/review/ or the publish records.
+Running it twice on one day clears nothing the second time: the run is already
+open, so the edition and review files this week's run has written since are
+safe. It never touches the publish records.
 """
 
 import argparse
@@ -324,17 +343,31 @@ def optional_tools(notes):
 
 
 def open_run(root, today):
-    """Start today's run: clear what an earlier run's gather steps left, then
-    write _state/run.json. Returns the list of things cleared."""
+    """Start today's run: clear what an earlier run left, then write
+    _state/run.json. Returns (the list of things cleared, the run record, one
+    line about the last edition's working files or None when the run was
+    already open and nothing was looked at)."""
     state = os.path.join(root, "_state")
     os.makedirs(state, exist_ok=True)
     run = dl.read_run(root)
     iso = today.isoformat()
-    cleared, kept = [], 0
+    cleared, kept, edition_line = [], 0, None
     if run.get("run_date") != iso:
         import collect_evidence as ce
-        for rel, _, why in ce.clear_leftovers(root, today, dl.window_days(root)):
-            cleared.append(f"{rel} ({why})")
+        # The last edition's working files go first: a new run must never see
+        # last week's review files. A refusal (today's edition is recorded) is
+        # said and the run opens all the same.
+        removed, recorded = clear_edition_files(root, today)
+        if recorded is not None:
+            edition_line = (f"kept the edition's working files (_state/review/, _state/edition.json and the "
+                            f"rest): Version {recorded} was recorded today and they are its own")
+        else:
+            edition_line = ("cleared the last edition's working files: "
+                            + (", ".join(removed) if removed else "nothing was there")
+                            + ". _state/review/ is ready")
+        no_use = ce.clear_leftovers(root, today, dl.window_days(root))
+        for c in no_use:
+            cleared.append(f"{c['file']} ({c['why']}" + (f": {c['detail']}" if c.get("detail") else "") + ")")
         kept = len(glob.glob(os.path.join(state, "evidence", "items", "*.json")))
         # A side file an earlier run never merged still holds index lines nobody
         # will write again, so merge before clearing.
@@ -393,42 +426,55 @@ def open_run(root, today):
         _, head = git(root, "rev-parse", "HEAD")
         run = {"run_date": iso, "edition_date": dl.monday_for(today).isoformat(),
                "opened_at": datetime.datetime.now().isoformat(timespec="seconds"),
-               "head": head if len(head) == 40 else None, "handovers_carried": kept}
+               "head": head if len(head) == 40 else None, "handovers_carried": kept,
+               "handovers_cleared": no_use}
         with open(os.path.join(state, "run.json"), "w", encoding="utf-8") as f:
             json.dump(run, f, indent=1)
             f.write("\n")
     for sub in ("evidence/items", "evidence/tsv"):
         os.makedirs(os.path.join(state, sub), exist_ok=True)
-    return cleared, run
+    return cleared, run, edition_line
 
 
 NEW_EDITION_FILES = ("_state/review", "_state/edition.json", "_state/edit-notes.md", "_state/page.txt",
                      "_state/public.html")
 
 
-def new_edition(root, today):
+def clear_edition_files(root, today):
     """Clear the working files of the last edition, whatever git thinks of
-    them, so the editor and the reviewers start from nothing. Refuses once
-    today's edition has been recorded."""
+    them, so the editor and the reviewers start from nothing. Returns (what
+    was removed, None), or ([], the version) when nothing was touched because
+    that version was recorded today and these are its working files. One
+    rule, used by --new-edition and by the opening of a run."""
     pending = None
     try:
         pending = json.load(open(os.path.join(root, "_state", "pending-review.json"), encoding="utf-8"))
     except (OSError, ValueError):
         pass
     if isinstance(pending, dict) and pending.get("run_date") == today.isoformat():
-        print(f"Not cleared: Version {pending.get('version')} was recorded today, and these are its "
-              f"working files. To change that edition follow docs/PUBLISH.md.")
-        return 1
+        return [], pending.get("version")
     removed = []
     for rel in NEW_EDITION_FILES:
         path = os.path.join(root, rel)
         if os.path.isdir(path):
+            if os.listdir(path):
+                removed.append(rel + "/")
             shutil.rmtree(path)
-            removed.append(rel + "/")
         elif os.path.exists(path):
             os.remove(path)
             removed.append(rel)
     os.makedirs(os.path.join(root, "_state", "review"), exist_ok=True)
+    return removed, None
+
+
+def new_edition(root, today):
+    """--new-edition: clear the last edition's working files and say what
+    went. Refuses, with exit 1, once today's edition has been recorded."""
+    removed, recorded = clear_edition_files(root, today)
+    if recorded is not None:
+        print(f"Not cleared: Version {recorded} was recorded today, and these are its "
+              f"working files. To change that edition follow docs/PUBLISH.md.")
+        return 1
     print("Cleared for a new edition: " + (", ".join(removed) if removed else "nothing was there")
           + ". _state/review/ is ready.")
     return 0
@@ -462,9 +508,9 @@ def main():
     optional_tools(notes)
 
     go = not stops
-    cleared, run = [], {}
+    cleared, run, edition_line = [], {}, None
     if go and not a.check:
-        cleared, run = open_run(a.root, today)
+        cleared, run, edition_line = open_run(a.root, today)
     if real and not a.check:
         runlog.record("preflight", outcome="go" if go else "stop", stops=stops, warnings=warns)
         for s in stops:
@@ -490,7 +536,9 @@ def main():
             if len(cleared) > 12:
                 print(f"    and {len(cleared) - 12} more")
         else:
-            print(f"  today's run is open (opened at {run.get('opened_at')}); nothing to clear")
+            print(f"  today's run is open (opened at {run.get('opened_at')}); nothing left by earlier runs to clear")
+        if edition_line:
+            print(f"  {edition_line}")
         if run.get("handovers_carried"):
             print(f"  {run['handovers_carried']} handover(s) from earlier weeks are kept: their items are still "
                   f"in the window and have not been featured. Do not read those sources again")

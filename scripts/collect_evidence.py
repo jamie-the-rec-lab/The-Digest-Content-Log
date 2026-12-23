@@ -20,14 +20,48 @@ run changes nothing a first run got right):
    is moved to _state/evidence/rejected/ with the reasons written into it, and
    logged: it cannot reach the editor, and it cannot fail again next week. The
    helper that wrote it can be resumed once to write it again.
-   A handover from an earlier run is carried over when its item is still inside
-   the 8 week window and no settled edition has featured it: it is checked like
-   any other, restamped with today's date and marked `"carried": true`, so the
-   editor sees it again without anyone reading the source twice. One whose item
-   has since been featured, or has left the window, is deleted and listed.
+   A handover from an earlier run is carried over while its item can still
+   run: it is checked like any other, restamped with today's date and marked
+   `"carried": true`, so the editor sees it again without anyone reading the
+   source twice. One whose item can never run is deleted and listed, with the
+   reason:
+     already featured                                  by a settled edition
+     outside the window                                dated before it opened
+     older than the newest item featured from <source> a dated series never
+                                                       goes backwards
+   These are the rules scripts/page_check.py blocks a page on (codes M5 and
+   M6). Both scripts take them from scripts/digestlib.py, so a handover is
+   never kept for an item the page check would refuse, and never cleared for
+   one it would let through. Only the rows of settled editions count here: the
+   items of an edition still waiting for review keep their handovers. A
+   handover written or rewritten in this run is never deleted.
 4. Writes _state/run-report.json: the date, new items per source, the index
    totals and warnings, sources with nothing new, the handovers, what each
    gather helper logged, files still without a summary block, and problems.
+   For the editor it sorts the accepted handovers into three lists:
+     handovers_new      written or rewritten in this run, and able to run:
+                        {file, id, kind, source, title, date}. The editor
+                        reads these files in full.
+     handovers_carried  from earlier weeks, and still able to run: {file, id,
+                        kind, source, title, date, send_to_a_friend, why,
+                        dropped_before}. "why" is the handover's own. For an
+                        item the editor left out of the last edition,
+                        "dropped_before" is the reason it gave: the "why" for
+                        that id in the "dropped" list of the newest edition
+                        data file in digest/published/ from before this run
+                        (named in "handovers_dropped_from"). null when the id
+                        is not in that list, or there is no data file.
+     handovers_cleared  deleted because the item can never run: {file, id,
+                        kind, source, title, date, why, detail}. It holds
+                        everything cleared since the run was opened, by
+                        preflight.py (which records its own in _state/run.json)
+                        and by every collect of the day. "cleared_handovers"
+                        is the same list under its older name.
+   A handover kept on file that the editor cannot use is in none of the three,
+   and is listed under "handovers_set_aside" with its "why": one that says
+   could_not_read, or one written in this run for an item that is outside the
+   window or can never run (it is cleared next week; deleting it today would
+   send its source back to a reader).
 
 A bad source never stops the edition. A rejected handover, an unread episode
 or a gather helper that logged nothing is printed with what to do about it
@@ -139,47 +173,67 @@ def _text(v):
 
 
 def settled_featured(root, run_date):
-    """{item id: date featured} for every featured-log row that is settled: dated
-    before this run, and not part of an edition still waiting to be reconciled
-    (_state/pending-review.json). Those rows may yet be undone, so the items on
-    that page keep their handovers until its pull request is merged."""
+    """The featured-log rows that are settled, as the gates leftover_reason()
+    reads (digestlib.featured_gates): rows dated before this run, and not part
+    of an edition still waiting to be reconciled (_state/pending-review.json).
+    Those rows may yet be undone, so the items on that page, and the older
+    items of its sources, keep their handovers until its pull request is
+    merged."""
     pending = None
     try:
         pending = json.load(open(os.path.join(root, "_state", "pending-review.json"), encoding="utf-8"))
     except (OSError, ValueError):
         pass
     waiting = pending.get("run_date") if isinstance(pending, dict) else None
-    out = {}
-    for r in dl.read_featured_log(root):
-        if r["date"] < run_date.isoformat() and r["date"] != waiting:
-            out[dl.featured_key(r["item_id"])] = r["date"]
-    return out
+    return dl.featured_gates([r for r in dl.read_featured_log(root)
+                              if r["date"] < run_date.isoformat() and r["date"] != waiting])
 
 
 def leftover_reason(h, run_date, days, settled):
-    """Why a handover from an earlier run can no longer be used, or None when
-    it should be carried over. One rule, used by preflight.py when it opens a
-    run and by this script every time it collects."""
+    """Why a handover's item can never run, as (why, detail), or None when it
+    still can. `settled` is what settled_featured() returned. One rule, used
+    by preflight.py when it opens a run and by this script every time it
+    collects, and the same gates scripts/page_check.py blocks a page on
+    (digestlib.item_gates). `why` is one of:
+
+        already featured
+        outside the window
+        older than the newest item featured from <source>
+        it cannot be read            (not a handover at all)
+        it has no usable date
+
+    A handover that says could_not_read is kept like any other, so the same
+    unreadable file is not handed out every week."""
     if not isinstance(h, dict) or not _text(h.get("id")):
-        return "it cannot be read"
-    # A featured key matches exactly: a different anchor or query string on the
-    # same page is a different item. A handover that says could_not_read is kept
-    # like any other, so the same unreadable file is not handed out every week.
-    when = settled.get(dl.featured_key(h["id"]))
-    if when:
-        return f"its item was featured on {when}"
-    d = dl.parse_date(h.get("date"))
-    if not d:
-        return "it has no usable date"
-    if d < run_date - datetime.timedelta(days=days):
-        return f"its item ({h.get('date')}) has left the {days // 7} week window"
+        return "it cannot be read", ""
+    failed = {g["gate"]: g for g in dl.item_gates(h["id"], h.get("date"), h.get("url"), run_date, days, settled)}
+    g = failed.get("featured")
+    if g:
+        return dl.gate_why(g), f"featured on {g['row']['date']}"
+    if not dl.parse_date(h.get("date")):
+        return "it has no usable date", ""
+    g = failed.get("window")
+    if g:
+        return dl.gate_why(g), f"dated {h.get('date')}, before the {days // 7} week window opened on {g['start']}"
+    g = failed.get("older")
+    if g:
+        return dl.gate_why(g), (f"dated {h.get('date')}; \"{g['row']['title']}\" ({g['newest']}) "
+                                f"was featured on {g['row']['date']}")
     return None
 
 
+def brief(h, rel, **more):
+    """One handover as a line of the run report: where it is and what it is."""
+    h = h if isinstance(h, dict) else {}
+    return dict({"file": rel, "id": h.get("id"), "kind": h.get("kind"), "source": h.get("source"),
+                 "title": h.get("title"), "date": h.get("date")}, **more)
+
+
 def clear_leftovers(root, run_date, days):
-    """Delete the handovers of earlier runs that can no longer be used. Returns
-    [(repo-relative file, id, why)]. Handovers written or collected today are
-    never touched."""
+    """Delete the handovers of earlier runs whose items can never run. Returns
+    one entry for each, as the run report lists them under handovers_cleared:
+    {file, id, kind, source, title, date, why, detail}. Handovers written or
+    collected today are never touched."""
     settled = settled_featured(root, run_date)
     cleared = []
     for path in sorted(glob.glob(os.path.join(root, "_state", "evidence", "items", "*.json"))):
@@ -189,11 +243,94 @@ def clear_leftovers(root, run_date, days):
             continue                         # a broken file written today is the helper's to mend
         if not isinstance(h, dict) or h.get("collected") in (None, run_date.isoformat()):
             continue
-        why = leftover_reason(h, run_date, days, settled)
-        if why:
+        reason = leftover_reason(h, run_date, days, settled)
+        if reason:
             os.remove(path)
-            cleared.append((os.path.relpath(path, root), h.get("id"), why))
+            cleared.append(brief(h, os.path.relpath(path, root), why=reason[0], detail=reason[1]))
     return cleared
+
+
+def cleared_so_far(root, run_iso, now):
+    """Everything cleared since today's run was opened: what preflight.py
+    cleared (it records its own in _state/run.json), what an earlier collect
+    today cleared (from the run report it wrote), then `now`, what this
+    collect cleared. The files are gone, so a second collect could not find
+    them again, and a clearing would drop out of the run report the moment it
+    had happened. A file that has since been written again is left out."""
+    earlier = []
+    run = dl.read_run(root)
+    if run.get("run_date") == run_iso and isinstance(run.get("handovers_cleared"), list):
+        earlier += run["handovers_cleared"]
+    try:
+        last = json.load(open(os.path.join(root, "_state", "run-report.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        last = None
+    if isinstance(last, dict) and last.get("date") == run_iso and isinstance(last.get("handovers_cleared"), list):
+        earlier += last["handovers_cleared"]
+    out, seen = [], set()
+    for c in earlier + list(now):
+        if not isinstance(c, dict) or not isinstance(c.get("file"), str) or c["file"] in seen:
+            continue
+        seen.add(c["file"])
+        if c in now or not os.path.exists(os.path.join(root, c["file"])):
+            out.append(c)
+    return out
+
+
+def dropped_last_time(root, run_date):
+    """What the editor left out of the last edition, and why: ({featured key of
+    the item's id: its "why"}, the data file read, repo-relative). The newest
+    edition data file in digest/published/ is the one with the highest version
+    in its name. One recorded in this run is passed over: its "dropped" list is
+    this week's, not last time's. ({}, None) when there is no data file, as for
+    Version 13 and earlier."""
+    found = []
+    for path in glob.glob(os.path.join(root, "digest", "published", "*.json")):
+        m = re.search(r"-v(\d+)\.json$", os.path.basename(path))
+        if m:
+            found.append((int(m.group(1)), os.path.basename(path), path))
+    for _, _, path in sorted(found, reverse=True):
+        try:
+            ed = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(ed, dict):
+            continue
+        made = dl.parse_date(ed.get("run_date"))
+        if made and made >= run_date:
+            continue
+        out = {}
+        for d in ed.get("dropped") if isinstance(ed.get("dropped"), list) else []:
+            if isinstance(d, dict) and _text(d.get("id")):
+                out.setdefault(dl.featured_key(d["id"]), dl.even(d.get("why")) or None)
+        return out, os.path.relpath(path, root)
+    return {}, None
+
+
+def for_the_editor(root, run_date, days, good):
+    """Sort the accepted handovers for the editor: (new, carried, set aside,
+    the edition data file the drop reasons came from), as the run report lists
+    them. See the top of this file."""
+    settled = settled_featured(root, run_date)
+    dropped, dropped_from = dropped_last_time(root, run_date)
+    new, carried, aside = [], [], []
+    for g in good:
+        try:
+            h = json.load(open(os.path.join(root, g["file"]), encoding="utf-8"))
+        except (OSError, ValueError):
+            h = {}
+        h = dict(h if isinstance(h, dict) else {}, **{k: g.get(k) for k in ("id", "kind", "source", "title", "date")})
+        reason = leftover_reason(h, run_date, days, settled)
+        if g.get("could_not_read"):
+            aside.append(brief(h, g["file"], why="could not be read"))
+        elif reason or g.get("in_window") is False:
+            aside.append(brief(h, g["file"], why=reason[0] if reason else "outside the window"))
+        elif g.get("carried"):
+            carried.append(brief(h, g["file"], send_to_a_friend=h.get("send_to_a_friend"), why=h.get("why"),
+                                 dropped_before=dropped.get(dl.featured_key(g["id"]))))
+        else:
+            new.append(brief(h, g["file"]))
+    return new, carried, aside, dropped_from
 
 
 def validate_handover(h, root, run_date, days, sources_cache):
@@ -529,8 +666,9 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
                 problems.append({"source": f"{coll} index", "severity": "degraded", "what": w})
 
     # 3. handovers: drop what earlier runs left that can no longer be used, then check the rest
-    cleared = clear_leftovers(root, run_date, days) if stamp else []
+    cleared = cleared_so_far(root, run_iso, clear_leftovers(root, run_date, days) if stamp else [])
     good, refused, hnotes = collect_handovers(root, run_date, days, stamp)
+    new, carried, aside, dropped_from = for_the_editor(root, run_date, days, good)
     refused += rejected_earlier_today(root, run_date.isoformat(), {r["file"] for r in refused})
     notes += hnotes
     by_file = {h["source_file"]: h for h in good if h.get("source_file")}
@@ -675,7 +813,12 @@ def collect(root, run_date, rebuild=True, stamp=True, quiet=False):
         "new_files": new_files,
         "handovers": good,
         "refused_handovers": refused,
-        "cleared_handovers": [{"file": f, "id": i, "why": w} for f, i, w in cleared],
+        "handovers_new": new,
+        "handovers_carried": carried,
+        "handovers_cleared": cleared,
+        "handovers_set_aside": aside,
+        "handovers_dropped_from": dropped_from,
+        "cleared_handovers": cleared,                 # the same list, under its older name
         "index": {c: {k: v for k, v in d.items() if k != "missing_files"} for c, d in index.items()},
         "sources_with_nothing_new": nothing_new,
         "unsummarised": unsummarised,
@@ -717,8 +860,22 @@ def show(report):
     carried = sum(1 for h in report["handovers"] if h.get("carried"))
     print(f"  Handovers: {len(report['handovers'])} accepted ({inw} in the window, {carried} carried "
           f"over from earlier weeks), {len(report['refused_handovers'])} rejected.")
-    for c in report.get("cleared_handovers") or []:
-        print(f"  cleared a left-over handover: {os.path.basename(c['file'])} ({c['why']})")
+    new, old = report.get("handovers_new") or [], report.get("handovers_carried") or []
+    gone, aside = report.get("handovers_cleared") or [], report.get("handovers_set_aside") or []
+    again = sum(1 for h in old if h.get("dropped_before"))
+    print(f"  New handovers: {len(new)}, written this run (handovers_new in the run report). "
+          f"The editor reads each in full.")
+    print(f"  Carried handovers: {len(old)}, from earlier weeks and still able to run (handovers_carried)"
+          + (f"; the editor left {again} of them out last time" if again else "")
+          + ". The editor reads one line each.")
+    # by reason, not by file: the list is in the run report, and preflight printed its own
+    whys = [re.sub(r"(featured from) .*", r"\1 the same source", str(c.get("why"))) for c in gone]
+    print(f"  Cleared handovers: {len(gone)}, deleted because the item can never run (handovers_cleared)"
+          + (": " + ", ".join(f"{whys.count(w)} {w}" for w in dict.fromkeys(whys)) if gone else "") + ".")
+    if aside:
+        print(f"  Set aside: {len(aside)} kept on file but not for the editor (handovers_set_aside): "
+              + "; ".join(f"{os.path.basename(h['file'])} ({h['why']})" for h in aside[:6])
+              + (f"; and {len(aside) - 6} more" if len(aside) > 6 else "") + ".")
     for name, text in report["gather_log"].items():
         print(f"  {name}: {text if text else 'NO ROW LOGGED TODAY'}")
     if report["unsummarised"]["archive"]:

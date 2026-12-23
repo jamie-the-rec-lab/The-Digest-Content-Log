@@ -52,9 +52,15 @@ When a "must" is closed (docs/REVIEW.md):
   * the editor's answer was "cut"; or
   * the answer was "fixed" and the same reviewer has written a later round
     without listing the finding again; or
-  * the answer was "fixed", the editor's new line is the reviewer's own "fix"
-    word for word, and that line is on the page (the last round, when no
-    reviewer runs again); or
+  * the answer was "fixed", the finding is the fact-checker's or the standards
+    reviewer's, the editor's new line is that reviewer's own "fix" word for
+    word, and that line is on the page (the last round, when no reviewer runs
+    again). Only those two have read the sources, so only their wording may
+    go on the page unchecked. The cold reader and the standalone reviewer see
+    no source: a "must" of theirs answered "fixed" with their own line, and
+    not read again by a later round, stays open with the reason "the reviewer
+    who wrote this line has not seen the sources: cut it". In the last round
+    only "cut" closes it, or for the cold reader's R7 the line judge, below; or
   * the answer was "declined" and a later file from that reviewer names its id
     in "withdrawn". A finding the reviewer keeps is listed again under its old
     id, and is then judged by the answer to that later round; or
@@ -99,6 +105,8 @@ import runlog
 
 RESULT = "run-check.json"
 NO_WITHDRAWAL = ("cold-reader",)        # a fresh helper each round: it cannot rule on a decline
+READ_THE_SOURCES = ("fact-checker", "standards-reviewer")   # only their wording may go on the page unchecked
+UNSOURCED = "the reviewer who wrote this line has not seen the sources: cut it"
 LAST_ROUND = 3                          # two fix rounds at most, then one last look that can only cut
 LATE = "late cold-reader finding, not blocking"
 SETTLED = "settled by the line judge"
@@ -278,11 +286,14 @@ def review_state(root):
                 continue
             if action == "fixed" and any(r > rnd for r in files):
                 continue          # the reviewer has been back since and did not list it again
-            if action == "fixed" and len(fixes.get(fid, "")) > 20 and \
-                    fixes[fid] == new_lines.get(rnd, {}).get(fid) and fixes[fid] in on_page:
-                continue          # the reviewer's own line, word for word, and it is on the page
+            own_line = action == "fixed" and len(fixes.get(fid, "")) > 20 and \
+                fixes[fid] == new_lines.get(rnd, {}).get(fid)
+            if own_line and name in READ_THE_SOURCES and fixes[fid] in on_page:
+                continue          # the line of a reviewer who has read the sources, word for word, and on the page
             open_must.append(fid)
-            why[fid] = ("answered \"fixed\", but the reviewer has not checked it again" if action == "fixed"
+            why[fid] = (f"answered \"fixed\" with the reviewer's own line, but {UNSOURCED}"
+                        if own_line and name not in READ_THE_SOURCES
+                        else "answered \"fixed\", but the reviewer has not checked it again" if action == "fixed"
                         else ("declined, and a \"must\" from the cold reader cannot be declined: fix it or cut it"
                               if name in NO_WITHDRAWAL else
                               "declined, and the reviewer has not withdrawn it") if action == "declined"

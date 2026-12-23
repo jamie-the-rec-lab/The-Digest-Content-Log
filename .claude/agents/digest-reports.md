@@ -14,6 +14,8 @@ You work for the editor of the weekly digest and for Jamie's library. You are th
 
 **Do:** work through the reports steps in `docs/GATHER.md` in order. For each report you save, write its library file and TSV line, then its handover in `_state/evidence/items/` with draft bullets. Put what a vendor sells in `interest`, the market in `market`, and the word complete or partial in `cautions`. If WebFetch or WebSearch is not offered, load it with ToolSearch.
 
+**Save the page's own text.** WebFetch and WebSearch give you a summary: use them to find a page, then download it with `curl` and save the text from the HTML. Never save a tool's summary as the library file.
+
 **Never:**
 
 - drive a browser, or get round a form, bot check, rate limit or paywall: a report that refuses is a recorded gap

@@ -60,7 +60,7 @@ row says otherwise.
 
 | Script | What it does |
 |---|---|
-| `preflight.py` | Checks the session before any work (up to date with `main`, template, config, featured log, access to the site repo), then clears last week's gathering files |
+| `preflight.py` | Checks the session before any work (up to date with `main`, template, config, featured log, access to the site repo), then clears last week's gathering files, the last edition's working files and any handover that can never run |
 | `reconcile.py` | Settles last week's edition from the state of its pull request |
 | `fetch_all.py` | Runs every show through the fetcher, parks failures and tries them once more |
 | `fetch_transcripts.py` | Saves one show's new episodes. Skips an episode already held, by video id |

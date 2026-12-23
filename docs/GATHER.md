@@ -12,6 +12,8 @@ opens a source.
 
 ## What a gather helper writes
 
+**The library file holds the source's own words, never a summary of them.** A fetch or search tool returns its own summary of a page: use it to find a page, never as the text you save. Download the page with `curl` and take the text from the HTML. A quote lifted from a summary would pass every check and be wrong.
+
 Three things for each item:
 
 1. **The library file**,

@@ -159,7 +159,7 @@ date, broadcast id, send date, sent, delivered, bounced, unsubscribed. The
 report prints the last four. Set its `updated` field to today's date whenever
 it changes.
 
-- **Who fills it in:** the weekly run at step 9, and a send session.
+- **Who fills it in:** the weekly run, last of all after its report (step 10), and a send session.
 - **With exactly two Resend tools**, which only read: `list-broadcasts`, to find
   a broadcast id and send date the file lacks, and `get-email-metrics` with
   that `broadcastId` and a `startDate` on or before the send date.

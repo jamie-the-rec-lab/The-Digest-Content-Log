@@ -3,8 +3,10 @@
 Did a fix make a line worse? After the editor answers a round of findings, each
 line it rewrote is shown to a fresh line judge as an unlabelled pair, the line
 before and the line after, and the judge says which is clearer. Where the OLD
-line is clearer and the change answered no "must" finding, the old line goes
-back. A change that answered a "must" always stays.
+line is clearer and nothing protects the change, the old line goes back. A
+change that answered a finding on a fact or a standard always stays, whatever
+the finding's severity: the judge reads no source and no guide, so it may
+never undo one.
 
     python3 scripts/judge_lines.py _state/review/changed-r<N>.json
     python3 scripts/judge_lines.py --apply _state/review/judge-r<N>.json [--dry-run]
@@ -19,12 +21,17 @@ in the same folder:
                           rerun writes the same file.
     pairs-r<N>-key.json   not for the judge. For each pair: "where" (its place
                           in the edition), "old_is" (A or B), "old", "new",
-                          "role", "item", "must", the "findings" the change
-                          is taken to have answered, and "closes" (the cold
-                          reader's R7 findings a restore would settle).
+                          "role", "item", "must" (true when the pair is
+                          protected: the new line stays whatever the verdict),
+                          "protected_by" (the ids of the findings that forbid
+                          putting the old line back, empty when "must" is
+                          false), the "findings" the change is taken to have
+                          answered, and "closes" (the cold reader's R7
+                          findings a restore would settle).
 
-It prints one line: how many pairs, and the file to hand to the judge. With no
-pairs it writes an empty pairs file, says so and exits 0.
+It prints one line: how many pairs, how many of them are protected, and the
+file to hand to the judge. With no pairs it writes an empty pairs file, says so
+and exits 0.
 
 A pair is a line of copy that was rewritten: a bullet, the opening's lead, an
 opening point, the AI point or a pick's reason. The judge is asked about nothing
@@ -37,8 +44,7 @@ few words with any other is left unpaired. A pick, a point or the AI point that
 now points at another entry is left out: its old words were about something
 else.
 
-"must" is true when the change answered a "must" finding of round N. A finding
-is linked to a pair when:
+A finding of round N is linked to a pair when:
 
   * the editor's answer in response-r<N>.json gives the pair's new line as its
     "new"; or
@@ -48,36 +54,49 @@ is linked to a pair when:
   * its "where" is the title of the pair's entry, as the cold reader writes
     it, and its "line" is no pair's old line.
 
-The links are wide on purpose: a "must" that might have forced a change keeps
-it. One "must" does not: the cold reader's R7, "a line the reader cannot say
-back". That is one reader's view of how clear a line is, which is the very
-question the judge is asked, so the judge settles it. An R7 from the cold reader
-never forbids a restore. Every other "must" does: any other reviewer's, any
-other code from the cold reader, any script's. When a line is put back, the R7
-findings linked to it are closed: the pair's "closes" lists their ids, and
+The links are wide on purpose: a finding that might have forced a change keeps
+it. Which linked findings protect a pair, so that the old line may never go
+back, depends on who raised them:
+
+  * the fact-checker, the standards reviewer and the two check scripts
+    (scripts-quotes.json, scripts-page.json): ANY finding, "must" or "should".
+    They judge facts and standards. The fact-checker sometimes grades a real
+    inaccuracy "should", and the judge would put the inaccurate line back
+    because it reads better.
+  * the standalone reviewer: a "must" only.
+  * the cold reader: a "must" only, and never its R7, "a line the reader
+    cannot say back". That is one reader's view of how clear a line is, which
+    is the very question the judge is asked, so the judge settles it.
+  * a findings file from anyone else: a "must" only.
+
+So a pair linked only to "should" findings from the cold reader or the
+standalone reviewer, to a cold reader's R7, or to nothing, may be put back:
+"must": false, "protected_by": []. When a line is put back, the R7 findings
+linked to it are closed: the pair's "closes" lists their ids, and
 scripts/run_check.py reads them from restored-r<N>.json. An R7 linked by the
 entry's title alone is not in "closes", because it may be about another line of
-that entry. Findings are read from every <reviewer>-r<N>.json in the folder and from
-scripts-quotes.json and scripts-page.json. If one of those two is missing or
-was written after the fix (its "round" is no longer N), that check is run again
-on edition-r<N>.json, in memory, to get the findings the editor answered. A
-pair linked to nothing is "must": false.
+that entry. Findings are read from every <reviewer>-r<N>.json in the folder
+and from scripts-quotes.json and scripts-page.json. If one of those two is
+missing or was written after the fix (its "round" is no longer N), that check
+is run again on edition-r<N>.json, in memory, to get the findings the editor
+answered.
 
 Step two reads the judge's file:
 
     {"round": N, "verdicts": [{"pair": "P01", "clearer": "A|B|same", "why": "..."}]}
 
 For each verdict where the clearer line is the old one and the key says "must"
-is false, the old line is written back at its place in _state/edition.json, but
-only if the edition still holds the new line there. Run twice, it puts nothing
-back twice and writes the same record. Capitals, brackets and
-white space in a verdict do not matter. A verdict for a pair that is not in the
-key, a pair with no verdict and a verdict that is not A, B or same are each
-reported and skipped. It writes restored-r<N>.json beside the judge's file:
+is false (the pair is not protected), the old line is written back at its place
+in _state/edition.json, but only if the edition still holds the new line there.
+Run twice, it puts nothing back twice and writes the same record. Capitals,
+brackets and white space in a verdict do not matter. A verdict for a pair that
+is not in the key, a pair with no verdict and a verdict that is not A, B or
+same are each reported and skipped. It writes restored-r<N>.json beside the
+judge's file:
 
     {"round": N, "restored": [{"pair", "where", "text", "why", "closes"}],
-     "kept": n, "blocked_by_must": [pairs where the old line was clearer but a
-     "must" forced the change], "skipped": [{"pair", "why"}]}
+     "kept": n, "blocked_by_must": [the protected pairs where the old line was
+     clearer: it stayed off the page], "skipped": [{"pair", "why"}]}
 
 "closes" holds the ids of the cold reader's R7 findings that the restore
 settles, and is empty for most lines.
@@ -276,6 +295,24 @@ def round_findings(folder, rnd, old_edition, root):
     return found, notes
 
 
+ANY_FINDING_PROTECTS = ("fact-checker", "standards-reviewer", "scripts-quotes", "scripts-page")
+
+
+def raised_by(finding):
+    """Who raised a finding, from the file it was read from: "fact-checker" for
+    fact-checker-r1.json, "scripts-quotes" for scripts-quotes.json."""
+    return re.sub(r"(?:-r\d+)?\.json.*$", "", str(finding.get("file", "")))
+
+
+def protects(finding):
+    """Does this finding forbid putting the old line back? Any finding at all
+    from a reviewer or a script that judges facts or standards does. From
+    anyone else only a "must" does, and never the cold reader's R7."""
+    if raised_by(finding) in ANY_FINDING_PROTECTS:
+        return True
+    return dl.is_must(finding.get("severity")) and not judge_settles(finding)
+
+
 def judge_settles(finding):
     """Is this the cold reader's R7, "a line the reader cannot say back"? One
     reader's view of how clear a line is: the judge is asked the same question
@@ -319,7 +356,8 @@ def answered(pair, findings, responses, titles, pinned=()):
             if str(r.get("id")) not in by_id:
                 unknown.append(str(r.get("id")))
     return [{"id": f.get("id"), "code": f.get("code"), "severity": f.get("severity"), "from": f.get("file"),
-             "link": link, "judge_settles": judge_settles(f)} for f, link in hits.values()], unknown
+             "link": link, "judge_settles": judge_settles(f), "protects": protects(f)}
+            for f, link in hits.values()], unknown
 
 
 # ---------------------------------------------------------------- step one ---
@@ -371,9 +409,10 @@ def prepare(a):
     for (pid, side, _), p in zip(blind, pairs):
         linked, missing = answered(p, findings, responses, titles, pinned)
         unknown |= set(missing)
+        protected_by = [str(f["id"]) for f in linked if f["protects"]]
         row = {"where": p["where"], "role": p["role"], "item": p.get("item"), "old_is": side,
                "old": p["old"], "new": p["new"],
-               "must": any(dl.is_must(f["severity"]) and not f["judge_settles"] for f in linked),
+               "must": bool(protected_by), "protected_by": protected_by,
                "closes": [str(f["id"]) for f in linked if f["judge_settles"] and f["link"] != "the entry's title"],
                "findings": linked}
         if p.get("old_where") and p["old_where"] != p["where"]:
@@ -392,13 +431,14 @@ def prepare(a):
            "pairs": key, "left_out": left, "notes": notes})
     for note in notes:
         print(f"judge_lines: note: {note}", file=sys.stderr)
-    forced = sum(1 for row in key.values() if row["must"])
+    protected = sum(1 for row in key.values() if row["must"])
     if not key:
         print(f"judge_lines: no line was rewritten in round {rnd}, so there is nothing to judge. "
               f"An empty {shown(pairs_path, a.root)} was written.")
     else:
-        print(f"judge_lines: {len(key)} pair(s) for the line judge in {shown(pairs_path, a.root)}"
-              + (f" ({forced} answered a \"must\" and will stay whatever the verdict)." if forced else "."))
+        print(f"judge_lines: {len(key)} pair(s) for the line judge in {shown(pairs_path, a.root)}: "
+              f"{protected} protected (the new line stays whatever the verdict), "
+              f"{len(key) - protected} the judge may put back.")
     return 0
 
 
@@ -435,7 +475,7 @@ def apply(a):
             skipped.append({"pair": pid, "why": "the verdict is not A, B or same"})
         elif verdict != row.get("old_is"):
             continue                                  # the new line is clearer, or the two are the same
-        elif row.get("must"):
+        elif row.get("must") or row.get("protected_by"):
             blocked.append(pid)
         elif dl.even(dl.line_at(edition, row.get("where"))) == dl.even(row.get("old")):
             restored.append({"pair": pid, "where": row["where"], "text": row["old"], "why": why,   # put back by an earlier try
@@ -460,14 +500,15 @@ def apply(a):
                           blocked_by_must=len(blocked), skipped=len(skipped))
     print(f"judge_lines: round {rnd}: {len(restored)} old line(s) "
           + ("would be put back" if a.dry_run else "put back") + f", {kept} new line(s) kept"
-          + (f", {len(blocked)} where the old line was clearer but a \"must\" forced the change" if blocked else "")
+          + (f", {len(blocked)} where the old line was clearer but the pair is protected" if blocked else "")
           + (f", {len(skipped)} skipped" if skipped else "") + "."
           + (" Dry run: nothing was written." if a.dry_run else ""))
     for r in restored:
         print(f"  {'would put back' if a.dry_run else 'put back'}  {r['pair']}  {r['where']}: {r['text'][:110]}"
               + (f"  (settles {', '.join(r['closes'])})" if r["closes"] else ""))
     for pid in blocked:
-        print(f"  kept for a must  {pid}  {pairs[pid].get('where')}")
+        by = ", ".join(str(x) for x in pairs[pid].get("protected_by") or [])
+        print(f"  protected  {pid}  {pairs[pid].get('where')}" + (f"  (by {by})" if by else ""))
     for s in skipped:
         print(f"  skipped  {s['pair']}  {s['why']}")
     if wrote and not a.dry_run:

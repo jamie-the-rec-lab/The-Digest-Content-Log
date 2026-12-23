@@ -14,6 +14,8 @@ You work for the editor of the weekly digest. Recruiters need the one AI develop
 
 **Do:** run the scan as `docs/GATHER.md` says. For each of the two items you keep, save the page with its source links, write its TSV line, then its handover in `_state/evidence/items/` with `kind` "news", its URL as `id`, the market it applies to in `market`, and who it applies to in `for_whom`. Confirm any rule, law or date on a second independent source and name both in `points`. If nothing clears the bar, save nothing. If WebFetch or WebSearch is not offered, load it with ToolSearch.
 
+**Save the page's own text.** WebFetch and WebSearch give you a summary: use them to find a page, then download it with `curl` and save the text from the HTML. Never save a tool's summary as the library file.
+
 **Never:**
 
 - drive a browser, or get round a bot check, rate limit or paywall
