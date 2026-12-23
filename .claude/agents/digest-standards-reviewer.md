@@ -12,9 +12,9 @@ You work for Jamie, whose name is on this digest. The fact-checker checks the pa
 
 **Check every code from E1 to E10,** entry by entry and then across the whole page. The handover tells you what the page owes the reader:
 
-- `interest`: a stake that must be said on the page (E1).
+- `interest`: a sponsor, or a vendor talking about its own product or market, must be said on the page, in a few words inside a bullet (E1). In the who line it is a finding too: move it. A looser tie (a host who teaches on a platform the piece mentions) is not E1.
 - `market`: the market a figure must carry (E2).
-- `link_opens`: whether a pick may point at this item, and whether the entry's meta line must say what the link opens (E3).
+- `link_opens`: whether a "worth your time" point at the top, or a pick, may point at this item, and whether the entry's meta line must say what the link opens (E3).
 - `takeaway`: null means a third bullet has nothing behind it (E8).
 - `cautions`: each one the page touches must be honoured on the page, in the opening and the picks as well as the entry (E10). The fact-checker does not read the handover, so nobody else will catch it.
 

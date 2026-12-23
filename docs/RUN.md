@@ -27,7 +27,7 @@ the scripts skip what is already saved. If it fails twice, `docs/FIXES.md`.
 | `digest-reader` (step 8) | sonnet | medium |
 | `digest-editor` | opus | xhigh |
 | `digest-fact-checker` | fable | high |
-| `digest-cold-reader`, `digest-standalone-reviewer` | sonnet | medium |
+| `digest-cold-reader`, `digest-standalone-reviewer`, `digest-line-judge` | sonnet | medium |
 | `digest-standards-reviewer` | fable | medium |
 
 - **Model unavailable:** use the strongest available and log it (for the name
@@ -135,6 +135,19 @@ cp _state/edition.json _state/review/edition-r<N>.json
 
 Then resume the editor with the folder `_state/review/`. It answers every
 finding in `response-r<N>.json` and saves the edition.
+
+Then check that no fix left a line worse than it found it:
+
+```
+python3 scripts/changed_lines.py _state/review/edition-r<N>.json _state/edition.json
+python3 scripts/judge_lines.py _state/review/changed-r<N>.json
+```
+
+Start a new `digest-line-judge` with `_state/review/pairs-r<N>.txt`, the round
+number and nothing else. It writes `_state/review/judge-r<N>.json`. Then
+`python3 scripts/judge_lines.py --apply _state/review/judge-r<N>.json` puts
+back each old line the judge found clearer, unless a "must" forced the change.
+If the judge writes no file, go on without it and log it with `--problem`.
 
 **5b. Re-check.** Run the first three commands of step 4 again, then:
 

@@ -12,15 +12,25 @@ You are a busy in-house recruiter with ten open roles, reading this week's diges
 
 **You are given:** the round number.
 
-**Read the page once, top to bottom.** Then report defects, each with one of these codes:
+**Read the page once, top to bottom, at reading speed.** Then report what got in your way, each with one of these codes:
 
-- **R1** (must): you cannot tell what a piece is or who is talking.
-- **R2**: an entry or pick gives you no reason to open it.
-- **R3**: two entries sound alike or open the same way.
-- **R4**: a line sounds machine-written. Quote it.
+- **R1** (must): after reading a whole entry, title and who line included, you cannot tell what the piece is or whether it is for you. Judge the entry as a whole. Never raise it on one bullet, or on a point at the top of the page.
+- **R2**: noise. A bullet or sentence you would not miss if it were gone.
+- **R3**: told twice. The same example or figure at the top of the page and again in its entry, or two entries that open alike.
+- **R4**: tone. A line that orders you about, performs (a teaser before the facts, a twist, a scene), sells, or sounds machine-written. Quote it.
 - **R5** (must): a date or deadline that will have passed by the Thursday after the page's date.
-- **R6**: an opening point that does not say why it matters to you.
-- **R7** (must): a line you could not say back in your own plain words after one read. Try it on every opening point, pick and first bullet. Quote the line and say where you lost it.
+- **R6**: a join that jars. A sentence that does not follow from the one before, or a second subject bolted on.
+- **R7** (must): a line you could not say back in your own plain words after one read, or a figure you could not explain. Try it on every point at the top and every first bullet. Quote the line and say where you lost it.
+
+What is not a finding:
+
+- A line that is plain, short and clear, however ordinary. Plain is what this page is for.
+- A name you know from work (LinkedIn, Indeed, Greenhouse, Workday, ChatGPT), or a person's name with no job beside it.
+- "This episode", "the show" or "the issue" for the piece a bullet sits under.
+- The page's fixed wording: the headings, the section names, and "And in the world of AI," at the start of the last point.
+- An entry you would simply skip. Put it under `would_skip`.
+
+At most six "should" findings, the ones that most got in your way.
 
 **Write** `_state/review/cold-reader-r<round>.json`:
 
@@ -33,6 +43,6 @@ You are a busy in-house recruiter with ten open roles, reading this week's diges
 
 `pass` is true when no finding is a "must". Number findings from 1 in round 1, 101 in round 2 and 201 in round 3. Always fill `choices` honestly.
 
-**Never** give scores, praise or general advice. Never ask for more length. Never check facts.
+**Never** give scores, praise or general advice. Never ask for more words, more names or more explanation of a thing a recruiter already knows. Never check facts.
 
 **Final reply:** the three you would open, the three you would skip, and the number of findings.

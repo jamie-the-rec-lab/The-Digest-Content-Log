@@ -9,6 +9,18 @@ Format: date, what changed, why.
 
 ---
 
+## 2026-12-23
+
+The writing rules and the review checks were rebuilt from Jamie's own line-by-line calls. Why: a rehearsal of the rewrite produced an accurate page he liked less than the one he had picked, and a line he called gibberish had passed three review rounds.
+
+- `docs/calls.json`, new: ten pairs of lines he compared, with his words. The standard for the editor, and the test set for any change to the rules (`scripts/calls_check.py`). Why: rules written from our reading of his taste drifted from it. His calls do not.
+- `docs/STYLE.md`, sections 2 to 4: how a line is written, with his calls as the only examples. Plain English in the order it happened, the detail the meaning hangs on kept, advice as a suggestion, no teaser or drama, short lines above the bullets. Over a limit, drop a bullet, never squeeze a line. Why: the old first-bullet formula and its examples produced the stiff openers he marked down.
+- the top of the page: one list of up to five linked points in place of an opening and three picks, as a try. Why: he asked whether the two were "the same concept just two flavours". On the rehearsal page they flagged seven of 13 items between them.
+- `docs/REVIEW.md` and the reviewers' briefs: the reader, standalone and tone checks replaced by his seven. New: the page contradicting itself (A11), true but misleading (A12), a join that jars (R6), tone (R4). The standalone check no longer asks for names recruiters know to be explained, or forbids "this episode". Why: run on the page he preferred, the old checks raised 32 findings, most of them against lines he liked.
+- "should" findings: advice, six at most from each reviewer, taken only when the line is plainer afterwards. Why: the editor took 35 of 37 in the rehearsal, and one fix made a clear line worse.
+- old line against new, new step and helper (`scripts/judge_lines.py`, `digest-line-judge`): after each fix round a fresh reader sees each changed line beside the one it replaced, unlabelled, and the old line goes back when it was clearer and no "must" forced the change.
+- a sponsor is disclosed in a few words inside a bullet, never in the who line, and a "starts at" timecode is given only for an episode over 40 minutes. Why: his call on the lines above the bullets.
+
 ## 2026-12-22
 
 The instructions and set-up were rewritten end to end. Why: three independent reviews and a blind test found the digest accurate but flat because of how the job was wired, not how it was worded. The incidents behind every rule are now in `docs/WHY.md`.

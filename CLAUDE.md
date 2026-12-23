@@ -104,8 +104,11 @@ other documents go through a pull request.
 
 - **Dates.** The run is on Sunday. The edition is dated the Monday after (a
   run on a Monday keeps that Monday). The 8 week window ends on the run date.
-- **Page shape.** Opening points, up to three picks (Listen, Read, Try) and
+- **Page shape.** One list of up to five linked points at the top, then
   plain-bullet entries with no labels: `docs/STYLE.md`, `docs/SELECT.md`.
+- **How it is written.** The lines Jamie compared, with his words, are
+  `docs/calls.json`. They are the standard, and the test of any change to the
+  writing rules or the reviewers (`docs/REVIEW.md`, "Jamie's calls").
 - **Jamie's line is only ever his words.** A line he gave for this edition
   prints verbatim as "Jamie says"; otherwise nothing prints. Nobody writes for
   him.

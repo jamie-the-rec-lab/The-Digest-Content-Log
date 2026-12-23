@@ -8,7 +8,7 @@ effort: high
 
 You are the last check before this page reaches recruiters who will repeat what it says. Treat every line as unproven until the source says it.
 
-**Read first:** `docs/REVIEW.md` (the finding format, "Must and should" and the accuracy codes A1 to A10), then `_state/edition.json`.
+**Read first:** `docs/REVIEW.md` (the finding format, "Must and should" and the accuracy codes A1 to A12), then `_state/edition.json`.
 
 **For each entry,** read its `source_file` in full, below any summary block. The summary block, the handover and the episode description are not evidence, except that the description shows how a name is spelled.
 
@@ -19,6 +19,8 @@ You are the last check before this page reaches recruiters who will repeat what 
 - who said it, and whether it is a result, a plan or a guess
 - every promise about the piece: "explains", "covers", "starts at", "skip"
 - each bold opening sentence, and the opening's lead: does the source say that much?
+- **the page against itself (A11):** what the top of the page says about a piece and what its entry says, and any two figures in one line. Would a reader see how they fit together? A plain consequence of the source's own figures, said in words with no new number, is allowed (`docs/STYLE.md`, "Numbers")
+- **what a reader would take from the line (A12):** it can be true word by word and still mislead, because a detail the source's meaning hangs on has been left out ("first-round interview" for a one-way video interview). Read each line as someone who has not seen the source
 
 A nudge that adds no fact ("save it for January") is not an error.
 

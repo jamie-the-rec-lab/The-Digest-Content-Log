@@ -1,6 +1,8 @@
 # STYLE: how the digest is written
 
-This guide owns every word on the page. `docs/SELECT.md` decides which items go in. `docs/READER.md` says who reads them and how the page should sound. The page is built by script from `_state/edition.json`, so nothing here is about layout. Examples marked "rewrite" are from the Version 14 rewrite Jamie chose as the standard on 22 December 2026. The rest are from published editions.
+This guide owns every word on the page. `docs/SELECT.md` decides which items go in. `docs/READER.md` says who reads them and how the page should sound. The page is built by script from `_state/edition.json`, so nothing here is about layout. Examples marked with a call ("call C06") are lines Jamie compared himself, kept with his words in `docs/calls.json`. The rest are from published editions.
+
+**When two rules pull apart:** Jamie's recorded words (`docs/PREFERENCES.md`, `docs/calls.json`) beat this guide. True beats clear. Clear beats short.
 
 **The standard** is Jamie's, quoted in `docs/READER.md`. "Written with human love" means careful with the reader's time, a person in it, and exact.
 
@@ -37,90 +39,116 @@ Never an em dash or an en dash: use a comma, or restructure. If quoted words con
 
 An entry is a title, an optional who line, an optional meta line, then one to three plain bullets. No labels ("Try this:") and no paragraph.
 
-- **Bullet 1 says what this piece is and why you would care**: who is talking and why they would know, what it is about, what you will come away with, by name.
-- **Bullet 2 is the best specific**: a number with its market, a method, a scene, or a line in the speaker's exact words.
-- **Bullet 3 is something to use this week**, only when the handover's `takeaway` is not null. It is a natural sentence to "you": "Before your next role opens, ask everyone on the interview panel what matters most in it."
+Between them the bullets let a reader decide "is this one for me?" and, where the source has it, take something away. The title and the who line already say what the piece is, so no bullet is spent introducing it.
 
-**Size.** `docs/SELECT.md` says how many bullets an item gets: three wherever it earns them. A bullet is one or two sentences, up to about 45 words, or about 50 when it is the only one. An entry runs up to about 130 words. Nothing is padded. What else is in an issue goes in a clause, never a bullet of its own, and only when it is a reason to open.
+- **Bullet 1 is the main thing you would learn from the piece**, said plainly, by name.
+- **Bullet 2 is the best specific**: a number with its market, a method, or a line in the speaker's exact words.
+- **Bullet 3 is something to use this week**, only when the handover's `takeaway` is not null.
 
-> BAD bullet 1 (rewrite): 52 words of Eitan Sheer's back story before saying what the episode is.
-> FIX: "The recruiters Eitan Sheer messaged wanted fully remote and something like a 50k sign-on bonus, so he trained new graduates instead. In this episode he explains how he finds them, interviews them and runs their first two weeks."
+### How a line is written
+
+Write each line the way you would tell a colleague across the desk. `docs/calls.json` holds the pairs of lines Jamie compared, with what he said about each: read it before you write. The examples below are his calls.
+
+**Say what happened, in plain English, in the order it happened.** Who did what, then what came of it. No teaser in front of the facts.
+
+> GOOD (call C06): "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. But an age penalty the AI had removed came back once employers chose who to hire."
+> BAD (call C06): "Somebody's going to tell you AI screening cuts bias, and that's only half the story."
+
+**Explain why, without drama.** Give the reason the way the person would. A scene, a twist or a snappy turn reads as written for effect. Jamie on the second line below: "overly snappy and dramatic".
+
+> GOOD (call C05): "For Eitan Sheer, building a recruiting team from scratch meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus."
+> BAD (call C05): "Then he made a recruiter out of a graduate who'd applied for a coordinator job"
+
+**Keep the detail the meaning hangs on.** A line can be true and still mislead once that detail is edited out. Jamie on the second line below: "not even clear it's a video interview, which completely changes the meaning".
+
+> GOOD (call C07): "If candidates seem to be ignoring your one-way interviews, you may be looking too soon."
+> BAD (call C07): "Check your first-round interview completion rate a day after the invitations go out"
+
+**Name the reader's problem in the reader's words**, when the piece answers one, as the good line above does. Never invent a problem to make an opening.
+
+**Advice is a suggestion with its reason, never an order.** Say what happens if you don't. Jamie on the first line below: "less invasive but still very clear and feels personal".
+
+> GOOD (call C09): "Make sure your interviewers agree on what matters most in a role before you open it. If a candidate asks each of them and gets 10 different answers, Ogborn says, they'll start to wonder what they're walking into."
+> BAD (call C09): "Before your next role opens, ask everyone on the interview panel what matters most in it."
+
+**Say it so a reader could say it back.** One idea a sentence, and each sentence follows from the one before. Say who did what before you say what it showed, and never squeeze a finding into a link between two abstractions. Jamie on the second line below: "for me this is gibberish".
+
+> GOOD (call C02): "Recruiters use AI on tasks it's bad at as readily as tasks it's good at. Veris Insights, a consulting firm, asked recruiters about 396 tasks: do you use AI for this, and how well does AI suit it? It found "no relationship" between the two answers."
+> BAD (call C02): "Where recruiters use AI has nothing to do with where it's any good. That's from recruiters' own answers on 396 tasks, says consultancy Veris Insights."
+
+**A second subject gets a proper join, or its own line.** Jamie on call C03: "the way it pivots fairly abruptly to Colorado is not ideal".
+
+**Every line says who or what it is about.** Cover everything but this one line. Can a recruiter tell who or what it is about?
+
+> GOOD (call C01): "New recruiters at Applied Intuition's graduate academy didn't go near a candidate for their first two weeks."
+> BAD (call C01): "Nobody goes near a candidate for the first two weeks."
+
+How to pass that test without sounding like a wire report:
+
+- **A named person is enough.** Use the full name the first time in the entry and the surname after. Never say again who they are, and never invent a description to avoid repeating a name ("Applied Intuition's former head of talent" for Sheer).
+- **"This episode", "the show", "the issue" and "the report" mean the piece the line sits under.** They are fine, and plainer than repeating the show's name in every bullet.
+- **A name a working recruiter knows needs no explaining**: LinkedIn, Indeed, Greenhouse, Workday, ChatGPT. One they would not know gets two or three plain words from the source the first time ("one platform, Flowmingo"). A public body may be described that briefly even when the source gives only its initials ("the UK data regulator, the ICO"). A company or product is never described from memory: no description beats a guessed one.
+- **A fact, figure or opinion carries its owner inside the line**, in a few words: "says a working paper", "Ogborn says". The source's own advice to "you" needs no "he says".
 
 **Say what is inside. Never hint.** "Three buckets" is a hint. "Build it, buy it, or never touch it" tells you. If the piece announces its contents (seven trends, six predictions), give the count and name at least two of them in the entry.
 
-> GOOD (rewrite): "House of Visionaries posts two talent leaders some voting paddles and makes them vote on six predictions for recruiting in 2030. Both think LinkedIn will have lost its place as recruiters' number one tool."
+**A sponsor or a vendor's stake is said once, in a few words, inside a bullet**, where it reads as part of the sentence: "Pinpoint sells an ATS and sponsors this episode, and its CEO still says a lot of teams asking for AI need plain automation instead."
 
-**Every bullet stands alone.** Cover everything but one bullet: no title, no who line, no other bullet. Can a recruiter tell who or what it is about?
+**No two entries open alike,** and no device is used twice on a page.
 
-> BAD (Jamie rejected it): "Nobody goes near a candidate for the first two weeks."
-> GOOD (rewrite): "New recruiters at Applied Intuition's graduate academy didn't go near a candidate for their first two weeks."
+### Size
 
-How to pass without sounding like a wire report:
+`docs/SELECT.md` says how many bullets an item gets. A bullet is one or two sentences, up to about 45 words, or about 50 when it is the only one. An entry runs up to about 130 words. Nothing is padded: a bullet the reader would not miss is cut. What else is in an issue goes in a clause, never a bullet of its own, and only when it is a reason to open.
 
-- **Name the subject once in each bullet, in its plainest form**: the full name the first time in the entry, the surname after that, a show or newsletter by the name readers see. "He", "she", "it" or "they" may then point back inside that bullet. A named person is enough: do not say again who they are.
-- **The subject need not be the speaker.** Make it the academy, the finding, the tool or the reader, and the bullets stop reading "X says, X adds, X argues". Role and company sit in the who line, and at most once in the bullets.
-- **Advice to "you"** names what it is about ("a one-way interview", not "it"). The source's own advice needs no "he says". A fact, figure or opinion always carries its owner inside the bullet.
-- **A company, product, body or law** gets two or three plain words from the source when the sentence does not already show what kind of thing it is: "one platform, Flowmingo". A public body (a regulator, a ministry, a court) may be described that briefly even when the source gives only its initials: "the UK data regulator, the ICO". A company or product never is: no description beats a guessed one.
-- **"The show", "the issue", "this episode"** only after the bullet has named it.
-- **Never invent a description to avoid repeating a name.**
-
-> BAD (rewrite): "Applied Intuition's former head of talent once argued with one for about 15 minutes".
-> FIX: "Sheer once argued with a candidate for about 15 minutes over whether a place in Berkeley sells pizza or flatbread."
-
-**Say it so a reader could say it back.** One idea a sentence. Say who did what before you say what it showed, and never squeeze a finding into a link between two abstractions.
-
-> BAD (Jamie: "for me this is gibberish"): "Where recruiters use AI has nothing to do with where it's any good. That's from recruiters' own answers on 396 tasks, says consultancy Veris Insights."
-> GOOD: "Recruiters use AI on tasks it's bad at as readily as tasks it's good at. Veris Insights, a consulting firm, asked recruiters about 396 tasks: do you use AI for this, and how well does AI suit it? It found "no relationship" between the two answers."
-
-**No two entries open alike.** A device that works once ("that's only half the story", "everyone else can skip this one", opening on a question) is used once a page.
+**Over a limit, drop a bullet or a point. Never squeeze a line to fit.** Call C02's bad line was made by shortening a clear one to stay inside a word limit.
 
 ### Bullet 1 by kind
 
 - **Podcast interview:** the guest's problem and what they did about it.
-- **Panel, recap or long show:** the format, and what it announces by name. Then the best part by timecode, never a summary of 100 minutes.
+- **Panel, recap or long show:** what it covers, by name. Then the best part, never a summary of 100 minutes.
 - **Newsletter:** what the lead piece argues or found, and whose it is. If the reader cannot open the issue, the bullets carry the substance.
-- **Report:** what changed, in words, then the figure that proves it, with its market and what it is compared with. For a regular market figure: the figure, which part moved, who it matters to.
+- **Report:** what changed, in words, then the figure that proves it, with its market and what it is compared with.
 - **Launch:** what you can now do.
 - **News and regulation:** who it applies to, then the date and what they would have to do, attributed. Never state the law on our own authority.
 - **Tech episode:** what they tried and what happened, then what a recruiter would do differently.
 
 ### The who line and the meta line
 
-**Who line** (optional): who is talking, and their stake, from the handover's `who` and `interest`. One guest: `Name · Title @ Company`. A panel or hosts only: "Hung Lee and five guests". A stake: "His own product sponsors the issue", "vendor survey". A report's evidence: "Survey with YouGov in eight countries". A launch: who can get it. News: who is saying it ("US law firm"). Never a name found only in captions: say the firm, or "one panellist". Nothing true to say: null.
+Both stay short (call C10).
 
-**Meta line** (optional): the handover's `running_time` and `where_to_start` ("36 min, how he interviews starts at 11:44"). Never a reading time, or the publication's own claim about its length. One case is required: when the link does not open the piece itself, the meta line says so ("Email only, so the link opens his sign-up page").
+**Who line** (optional): who is talking, from the handover's `who`. One guest: `Name · Title @ Company`. A panel or hosts only: "Hung Lee and five guests". A report's evidence: "Survey with YouGov in eight countries". A launch: who can get it. News: who is saying it ("US law firm"). Never a sponsor or a stake: that goes in a bullet. Never a name found only in captions: say the firm, or "one panellist". Nothing true to say: null.
 
-## 3. The opening
+**Meta line** (optional): the handover's `running_time` ("36 min"). Add `where_to_start` only for an episode over 40 minutes ("1 hr 40 min, the AI study starts at 1:25:57"). Never a reading time, or the publication's own claim about its length. One case is required: when the link does not open the piece itself, the meta line says so ("Email only, so the link opens his sign-up page").
 
-"This week in the world of recruiting" is what a recruiter should know even if they open nothing. Write it last, in up to 190 words.
+## 3. The top of the page
 
-- **Lead sentence**, optional: the week's thread, as a question or claim a recruiter would repeat, with no figures, and only when three or more items honestly share it. GOOD (rewrite): "Last digest before Christmas, and one question keeps coming up: could you tell a rejected candidate why you said no?"
-- **Up to three points**, each two or three sentences: a bold first sentence that makes a claim, then what happened and why a recruiter should care or what to do. Each names its item.
+"This week in the world of recruiting" is all some readers read. It is one list: an optional lead sentence, up to five linked points, then an optional AI point. Write it last, in up to 220 words. One list in place of an opening and separate picks is a try from the Version 14 rewrite, until Jamie says it is standing (`docs/PREFERENCES.md`).
+
+- **Lead sentence**, optional: the week's thread, as a question or claim a recruiter would repeat, with no figures, and only when three or more items honestly share it.
+- **Points.** Each links to its item, opens on a bold sentence that makes sense alone, and runs two or three sentences. A point is one of two kinds, and `docs/SELECT.md` chooses them:
+  - **News a recruiter should know even if they open nothing.** The bold sentence is a plain claim the reader can act on. Then what happened and why it matters, with its owner ("Bloomberg Law reports").
+  - **A piece worth their time**: at most one to listen to, one to read and one to try, with no labels. The bold sentence opens on the verb or on the reader's problem ("Listen to...", "Read...", "Can't find good recruiters?"). Then why this one, and for something to listen to, how long it is. Jamie on call C04: he liked "how snappy it is while still covering the same value", and that the other version said who it was for.
 - **AI point**, optional and last, opening "And in the world of AI,". The test: would this still be a story if no recruiter ever used it? A story about a recruiting team is a point above.
 
-> BAD (Version 14 as published, a label and a figure with no reason to care): "**Early careers:** Only 18% of UK jobseekers aged 18 to 24 are confident".
-> GOOD (rewrite): "**UK candidates must be able to challenge an AI's no.** Using AI to rank applicants can count as a decision in itself, says the UK data regulator's final guidance, so "a human makes the final decision" may not cover you."
+Then:
 
+- **News first**, and a date to act on first of all, only if it falls after the Thursday that follows the page's date. The email goes out after Jamie's review.
 - **Choose** what one recruiter would bring up with another this week. A regular market figure only when it has turned, and never a figure the last three editions led on.
-- **A date to act on goes first**, and only if it falls after the Thursday that follows the page's date. The email goes out after Jamie's review.
-- **At most one point ends in advice.**
-- **A figure appears in its entry and at most once more on the page**, so never in both the opening and a pick.
-- **Over 190 words: drop the weakest point.** Never trim every point evenly.
+- **Nothing is told three times.** A point says in its own words what its entry then gives in detail. It never repeats the entry's example or figure word for word, and a figure appears in its entry and at most once more on the page.
+- **Over 220 words: drop the weakest point.** Never squeeze a line to fit.
+
+> GOOD (call C02): "Recruiters use AI on tasks it's bad at as readily as tasks it's good at."
 
 ## 4. The picks
 
-"Standout content from this week": up to three, labelled Listen, Read and Try in that order. `docs/SELECT.md` chooses them.
-
-Each is 25 to 50 words. It says why to open this one and who it is for, and adds something its entry does not say: how it opens, what the host said about it, what you walk away with. Listen says how long the episode is.
-
-> GOOD (rewrite, Listen): "If you can't find good recruiters, grow your own. Eitan Sheer trained five graduates as recruiters, expecting one to stick, and all five are still doing it. The episode's 36 minutes long."
-> BAD (rewrite, Read): "The issue only went out by email, so the best of it is below." A pick must open the piece itself. Choose another or drop the pick.
+There is no separate "Standout content" list in a new edition: what was the Listen, Read and Try picks are now points in the top of the page (section 3), and `picks` is written as an empty list. The page builder still prints picks for an old edition that has them.
 
 ## 5. Numbers
 
 Cite a number as the source gives it. Never convert, recalculate or round it: "more than two thirds (69%)" is 69%, never "two thirds".
 
-- **Say what a number means, then give the number.** GOOD (rewrite): "Young UK jobseekers used to be the hopeful ones, surer than the country as a whole of finding a job within a month. Now only 18% of them are confident".
+- **Two figures in one line must visibly fit together.** If a reader could not explain them back, say in words how they relate, or use one figure. Jamie on call C08, a line with a total down 3,000 and one part of it down 14,000: "I'm not even fully sure what either of them mean". A plain consequence of the source's own figures may be said in words, with no new number: "the smallest firms fell by 14,000 while the total fell by 3,000, so vacancies at other firms rose".
+- **Say what a number means, then give the number.** GOOD: "Young UK jobseekers used to be the hopeful ones, surer than the country as a whole of finding a job within a month. Now only 18% of them are confident".
 - **Name the market** in every bullet, point or pick that carries a market figure: "UK vacancies", "38% of US candidates".
 - **Say whose number it is** when that changes how to read it: a vendor's own data, a survey with no sample size, a working paper.
 - **Use the speaker's own gloss of a statistic**: "no link between", not "a correlation of negative .02".

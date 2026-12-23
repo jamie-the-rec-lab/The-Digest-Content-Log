@@ -19,8 +19,8 @@ yeah, I care about this episode, I should click into it. Or it should be
 practical enough that they can read it and think: that's a framework I can take
 away. I'm leaning towards the first."
 
-So an entry says what the piece is, who is talking and what you would come away
-with. Then, where the source has one, it hands over something to use. The
+So an entry lets a reader see what they would learn and whether it is for
+them. Then, where the source has one, it hands over something to use. The
 digest is a way into good content, not a substitute for it: a piece thinner
 than its entry promised costs more trust than a shorter week.
 
