@@ -9,6 +9,18 @@ Format: date, what changed, why.
 
 ---
 
+## 2026-12-23 (later)
+
+Fixes from two independent reviews of the rewrite (one on Opus, one on Fable), before the first live run.
+
+- `docs/RUN.md`, `CLAUDE.md`: a third save, straight after gathering is collected. Why: nothing was pushed until the pull request was open, so a usage limit before then lost the whole week, fetched transcripts included. A limit stopped the 6 December run.
+- `docs/RUN.md` step 1: the fetch runs in the background. Why: it took 11.5 minutes on 20 December and a foreground command is cut off at 10.
+- `scripts/preflight.py`: opening a run clears the last edition's working files. Why: a stale findings file from last week could close a new blocking finding if one command at step 3 was skipped.
+- `docs/REVIEW.md`, `scripts/run_check.py`, `scripts/judge_lines.py`: in the last round only the fact-checker's or the standards reviewer's wording may go on the page, the editor's own rewrite comes before a reviewer's, and the line judge never undoes a fix to a fact or a standard. Why: the cold reader and the standalone reviewer see no source, and the live Version 14 carried a reviewer's line Jamie had ranked second.
+- `.claude/agents/digest-editor.md`, `scripts/collect_evidence.py`: the editor reads new handovers in full and carried ones as one line each, the newest edition as data, and no featured log. Handovers that can never run are cleared. Why: it was reading about 80,000 tokens it could not use, growing every week.
+- `docs/GATHER.md` and three gather briefs: the library file is the page's own text, fetched with `curl`, never a fetch tool's summary. Why: a quote from a summary would pass every check.
+- `docs/RUN.md`: a helper started as a general agent keeps to its brief's tools; the email figures are read after the report, not before it.
+
 ## 2026-12-23
 
 The writing rules and the review checks were rebuilt from Jamie's own line-by-line calls. Why: a rehearsal of the rewrite produced an accurate page he liked less than the one he had picked, and a line he called gibberish had passed three review rounds.

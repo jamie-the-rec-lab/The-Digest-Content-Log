@@ -15,6 +15,9 @@ One home for the things several scripts need, so they cannot drift apart:
     which, and the verdicts that come back
   * the common findings format every check and reviewer writes
   * the featured log and the run log
+  * the gates: the rules that say an item can never go on a page (outside the
+    window, already featured, older than the newest item featured from its
+    source), shared by the page check and the clearing of handovers
 
 Usage from another script in this folder:
 
@@ -630,6 +633,72 @@ def read_featured_log(root=None):
         rows.append({"date": p[0], "source": p[1], "item_id": p[2],
                      "title": p[3] if len(p) > 3 else ""})
     return rows
+
+
+# ----------------------------------------------------------------- gates ---
+# One home for the rules that say an item can never go on a page, so the check
+# of the page (scripts/page_check.py, codes M5 and M6) and the clearing of
+# handovers (scripts/collect_evidence.py) cannot disagree.
+
+def featured_gates(rows):
+    """What a list of featured-log rows rules out, in the form item_gates()
+    reads: ({featured key: the first row that has it}, {source folder: (the
+    date in the name of the newest library item featured from it, that row)}).
+    The caller chooses the rows. page_check.py gives every row but the
+    edition's own. collect_evidence.py gives only the rows of settled
+    editions, so an edition still waiting for review costs nothing its
+    handover."""
+    featured, newest = {}, {}
+    for r in rows:
+        featured.setdefault(featured_key(r["item_id"]), r)
+        m = re.match(r"([^/]+)/(\d{4}-\d{2}-\d{2})-", r["item_id"])
+        if m and not re.match(r"https?:", r["item_id"]):
+            if m.group(2) > newest.get(m.group(1), ("", None))[0]:
+                newest[m.group(1)] = (m.group(2), r)
+    return featured, newest
+
+
+def item_gates(item_id, date, url, run_date, days, gates):
+    """Every gate an item fails, in the order the page check reports them.
+    `gates` is what featured_gates() returned. Each is a dict with "gate":
+
+      future    dated after the run date
+      window    dated before the window opened ("start" is the day it opened)
+      featured  its id, or its link, is already in the featured log ("row").
+                Keys are matched exactly (featured_key). Nothing is looked for
+                after this one
+      older     a library item older than the newest one featured from the
+                same source ("source", "newest" its date, "row")
+
+    An empty list means nothing here stops the item running."""
+    featured, newest = gates
+    out = []
+    d = parse_date(date)
+    if d and d > run_date:
+        out.append({"gate": "future"})
+    elif d and d < run_date - datetime.timedelta(days=days):
+        out.append({"gate": "window", "start": run_date - datetime.timedelta(days=days)})
+    if not isinstance(item_id, str):
+        return out
+    hit = featured.get(featured_key(item_id)) or \
+        (featured.get(featured_key(url)) if isinstance(url, str) and url else None)
+    if hit:
+        out.append({"gate": "featured", "row": hit})
+        return out
+    m = re.match(r"([^/]+)/", item_id)
+    if m and not re.match(r"https?:", item_id) and d and m.group(1) in newest:
+        last_date, row = newest[m.group(1)]
+        if d.isoformat() < last_date:
+            out.append({"gate": "older", "source": m.group(1), "newest": last_date, "row": row})
+    return out
+
+
+def gate_why(gate):
+    """A failed gate in a few words, as the run report gives it. None for
+    "future": a wrong date can be mended, so it is not a reason an item can
+    never run."""
+    return {"featured": "already featured", "window": "outside the window",
+            "older": f"older than the newest item featured from {gate.get('source')}"}.get(gate.get("gate"))
 
 
 def log_row(source, what, severity="decision", phase="-", resolved=None, date=None, root=None):

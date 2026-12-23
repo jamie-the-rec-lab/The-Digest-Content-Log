@@ -305,8 +305,12 @@ shows that a source has failed six weeks running and not once.
 never be mistaken for this week's, or a failed gathering step hands old
 material to a new edition. Preflight clears last week's working files, and
 `scripts/run_check.py` reads the date written inside each file. The edition and
-its review files are cleared later, only when a new edition is begun, because
-Jamie may still be editing last week's.
+its review files were at first cleared later, only when a new edition was
+begun, because Jamie might still be editing last week's. Since 23 December
+2026 opening a run clears them too: a review found that a findings file left
+from last week could close a new blocking finding if that one later command
+was skipped. An edit to last week's edition copies its data back from
+`digest/published/` (`docs/PUBLISH.md`, section 5).
 
 **A week too thin to send.** An edition with nothing in it cannot pass the
 checks, and the fix loop would have spun for two rounds on a finding nobody

@@ -78,8 +78,8 @@ Never try the same failing thing more than twice. Known faults:
 ## Saving
 
 The cloud machine is wiped when the session ends, so anything not pushed is
-gone. A weekly run saves twice, whatever happened: as soon as the edition is
-recorded, and at the very end. Run state goes to `main` whatever branch the
+gone. A weekly run saves three times, whatever happened: as soon as gathering
+is collected, as soon as the edition is recorded, and at the very end. Run state goes to `main` whatever branch the
 session is on (for run state only, this overrides any instruction to stay on a
 side branch):
 

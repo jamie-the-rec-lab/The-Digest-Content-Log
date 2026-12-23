@@ -599,45 +599,33 @@ class Checker:
         if not self.run_date:
             return
         days = dl.window_days(self.root)
-        start = self.run_date - datetime.timedelta(days=days)
-        featured = {}
-        for r in earlier:
-            featured.setdefault(dl.featured_key(r["item_id"]), r)
-        newest = {}
-        for r in earlier:
-            m = re.match(r"([^/]+)/(\d{4}-\d{2}-\d{2})-", r["item_id"])
-            if m and not re.match(r"https?:", r["item_id"]):
-                if m.group(2) > newest.get(m.group(1), ("", None))[0]:
-                    newest[m.group(1)] = (m.group(2), r)
+        # The rules themselves live in scripts/digestlib.py, shared with the
+        # clearing of handovers in scripts/collect_evidence.py.
+        gates = dl.featured_gates(earlier)
         recent_cut = (self.run_date - datetime.timedelta(days=days)).isoformat()
         recent_titles = [r for r in earlier if r["date"] >= recent_cut]
         for _, _, w, item in dl.iter_items(ed):
-            d = dl.parse_date(item.get("date"))
             title = item["title"] if isinstance(item.get("title"), str) else ""
-            if d:
-                if d > self.run_date:
+            iid = item.get("id")
+            featured = False
+            for g in dl.item_gates(iid, item.get("date"), item.get("url"), self.run_date, days, gates):
+                if g["gate"] == "future":
                     add("M5", "must", f"{w}.date", item["date"], f"dated after the run date ({self.run_date})",
                         fix="check the date; an item cannot be from a day that has not happened")
-                elif d < start:
+                elif g["gate"] == "window":
                     add("M5", "must", f"{w}.date", item["date"],
-                        f"outside the {days // 7} week window ({start} to {self.run_date})", fix="cut the entry")
-            iid = item.get("id")
-            if not isinstance(iid, str):
-                continue
-            hit = featured.get(dl.featured_key(iid)) or \
-                (featured.get(dl.featured_key(item["url"])) if isinstance(item.get("url"), str) and item["url"] else None)
-            if hit:
-                add("M5", "must", f"{w}.id", iid, f"already featured on {hit['date']} (\"{hit['title']}\")",
-                    fix="cut the entry")
-                continue
-            m = re.match(r"([^/]+)/", iid)
-            if m and not re.match(r"https?:", iid) and d and m.group(1) in newest:
-                last_date, row = newest[m.group(1)]
-                if item["date"] < last_date:
+                        f"outside the {days // 7} week window ({g['start']} to {self.run_date})", fix="cut the entry")
+                elif g["gate"] == "featured":
+                    add("M5", "must", f"{w}.id", iid,
+                        f"already featured on {g['row']['date']} (\"{g['row']['title']}\")", fix="cut the entry")
+                    featured = True
+                elif g["gate"] == "older":
                     add("M6", "must", f"{w}.date", item["date"],
-                        f"older than the newest item already featured from {m.group(1)} "
-                        f"({last_date}, \"{row['title']}\", featured {row['date']})",
+                        f"older than the newest item already featured from {g['source']} "
+                        f"({g['newest']}, \"{g['row']['title']}\", featured {g['row']['date']})",
                         fix="cut the entry: a dated series never goes backwards")
+            if not isinstance(iid, str) or featured:
+                continue
             if re.match(r"https?:", iid) and title:
                 n = _title_key(title)
                 for r in recent_titles:

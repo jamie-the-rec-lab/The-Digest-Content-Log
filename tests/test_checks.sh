@@ -414,7 +414,7 @@ check(os.path.exists(os.path.join(SB, "_state/evidence/items/podcast--left-over.
 os.remove(os.path.join(SB, "_state/evidence/items/podcast--left-over.json"))
 EOF
 
-py "preflight (offline): opens the run; clears handovers that were featured or left the window, keeps the rest" <<'EOF'
+py "preflight (offline): opens the run; clears handovers whose item was featured, left the window or is older than the newest one featured from its source, keeps the rest" <<'EOF'
 h = json.load(open(os.path.join(SB, "tests/fixtures/handovers", [f for f in os.listdir(os.path.join(SB, "tests/fixtures/handovers")) if f.startswith("podcast--")][0])))
 def left(name, **change):
     x = dict(h, collected="2026-12-13"); x.update(change)
@@ -423,6 +423,7 @@ left("podcast--carried.json")                                                   
 left("podcast--featured.json", id="Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md", date="2026-12-09")
 left("podcast--too-old.json", id="10x Recruiting/2026-09-30-an-episode-nobody-featured.md", date="2026-09-30")
 left("launch--featured-url.json", kind="launch", id="https://www.ashbyhq.com/product-updates/people-workflows/", date="2026-12-08")
+left("podcast--older.json", id="Recruiting Future/2026-12-07-an-episode-the-show-has-moved-past.md", date="2026-12-07")   # EP 845, of 9 December, was featured on the 13th
 # (review, code S10) a side file an earlier run never merged: its line must reach the index before the file is cleared
 tsv = "library/podcasts/episode_summaries.tsv"
 lines = read(tsv).splitlines()
@@ -435,7 +436,11 @@ check(code == 0 and "GO." in out, out)
 check(taken in read(tsv).splitlines() and "merged 1 index line" in out, "the unmerged side-file line was thrown away\n" + out)
 left_now = sorted(os.path.basename(p) for p in glob.glob(os.path.join(SB, "_state/evidence/items/*.json")))
 check(left_now == ["podcast--carried.json"], f"left after opening: {left_now}\n{out}")
-check("was featured on 2026-12-13" in out and "has left the 8 week window" in out and "1 handover(s) from earlier weeks are kept" in out, out)
+check("(already featured: featured on 2026-12-13)" in out and "(outside the window: dated 2026-09-30, before the 8 week window opened on 2026-10-25)" in out
+      and "(older than the newest item featured from Recruiting Future: dated 2026-12-07;" in out and "1 handover(s) from earlier weeks are kept" in out, out)
+recorded = {os.path.basename(c["file"]): c["why"] for c in load("_state/run.json")["handovers_cleared"]}
+check(recorded == {"podcast--featured.json": "already featured", "launch--featured-url.json": "already featured", "podcast--too-old.json": "outside the window",
+                   "podcast--older.json": "older than the newest item featured from Recruiting Future"}, f"the run record must say what was cleared and why, for the collect to report: {recorded}")
 check(load("_state/run.json")["run_date"] == TODAY and not glob.glob(os.path.join(SB, "_state/evidence/tsv/*")) and read("_state/run-events.jsonl").count("2026-12-13") == 0, "run not opened cleanly")
 save("_state/evidence/items/podcast--this-week.json", {"id": "y"})
 code, out = script("preflight.py", "--offline")
@@ -474,6 +479,75 @@ pf.check_site_clone(os.path.join(WORK, "pf"), {"repo": "jamie-the-rec-lab/therec
 check(len(warns) == 1 and "thereclab-site" in warns[0], warns)
 EOF
 
+py "preflight (review of 23 December): opening a run clears the last edition's working files, so last week's review files can never close a new \"must\"; --check clears nothing; today's recorded edition is kept and the run still opens" <<'EOF'
+import run_check
+root = os.path.join(WORK, "pf-open")
+for d in ("config", "docs", "scripts", ".claude"):
+    shutil.copytree(os.path.join(SB, d), os.path.join(root, d))
+os.makedirs(os.path.join(root, "digest"))
+for f in ("template.html", "template.backup.html", "version.txt", "featured-log.tsv"):
+    shutil.copy(os.path.join(SB, "digest", f), os.path.join(root, "digest", f))
+pf = lambda *args: script("preflight.py", "--offline", "--root", root, *args)
+there = lambda rel: os.path.exists(os.path.join(root, rel))
+def put(rel, data):
+    os.makedirs(os.path.dirname(os.path.join(root, rel)), exist_ok=True)
+    with open(os.path.join(root, rel), "w", encoding="utf-8") as f:
+        f.write(data if isinstance(data, str) else json.dumps(data))
+WORKING = ("_state/edition.json", "_state/edit-notes.md", "_state/page.txt", "_state/public.html")
+STALE = ("_state/review/fact-checker-r2.json", "_state/review/standards-reviewer-r2.json", "_state/review/cold-reader-r2.json", "_state/review/response-r1.json")
+def last_week():
+    """What main carries on a Sunday morning: Version 13's working files, and its pull request not yet settled."""
+    put("_state/run.json", {"run_date": "2026-12-13", "opened_at": "2026-12-13T14:20:00"})
+    put("_state/pending-review.json", {"version": 13, "run_date": "2026-12-13", "pr_number": 57})
+    put("_state/edition.json", {"version": 13, "run_date": "2026-12-13", "sections": []})
+    for rel in WORKING[1:]:
+        put(rel, "last week's")
+    for rel in STALE[:3]:
+        put(rel, {"reviewer": os.path.basename(rel)[:-8], "round": 2, "pass": True, "findings": []})
+    put(STALE[3], {"round": 1, "responses": []})
+def this_week():
+    """Round 1 of the new edition: the fact-checker raises a must and the editor answers 'fixed'. Nobody has checked it again."""
+    put("_state/review/fact-checker-r1.json", {"reviewer": "fact-checker", "round": 1, "pass": False, "findings": [
+        {"id": "FC1", "where": "sections[0].items[0].bullets[0]", "line": "x", "code": "A2", "severity": "must", "problem": "p", "evidence": "e", "fix": "f"}]})
+    put("_state/review/response-r1.json", {"round": 1, "responses": [{"id": "FC1", "action": "fixed", "new": "n", "why": "w"}]})
+    return run_check.review_state(root)["reviewers"]["fact-checker"]["open_must"]
+last_week()
+check(this_week() == [], "the fault as the reviewer reproduced it: last week's fact-checker-r2.json closes this week's FC1")
+last_week()
+code, out = pf("--check")
+check(code == 0 and "GO." in out and all(there(f) for f in WORKING + STALE) and json.load(open(os.path.join(root, "_state/run.json")))["run_date"] == "2026-12-13"
+      and "working files" not in out, "--check must clear nothing and open nothing\n" + out)
+code, out = pf()
+check(code == 0 and "GO." in out and json.load(open(os.path.join(root, "_state/run.json")))["run_date"] == TODAY, out)
+check(not [f for f in WORKING + STALE if there(f)] and os.listdir(os.path.join(root, "_state/review")) == [], f"left after opening the run: {[f for f in WORKING + STALE if there(f)]}\n{out}")
+lines = [l for l in out.splitlines() if "working files" in l]
+check(len(lines) == 1 and lines[0].strip() == "cleared the last edition's working files: _state/review/, _state/edition.json, _state/edit-notes.md, _state/page.txt, _state/public.html. _state/review/ is ready",
+      f"it says what it cleared, in one line: {lines}")
+check(this_week() == ["FC1"], "with last week's files gone, this week's must is open until the fact-checker reads the fix")
+# a second call the same day leaves this week's work alone
+put("_state/edition.json", {"version": 14, "run_date": TODAY, "sections": []})
+code, out = pf()
+check(code == 0 and there("_state/edition.json") and there("_state/review/fact-checker-r1.json") and "working files" not in out,
+      "a second call the same day must leave this week's edition and review files alone\n" + out)
+# --new-edition still works at step 3, finds nothing left to do, and on its own still clears
+os.remove(os.path.join(root, "_state/edition.json")); shutil.rmtree(os.path.join(root, "_state/review")); os.makedirs(os.path.join(root, "_state/review"))
+code, out = pf("--new-edition")
+check(code == 0 and "Cleared for a new edition: nothing was there. _state/review/ is ready." in out, out)
+last_week()
+code, out = pf("--new-edition")
+check(code == 0 and not [f for f in WORKING + STALE if there(f)] and "Cleared for a new edition: _state/review/, _state/edition.json" in out, "--new-edition on its own still clears\n" + out)
+# today's edition is recorded: its working files are kept, as --new-edition keeps them, and the run opens all the same
+last_week()
+put("_state/edition.json", {"version": 14, "run_date": TODAY, "sections": []})
+put("_state/pending-review.json", {"version": 14, "run_date": TODAY, "pr_number": 58})
+code, out = pf("--new-edition")
+check(code == 1 and "Not cleared: Version 14 was recorded today" in out and all(there(f) for f in WORKING + STALE), out)
+code, out = pf()
+lines = [l for l in out.splitlines() if "working files" in l]
+check(code == 0 and "GO." in out and all(there(f) for f in WORKING + STALE) and json.load(open(os.path.join(root, "_state/run.json")))["run_date"] == TODAY, "the refusal must not stop the run opening\n" + out)
+check(len(lines) == 1 and "kept the edition's working files" in lines[0] and "Version 14 was recorded today" in lines[0], f"it says what it kept: {lines}")
+EOF
+
 py "dates (review, walkthrough minor 16): a run that crosses midnight keeps its date; preflight itself always takes the clock's" <<'EOF'
 import datetime, digestlib as dl
 os.environ.pop("DIGEST_TODAY", None)
@@ -500,10 +574,26 @@ py "carry-over: the items of an edition still waiting for review keep their hand
 import collect_evidence as ce, digestlib as dl
 day = dl.parse_date(TODAY)
 h = {"id": "Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md", "date": "2026-12-09", "collected": "2026-12-13"}
-check(ce.leftover_reason(h, day, 56, ce.settled_featured(SB, day)) == "its item was featured on 2026-12-13", "settled edition")
+older = {"id": "Recruiting Future/2026-12-07-an-episode-the-show-has-moved-past.md", "date": "2026-12-07", "collected": "2026-12-13"}
+check(ce.leftover_reason(h, day, 56, ce.settled_featured(SB, day)) == ("already featured", "featured on 2026-12-13"), "settled edition")
+why = ce.leftover_reason(older, day, 56, ce.settled_featured(SB, day))
+check(why and why[0] == "older than the newest item featured from Recruiting Future" and "2026-12-09" in why[1] and "featured on 2026-12-13" in why[1], why)
 save("_state/pending-review.json", {"version": 13, "run_date": "2026-12-13", "pr_number": 57})
 check(ce.leftover_reason(h, day, 56, ce.settled_featured(SB, day)) is None, "an edition still waiting must not cost its items their handovers")
+check(ce.leftover_reason(older, day, 56, ce.settled_featured(SB, day)) is None, "nor the older items of its sources: if it is closed unmerged they can run again")
 os.remove(os.path.join(SB, "_state/pending-review.json"))
+# one rule in one place: the page check blocks exactly what the collect clears (M5 for the first two, M6 for the third)
+import page_check
+ed = load("tests/fixtures/edition-v14.json")
+entry = ed["sections"][0]["items"][0]
+def page_says(**change):
+    e = copy.deepcopy(ed); e["sections"][0]["items"][0].update(change)
+    return sorted({f["code"] for f in page_check.check_edition(e, SB)[0] if f["where"].startswith("sections[0].items[0].") and f["severity"] == "must" and f["code"] in ("M5", "M6")})
+for change, code, why in ((dict(id=h["id"], date=h["date"]), "M5", "already featured"), (dict(date="2026-09-30"), "M5", "outside the window"),
+                          (dict(id=older["id"], date=older["date"]), "M6", "older than the newest item featured from Recruiting Future")):
+    got = ce.leftover_reason(dict({"id": entry["id"], "date": entry["date"], "url": entry["url"]}, **change), day, 56, ce.settled_featured(SB, day))
+    check(code in page_says(**change) and got and got[0] == why, f"{why}: the page check says {page_says(**change)}, the collect says {got}")
+check(page_says() == [] and ce.leftover_reason({"id": entry["id"], "date": entry["date"], "url": entry["url"]}, day, 56, ce.settled_featured(SB, day)) is None, "an item that can run passes both")
 EOF
 
 py "run_check --pre: fails on a fresh copy where nothing has run (it does not trust file dates)" <<'EOF'
@@ -634,7 +724,18 @@ carried = [x for x in r["handovers"] if x["carried"]]
 check(len(carried) == 1 and carried[0]["kind"] == "report" and carried[0]["first_collected"] == "2026-12-13", carried)
 c = load(carried[0]["file"])
 check(c["carried"] is True and c["collected"] == TODAY and c["first_collected"] == "2026-12-13", "carried handover not restamped")
-check([x["id"] for x in r["cleared_handovers"]] == ["REC/2026-12-07-report-on-jobs-december-2026.md"] and not os.path.exists(os.path.join(SB, "_state/evidence/items/report--left-over-featured.json")), r["cleared_handovers"])
+cleared = {os.path.basename(x["file"]): x["why"] for x in r["handovers_cleared"]}
+check(cleared.get("report--left-over-featured.json") == "already featured" and r["handovers_cleared"][-1]["id"] == "REC/2026-12-07-report-on-jobs-december-2026.md"
+      and not os.path.exists(os.path.join(SB, "_state/evidence/items/report--left-over-featured.json")), r["handovers_cleared"])
+check(len(cleared) == 5 and cleared.get("podcast--older.json") == "older than the newest item featured from Recruiting Future" and cleared.get("podcast--too-old.json") == "outside the window",
+      f"the run report lists what preflight cleared when it opened the run as well as what this collect cleared: {cleared}")
+check(r["cleared_handovers"] == r["handovers_cleared"], "the older key holds the same list")
+check(sorted(x["kind"] for x in r["handovers_new"]) == ["newsletter", "podcast", "tech"] and all(set(x) == {"file", "id", "kind", "source", "title", "date"} for x in r["handovers_new"]), r["handovers_new"])
+check([x["kind"] for x in r["handovers_carried"]] == ["report"] and set(r["handovers_carried"][0]) == {"file", "id", "kind", "source", "title", "date", "send_to_a_friend", "why", "dropped_before"}
+      and r["handovers_carried"][0]["why"] == c["why"] and r["handovers_carried"][0]["send_to_a_friend"] == c["send_to_a_friend"], r["handovers_carried"])
+check(r["handovers_carried"][0]["dropped_before"] is None and r["handovers_dropped_from"] is None and not glob.glob(os.path.join(SB, "digest/published/*.json")),
+      "Version 13 and earlier have no data file, so there is no drop reason to give")
+check(r["handovers_set_aside"] == [] and "New handovers: 3," in out and "Carried handovers: 1," in out and "Cleared handovers: 5," in out, out)
 n = r["collections"]
 check(n["podcasts"]["10x Recruiting"] == 1 and n["tech"]["AI For Humans"] == 1 and n["tech"]["Lenny's Podcast"] == 0, n)
 check(sum(n["newsletters"].values()) == 4 and sum(n["reports"].values()) == 3 and sum(n["news"].values()) == 3, n)
@@ -729,6 +830,76 @@ os.remove(os.path.join(SB, ep)); os.remove(os.path.join(SB, "_state/evidence/ite
 save("_state/fetch-summary.json", keep)
 code, out = script("collect_evidence.py", "--no-index")
 check(code == 0 and len(load("_state/run-report.json")["handovers"]) == 4, out)
+EOF
+
+py "collect_evidence (review of 23 December): the editor is told which handovers are new and which are carried, with last time's drop reason; one that can never run is cleared with the reason, and nothing eligible is ever removed" <<'EOF'
+keep = {f: read(f) for f in ("_state/run-report.json", "_state/RUN_LOG.tsv", "digest/featured-log.tsv")}
+items = os.path.join(SB, "_state/evidence/items"); shutil.copytree(items, os.path.join(WORK, "items-lists"))
+before = sorted(os.listdir(items))
+collect = lambda: script("collect_evidence.py", "--no-index")
+names = lambda rows: sorted(os.path.basename(x["file"]) for x in rows)
+report = glob.glob(os.path.join(items, "report--*.json"))[0]             # the Indeed report, read on 13 December and not used
+podcast = glob.glob(os.path.join(items, "podcast--*.json"))[0]           # 10x Recruiting, 17 December, written this run
+carried, fresh = json.load(open(report)), json.load(open(podcast))
+check(carried["carried"] is True and fresh["carried"] is False, "the sandbox is not as this test expects")
+# carried from last week, and older than EP 845 (9 December), which a settled edition featured on the 13th: it can never run
+save("_state/evidence/items/podcast--zz-older.json", dict(carried, kind="podcast", source="Recruiting Future", title="An Episode The Show Has Moved Past",
+     id="Recruiting Future/2026-12-07-an-episode-the-show-has-moved-past.md", date="2026-12-07", collected="2026-12-13", first_collected="2026-12-13"))
+# what the editor said when it left the report out of the last edition, and a data file recorded in this run, which is not "last time"
+save("digest/published/2026-12-14-v13.json", {"version": 13, "run_date": "2026-12-13", "sections": [], "dropped": [
+    {"id": carried["id"], "title": carried["title"], "why": "Held over: two  UK labour market reports already ran this week."},
+    {"id": "Some Show/2026-12-01-not-a-handover.md", "title": "x", "why": "y"}]})
+save("digest/published/2026-12-21-v14.json", {"version": 14, "run_date": TODAY, "sections": [], "dropped": [{"id": carried["id"], "title": carried["title"], "why": "This week's reason."}]})
+code, out = collect()
+r = load("_state/run-report.json")
+check(code == 0 and not r["refused_handovers"], out)
+gone = [x for x in r["handovers_cleared"] if os.path.basename(x["file"]) == "podcast--zz-older.json"]
+check(len(gone) == 1 and gone[0]["why"] == "older than the newest item featured from Recruiting Future" and "2026-12-09" in gone[0]["detail"] and "featured on 2026-12-13" in gone[0]["detail"]
+      and gone[0]["id"] == "Recruiting Future/2026-12-07-an-episode-the-show-has-moved-past.md" and not os.path.exists(os.path.join(items, "podcast--zz-older.json")), r["handovers_cleared"])
+check(all(set(x) == {"file", "id", "kind", "source", "title", "date", "why", "detail"} for x in r["handovers_cleared"]) and r["cleared_handovers"] == r["handovers_cleared"], r["handovers_cleared"])
+check(names(r["handovers_carried"]) == [os.path.basename(report)] and r["handovers_carried"][0]["dropped_before"] == "Held over: two UK labour market reports already ran this week."
+      and r["handovers_dropped_from"] == "digest/published/2026-12-14-v13.json", f"the carried handover comes with what the editor said last time: {r['handovers_carried']} from {r['handovers_dropped_from']}")
+check(os.path.basename(podcast) in names(r["handovers_new"]) and len(r["handovers_new"]) == 3 and not [x for x in r["handovers_new"] if x["file"] in {y["file"] for y in r["handovers_carried"]}], r["handovers_new"])
+check(sorted(os.listdir(items)) == before and len(r["handovers"]) == 4 and names(r["handovers_new"] + r["handovers_carried"]) == before, f"nothing eligible may be removed: {sorted(os.listdir(items))}")
+for line in ("New handovers: 3, written this run (handovers_new in the run report).", "Carried handovers: 1, from earlier weeks and still able to run (handovers_carried); the editor left 1 of them out last time.",
+             "Cleared handovers: 6, deleted because the item can never run (handovers_cleared): 3 already featured, 2 older than the newest item featured from the same source, 1 outside the window."):
+    check(line in out, f"missing '{line}' in:\n{out}")
+check(len([l for l in out.splitlines() if re.match(r"\s+(New|Carried|Cleared) handovers: \d+,", l)]) == 3, "one line for each of the three counts\n" + out)
+# a second collect the same day finds the file already gone, and must still report the clearing
+code, out = collect()
+r2 = load("_state/run-report.json")
+check(code == 0 and r2["handovers_cleared"] == r["handovers_cleared"] and r2["handovers_carried"] == r["handovers_carried"] and r2["handovers_new"] == r["handovers_new"], "a second collect must not forget what the first cleared\n" + out)
+# with no data file from before this run, as for Version 13 and earlier, there is no reason to give
+os.remove(os.path.join(SB, "digest/published/2026-12-14-v13.json"))
+code, out = collect()
+r = load("_state/run-report.json")
+check(r["handovers_carried"][0]["dropped_before"] is None and r["handovers_dropped_from"] is None and "left 1 of them out" not in out, f"an edition recorded in this run is not last time's: {r['handovers_carried']}")
+os.remove(os.path.join(SB, "digest/published/2026-12-21-v14.json"))
+r = (collect(), load("_state/run-report.json"))[1]
+check(r["handovers_carried"][0]["dropped_before"] is None and r["handovers_dropped_from"] is None, r["handovers_carried"])
+# a handover written in this run for an item that can never run is not deleted today (its episode would go back to a reader) and is not given to the editor
+write("digest/featured-log.tsv", keep["digest/featured-log.tsv"].rstrip("\n") + "\n2026-12-13\t10x Recruiting\t10x Recruiting/2026-12-18-a-newer-episode.md\tA Newer Episode\n")
+code, out = collect()
+r = load("_state/run-report.json")
+aside = {os.path.basename(x["file"]): x["why"] for x in r["handovers_set_aside"]}
+check(code == 0 and aside == {os.path.basename(podcast): "older than the newest item featured from 10x Recruiting"} and os.path.exists(podcast)
+      and os.path.basename(podcast) not in names(r["handovers_new"]) and len(r["handovers_new"]) == 2 and len(r["handovers"]) == 4 and "Set aside: 1 kept on file but not for the editor" in out, out)
+# an edition still waiting for review costs nothing its handover: the rows of the 13th are not settled
+write("digest/featured-log.tsv", keep["digest/featured-log.tsv"])
+save("_state/evidence/items/podcast--zz-older.json", dict(carried, kind="podcast", source="Recruiting Future", title="An Episode The Show Has Moved Past",
+     id="Recruiting Future/2026-12-07-an-episode-the-show-has-moved-past.md", date="2026-12-07", collected="2026-12-13", first_collected="2026-12-13"))
+save("_state/pending-review.json", {"version": 13, "run_date": "2026-12-13", "pr_number": 57})
+code, out = collect()
+os.remove(os.path.join(SB, "_state/pending-review.json"))
+r = load("_state/run-report.json")
+check(not [x for x in r["handovers_cleared"] if os.path.basename(x["file"]) == "podcast--zz-older.json"] and os.path.exists(os.path.join(SB, "_state/evidence/rejected/podcast--zz-older.json")),
+      "while Version 13 waits, the older items of its sources are not cleared (this one is then checked like any other, and rejected for its made-up source file)\n" + out)
+shutil.rmtree(os.path.join(SB, "_state/evidence/rejected"))
+shutil.rmtree(items); shutil.copytree(os.path.join(WORK, "items-lists"), items)
+for f, text in keep.items():
+    write(f, text)
+code, out = collect()
+check(code == 0 and len(load("_state/run-report.json")["handovers"]) == 4 and not load("_state/run-report.json")["refused_handovers"], out)
 EOF
 
 py "collect_evidence: side files are merged without duplicating a path, and a second run changes nothing" <<'EOF'
@@ -1258,6 +1429,66 @@ code, out = pre()
 check(code == 0, out)
 EOF
 
+py "run_check --pre (review of 23 December): in the last round only a reviewer who has read the sources may supply the line: a cold reader's or a standalone reviewer's own wording stays open until it is cut, or the line judge settles an R7" <<'EOF'
+rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-sources"); shutil.copytree(rdir, kept)
+place = "sections[0].items[0].bullets[1]"
+entry = load("_state/edition.json")["sections"][0]["items"][0]
+on_page = entry["bullets"][1]
+F = lambda i, code: {"id": i, "where": place, "line": on_page, "code": code, "severity": "must", "problem": "p", "evidence": "e", "fix": on_page}
+R = lambda name, rnd, findings: save(f"_state/review/{name}-r{rnd}.json", {"reviewer": name, "round": rnd, "pass": not findings, "withdrawn": [], "findings": findings})
+answer = lambda rnd, i, action="fixed": save(f"_state/review/response-r{rnd}.json", {"round": rnd, "responses": [{"id": i, "action": action, "new": on_page if action == "fixed" else "", "why": "w"}]})
+pre = lambda: script("run_check.py", "--pre")
+UNSOURCED = "(answered \"fixed\" with the reviewer's own line, but the reviewer who wrote this line has not seen the sources: cut it)"
+still_open = lambda out: out.split("[must still open]")[-1] if "[must still open]" in out else ""
+# the line the second fix changed, so a cold reader's last-round "must" on it blocks
+save("_state/review/changed-r2.json", [{"where": place, "old": "The line before the second fix.", "new": on_page, "role": "bullet", "item": entry["id"]}])
+check(pre()[0] == 0, "clean before any last-round finding")
+# the two reviewers who read the sources: their own line, word for word and on the page, closes the finding
+for name, i, code_ in (("fact-checker", "FC201", "A2"), ("standards-reviewer", "ST201", "E10")):
+    R(name, 3, [F(i, code_)]); answer(3, i)
+    code, out = pre()
+    check(code == 0 and "must still open" not in out, f"{name}: it has read the sources, so its line may go on the page\n" + out)
+    R(name, 3, [])
+# the standalone reviewer has seen only shuffled lines
+R("standalone-reviewer", 3, [F("SA201", "S1")]); answer(3, "SA201")
+code, out = pre()
+check(code == 1 and "SA201 " + UNSOURCED in still_open(out), "a standalone reviewer's own wording must not be printed unchecked\n" + out)
+answer(3, "SA201", "cut")
+code, out = pre()
+check(code == 0, "cut: closed\n" + out)
+R("standalone-reviewer", 3, [])
+# the cold reader has seen only the page
+R("cold-reader", 3, [F("CR201", "R1")]); answer(3, "CR201")
+code, out = pre()
+check(code == 1 and "CR201 " + UNSOURCED in still_open(out), "a cold reader's own wording must not be printed unchecked\n" + out)
+answer(3, "CR201", "cut")
+code, out = pre()
+check(code == 0, "cut: closed\n" + out)
+# its R7: the same, unless the line judge put the old line back and it is still there
+R("cold-reader", 3, [F("CR201", "R7")]); answer(3, "CR201")
+code, out = pre()
+check(code == 1 and "CR201 " + UNSOURCED in still_open(out), "an R7 answered with the cold reader's own line is open like any other\n" + out)
+save("_state/review/restored-r3.json", {"round": 3, "restored": [{"pair": "P01", "where": place, "text": on_page, "why": "plainer", "closes": ["CR201"]}], "kept": 0, "blocked_by_must": [], "skipped": []})
+code, out = pre()
+check(code == 0 and "[settled by the line judge]" in out and "CR201" in out and "must still open" not in out, "the line judge's \"closes\" settles an R7, as in any round\n" + out)
+os.remove(os.path.join(rdir, "restored-r3.json"))
+# the existing rule stands: on a line the second fix did not change, a late cold-reader "must" is downgraded
+save("_state/review/changed-r2.json", [])
+code, out = pre()
+check(code == 0 and "late cold-reader finding, not blocking" in out and "CR201" in out, "two earlier cold readers passed the line: a warning, not a stop\n" + out)
+# before the last round nothing changes: the reviewer comes back, and a finding it does not list again is closed
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+R("standalone-reviewer", 2, [F("SA101", "S1")]); answer(2, "SA101")
+code, out = pre()
+check(code == 1 and "SA101 " + UNSOURCED in still_open(out), "until the standalone reviewer has been back, its own wording is unchecked in any round\n" + out)
+R("standalone-reviewer", 3, [])
+code, out = pre()
+check(code == 0, "the standalone reviewer read the changed lines again in round 3 and did not list it: closed\n" + out)
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+code, out = pre()
+check(code == 0, out)
+EOF
+
 py "run_check --pre (decision 14): no fact-check, nothing proposed; another review that did not happen is logged, the edition goes on, and the report says which" <<'EOF'
 rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-14"); shutil.copytree(rdir, kept)
 keep_log = read("_state/RUN_LOG.tsv")
@@ -1702,7 +1933,7 @@ exec(open(os.path.join(WORK, "judge_case.py")).read())
 import digestlib as dl
 c = judge_case("blind")
 r = c["prepare"]()
-check(r.returncode == 0 and r.stdout.count("\n") == 1 and "8 pair(s)" in r.stdout and "pairs-r1.txt" in r.stdout and "2 answered a \"must\"" in r.stdout, r.stdout + r.stderr)
+check(r.returncode == 0 and r.stdout.count("\n") == 1 and "8 pair(s)" in r.stdout and "pairs-r1.txt" in r.stdout and "3 protected (the new line stays whatever the verdict), 5 the judge may put back" in r.stdout, r.stdout + r.stderr)
 text, key = open(c["pairs"], encoding="utf-8").read(), json.load(open(c["key"], encoding="utf-8"))
 blocks = re.findall(r"\[(P\d\d)\]\nA: (.+)\nB: (.+)\n\n", text)
 check("".join(f"[{p}]\nA: {a}\nB: {b}\n\n" for p, a, b in blocks) == text, "the pairs file holds blocks of an id, A, B and a blank line, and nothing else")
@@ -1723,7 +1954,7 @@ r2 = c["prepare"]()
 check(r2.stdout == r.stdout and open(c["pairs"], encoding="utf-8").read() == text and json.load(open(c["key"], encoding="utf-8")) == key, "a rerun must write the same files")
 EOF
 
-py "judge_lines: which pairs answered a \"must\": by place, by the editor's answer, by the entry's title, and by a script check run again on the page before the fix; a cold reader's R7 alone is not one" <<'EOF'
+py "judge_lines: which pairs are protected: by place, by the editor's answer, by the entry's title, and by a script check run again on the page before the fix; a cold reader's R7 alone protects nothing" <<'EOF'
 exec(open(os.path.join(WORK, "judge_case.py")).read())
 c = judge_case("links")
 r = c["prepare"]()
@@ -1736,9 +1967,12 @@ check(all(row["closes"] == [] for p, row in key["pairs"].items() if p not in ("P
       "an R7 that names its line stays on that line, and no other pair closes anything")
 check(got["P08"][0] is True and "M1" in [f["code"] for f in key["pairs"]["P08"]["findings"]], f"the quote check's must on the page before the fix: {key['pairs']['P08']['findings']}")
 check("quote_check was run again on edition-r1.json" in r.stderr and any("quote_check was run again" in n for n in key["notes"]), r.stderr)
-check(not got["P04"][0] and [f["id"] for f in key["pairs"]["P04"]["findings"] if f["id"] == "ST1"] == ["ST1"], f"a should is linked and does not make a must: {key['pairs']['P04']}")
-check(not got["P02"][0] and "SA1" in [f["id"] for f in key["pairs"]["P02"]["findings"]], f"opening.points[1].text is the point opening.points[1]: {key['pairs']['P02']['findings']}")
+check(got["P04"][0] is True and key["pairs"]["P04"]["protected_by"] == ["ST1"] and got["P04"][1] == [], f"a \"should\" from the standards reviewer protects the pair like a must: {key['pairs']['P04']}")
+check(not got["P02"][0] and key["pairs"]["P02"]["protected_by"] == [] and "SA1" in [f["id"] for f in key["pairs"]["P02"]["findings"]],
+      f"opening.points[1].text is the point opening.points[1], and a \"should\" from the standalone reviewer is linked and protects nothing: {key['pairs']['P02']}")
 check(key["pairs"]["P01"]["must"] is False and key["pairs"]["P01"]["findings"] == [] and key["pairs"]["P03"]["must"] is False, f"a pair linked to nothing is must: false: {key['pairs']['P01']} {key['pairs']['P03']}")
+check(all(row["must"] == bool(row["protected_by"]) for row in key["pairs"].values()) and key["pairs"]["P05"]["protected_by"] == ["FC1"] and key["pairs"]["P07"]["protected_by"] == [],
+      f"\"must\" is true exactly when \"protected_by\" names a finding, and an R7 is never one: {[(p, row['must'], row['protected_by']) for p, row in key['pairs'].items()]}")
 check(key["pairs"]["P06"].get("old_where") == "sections[0].items[2].bullets[1]", f"the reworded bullet sat one place lower before the cut: {key['pairs']['P06']}")
 # the script files as they stood in round 1 are used as they are, when they are still there
 c["dump"](os.path.join(c["review"], "scripts-quotes.json"), {"reviewer": "scripts-quotes", "round": 1, "pass": False, "findings": [
@@ -1758,31 +1992,32 @@ c["findings"]("cold-reader"); c["findings"]("standards-reviewer", ("ST9", "secti
 check(P07()["must"] is True and P07()["closes"] == [], f"R7 from another reviewer is still a must: {P07()}")
 EOF
 
-py "judge_lines --apply: a line changed for a \"must\" is never put back, one changed for a \"should\" or for nothing is; \"same\" and \"the new line is clearer\" change nothing; the check scripts still read the edition" <<'EOF'
+py "judge_lines --apply: a protected line is never put back (a \"must\", or any finding from the fact-checker, the standards reviewer or a script); one changed for a standalone \"should\", a cold reader's R7 or nothing is; \"same\" and \"the new line is clearer\" change nothing; the check scripts still read the edition" <<'EOF'
 exec(open(os.path.join(WORK, "judge_case.py")).read())
 import digestlib as dl
 c = judge_case("apply"); c["prepare"]()
 key = c["verdicts"]("old", P03="new", P06="same")
 r = c["apply"]()
-check(r.returncode == 0 and "4 old line(s) put back" in r.stdout and "4 new line(s) kept" in r.stdout and "2 where the old line was clearer" in r.stdout and "(settles CR1)" in r.stdout, r.stdout + r.stderr)
+check(r.returncode == 0 and "3 old line(s) put back" in r.stdout and "5 new line(s) kept" in r.stdout and "3 where the old line was clearer but the pair is protected" in r.stdout and "(settles CR1)" in r.stdout
+      and re.search(r"protected\s+P04\s+sections\[0\]\.items\[0\]\.bullets\[0\]\s+\(by ST1\)", r.stdout), r.stdout + r.stderr)
 now, old, new, it = json.load(open(c["edition"], encoding="utf-8")), c["old"], c["new"], c["it"]
 res = json.load(open(c["restored"], encoding="utf-8"))
-check([x["pair"] for x in res["restored"]] == ["P01", "P02", "P04", "P07"] and res["kept"] == 4 and res["blocked_by_must"] == ["P05", "P08"] and res["skipped"] == [] and res["round"] == 1, res)
-check({x["pair"]: x["closes"] for x in res["restored"]} == {"P01": [], "P02": [], "P04": [], "P07": ["CR1"]}, f"the restored line the cold reader's R7 was on closes it: {res['restored']}")
+check([x["pair"] for x in res["restored"]] == ["P01", "P02", "P07"] and res["kept"] == 5 and res["blocked_by_must"] == ["P04", "P05", "P08"] and res["skipped"] == [] and res["round"] == 1, res)
+check({x["pair"]: x["closes"] for x in res["restored"]} == {"P01": [], "P02": [], "P07": ["CR1"]}, f"the restored line the cold reader's R7 was on closes it: {res['restored']}")
 check(all(set(x) == {"pair", "where", "text", "why", "closes"} and x["where"] == PLACES[x["pair"]] and x["text"] == key[x["pair"]]["old"] and x["why"] == "why " + x["pair"] for x in res["restored"]), res["restored"])
 check(now["opening"]["points"][1] == old["opening"]["points"][1], f"the point comes back as its own lead, text and item: {now['opening']['points'][1]}")
-check(it(now, 0, 0)["bullets"][0] == it(old, 0, 0)["bullets"][0] and now["opening"]["lead"] == old["opening"]["lead"], "the line changed for a should, and the one changed for nothing, go back")
-for p in ("P05", "P08"):
-    check(dl.line_at(now, PLACES[p]) == dl.line_at(new, PLACES[p]) != key[p]["old"], f"{p} answered a must: the new line stays although the judge preferred the old one")
+check(now["opening"]["lead"] == old["opening"]["lead"], "the line changed for nothing goes back, and so did the point changed for the standalone reviewer's should")
+for p in ("P04", "P05", "P08"):
+    check(dl.line_at(now, PLACES[p]) == dl.line_at(new, PLACES[p]) != key[p]["old"], f"{p} is protected: the new line stays although the judge preferred the old one")
 check(it(now, 0, 3)["bullets"][2] == it(old, 0, 3)["bullets"][2], "the line changed for the cold reader's R7 alone goes back when the judge finds it clearer")
 check(it(now, 0, 0)["bullets"][1] == it(new, 0, 0)["bullets"][1], "the line with an R7 and the fact-checker's must on it is never put back")
 check(now["picks"][0] == new["picks"][0] and it(now, 0, 2)["bullets"] == it(new, 0, 2)["bullets"], "the new line is clearer, or the two are the same: nothing changes")
 check(now["picks"][1] == new["picks"][1] and it(now, 0, 4)["title"] == it(new, 0, 4)["title"] and it(now, 0, 1)["who"] == it(new, 0, 1)["who"] and it(now, 0, 0)["meta"] == it(new, 0, 0)["meta"],
       "nothing that was not a pair is touched")
 expected = copy.deepcopy(new)
-expected["opening"]["points"][1] = old["opening"]["points"][1]; it(expected, 0, 0)["bullets"][0] = it(old, 0, 0)["bullets"][0]; expected["opening"]["lead"] = old["opening"]["lead"]
+expected["opening"]["points"][1] = old["opening"]["points"][1]; expected["opening"]["lead"] = old["opening"]["lead"]
 it(expected, 0, 3)["bullets"][2] = it(old, 0, 3)["bullets"][2]
-check(now == expected, "the edition differs from the saved one in exactly the four lines put back")
+check(now == expected, "the edition differs from the saved one in exactly the three lines put back")
 for name in ("quote_check.py", "page_check.py"):
     out_file = os.path.join(c["dir"], name + ".json")
     code, out = script(name, c["edition"], "--out", out_file)
@@ -1804,6 +2039,54 @@ check(r.returncode == 0 and res["restored"] == [] and res["kept"] == 8 and res["
       f"the new line is clearer: the editor's rewrite stands and the R7 is left to the next cold reader: {res}")
 EOF
 
+py "judge_lines (review of 23 December): the judge never undoes a fix to a fact or a standard: a fact-checker's \"should\", a standards \"should\" and a script's finding each protect their pair; a standalone or cold-reader \"should\" does not; a standalone \"must\" does" <<'EOF'
+exec(open(os.path.join(WORK, "judge_case.py")).read())
+import digestlib as dl
+c = judge_case("protect")
+old, new, it = c["old"], c["new"], c["it"]
+# the fact-checker grades a real inaccuracy in the lead "should"; the page check has a hint on the pick; the cold reader has a "should" on the bullet under the cut one
+c["findings"]("fact-checker", ("FC1", "sections[0].items[0].bullets[1]", "A8", "must", it(old, 0, 0)["bullets"][1]), ("FC2", "opening.lead", "A12", "should", ""))
+c["findings"]("cold-reader", ("CR1", it(old, 0, 3)["title"], "R7", "must", it(old, 0, 3)["bullets"][2]), ("CR2", it(old, 0, 0)["title"], "R7", "must", it(old, 0, 0)["bullets"][1]),
+              ("CR3", it(old, 0, 2)["title"], "R2", "should", it(old, 0, 2)["bullets"][1]))
+c["dump"](os.path.join(c["review"], "scripts-page.json"), {"reviewer": "scripts-page", "round": 1, "pass": True, "findings": [
+    {"id": "P1", "where": "picks[0].why", "line": "", "code": "E4", "severity": "should", "problem": "p", "evidence": "", "fix": "f"}]})
+r = c["prepare"]()
+key = json.load(open(c["key"], encoding="utf-8"))["pairs"]
+got = {p: (row["must"], row["protected_by"]) for p, row in key.items()}
+check(r.returncode == 0 and "5 protected (the new line stays whatever the verdict), 3 the judge may put back" in r.stdout, r.stdout + r.stderr)
+check(got["P01"] == (True, ["FC2"]), f"a fact-checker's \"should\": {key['P01']}")
+check(got["P04"] == (True, ["ST1"]), f"a standards reviewer's \"should\": {key['P04']}")
+check(got["P03"] == (True, ["P1"]) and [f["from"] for f in key["P03"]["findings"]] == ["scripts-page.json"], f"a script's finding, a \"should\" at that: {key['P03']}")
+check(got["P08"][0] is True and any(f["code"] == "M1" and f["from"].startswith("scripts-quotes.json") for f in key["P08"]["findings"]), f"the quote check, run again on the page before the fix: {key['P08']}")
+check(got["P02"] == (False, []) and [f["id"] for f in key["P02"]["findings"]] == ["SA1"], f"linked only to a standalone \"should\": {key['P02']}")
+check(got["P06"] == (False, []) and [(f["id"], f["severity"]) for f in key["P06"]["findings"]] == [("CR3", "should")], f"linked only to a cold reader's \"should\": {key['P06']}")
+check(got["P07"] == (False, []) and key["P07"]["closes"] == ["CR1"], f"linked only to a cold reader's R7, as before: {key['P07']}")
+c["verdicts"]("old")                                  # the judge finds every old line clearer
+r = c["apply"]()
+now, res = json.load(open(c["edition"], encoding="utf-8")), json.load(open(c["restored"], encoding="utf-8"))
+check(r.returncode == 0 and [x["pair"] for x in res["restored"]] == ["P02", "P06", "P07"] and res["blocked_by_must"] == ["P01", "P03", "P04", "P05", "P08"] and res["kept"] == 5, r.stdout + str(res))
+for p, who in (("P01", "the fact-checker's \"should\""), ("P04", "the standards reviewer's \"should\""), ("P03", "the page check's finding"), ("P05", "the fact-checker's \"must\""), ("P08", "the quote check's \"must\"")):
+    check(dl.even(dl.line_at(now, PLACES[p])) == key[p]["new"] != key[p]["old"], f"{p} answered {who}: the old line must never come back, although the judge preferred it")
+    check(re.search(rf"protected\s+{p}\s", r.stdout), r.stdout)
+for p in ("P02", "P06", "P07"):
+    check(dl.even(dl.line_at(now, key[p]["where"])) == key[p]["old"], f"{p} is not protected and the judge preferred the old line: it goes back")
+# a standalone "must" protects; the same finding as a "should" does not
+c = judge_case("protect-standalone")
+c["findings"]("standalone-reviewer", ("SA1", "opening.points[1].text", "S1", "must", "")); c["prepare"]()
+row = json.load(open(c["key"], encoding="utf-8"))["pairs"]["P02"]
+check(row["must"] is True and row["protected_by"] == ["SA1"], f"a standalone \"must\": {row}")
+c["findings"]("standalone-reviewer", ("SA1", "opening.points[1].text", "S1", "should", "")); c["prepare"]()
+row = json.load(open(c["key"], encoding="utf-8"))["pairs"]["P02"]
+check(row["must"] is False and row["protected_by"] == [], f"a standalone \"should\": {row}")
+# a key written before protected_by existed still holds its line
+k = json.load(open(c["key"], encoding="utf-8"))
+for row in k["pairs"].values():
+    row.pop("protected_by")
+c["dump"](c["key"], k); c["verdicts"]("old")
+res = (c["apply"](), json.load(open(c["restored"], encoding="utf-8")))[1]
+check(res["blocked_by_must"] == ["P04", "P05", "P08"], f"\"must\": true alone is enough: {res}")
+EOF
+
 py "judge_lines --apply: --dry-run leaves the edition untouched; an unknown pair, a missing verdict and an unreadable one are skipped with a message; a line edited since is not overwritten" <<'EOF'
 exec(open(os.path.join(WORK, "judge_case.py")).read())
 c = judge_case("dry"); c["prepare"]()
@@ -1816,17 +2099,17 @@ c["dump"](c["judge"], j)
 before = open(c["edition"], "rb").read()
 r = c["apply"]("--dry-run")
 check(r.returncode == 0 and open(c["edition"], "rb").read() == before and not os.path.exists(c["restored"]), "a dry run must write nothing")
-check("4 old line(s) would be put back" in r.stdout and all(f"would put back  {p}" in r.stdout for p in ("P02", "P04", "P06", "P07")) and "Dry run" in r.stdout, r.stdout)
+check("3 old line(s) would be put back" in r.stdout and all(f"would put back  {p}" in r.stdout for p in ("P02", "P06", "P07")) and "would put back  P04" not in r.stdout and "Dry run" in r.stdout, r.stdout)
 for pair, why in (("P77", "not in the key"), ("P03", "no verdict"), ("P01", "not A, B or same")):
     check(re.search(rf"skipped\s+{pair}\s+.*{why}", r.stdout), f"{pair} should be skipped, saying '{why}': {r.stdout}")
 e = json.load(open(c["edition"], encoding="utf-8"))
-e["sections"][0]["items"][0]["bullets"][0] = "The editor has rewritten this line again since the pairs were made."
+e["sections"][0]["items"][3]["bullets"][2] = "The editor has rewritten this line again since the pairs were made."
 c["dump"](c["edition"], e)
 r = c["apply"]()
 now, res = json.load(open(c["edition"], encoding="utf-8")), json.load(open(c["restored"], encoding="utf-8"))
-check(r.returncode == 0 and [x["pair"] for x in res["restored"]] == ["P02", "P06", "P07"] and res["kept"] == 5 and res["blocked_by_must"] == ["P05", "P08"], res)
-check(sorted(s["pair"] for s in res["skipped"]) == ["P01", "P03", "P04", "P77"] and any("no longer holds the new line" in s["why"] for s in res["skipped"]), res["skipped"])
-check(now["sections"][0]["items"][0]["bullets"][0].startswith("The editor has rewritten") and now["opening"]["points"][1] == c["old"]["opening"]["points"][1], "only a line still as the key has it goes back")
+check(r.returncode == 0 and [x["pair"] for x in res["restored"]] == ["P02", "P06"] and res["kept"] == 6 and res["blocked_by_must"] == ["P04", "P05", "P08"], res)
+check(sorted(s["pair"] for s in res["skipped"]) == ["P01", "P03", "P07", "P77"] and any("no longer holds the new line" in s["why"] for s in res["skipped"]), res["skipped"])
+check(now["sections"][0]["items"][3]["bullets"][2].startswith("The editor has rewritten") and now["opening"]["points"][1] == c["old"]["opening"]["points"][1], "only a line still as the key has it goes back")
 check(now["sections"][0]["items"][2]["bullets"] == c["old"]["sections"][0]["items"][2]["bullets"][1:], "the bullet reworded under a cut one goes back at its new place, and the cut stays cut")
 EOF
 
