@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "note": "Email delivery figures per edition, read from Resend. Written by a session or run, read by scripts/health_report.py. The email tracks no opens or clicks (Jamie's call, 22 November 2026): open and click tracking is off in Resend. Open fields on older entries stay null.",
  "editions": [
   {
@@ -82,6 +82,20 @@
    "delivered": 137,
    "bounced": 2,
    "unsubscribed": 0,
+   "unique_opened": null,
+   "unique_clicked": null,
+   "top_links": []
+  },
+  {
+   "version": 14,
+   "edition_date": "21st December 2026",
+   "broadcast_id": "61483b79-462b-446a-8f2c-b6560063ee5c",
+   "sent_on": "2026-12-24",
+   "tracked": false,
+   "sent": null,
+   "delivered": null,
+   "bounced": null,
+   "unsubscribed": null,
    "unique_opened": null,
    "unique_clicked": null,
    "top_links": []
