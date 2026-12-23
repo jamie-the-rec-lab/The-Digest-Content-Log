@@ -11,7 +11,8 @@ the scripts skip what is already saved. If it fails twice, `docs/FIXES.md`.
   transcript, an email body, a report, a web page. You read script output,
   findings files and `_state/edit-notes.md`.
 - **Hand over by file, not by memory.** Give a helper paths. Take its result
-  from the file it wrote.
+  from the file it wrote. Open every helper's prompt with the full path of
+  this repo and the run date: its brief names files from the repo's root.
 - **A helper's own report is not evidence. A check is.** After a helper step,
   run the script named for it and believe the script.
 - **You start every helper yourself**, because helpers cannot start helpers.

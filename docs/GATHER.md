@@ -41,7 +41,7 @@ Three things for each item:
    ```
 
    The path has no `transcripts/` in front. Company is the guest, product,
-   publisher or show. Tags: 6 to 10, only from that collection's `TAXONOMY.md`.
+   publisher or show. Tags: only from that collection's `TAXONOMY.md`, as many as it asks for.
 3. **One handover file** in `_state/evidence/items/`, as `docs/READING.md` sets
    out.
 
