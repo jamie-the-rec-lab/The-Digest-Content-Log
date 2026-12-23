@@ -1,0 +1,126 @@
+{
+ "round": 2,
+ "version": 14,
+ "changed": "changed-r2.json",
+ "pairs": {
+  "P01": {
+   "where": "sections[1].items[0].bullets[0]",
+   "role": "bullet",
+   "item": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+   "old_is": "A",
+   "old": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The AI also stopped applicants losing out over their age, but they lost out again once employers chose who to hire.",
+   "new": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The human screeners had also marked applicants down for their age. The AI didn't, but employers did when they chose who to hire.",
+   "must": false,
+   "closes": [
+    "CR101"
+   ],
+   "findings": [
+    {
+     "id": "CR101",
+     "code": "R7",
+     "severity": "must",
+     "from": "cold-reader-r2.json",
+     "link": "the old line",
+     "judge_settles": true
+    }
+   ]
+  },
+  "P02": {
+   "where": "sections[1].items[0].bullets[1]",
+   "role": "bullet",
+   "item": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+   "old_is": "B",
+   "old": "The UK data regulator's final guidance doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.",
+   "new": "This issue also covers the UK data regulator's final guidance on automated decisions. It doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.",
+   "must": false,
+   "closes": [],
+   "findings": [
+    {
+     "id": "CR107",
+     "code": "R6",
+     "severity": "should",
+     "from": "cold-reader-r2.json",
+     "link": "the old line",
+     "judge_settles": false
+    }
+   ]
+  },
+  "P03": {
+   "where": "sections[1].items[2].bullets[2]",
+   "role": "bullet",
+   "item": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+   "old_is": "A",
+   "old": "Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a \"voice application\" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.",
+   "new": "Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a \"voice application\" in the job ad. Someone who's been promised an interview expects a two-way conversation with a real person, he says. He'd also tell candidates that a human reads every result.",
+   "must": false,
+   "closes": [],
+   "findings": [
+    {
+     "id": "CR106",
+     "code": "R6",
+     "severity": "should",
+     "from": "cold-reader-r2.json",
+     "link": "the old line",
+     "judge_settles": false
+    },
+    {
+     "id": "P102",
+     "code": "E8",
+     "severity": "should",
+     "from": "scripts-page.json (run again on edition-r2.json)",
+     "link": "the same place",
+     "judge_settles": false
+    }
+   ]
+  },
+  "P04": {
+   "where": "sections[1].items[3].bullets[0]",
+   "role": "bullet",
+   "item": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md",
+   "old_is": "B",
+   "old": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.",
+   "new": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, more than half of the candidates who finished took over a day to get round to it after being invited.",
+   "must": false,
+   "closes": [
+    "CR102"
+   ],
+   "findings": [
+    {
+     "id": "CR102",
+     "code": "R7",
+     "severity": "must",
+     "from": "cold-reader-r2.json",
+     "link": "the old line",
+     "judge_settles": true
+    }
+   ]
+  },
+  "P05": {
+   "where": "sections[2].items[1].bullets[0]",
+   "role": "bullet",
+   "item": "ONS/2026-12-15-labour-market-overview-uk-december-2026.md",
+   "old_is": "B",
+   "old": "The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 staff had 14,000 fewer, but rises at bigger firms made up most of that. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.",
+   "new": "The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. The drop came from firms with 1 to 9 staff, while bigger firms between them had more vacancies than before. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.",
+   "must": false,
+   "closes": [
+    "CR103"
+   ],
+   "findings": [
+    {
+     "id": "CR103",
+     "code": "R7",
+     "severity": "must",
+     "from": "cold-reader-r2.json",
+     "link": "the old line",
+     "judge_settles": true
+    }
+   ]
+  }
+ },
+ "left_out": [],
+ "notes": [
+  "scripts-quotes.json is missing or not from round 2: quote_check was run again on edition-r2.json, in memory",
+  "scripts-page.json is missing or not from round 2: page_check was run again on edition-r2.json, in memory"
+ ]
+}

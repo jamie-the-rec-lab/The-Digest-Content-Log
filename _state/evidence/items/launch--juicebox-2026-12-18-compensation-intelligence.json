@@ -1,0 +1,98 @@
+{
+ "id": "https://juicebox.ai/blog/compensation-intelligence-in-search",
+ "kind": "launch",
+ "source": "Juicebox",
+ "title": "Compensation Intelligence, now built into your search",
+ "date": "2026-12-18",
+ "url": "https://juicebox.ai/blog/compensation-intelligence-in-search",
+ "private_url": null,
+ "source_file": "library/news/transcripts/Juicebox/2026-12-18-compensation-intelligence.md",
+ "in_window": true,
+ "what_it_is": "A Juicebox product blog post announcing that Juicebox search now shows pay estimates: a market view of pay for a search, filters by base or total comp, and a pay breakdown on each candidate profile.",
+ "who": "Quintin Smith, Product Marketing Lead at Juicebox",
+ "who_source": "byline",
+ "interest": "Juicebox sells the sourcing product the post announces, and its product marketing lead wrote the post.",
+ "for_whom": "You source in Juicebox and keep finding out in the final round that the candidate is way out of your budget.",
+ "announces": [
+  "Know what the market pays before you source",
+  "Search people who fit your budget",
+  "Check pay before you reach out",
+  "Get comp on 100M+ profiles",
+  "Also new: Outbox"
+ ],
+ "best_moment": {
+  "text": "The post opens on the problem it is meant to fix: three interviews in, you learn the candidate is out of range.",
+  "quote": "You find the perfect candidate, run three great interviews, and then find out in the final round that they're way out of range.",
+  "where": "opening"
+ },
+ "takeaway": {
+  "text": "If you use Juicebox, look at the pay range on your next search or Agent before you start outreach.",
+  "quote": "Check out the pay range on your next Search or Agent"
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": null,
+ "cautions": [
+  "Everything here is Juicebox's own claim from its product blog: no independent test and no customer named.",
+  "The pay figures are estimates, not reported salaries. The post calls them estimates and asks users to flag numbers that look wrong.",
+  "'100M+ profiles' appears only in a section heading and is Juicebox's own figure. If used, say Juicebox says so.",
+  "'$150K to $180K' and the senior PM in San Francisco are illustrations in the post, not data. Do not print them as market figures.",
+  "Who can get it is not stated: no plan, price, region or beta label, only 'live in Juicebox today'. Do not name a plan or a market.",
+  "The post says the pay data comes from 'job postings and other sources' and names no other source or method.",
+  "'around the clock' and 'feel confident in your sense of the market' are the vendor's sales wording. Leave them out.",
+  "Outbox, a view of sent, queued and scheduled emails, is announced in the same post. It is a minor addition, a clause at most."
+ ],
+ "points": [
+  {
+   "point": "Who can get it: the post says only that both features are live in Juicebox on the day it was published, 18 December 2026. No plan, price, region or beta label is given.",
+   "quote": "Compensation Intelligence and Outbox are live in Juicebox today.",
+   "where": "That's a wrap!"
+  },
+  {
+   "point": "A market view: the comp section in Talent Insights shows the range of cash, equity and total comp for everyone in a search.",
+   "quote": "View the range of cash, equity, and total comp for everyone in your search",
+   "where": "Know what the market pays before you source"
+  },
+  {
+   "point": "You can filter a search by base or total comp, with a minimum, a maximum or both.",
+   "quote": "Set a minimum, a maximum, or both",
+   "where": "Search people who fit your budget"
+  },
+  {
+   "point": "A pay range can be a ranking criterion instead of a hard filter.",
+   "quote": "Add your range as a criteria instead of a filter when you don't want a hard cutoff",
+   "where": "Search people who fit your budget"
+  },
+  {
+   "point": "The same range can be set on a Juicebox Agent, which then sources candidates inside the budget.",
+   "quote": "Add the same range to your Agent and it sources candidates inside your budget around the clock",
+   "where": "Search people who fit your budget"
+  },
+  {
+   "point": "Each profile shows base, equity and bonus separately, with the pay data behind the estimate.",
+   "quote": "Open the pay data behind every estimate, right on the profile",
+   "where": "Check pay before you reach out"
+  },
+  {
+   "point": "Juicebox asks users to flag pay numbers that look wrong.",
+   "quote": "Tell us when a number looks wrong, so our data continues to get better",
+   "where": "Check pay before you reach out"
+  },
+  {
+   "point": "Juicebox says the pay data draws on more sources than before, naming only job postings.",
+   "quote": "Draw on more sources than before, with data from job postings and other sources",
+   "where": "Get comp on 100M+ profiles"
+  }
+ ],
+ "draft_bullets": [
+  "Juicebox search now shows pay before you reach out. You can see the range of cash, equity and total comp for everyone in a search, then filter by base or total comp. The figures are Juicebox's own estimates, and the post asks users to flag any that look wrong.",
+  "If you source in Juicebox, check the pay range on your next search before you start outreach. Juicebox says the feature is live, without saying which plans have it."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Pay shown before outreach would change how a Juicebox user builds a shortlist, but the figures are the vendor's unexplained estimates, nothing says which plans get it, and it is the weaker of the week's two launches.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

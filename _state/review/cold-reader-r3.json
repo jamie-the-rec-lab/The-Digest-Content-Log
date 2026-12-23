@@ -1,0 +1,69 @@
+{
+ "reviewer": "cold-reader",
+ "round": 3,
+ "pass": true,
+ "choices": {
+  "would_open": [
+   "How to Build an Elite Recruiting Team From Scratch",
+   "How Camunda Automates Recruiter Assignment | Casey Firey (Head of Talent Ops)",
+   "Compensation Intelligence, now built into your search"
+  ],
+  "would_skip": [
+   "Labour market overview, UK: December 2026",
+   "OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.",
+   "Young UK Jobseekers Lose Confidence About Finding Work"
+  ]
+ },
+ "findings": [
+  {
+   "id": "CR201",
+   "where": "AI screening cut name bias by 63%",
+   "line": "The UK data regulator's final guidance doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.",
+   "code": "R6",
+   "severity": "should",
+   "problem": "A second subject is bolted on under a title about name bias.",
+   "evidence": "I was reading about an Italian job platform and was suddenly in UK regulation with nothing linking the two.",
+   "fix": "The newsletter also covers the UK data regulator's final guidance, which doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work."
+  },
+  {
+   "id": "CR202",
+   "where": "Colorado Attorney General defers enforcement",
+   "line": "Ogletree Deakins suggests employers use the time to check any tool that scores or ranks candidates, and to write down how they'll meet the rules.",
+   "code": "R3",
+   "severity": "should",
+   "problem": "Both bullets open on the new rules starting and both talk about tools that score or rank candidates.",
+   "evidence": "It felt like I was reading the same bullet again before I reached the new part, the three-month hold.",
+   "fix": "Ogletree Deakins suggests employers use the time to check those tools and write down how they'll meet the rules."
+  },
+  {
+   "id": "CR203",
+   "where": "What Does LinkedIn Think About You and Me?",
+   "line": "He shares the prompts he used to read those scores with an AI model, and most of his weak spots pointed to profile sections he'd ignored, like speaking, publications and certifications.",
+   "code": "R6",
+   "severity": "should",
+   "problem": "Sharing prompts and where his weak scores came from are two separate things joined by 'and'.",
+   "evidence": "I slowed down on 'prompts he used to read those scores' and then the sentence changed subject.",
+   "fix": "Most of his weak spots pointed to profile sections he'd ignored, like speaking, publications and certifications."
+  },
+  {
+   "id": "CR204",
+   "where": "How to Build an Elite Recruiting Team From Scratch",
+   "line": "He once spent maybe 15 minutes debating whether Cheese Board, a place in Berkeley, sells pizza or flatbread.",
+   "code": "R2",
+   "severity": "should",
+   "problem": "The anecdote's detail is more than the point needs.",
+   "evidence": "I don't know the place, and the first sentence already told me the test.",
+   "fix": "Sheer tests whether a graduate can sell by arguing with them, and wants the ones who won't let it go."
+  },
+  {
+   "id": "CR205",
+   "where": "Week of December 14th, 2026",
+   "line": "That way you're comparing Monday's batch and Friday's batch fairly.",
+   "code": "R2",
+   "severity": "should",
+   "problem": "Restates the advice in the sentence before.",
+   "evidence": "I already got that the same cut-off makes batches comparable.",
+   "fix": "Count how many candidates have finished their interview at the same point for every batch of invitations, say after 72 hours and again after 7 days."
+  }
+ ]
+}

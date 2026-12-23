@@ -1,0 +1,100 @@
+{
+ "id": "Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+ "kind": "podcast",
+ "source": "Recruiting Future",
+ "title": "Are You Getting Real Value From AI?",
+ "date": "2026-12-11",
+ "url": "https://www.youtube.com/watch?v=1XPQcbVAYb4",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+ "in_window": true,
+ "what_it_is": "A 39 minute interview in which Matt Alder asks AI advisor Johannes Sundlo what the few organisations furthest ahead on AI do differently, what he sees happening to jobs, and what HR has to do to stay relevant.",
+ "who": "Johannes Sundlo, an AI advisor and the author of the FullStack HR newsletter, who helps organisations put AI to work after fifteen years leading HR teams. In the episode he says he spent a bit over six years at Spotify.",
+ "who_source": "description",
+ "interest": "Sundlo is paid to help organisations adopt AI, so the case that most blockers can be solved is also his business.",
+ "for_whom": "Your company says it uses AI but it mostly means the odd email, and you want a way to find where it would really pay off.",
+ "announces": [
+  "What the organizations at the front of AI adoption are doing differently",
+  "Why knowing why AI matters to your business comes before choosing tools",
+  "Why lack of knowledge is the biggest barrier, and why most blockers are solvable",
+  "How one sales organization used AI to get its people into more customer meetings",
+  "Is AI replacing jobs or creating them?"
+ ],
+ "best_moment": {
+  "text": "A sales team that only closed deals in the customer's office found admin was what kept salespeople away, so they built an app to dictate CRM updates, offers and contracts in the car between meetings.",
+  "quote": "we created an app where they could dictate between meetings in the car",
+  "where": "11:47"
+ },
+ "takeaway": {
+  "text": "If your employer does not give you one of the leading models, pay for a month yourself and give it the hardest problem you know well, without uploading real data.",
+  "quote": "if you put your hardest problem or your most precious problem into one of these models it will either amaze you or it will give you feedback",
+  "where": "32:18"
+ },
+ "running_time": "39 min",
+ "where_to_start": "11:11, how a sales team used AI to get into more customer meetings",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Two more meetings a week was the sales team's target, not a result: 'if we can just amp it up to two more meetings a week that will have a big impact'. No outcome is given, and the client is not named.",
+  "The 30 hour week is a stated goal of some of Sundlo's clients, not something achieved.",
+  "The security incidents line is second-hand: an unnamed security firm CEO, as retold by Sundlo. No figures.",
+  "'not even like 1.0% of the capability' is a figure of speech, not a measurement.",
+  "3 to 5 years of pressure on consultancies, lawyers and accountants is, in his words, 'just an educated guess'.",
+  "The episode is about HR and organisations in general. Recruiting comes up only in the host's own remarks (17:00 and 28:57), so do not present Sundlo's examples as recruiting examples.",
+  "The description's list of topics is cut off in the file after the fifth item ('Which sectors will feel the pressure f').",
+  "His former employer after Spotify ('Avalon Studios Group') and his site address appear only in garbled captions. Do not print them."
+ ],
+ "points": [
+  {
+   "point": "How the episode opens: AI adoption is very uneven and the leaders did not get there on technology.",
+   "quote": "Those that are leading didn't get there through better technology.",
+   "where": "0:00"
+  },
+  {
+   "point": "The organisations out in front have worked out why AI matters to them. Some of Sundlo's clients have a stated goal of a 30 hour week.",
+   "quote": "They have clients that have a clearly stated goal of let's just be able to work 30 hours a week instead of 40",
+   "where": "4:02"
+  },
+  {
+   "point": "Most organisations default to Copilot because they are a Microsoft customer. The leaders offer two or three models and make them safe to use.",
+   "quote": "they offer uh maybe two three models they can choose from",
+   "where": "4:59"
+  },
+  {
+   "point": "Sundlo says lack of knowledge is one of the main barriers, and most blockers can be solved if someone sets time aside.",
+   "quote": "I think most blockers are solvable but once again requires a conscious effort",
+   "where": "7:19"
+  },
+  {
+   "point": "Ask people what they have used AI for and the usual answer is one email.",
+   "quote": "it's usually, oh, I it helped me with writing an email once",
+   "where": "9:17"
+  },
+  {
+   "point": "Finding where value is created has little to do with AI.",
+   "quote": "it has very little to do with AI in all honesty",
+   "where": "9:52"
+  },
+  {
+   "point": "The sales team's aim was two more customer meetings a week, a target and not a result.",
+   "quote": "if we can just amp it up to two more meetings a week that will have a big impact",
+   "where": "12:49"
+  },
+  {
+   "point": "On jobs, Sundlo sees no mass layoffs but fewer openings reaching the market.",
+   "quote": "there's no mass layoffs, but it's somewhat lurking in the in the shadows that there's not that many job opportunities going out to the market any longer",
+   "where": "15:28"
+  }
+ ],
+ "draft_bullets": [
+  "Ask people what they've used AI for and it's usually one email, says Johannes Sundlo, an AI advisor who spent about 15 years in HR. On Recruiting Future he explains what the few organisations out in front do differently, starting with knowing why AI matters to them.",
+  "One sales team Sundlo worked with only closed deals in the customer's office, and admin back at their own office slowed them down. So they built an app for salespeople to dictate CRM updates, offers and contracts in the car, aiming for two more meetings a week.",
+  "If your employer doesn't give you one of the leading AI models, Sundlo's advice is to pay for a month yourself, which he puts at 20 bucks, and hand it the hardest problem you know well. Don't upload real data."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The sales team example is a clear, reusable way to find where AI pays off, but the rest is HR-wide opinion and future of work talk with almost nothing specific to recruiting.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

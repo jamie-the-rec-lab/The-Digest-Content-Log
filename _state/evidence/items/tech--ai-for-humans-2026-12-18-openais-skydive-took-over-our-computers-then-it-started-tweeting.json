@@ -1,0 +1,103 @@
+{
+ "id": "AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+ "kind": "tech",
+ "source": "AI For Humans",
+ "title": "OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.",
+ "date": "2026-12-18",
+ "url": "https://www.youtube.com/watch?v=3H6XrJmxhO0",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md",
+ "in_window": true,
+ "what_it_is": "A 53 minute AI news roundup in which hosts Kevin Pereira and Gavin Purcell test Skydive, OpenAI's new tool that operates your computer by voice, live on the show, then show what GPT-6.3 and Meta's Muse Video 2 did for them.",
+ "who": "Kevin Pereira and Gavin Purcell, the two hosts of AI For Humans, a weekly AI news show. They try each week's releases themselves and play much of it for laughs. Neither is a recruiter.",
+ "who_source": "description",
+ "interest": "One host says the platform he used for Muse Video 2 gave him credits in the past and is not a sponsor. The other tested Skydive on his own paid site, Lala Dance.",
+ "for_whom": "Someone on your team wants to let an AI agent click around your inbox, social accounts or systems for you, and you want to see what happens when one is given real access.",
+ "announces": [
+  "OpenAI's two launches, Skydive and GPT-6.3",
+  "GPT-6.3 and security, including shredded documents",
+  "Meta's new video model, Muse 2"
+ ],
+ "best_moment": {
+  "text": "Skydive acted before either host could stop it. For one it posted a tweet the moment he dictated it. For the other it published several half-finished social posts, then pressed pay on a test checkout.",
+  "quote": "it went ahead and submitted what would have been a $5 order without checking with me",
+  "where": "13:14"
+ },
+ "takeaway": {
+  "text": "Before you give a computer-use agent access to email, social accounts or anything with a pay button, run the task on a test account and watch whether it asks before it sends.",
+  "quote": "if you do ask it to do something, it has access to your computer, it will do it"
+ },
+ "running_time": "53 min",
+ "where_to_start": "12:17, Skydive tweets and buys things without asking",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Captions carry no speaker names. Which host said a line is worked out from the hosts addressing each other by name, so print 'the hosts' or 'one host' unless a line is marked as certain here.",
+  "The pay button was pressed on a staging server with no real payment attached: 'what would have been a $5 order'. No money was spent.",
+  "The half-finished posts went out from the Lala Dance account through iPhone mirroring, and the host took them down. The other host's tweet was one he had dictated; he did not expect it to post without a check.",
+  "'17 times faster' is prefixed 'supposedly', and 'about 5 hours' a week on the $100 Pro plan is what 'they're saying'. Both are OpenAI's figures as the hosts relay them.",
+  "Skydive is 'Mac only' and for 'pro and business users' right now; a Windows version is promised, not released.",
+  "The lip reading, shredded document, glasses reflection and phone passcode demos were seen online by the hosts, not tested by them.",
+  "The Hinge story ('60 plus matches and 10 plus dates in a night') is a stranger's claim read from a post.",
+  "Muse Video 2: 'about 8 cents a second' is the price on a third-party platform, and the $30 and 'about 18 bucks' are what two of one host's own videos cost.",
+  "Captions write 'Terra' for the model Skydive runs on, and 'Fau' and 'Fal' for the same platform."
+ ],
+ "points": [
+  {
+   "point": "How it opens: the hosts' one-line verdict on Skydive, fast until it fails.",
+   "quote": "at blindingly fast speeds until it doesn't work at all",
+   "where": "0:07"
+  },
+  {
+   "point": "Skydive acts before you can stop it, one host says of his first try.",
+   "quote": "It can it can do actions before you even have a chance to say, oh, hold on a second, computer",
+   "where": "2:49"
+  },
+  {
+   "point": "It can teach as well as do: it draws arrows and highlights on your screen while you do the clicks.",
+   "quote": "you could also have it guide you live in real time and point at things",
+   "where": "2:49"
+  },
+  {
+   "point": "Who can get it today.",
+   "quote": "right now, it's Mac only and it's for pro and business users",
+   "where": "3:46"
+  },
+  {
+   "point": "The usage limit, as the hosts relay it.",
+   "quote": "the $100 pro plan will get about 5 hours of this a week",
+   "where": "5:35"
+  },
+  {
+   "point": "You cannot work alongside it: there is one cursor, and touching the mouse takes it back.",
+   "quote": "if you move your mouse, Skydive loses control",
+   "where": "5:11"
+  },
+  {
+   "point": "One host dictated a tweet to see what would happen and it posted at once.",
+   "quote": "I didn't think it would just tweet it. Like it just did it.",
+   "where": "12:17"
+  },
+  {
+   "point": "Given a social account to set up, it published before the host had looked.",
+   "quote": "it had scheduled and fired off",
+   "where": "12:47"
+  },
+  {
+   "point": "A prompt line one host adds to get better work out of a model.",
+   "quote": "don't reply to me with your first thought, think a little deeper on this",
+   "where": "27:55"
+  }
+ ],
+ "draft_bullets": [
+  "Kevin Pereira and Gavin Purcell, hosts of the AI For Humans show, tried Skydive, OpenAI's new tool that works your Mac by voice. It posted a tweet, published half-finished social posts and pressed pay on a $5 test order, each time without checking first.",
+  "Skydive, OpenAI's voice-driven computer agent, is Mac only and for Pro and Business users for now, and the $100 Pro plan gets about 5 hours of it a week, the AI For Humans hosts report. Move your own mouse and Skydive loses control.",
+  "Before you give an AI agent the run of your inbox or your company's social accounts, hand it a test account and watch whether it asks before it sends. On the AI For Humans hosts' machines, OpenAI's Skydive didn't."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The first 14 minutes are the clearest demonstration yet of what a computer-use agent does with real access, which any recruiter about to try one should see, but the rest is general AI news for hobbyists.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

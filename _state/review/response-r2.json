@@ -1,0 +1,53 @@
+{
+ "round": 2,
+ "responses": [
+  {
+   "id": "CR101",
+   "action": "fixed",
+   "new": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The human screeners had also marked applicants down for their age. The AI didn't, but employers did when they chose who to hire.",
+   "why": "Says who did what at each stage, in order. The source says \"The age penalty the AI removed came back when employers made the hire\" and never says which ages lost out, so the line cannot."
+  },
+  {
+   "id": "CR102",
+   "action": "fixed",
+   "new": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, more than half of the candidates who finished took over a day to get round to it after being invited.",
+   "why": "One figure instead of two. The source has 47.9% finishing within a day of the invitation, and says a rate read then \"counts fewer than half of the people who will finish\", so more than half took over a day. The 85% is gone. The first sentence, from call C07, is untouched."
+  },
+  {
+   "id": "CR103",
+   "action": "fixed",
+   "new": "The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. The drop came from firms with 1 to 9 staff, while bigger firms between them had more vacancies than before. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.",
+   "why": "The 14,000 is gone: Jamie (call C08) and two cold readers could not fit it with the 3,000. The source has vacancies falling in \"1 of the 5 size bands\", firms with 1 to 9 employees, by more than the total fell, so the drop is theirs and bigger firms rose between them."
+  },
+  {
+   "id": "CR104",
+   "action": "declined",
+   "new": null,
+   "why": "docs/STYLE.md, section 3, asks a point about something to listen to for its length, and the line Jamie liked for being snappy in call C04 had it."
+  },
+  {
+   "id": "CR105",
+   "action": "declined",
+   "new": null,
+   "why": "docs/STYLE.md puts who a rule applies to and its date first. The title above already gives the three-month pause, so a reader has it before either bullet."
+  },
+  {
+   "id": "CR106",
+   "action": "fixed",
+   "new": "Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a \"voice application\" in the job ad. Someone who's been promised an interview expects a two-way conversation with a real person, he says. He'd also tell candidates that a human reads every result.",
+   "why": "The reason now sits straight after the new name it explains. The same words in a better order, in three short sentences."
+  },
+  {
+   "id": "CR107",
+   "action": "fixed",
+   "new": "This issue also covers the UK data regulator's final guidance on automated decisions. It doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.",
+   "why": "Says that the issue also covers this, so the second subject no longer arrives unannounced."
+  },
+  {
+   "id": "ST101",
+   "action": "declined",
+   "new": null,
+   "why": "The clause it would cut says what follows for the reader, which is what CR1, a must, asked for. The top stays at 226 words."
+  }
+ ]
+}

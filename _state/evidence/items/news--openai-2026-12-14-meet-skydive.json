@@ -1,0 +1,90 @@
+{
+ "id": "https://openai.com/index/meet-skydive/",
+ "kind": "news",
+ "source": "OpenAI",
+ "title": "Meet Skydive",
+ "date": "2026-12-14",
+ "url": "https://openai.com/index/meet-skydive/",
+ "private_url": null,
+ "source_file": "library/news/transcripts/OpenAI/2026-12-14-meet-skydive.md",
+ "in_window": true,
+ "what_it_is": "OpenAI's own announcement of Skydive, a feature of the ChatGPT desktop app that watches your screen and clicks, types and moves through your apps as you speak or type instructions.",
+ "who": "OpenAI, announcing its own product.",
+ "who_source": "byline",
+ "interest": "OpenAI is announcing its own product, and every speed and benchmark figure is its own test.",
+ "for_whom": "Anyone who wants to know how far AI that operates a computer for you has come. Nothing in it is about recruiting.",
+ "announces": [
+  "How Skydive works",
+  "A new era of computing",
+  "How we built this",
+  "A faster safety stack, built for Skydive",
+  "Limitations",
+  "Availability",
+  "Looking ahead"
+ ],
+ "best_moment": {
+  "text": "On a benchmark of desktop software tasks, OpenAI says Skydive took around 2 minutes a task against 11 minutes for ChatGPT's existing computer use, and that the reported median for a human is 1.6 hours.",
+  "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster. For context, the reported median human time is 1.6 hours per task.",
+  "where": "OpenAI's announcement, A new era of computing"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "Global for Business Premium users; Pro users in the UK, European Economic Area and Switzerland could not get it at launch",
+ "cautions": [
+  "General AI story, no recruiting angle",
+  "Every speed figure (over 10×, 17×, 26×, over 5×, around 2 minutes against 11, 1.6 hours) is OpenAI's own test of its own product: one source. Print any of them as \"OpenAI says\".",
+  "The launch date of 14 December 2026 and the Windows update of 18 December 2026 are read on OpenAI's page only. The scan recorded that SiliconANGLE confirmed the launch the same day, but that article's text is not saved, so nothing here is checked against it.",
+  "\"Over 10×\" and \"over 5×\" measure different things: the first is OpenAI's headline claim for real-time speed, the second is time per task on the OSWorld 2.1 benchmark. Do not merge them.",
+  "Accuracy did not improve: OpenAI says it \"was similar\" to the existing feature. The gain claimed is speed.",
+  "Pro users in the UK, European Economic Area and Switzerland were excluded at launch, and the page as fetched on 20 December 2026 does not say that has changed. Business Premium users get it globally.",
+  "Paid plans only (Pro and Business Premium), and Skydive draws on the plan's existing usage limits."
+ ],
+ "points": [
+  {
+   "point": "What it is: an interface that turns spoken or typed words into actions on your computer, which OpenAI says is over 10× faster than ChatGPT's existing computer use. OpenAI's own claim.",
+   "quote": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster",
+   "where": "OpenAI's announcement, opening"
+  },
+  {
+   "point": "What it does on screen: it sees your screen and clicks, types and navigates your desktop apps, and you can redirect it as it goes.",
+   "quote": "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go.",
+   "where": "OpenAI's announcement, opening"
+  },
+  {
+   "point": "Who can get it: at launch on 14 December 2026, macOS only, Pro users outside the EEA, UK and Switzerland, and Business Premium users everywhere.",
+   "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.",
+   "where": "OpenAI's announcement, opening"
+  },
+  {
+   "point": "Windows was added four days later.",
+   "quote": "Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows.",
+   "where": "OpenAI's announcement, update note at the top"
+  },
+  {
+   "point": "On the OSWorld 2.1 benchmark OpenAI says accuracy was similar to before and the time per task fell from 11 minutes to around 2. OpenAI's own test.",
+   "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before",
+   "where": "OpenAI's announcement, A new era of computing"
+  },
+  {
+   "point": "It watches a live video feed of the whole desktop, and OpenAI says the images, video and audio are never stored.",
+   "quote": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running.",
+   "where": "OpenAI's announcement, How we built this"
+  },
+  {
+   "point": "It pauses and asks before certain actions, such as sending a message or permanently deleting files.",
+   "quote": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.",
+   "where": "OpenAI's announcement, A faster safety stack, built for Skydive"
+  }
+ ],
+ "draft_bullets": [
+  "OpenAI's Skydive, announced on 14 December, lets the ChatGPT desktop app click, type and move through the apps on your computer while you talk or type. OpenAI says it works \"over 10× faster\" than ChatGPT's existing computer use, though UK and EEA Pro users were left out at launch."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It is the week's clearest sign of where AI that runs your computer is heading, but it has nothing to say about hiring and UK and EEA Pro users could not get it at launch.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

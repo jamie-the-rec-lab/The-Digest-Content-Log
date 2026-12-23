@@ -15,17 +15,29 @@
  "checks_passed": true,
  "template_restored": false,
  "launches": [
-  "Juicebox",
-  "Greenhouse"
+  "Juicebox"
  ],
  "sections": {
-  "Recruiting Podcasts": 6,
-  "Recruiting Newsletters": 3,
-  "Recruiting reports, product updates, and more": 5,
-  "AI & Tech Picks": 3
+  "Recruiting Podcasts": 5,
+  "Recruiting Newsletters": 4,
+  "Recruiting reports, product updates, and more": 3,
+  "AI & Tech Picks": 2
  },
  "build": "digest/builds/2026-12-21.html",
  "archive": "digest/published/2026-12-21-v14.html",
- "site_commit": "01e9daba5fa03ea511767ae6164d1f04823ecc92",
- "problems": []
+ "site_commit": "328eb7589b64516393ce2cfa053ca6299932832b",
+ "problems": [],
+ "edition_sha256": "00035ffe57bbcc6dd56277477e5970631b2af195696ce29092212c6afa826bb4",
+ "items": 14,
+ "picks": [],
+ "points": {
+  "count": 4,
+  "kinds": {
+   "news": 2,
+   "listen": 1,
+   "try": 1
+  }
+ },
+ "archive_data": "digest/published/2026-12-21-v14.json",
+ "edited_on": "2026-12-23"
 }

@@ -1,0 +1,96 @@
+{
+ "id": "Indeed/2026-12-01-young-uk-jobseekers-lose-confidence.md",
+ "kind": "report",
+ "source": "Indeed",
+ "title": "Young UK Jobseekers Lose Confidence About Finding Work",
+ "date": "2026-12-01",
+ "url": "https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/Indeed/2026-12-01-young-uk-jobseekers-lose-confidence.md",
+ "in_window": true,
+ "what_it_is": "A short Indeed Hiring Lab blog post reporting survey results on how confident UK jobseekers aged 18 to 24 are of finding work, what they say holds them back, and how the UK compares with seven other countries, set beside Indeed's own UK job postings data.",
+ "who": "Indeed Hiring Lab, reporting the Indeed Workforce Insights Survey conducted with YouGov. No author is named in the library file.",
+ "who_source": "byline",
+ "interest": "Indeed is a job site, and the job postings figures are its own platform data.",
+ "for_whom": "You hire graduates, apprentices or other entry-level people in the UK and want to know how the candidates on the other side are feeling, and what they think is stopping them.",
+ "announces": [
+  "Just 18% of UK jobseekers aged 18 to 24 expect to find a job within a month, the lowest of eight countries",
+  "51% of young UK adults cite lack of work experience as a barrier",
+  "a broader lack of opportunities, with overall UK postings down 28% from early-2020 levels and graduate and apprenticeship postings at multi-year lows"
+ ],
+ "best_moment": {
+  "text": "Young UK candidates say they are short of experience, skills employers want and references, but not of formal education: on that they are level with older adults.",
+  "quote": "But they are no more likely to cite a lack of formal education or training (14% against 15%). What young people are missing is time in the workplace.",
+  "where": "Experience is the biggest hurdle"
+ },
+ "takeaway": {
+  "text": "If you hire at entry level in the UK, look at how many of your junior job ads ask for prior work experience: it is the barrier young UK adults name most.",
+  "quote": "51% of UK 18- to 24-year-olds point to a lack of work experience, more than two and a half times the share of adults aged 25 to 64 (19%)."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "UK",
+ "cautions": [
+  "complete: the public blog post was read in full; the charts are held only as their text descriptions.",
+  "The number of survey respondents is not stated in the post. Say 'a survey with YouGov in eight countries', never a sample size.",
+  "The 18% and 31% are of active jobseekers aged 18 to 24 who agreed they were confident of finding a new job within the next month. The 51% is of all UK 18 to 24 year olds asked about barriers, not of jobseekers.",
+  "The job postings figures are Indeed's own platform data: 'postings on Indeed', not UK vacancies.",
+  "Survey fieldwork was Q2 2025 and Q2 2026, so the confidence figures were about six months old when the post came out on 1 December 2026.",
+  "'About twice the next largest', 'about 4%' and 'around a fifth' are hedged in the source. Keep the hedge.",
+  "The takeaway is our plain check from the 51% figure. The post gives no advice to employers."
+ ],
+ "points": [
+  {
+   "point": "Only 18% of active UK jobseekers aged 18 to 24 were confident of finding a new job within a month, down from 31% a year earlier; 59% disagreed, up from 43%.",
+   "quote": "only 18% of active UK jobseekers aged 18 to 24 agreed that they were confident they could find a new job within the next month – down from 31% a year earlier – while 59% disagreed, up from 43%.",
+   "where": "opening paragraph"
+  },
+  {
+   "point": "Across all ages, 16% of active UK jobseekers were confident, down from 25%. So the young are still slightly more confident than the whole, but the lead has shrunk.",
+   "quote": "Across all ages, 16% of UK active jobseekers said they were confident they could find a job within the next month, down from 25% a year earlier.",
+   "where": "second paragraph"
+  },
+  {
+   "point": "The gap between younger and older UK jobseekers halved: 18 to 34 year olds were 12 points more likely to be confident than those 35 and over in 2025, now 6 points.",
+   "quote": "In 2025, jobseekers aged 18 to 34 were 12 points more likely than those aged 35 and over to say they were confident. That gap has now narrowed to 6 points, as younger jobseekers’ confidence has fallen.",
+   "where": "second paragraph"
+  },
+  {
+   "point": "Young UK jobseekers are the least confident of the eight countries surveyed, behind Canada and Japan (both 23%), Germany (46%) and Ireland (66%), and their 13-point fall is about twice the next largest.",
+   "quote": "Of the eight countries surveyed, young UK jobseekers are now the least confident, behind Canada and Japan (both 23%) and well behind Ireland (66%) and Germany (46%). Their 13-point fall is about twice the next largest, in Australia (6 points).",
+   "where": "fourth paragraph"
+  },
+  {
+   "point": "51% of UK 18 to 24 year olds name a lack of work experience as a barrier, against 19% of adults aged 25 to 64.",
+   "quote": "51% of UK 18- to 24-year-olds point to a lack of work experience, more than two and a half times the share of adults aged 25 to 64 (19%).",
+   "where": "Experience is the biggest hurdle"
+  },
+  {
+   "point": "Young UK adults are also more than twice as likely to cite a lack of real-world skills (20% against 8%) and of reliable references (14% against 6%).",
+   "quote": "Young people are also more than twice as likely to cite a lack of the real-world skills employers want (20% against 8%) and not having reliable work references (14% against 6%).",
+   "where": "Experience is the biggest hurdle"
+  },
+  {
+   "point": "UK graduate postings on Indeed are down about 4% on a year ago; all UK postings on Indeed are 6% down on the year and 28% below pre-pandemic levels.",
+   "quote": "UK graduate postings on Indeed are down about 4% on a year ago and around a fifth below their pre-pandemic level. Apprenticeship postings are close to their lowest share of the market in at least seven years. Overall job postings are 6% lower than a year ago and stand 28% below pre-pandemic levels.",
+   "where": "fifth paragraph"
+  },
+  {
+   "point": "Young UK adults are still more hopeful about the long term than older ones: 59% expect more chances to get ahead in five years, against 29% of 25 to 64 year olds, though that is down from 64%.",
+   "quote": "Some 59% of UK 18- to 24-year-olds expect to have more opportunities to get ahead in their careers in five years’ time, compared with 29% of those aged 25 to 64. That’s down from 64% a year ago",
+   "where": "Experience is the biggest hurdle"
+  }
+ ],
+ "draft_bullets": [
+  "Young UK jobseekers have lost more confidence in a year than their peers in the seven other countries Indeed Hiring Lab surveyed with YouGov. Only 18% of UK jobseekers aged 18 to 24 are confident of finding a job within a month, down from 31%.",
+  "Experience is what young UK candidates say they lack, in Indeed's survey: 51% of UK 18 to 24 year olds name a lack of work experience as a barrier, against 19% of adults aged 25 to 64. On formal education they're level, at 14% against 15%.",
+  "If you hire at entry level in the UK, count how many of your junior job ads ask for prior work experience. Indeed's survey found a lack of it is the barrier 51% of UK 18 to 24 year olds name."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "Short, UK-specific and compared with last year and seven other countries, and the experience finding is something an early careers recruiter can act on; the missing sample size is the one weakness.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

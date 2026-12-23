@@ -1,0 +1,104 @@
+{
+ "id": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+ "kind": "newsletter",
+ "source": "Data Driven Recruiter",
+ "title": "Are AI Interviews BS?",
+ "date": "2026-12-16",
+ "url": "https://www.lukeeaton.com",
+ "private_url": "https://mail.google.com/mail/u/0/#all/1a27ebfb4921225b",
+ "source_file": "library/newsletters/transcripts/Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md",
+ "in_window": true,
+ "what_it_is": "A newsletter essay in which Luke Eaton argues that an AI interviewer is really an application form with a voice, tests that against a field experiment with about 70,000 applicants and a Greenhouse candidate survey, and says how to label and run one.",
+ "who": "Luke Eaton, who writes The Data-Driven Recruiter and says he recruits for niche deep tech roles",
+ "who_source": "byline",
+ "interest": "CandidHQ, Eaton's own product, sponsors this issue; he says it launches fully on January 25th.",
+ "for_whom": "You're being pitched an AI interviewer, or already run one, and can't tell whether it will help your hiring or cost you candidates.",
+ "announces": [
+  "What does “interview” actually mean?",
+  "So what is an AI interviewer?",
+  "But don’t the numbers say they work?",
+  "Why does the label matter?",
+  "The regulators already treat it like a form",
+  "Luke’s 2 Cents"
+ ],
+ "best_moment": {
+  "text": "Eaton set out to show AI interviews are rubbish and the best study he found said the opposite, so he changed his argument: they work, as a structured form.",
+  "quote": "I went looking for evidence that AI interviews are rubbish and found the opposite, which was very rude of the evidence.",
+  "where": "Section 3, But don’t the numbers say they work?"
+ },
+ "takeaway": {
+  "text": "If you use an AI interviewer, stop calling it an interview: name it a voice application or an AI screening questionnaire in the job ad, and say a human reads every result.",
+  "quote": "Name it a “voice application” or an “AI screening questionnaire” and put that in the job ad."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "sign-up page",
+ "market": "US for the Greenhouse survey figures; the country of the PSG Global Solutions experiment is not stated",
+ "cautions": [
+  "No public link for this issue: the url is Eaton's sign-up page, so the bullets must carry the substance.",
+  "The Greenhouse percentages (63%, 70%, 38%, 51%, 46%, 33%) are for US candidates only, from a survey of 2,950 job seekers across five countries; the US sample size is not given.",
+  "38% is the share of US candidates who say they have pulled out of a process because it included an AI interview. Eaton later calls it 'a 38% drop out rate': that is his reading, not a measured drop-off at a stage.",
+  "In the PSG experiment humans made the hiring decisions, mostly by reading the AI's transcripts, and the roles were high-volume customer service jobs. 'About 70,000' and 'about half as much gender discrimination' keep their hedge.",
+  "The legal table is Eaton's summary and he says 'I’m not a lawyer': never state those rules on our authority.",
+  "The studies are named but not linked in the email.",
+  "The sponsor is the author's own product, and 25 January is a planned launch, not a release."
+ ],
+ "points": [
+  {
+   "point": "The issue opens on a first date with an iPad propped against the breadstick jar, Eaton's picture of an AI interview.",
+   "quote": "sitting in the chair opposite is an iPad, propped up against the breadstick jar",
+   "where": "Opening"
+  },
+  {
+   "point": "His definition: an AI interviewer is an application form with branching logic and a voice.",
+   "quote": "That’s an application form with branching logic and a lovely speaking voice.",
+   "where": "Section 2"
+  },
+  {
+   "point": "The field experiment: about 70,000 applicants for customer service jobs at PSG Global Solutions, randomly given a human recruiter, a voice AI or a choice.",
+   "quote": "ran a field experiment with about 70,000 applicants for customer service jobs at PSG Global Solutions",
+   "where": "Section 3"
+  },
+  {
+   "point": "The AI group did better, and 80% chose the AI when offered the choice.",
+   "quote": "The AI group got 12% more job offers, 18% more job starts, and were 17% more likely to still be employed after 30 days. When given the choice, 80% picked the AI.",
+   "where": "Section 3"
+  },
+  {
+   "point": "But humans still made the hiring decisions in that experiment.",
+   "quote": "Humans made the hiring decisions, mostly by reading the AI’s transcripts.",
+   "where": "Section 3"
+  },
+  {
+   "point": "Greenhouse survey, US candidates: 38% have pulled out of a process over an AI interview.",
+   "quote": "38% have pulled out of a hiring process because it included an AI interview",
+   "where": "Section 4"
+  },
+  {
+   "point": "Greenhouse survey, US candidates: most were not clearly told AI would evaluate them.",
+   "quote": "70% weren’t clearly told beforehand that AI would evaluate them, and one in five only found out once it started",
+   "where": "Section 4"
+  },
+  {
+   "point": "He would use AI for seasonal volume hiring but never on a three-person pipeline for niche roles.",
+   "quote": "it could never add more value than the loss of 38% of a 3 person pipeline",
+   "where": "Luke’s 2 Cents"
+  },
+  {
+   "point": "Measure the AI step like any other funnel stage.",
+   "quote": "Put the AI step in your funnel like any other stage and track the drop-off.",
+   "where": "Luke’s 2 Cents"
+  }
+ ],
+ "draft_bullets": [
+  "Luke Eaton's Data Driven Recruiter newsletter asks whether an AI interviewer is an interview, and decides it's an application form with a voice. He went looking for proof that AI interviews are rubbish and found a field experiment with about 70,000 applicants saying the opposite.",
+  "Applicants for customer service jobs at PSG Global Solutions who were given a voice AI got 12% more job offers than those given a human recruiter, Eaton reports. Yet 38% of US candidates in a Greenhouse survey have pulled out of a hiring process because it included an AI interview.",
+  "If you use an AI interviewer, call it a \"voice application\" or an \"AI screening questionnaire\" in the job ad, tell candidates a human reads every result, and track the drop-off at that stage like any other."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "It gives both sides with real numbers, the big experiment in favour and the candidate survey against, and ends on advice a recruiter can use whichever tool they have.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

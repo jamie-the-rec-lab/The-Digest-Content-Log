@@ -1,0 +1,24 @@
+{
+ "round": 2,
+ "restored": [
+  {
+   "pair": "P02",
+   "where": "sections[1].items[0].bullets[1]",
+   "text": "The UK data regulator's final guidance doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.",
+   "why": "It opens straight on the finding, without the extra words about what else the issue covers.",
+   "closes": []
+  },
+  {
+   "pair": "P04",
+   "where": "sections[1].items[3].bullets[0]",
+   "text": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.",
+   "why": "The two figures on finishing within a day and by day three show plainly why you may be looking too soon.",
+   "closes": [
+    "CR102"
+   ]
+  }
+ ],
+ "kept": 3,
+ "blocked_by_must": [],
+ "skipped": []
+}

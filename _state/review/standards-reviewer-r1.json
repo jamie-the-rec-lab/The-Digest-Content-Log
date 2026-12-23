@@ -1,0 +1,78 @@
+{
+ "reviewer": "standards-reviewer",
+ "round": 1,
+ "pass": false,
+ "withdrawn": [],
+ "findings": [
+  {
+   "id": "ST1",
+   "where": "sections[0].items[3].bullets[0]",
+   "line": "Shannon Ogborn interviewed 24 talent leaders this year, and this episode is the seven things she kept hearing from them. They include screening people in instead of out, and treating candidate experience as something that affects the bottom line.",
+   "code": "E1",
+   "severity": "must",
+   "problem": "The show is made and sponsored by Ashby, a recruiting platform, which also employs the host. Nothing in the entry says so.",
+   "evidence": "Handover `interest`: \"Ashby, a recruiting platform, makes and sponsors the show and employs the host.\" docs/REVIEW.md E1: \"a sponsor's stake, or a vendor talking about its own product or market, not on the page (must). Say so in a few words inside a bullet, never in the who line\".",
+   "fix": "Shannon Ogborn hosts this show for Ashby, the recruiting platform that makes and sponsors it. This episode is the seven things she kept hearing from the 24 talent leaders she spoke to this year, including screening people in instead of out, and treating candidate experience as something that affects the bottom line."
+  },
+  {
+   "id": "ST2",
+   "where": "sections[1].items[2].bullets[1]",
+   "line": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline.",
+   "code": "E1",
+   "severity": "must",
+   "problem": "The issue is sponsored by CandidHQ, the author's own product. Nothing in the entry says Eaton is selling something in it. Any bullet of the entry can carry it. Do not describe CandidHQ: the handover gives no description to use.",
+   "evidence": "Handover `interest`: \"CandidHQ, Eaton's own product, sponsors this issue; he says it launches fully on January 25th.\" Handover caution: \"The sponsor is the author's own product, and 25 January is a planned launch, not a release.\" docs/REVIEW.md E1 (must).",
+   "fix": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton, whose own product CandidHQ sponsors this issue, would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline."
+  },
+  {
+   "id": "ST3",
+   "where": "sections[0].items[4].bullets[0]",
+   "line": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends her a recommendation in Slack. She still makes the decision.",
+   "code": "E10",
+   "severity": "must",
+   "problem": "\"sends her a recommendation\" and \"She still makes the decision\" follow a sentence whose subject is Casey Firey, so they read as Firey. The handover says nothing in the file gives Firey's pronoun, and it is the head of recruiting, not Firey, who gets the recommendation and decides.",
+   "evidence": "Handover caution: \"Pronouns: nothing in the file says whether Casey Firey is he or she. Use the name.\" Handover points: \"The recommendation goes to the head of recruiting in Slack\" and \"The head of recruiting still decides and can overrule the agent.\"",
+   "fix": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends a recommendation to the head of recruiting in Slack. The head of recruiting still makes the decision."
+  },
+  {
+   "id": "ST4",
+   "where": "sections[3].items[1].bullets[0]",
+   "line": "New rules on AI in hiring start in Colorado on 14 January, and they matter if a tool scores or ranks your candidates there. Law firm Ogletree Deakins says they cover employers' use of AI tools. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
+   "code": "E10",
+   "severity": "must",
+   "problem": "The first sentence says on our own authority that these are rules \"on AI in hiring\" and that they matter for tools that score or rank candidates. The handover says the Attorney General's letter never mentions hiring, and that this reading must be attributed. The attribution comes only in the next sentence, after the flat claim.",
+   "evidence": "Handover caution: \"The Attorney General's letter never mentions hiring or employers: it says deployers and consumers. That the act covers hiring comes from Ogletree Deakins and Bloomberg Law, so attribute it to them.\" docs/REVIEW.md E10: \"'Hiring included' stated flat when the caution said it was a law firm's reading (rehearsal). Attribute, hedge as the caution says, or cut.\" docs/STYLE.md: \"Never state the law on our own authority.\"",
+   "fix": "New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools, so they matter if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review."
+  },
+  {
+   "id": "ST5",
+   "where": "sections[1].items[3].bullets[1]",
+   "line": "Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. On Flowmingo, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
+   "code": "E1",
+   "severity": "should",
+   "problem": "The entry names Flowmingo as the platform but never says the figures are Flowmingo's own. Raised as a \"should\" because the platform is named, so the stake is partly on the page. The fix is on the second bullet so the first, which Jamie preferred (call C07), stays as it is.",
+   "evidence": "Handover `interest`: \"The lead piece's figures are Flowmingo's own platform data, and the issue does not say what tie Nhi Vu has to Flowmingo.\" Handover caution: \"All figures are one vendor's own data, 'the Flowmingo data'\". docs/STYLE.md, Numbers: \"Say whose number it is when that changes how to read it: a vendor's own data\".",
+   "fix": "Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. By Flowmingo's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited."
+  },
+  {
+   "id": "ST6",
+   "where": "sections[3].items[1].meta",
+   "line": "null",
+   "code": "E3",
+   "severity": "should",
+   "problem": "Both bullets are about hiring, and the link opens a PDF of the Attorney General's letter, which never mentions hiring. The letter is the piece itself, so this is not a must, but a reader who clicks will not find what the bullets describe. A meta line would say so.",
+   "evidence": "Handover `link_opens`: \"PDF\". Handover caution: \"The link opens the Attorney General's PDF letter, which does not mention hiring.\" docs/STYLE.md, meta line: \"when the link does not open the piece itself, the meta line says so\".",
+   "fix": "The link opens the Attorney General's letter, a PDF that doesn't mention hiring"
+  },
+  {
+   "id": "ST7",
+   "where": "opening.points[0].text",
+   "line": "The UK data regulator's final guidance, out on 9 December, gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can be a significant decision in itself, the PromptMates Newsletter reports.",
+   "code": "E10",
+   "severity": "should",
+   "problem": "The point gives this reading of the guidance as the newsletter's reporting. The handover says it is Martyn Redstone's reading, and the entry attributes it to him. A \"should\" because the point is attributed and hedged, so the law is not stated on our authority.",
+   "evidence": "Handover caution: \"Never state the law on our authority: the EEOC item is as PromptMates and Berkshire Associates report it, the ICO item as Martyn Redstone reads it.\"",
+   "fix": "The UK data regulator's final guidance, out on 9 December, gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can be a significant decision in itself, Martyn Redstone of Warden AI says in the PromptMates Newsletter."
+  }
+ ]
+}

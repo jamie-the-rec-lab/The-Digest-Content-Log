@@ -1,0 +1,93 @@
+{
+ "id": "Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md",
+ "kind": "report",
+ "source": "Bullhorn",
+ "title": "SIA | Bullhorn Staffing Indicator, week ending December 5, 2026",
+ "date": "2026-12-15",
+ "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-15-2026",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md",
+ "in_window": true,
+ "what_it_is": "The weekly SIA | Bullhorn Staffing Indicator for the first full week after Thanksgiving: a short data bulletin on hours worked by temporary workers at US staffing firms, with index values, year-on-year and week-on-week changes for six segments, comment from Staffing Industry Analysts and a one-paragraph summary from Bullhorn.",
+ "who": "Staffing Industry Analysts (SIA), a staffing industry adviser, with Bullhorn, whose staffing-firm customers supply the hours data",
+ "who_source": "byline",
+ "interest": "Bullhorn sells technology to staffing firms, and the index is built from hours logged by US staffing companies that use it. It is a joint research effort with Staffing Industry Analysts (SIA), which keeps its methodology and further reports for members.",
+ "for_whom": "You run or sell US temp or contract desks and want to know whether demand is up on last year, and in which segment, going into the new year.",
+ "announces": [
+  "a year-over-year comparison for the week that ended ten days before release",
+  "an indexed value benchmarked against the week ending January 13th, 2019",
+  "hours worked per worker, compared with the same week a year ago"
+ ],
+ "best_moment": {
+  "text": "Bullhorn says US light industrial hours were 20% above 2025, the best year-on-year showing it has seen in 2026.",
+  "quote": "Light industrial hours remain the strongest segment, 20% above 2025, the best year-over-year performance we have seen in 2026.",
+  "where": "Bullhorn's summary"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "US",
+ "cautions": [
+  "complete: the weekly report text and both index tables were read on the SIA page, plus Bullhorn's summary paragraph (the library file's Extraction line says 'full'). The interactive charts and the members-only methodology were not read.",
+  "The week-on-week rises (US staffing hours up 14.2%) are the rebound from Thanksgiving closures, not a trend. Bullhorn says hours 'remain below where they were before the holiday'.",
+  "'The best comparison so far this year' and 'the best year-over-year performance we have seen in 2026' are Bullhorn's own words, from a summary page that carries no date. Attribute them to Bullhorn.",
+  "No count of staffing firms is published: the source calls it 'a sizable sample' of firms using Bullhorn's technology, weighted against US Bureau of Labor Statistics data. Call it Bullhorn and SIA's index, not the US market.",
+  "The last four weeks of readings are preliminary and subject to revision, the latest week most of all.",
+  "The hours-per-worker sentence (33.9 hours) is labelled 'the week ending November 28th' in a report about the week ending December 5th, and last week's report gave 31.1 for November 28th. Do not print 33.9 with a week attached.",
+  "SIA calls the segment 'Industrial'; Bullhorn's summary calls it 'light industrial'. Both give 20%.",
+  "Index values (105, 86, 124) are relative to the week ending 13 January 2019, not percentages."
+ ],
+ "points": [
+  {
+   "point": "US staffing hours were up 14% on a year ago in the week ending 5 December, and up 14.2% on Thanksgiving week. The index stood at 105.",
+   "quote": "US Staffing hours were up 14% compared to a year ago. US Staffing hours were up 14.2% on a week-over-week sequential basis, in the first full week following Thanksgiving.",
+   "where": "Main Indicator Trends"
+  },
+  {
+   "point": "Bullhorn calls the 14% the best year-on-year comparison of the year so far for US staffing hours.",
+   "quote": "Total hours were 14% higher than the same week last year, the best comparison so far this year.",
+   "where": "Bullhorn's summary"
+  },
+  {
+   "point": "By skill segment in the US: industrial hours up 20% on a year ago, IT up 6%, office/clerical down 7%.",
+   "quote": "Industrial occupation hours were up 20% y/y. IT occupation hours were up 6% y/y, and Office/Clerical hours were down 7%",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "US commercial hours were up 15% on a year ago, professional hours up 12%; Bullhorn calls the 12% professional's largest margin over 2025 this year.",
+   "quote": "Professional hours outpaced 2025 by their largest margin this year at 12% ahead, continuing recent momentum in the segment. Commercial hours are 15% ahead of 2025, the best comparison since the summer.",
+   "where": "Bullhorn's summary"
+  },
+  {
+   "point": "SIA puts the US industrial run, which began in late April, down to demand from manufacturing, logistics and data centre construction clients.",
+   "quote": "Industrial staffing hours have shown an impressive ramp starting in late April and continuing through the start of December, as demand has returned from clients in manufacturing and logistics, as well as areas related to data center construction.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "SIA believes US professional staffing is being lifted by demand for temporary IT, healthcare, engineering, life science and education professionals.",
+   "quote": "We believe professional staffing hours are being lifted this year by increasing demand for temporary IT and healthcare professionals, and also engineering, life science and education professionals.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "Hours are still below their pre-Thanksgiving level, which Bullhorn calls the usual seasonal pattern, and it expects a slowdown over Christmas.",
+   "quote": "U.S. staffing hours increased significantly in the first full week after Thanksgiving, but remain below where they were before the holiday. This is the typical seasonal pattern between Thanksgiving and Christmas.",
+   "where": "Bullhorn's summary"
+  },
+  {
+   "point": "Bullhorn expects the US market to slow over Christmas but to finish the year strongly. A forecast, not a result.",
+   "quote": "Although the market is expected to slow down in a couple of weeks due to the Christmas holiday, all signs suggest a strong finish to the year.",
+   "where": "Bullhorn's summary"
+  }
+ ],
+ "draft_bullets": [
+  "US temp staffing is ending the year well ahead of last year. Hours were up 14% on a year ago in the week ending 5 December, which Bullhorn calls the best comparison so far this year in the weekly SIA | Bullhorn Staffing Indicator.",
+  "Industrial is the US staffing segment doing the lifting: industrial hours were up 20% on a year ago, IT hours up 6% and office and clerical hours down 7%. Staffing Industry Analysts credits demand from manufacturing, logistics and data centre construction clients."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "A clean year-end read on US temp demand by segment for anyone running agency desks, but it is one week of a vendor-linked index and says little to an in-house or UK recruiter.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

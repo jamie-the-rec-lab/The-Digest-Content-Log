@@ -1,0 +1,99 @@
+{
+ "id": "House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+ "kind": "podcast",
+ "source": "House of Visionaries",
+ "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
+ "date": "2026-11-25",
+ "url": "https://www.youtube.com/watch?v=BcAHLDVFRjQ",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+ "in_window": true,
+ "what_it_is": "A 47 minute debate in which Ryan O'Hara of Bond Global posts voting paddles to two talent leaders, Lucy Szypula and Matt Doucette, and makes them vote thumbs up or down on six predictions for talent acquisition in 2030 before arguing each one.",
+ "who": "Ryan O'Hara, co-founder of Bond Global, hosts Lucy Szypula, Head of Talent at hyperexponential, and Matt Doucette, Director of Talent Acquisition. Doucette says he has been in talent leadership for over 15 years, worked at Monster and now consults on talent transformation and agent workflows in HR.",
+ "who_source": "description",
+ "interest": "Bond Global, the host's company, makes the show, and both guests sit on its UK Board of Visionaries.",
+ "for_whom": "You're being asked what AI means for the size and shape of your recruiting team, and want two practitioners arguing it out.",
+ "announces": [
+  "By 2030, AI will make better hiring decisions than the average recruiter",
+  "The traditional recruiter role won't exist by 2030",
+  "By 2030 TA teams will be half the size they are today",
+  "By 2030 the most valuable person in your TA team won't be a recruiter, it will be a talent engineer",
+  "LinkedIn will no longer be the number one tool for recruiters by 2030",
+  "Being a recruiter will actually be easier in 2030 than it is today",
+  "A closing round: what will have changed in talent acquisition by 2030 that people didn't see coming"
+ ],
+ "best_moment": {
+  "text": "Matt Doucette says CVs written by AI to match AI-written job descriptions now look so perfect that recruiters are declining them, and everyone is going back to hiring through their network, which he calls toxic.",
+  "quote": "recruiters are declining because the level of perfection a CV is to a job description",
+  "where": "12:52"
+ },
+ "takeaway": {
+  "text": "When you demo or pilot a recruiting tool, ask how many people on the vendor's product team have been recruiters. Doucette's point is that tools built without them go for productivity and miss quality.",
+  "quote": "look across their product teams and see how many of those product people are have been recruiters or recruiting leadership",
+  "where": "4:48"
+ },
+ "running_time": "47 min",
+ "where_to_start": "12:52, why recruiters are declining CVs that look too perfect",
+ "link_opens": "video",
+ "market": "UK",
+ "cautions": [
+  "Everything here is opinion or prediction. No figure is measured, and Doucette's claim that recruiters decline too-perfect CVs is his own observation with no data.",
+  "The description gives Doucette's title as Director of Talent Acquisition with no company, and in the episode he says he is currently consulting. Do not attach an employer to him.",
+  "'If you're not productive in your first 30 days, you're out the door' is Doucette's prediction of an old agency rule coming back, not a policy anyone has.",
+  "Szypula breaks the no-maybes rule twice: she shows both thumbs on halving TA teams and on the talent engineer. Doucette's own paddle on halving teams is not called out, though he argues against it.",
+  "The captions spell the guests 'Lucy Shipua' and 'Matt Dusett' and the company 'Hyper Exponential'; the spellings used here are the description's. A tool name is missing from the captions at 32:28, the Jeff Taylor tool at 31:09 is not named, and the host's Workday reference at 6:20 is garbled: name none of them."
+ ],
+ "points": [
+  {
+   "point": "How it opens: the host posted each guest a set of paddles, and every prediction gets a thumbs up or down before the debate.",
+   "quote": "So you should have had a little parcel in the post from me this week.",
+   "where": "2:06"
+  },
+  {
+   "point": "Both guests vote against AI making better hiring decisions than the average recruiter by 2030. Doucette's reason is who builds the tools.",
+   "quote": "when I worked at monster.com not a single product manager used to be a recruiter",
+   "where": "4:48"
+  },
+  {
+   "point": "Doucette predicts recruiters will be hired for the depth of their network, with an old agency rule returning for those who cannot activate it quickly.",
+   "quote": "If you're not productive in your first 30 days, you're out the door.",
+   "where": "11:39"
+  },
+  {
+   "point": "Doucette says AI-matched CVs are pushing recruiters back to network hiring, and that this is a bad thing.",
+   "quote": "I think that's toxic because that's nepotism",
+   "where": "12:52"
+  },
+  {
+   "point": "Lucy Szypula will not say TA teams halve: a scale-up competing for scarce skills may have to reinvest every hour AI saves in quality of hire.",
+   "quote": "that may actually be then like net zero gain",
+   "where": "15:50"
+  },
+  {
+   "point": "Doucette admits nobody yet knows whether hiring through agent workflows produces good hires, and that it could take two years to find out.",
+   "quote": "So we have no idea if it actually works or not.",
+   "where": "18:22"
+  },
+  {
+   "point": "Szypula treats talent engineering as a skill every recruiter should have, not one dedicated role.",
+   "quote": "everyone should be a builder these days",
+   "where": "25:37"
+  },
+  {
+   "point": "Both guests vote that LinkedIn will no longer be recruiters' number one tool by 2030. Doucette calls his a hopeful thumbs up and expects the push to come from AI tools built for candidates.",
+   "quote": "LinkedIn will no longer be the number one tool for recruiters by 2030. Oh we both agree here.",
+   "where": "30:29"
+  }
+ ],
+ "draft_bullets": [
+  "House of Visionaries posted voting paddles to Lucy Szypula of hyperexponential and Matt Doucette, then put six predictions for recruiting in 2030 to them. Neither thinks AI will make better hiring decisions than the average recruiter, and both think LinkedIn will lose its number one spot.",
+  "Matt Doucette says CVs written by AI to match AI-written job descriptions now look so perfect that recruiters are declining them and going back to hiring through their networks, which he calls \"toxic because that's nepotism\". He makes the case from 12:52.",
+  "In your next demo of a recruiting tool, ask how many people on the vendor's product team have worked as recruiters. When Doucette worked at Monster, he says, \"not a single product manager used to be a recruiter\"."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It is 47 minutes of prediction with no data, but Doucette says things a recruiter would repeat (too-perfect CVs, vendors with no recruiters on the product team) and the two guests really do disagree.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

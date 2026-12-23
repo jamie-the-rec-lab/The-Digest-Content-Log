@@ -1,0 +1,97 @@
+{
+ "id": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md",
+ "kind": "newsletter",
+ "source": "RecOps Collective",
+ "title": "Week of December 14th, 2026",
+ "date": "2026-12-18",
+ "url": "https://recops.substack.com/p/week-of-december-14th-2026",
+ "private_url": "https://mail.google.com/mail/u/0/#all/1a286ae3a19e55b6",
+ "source_file": "library/newsletters/transcripts/RecOps Collective/2026-12-18-week-of-december-14th-2026.md",
+ "in_window": true,
+ "what_it_is": "The weekly RecOps Roundup: an excerpt from Nhi Vu's article on when candidates complete a first-round interview and how to report that fairly, followed by the usual lists of articles, vendor updates, events and recruiting operations jobs.",
+ "who": "Nhi Vu, author of the excerpted lead article; the issue does not give a role or employer",
+ "who_source": "byline",
+ "interest": "The lead piece's figures are Flowmingo's own platform data, and the issue does not say what tie Nhi Vu has to Flowmingo. The newsletter says it is sponsor-free.",
+ "for_whom": "Your first-round completion rate looks bad and you can't tell whether the stage is leaking or you're reading the number too soon.",
+ "announces": [
+  "3 reporting habits: Report by cohort age, not calendar date; Name the denominator; Bucket hours in the candidate’s time zone",
+  "Six set-up choices for a first round candidates can fit around their day",
+  "Articles on the radar, vendor product updates, events and RecOps jobs"
+ ],
+ "best_moment": {
+  "text": "Check a first-round completion rate a day after the invitations go out and you are counting fewer than half of the people who will eventually finish.",
+  "quote": "A completion rate read 1 day after the invitations go out therefore counts fewer than half of the people who will finish.",
+  "where": "Your Completion Rate Depends on When You Read It"
+ },
+ "takeaway": {
+  "text": "Read first-round completion for each batch of invitations at a fixed age, 72 hours and 7 days after sending, not by calendar date.",
+  "quote": "Read completion for each batch of invitations at a fixed age, such as 72 hours and 7 days after sending, so a Monday batch and a Friday batch are compared fairly."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": null,
+ "cautions": [
+  "All figures are one vendor's own data, 'the Flowmingo data', with no sample size, market or period given except 'since mid-August' for the 90.2%.",
+  "The timing figures cover only candidates invited by email who went on to finish, not everyone invited.",
+  "90.2% is of candidates who pressed start, not of those invited.",
+  "The '6 in 10' in the article's headline is not explained in the excerpt: do not print it as a finding.",
+  "The issue does not say what Flowmingo is or what Nhi Vu's role is: do not supply either.",
+  "Hedges to keep: 'about 85%', 'more than 1 in 5', 'about 3 in 4', 'just under 25 hours'.",
+  "It is an excerpt from a longer article whose link was stripped.",
+  "The public link is the one recorded in the library file; it was not fetched again in this rehearsal."
+ ],
+ "points": [
+  {
+   "point": "How fast finishers finish, among candidates invited by email.",
+   "quote": "47.9% had done so within a day of the invitation, 84.8% by the end of day 3 and 97.4% by the end of the first week",
+   "where": "Your Completion Rate Depends on When You Read It"
+  },
+  {
+   "point": "The median finisher took about a day.",
+   "quote": "The median finisher took just under 25 hours.",
+   "where": "Your Completion Rate Depends on When You Read It"
+  },
+  {
+   "point": "A stage can look leaky when candidates simply haven't got to it yet.",
+   "quote": "a stage can look like it is leaking when candidates simply have not reached their evening yet",
+   "where": "Your Completion Rate Depends on When You Read It"
+  },
+  {
+   "point": "Completion depends on the denominator: of those who pressed start, 90.2% finished.",
+   "quote": "Since mid-August, 90.2% of candidates in the Flowmingo data who pressed start went on to finish, a figure that only means something next to its definition.",
+   "where": "Your Completion Rate Depends on When You Read It"
+  },
+  {
+   "point": "Head-office timestamps hide the evening pattern.",
+   "quote": "an interview finished at 9pm in Manila shows up as a morning entry in New York, and the evening pattern vanishes from the dashboard",
+   "where": "Your Completion Rate Depends on When You Read It"
+  },
+  {
+   "point": "Give a window of days, not a slot.",
+   "quote": "3 days covers about 85% of the people who will finish, and 7 days covers nearly all of them.",
+   "where": "Setting Up a First Round Candidates Can Fit Around Their Day"
+  },
+  {
+   "point": "Write the invitation for a phone.",
+   "quote": "Flowmingo’s device data shows more than 1 in 5 candidates taking the interview on a phone or tablet, and about 3 in 4 on a laptop.",
+   "where": "Setting Up a First Round Candidates Can Fit Around Their Day"
+  },
+  {
+   "point": "Set a review target so the speed isn't lost in the queue.",
+   "quote": "A target such as “reviewed within 1 working day” keeps the speed of the first round from being lost in the queue.",
+   "where": "Setting Up a First Round Candidates Can Fit Around Their Day"
+  }
+ ],
+ "draft_bullets": [
+  "The RecOps Roundup newsletter leads with Nhi Vu on why a first-round completion rate depends on the day you read it. Of candidates invited by email who finished, 47.9% had done so within a day and 97.4% by the end of the first week, in data from one platform, Flowmingo.",
+  "A first-round completion rate read 1 day after the invitations go out counts fewer than half of the people who will finish, Vu writes in the RecOps Roundup. A stage can look like it's leaking when candidates just haven't reached their evening yet.",
+  "Read your first-round completion rate for each batch of invitations at a fixed age, such as 72 hours and 7 days after sending, so a Monday batch and a Friday batch are compared fairly."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "It fixes a reporting mistake most teams make without knowing, with numbers and three habits you can adopt whatever tool you use, though the data is one vendor's.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

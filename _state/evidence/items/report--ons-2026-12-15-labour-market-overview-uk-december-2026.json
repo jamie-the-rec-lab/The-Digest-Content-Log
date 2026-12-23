@@ -1,0 +1,93 @@
+{
+ "id": "ONS/2026-12-15-labour-market-overview-uk-december-2026.md",
+ "kind": "report",
+ "source": "ONS",
+ "title": "Labour market overview, UK: December 2026",
+ "date": "2026-12-15",
+ "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/ONS/2026-12-15-labour-market-overview-uk-december-2026.md",
+ "in_window": true,
+ "what_it_is": "The Office for National Statistics' monthly statistical bulletin on the UK labour market: official estimates of vacancies, payrolled employees, employment, unemployment, inactivity, the Claimant Count and pay growth, each with its change on the quarter and the year.",
+ "who": "Office for National Statistics (ONS), which publishes the UK's official labour market statistics",
+ "who_source": "byline",
+ "interest": null,
+ "for_whom": "You hire in the UK and need the official numbers on how many vacancies there are, how many people are looking and how fast pay is rising, for a board paper or a salary conversation.",
+ "announces": [],
+ "best_moment": {
+  "text": "The ONS says a fault in a payroll data feed may have made its pay growth figures about 0.2 percentage points too low all year, and it apologises to users.",
+  "quote": "Preliminary analysis suggests the issue may have reduced annual AWE pay growth by around 0.2 percentage points during 2026.",
+  "where": "Notice, 15 December 2026"
+ },
+ "takeaway": {
+  "text": "If you use ONS pay growth to benchmark offers or pay reviews, note that this year's figures may be around 0.2 percentage points too low and could be revised.",
+  "quote": "This may lead to a small potential understatement of recent Average weekly earnings (AWE) estimates."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "UK",
+ "cautions": [
+  "complete: the public bulletin page was read in full (the library file's Extraction line says 'full'). The 'Latest indicators at a glance' interactive chart and the linked datasets were not read.",
+  "Every figure has its own period: vacancies are September to November 2026; employment, unemployment, inactivity and pay are August to October 2026; the payroll flash and Claimant Count are November 2026. Never give one period to two figures.",
+  "The pay growth figures (average weekly earnings) cover Great Britain, not the whole UK, per the bulletin's glossary.",
+  "Pay growth may be understated by 'around 0.2 percentage points' in 2026 because of the payroll data feed issue. 'May' and 'around' are the ONS's hedges and the analysis is preliminary.",
+  "Vacancies (704,000) are 'early estimates'. The November payroll figure is a flash estimate, 'likely to be revised', and the Claimant Count is provisional.",
+  "The unemployment and employment rates come from the Labour Force Survey, where the ONS advises caution on short-term changes. Its sample size is not stated in this bulletin.",
+  "Payrolled employees: down 57,000 in the year to October, down 34,000 in the year to November (flash). Two different figures for two different months.",
+  "The file does not say the smallest firms were the only size band to fall, only that 1 of 5 bands fell and that firms with 1 to 9 employees had the largest decrease."
+ ],
+ "points": [
+  {
+   "point": "The ONS's own summary: a mixed picture, with flat payrolls, a higher employment rate, lower unemployment and subdued vacancies.",
+   "quote": "The latest figures continue to show a mixed picture. Payroll numbers have been broadly flat in recent months while survey estimates suggest the employment rate rose and the unemployment rate fell in the latest quarter. Meanwhile, vacancies remain subdued, falling slightly on the quarter.",
+   "where": "2. Overview, Summary"
+  },
+  {
+   "point": "UK vacancies fell by 3,000 (0.4%) to 704,000 in September to November 2026, compared with June to August.",
+   "quote": "Early estimates for September to November 2026 suggest a decrease of 3,000 (0.4%) to 704,000, compared with June to August 2026.",
+   "where": "7. Vacancies"
+  },
+  {
+   "point": "UK vacancies fell in 11 of 18 sectors but only 1 of 5 size bands; firms with 1 to 9 employees were down 14,000 and construction down 5,000.",
+   "quote": "Over the quarter, vacancy estimates fell in 11 of the 18 industry sectors and 1 of the 5 size bands. The largest decreases were in construction (down by 5,000 vacancies) and businesses with 1 to 9 employees (down by 14,000 vacancies).",
+   "where": "7. Vacancies"
+  },
+  {
+   "point": "The ONS's Vacancy Survey feedback suggests smaller UK firms may be holding off hiring because of labour costs.",
+   "quote": "Feedback from our Vacancy Survey suggests that smaller firms may not be recruiting because of labour costs and other economic conditions.",
+   "where": "7. Vacancies"
+  },
+  {
+   "point": "UK unemployment was 4.7% in August to October 2026, down 0.3 percentage points on the quarter and 0.4 on the year.",
+   "quote": "The UK unemployment rate for people aged 16 years and over was estimated at 4.7% in August to October 2026. This is down by 0.4 percentage points on the year and down by 0.3 percentage points on the latest quarter.",
+   "where": "5. Labour Force Survey, Unemployment"
+  },
+  {
+   "point": "UK payrolled employees: the November flash is 30.3 million, 34,000 fewer than a year earlier and 1,000 more than October.",
+   "quote": "The early estimate of payrolled employees for November 2026 decreased by 34,000 (0.1%) on the year, but was largely unchanged on the month, increasing by 1,000 (0.0%) between October and November 2026, to 30.3 million.",
+   "where": "4. Real Time Information payrolled employees"
+  },
+  {
+   "point": "Regular pay growth (Great Britain) slowed to 3.4% in August to October 2026 from 3.6%.",
+   "quote": "Annual growth in employees' average regular earnings (excluding bonuses) was 3.4% in August to October 2026: a slight decrease on the previous three-month period, when it was 3.6%.",
+   "where": "8. Average weekly earnings"
+  },
+  {
+   "point": "Regular pay growth was 4.7% in the public sector and 3.0% in the private sector; after inflation (CPIH) regular pay was down 0.2% on the year.",
+   "quote": "Annual average regular earnings growth was 4.7% for the public sector and 3.0% for the private sector.",
+   "where": "8. Average weekly earnings"
+  }
+ ],
+ "draft_bullets": [
+  "UK vacancies edged down by 3,000 to 704,000 in September to November, the Office for National Statistics estimates, and the smallest employers did the cutting: businesses with 1 to 9 employees had 14,000 fewer vacancies. Its Vacancy Survey feedback points to labour costs.",
+  "UK unemployment fell while payrolls stayed flat, in the ONS's December labour market overview. Unemployment was 4.7% in August to October, down 0.3 percentage points on the quarter. The early November count of payrolled employees was 30.3 million, 34,000 fewer than a year earlier.",
+  "If you benchmark offers against ONS pay growth, it may be reading low. Regular pay growth in Great Britain slowed to 3.4% in August to October, and the ONS says a payroll data fault may have cut its 2026 figures by around 0.2 percentage points."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "It is the official UK benchmark, and this month has two things a recruiter would repeat: the smallest firms pulling vacancies, and the ONS admitting its pay growth figures may be too low.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

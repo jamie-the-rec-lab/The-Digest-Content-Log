@@ -1,0 +1,52 @@
+{
+ "reviewer": "standalone-reviewer",
+ "round": 1,
+ "pass": false,
+ "withdrawn": [],
+ "findings": [
+  {
+   "id": "SA1",
+   "where": "sections[1].items[3].bullets[2]",
+   "line": "Look at each batch of invitations at the same age, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.",
+   "code": "S1",
+   "severity": "must",
+   "problem": "The line does not say what the invitations are to, or what is being compared about them.",
+   "evidence": "invitations",
+   "fix": "Name what the invitations are to (for example, interview invitations) and what to look at in each batch (for example, how many candidates have finished).",
+   "shuffle_id": "L06"
+  },
+  {
+   "id": "SA2",
+   "where": "sections[0].items[4].bullets[1]",
+   "line": "In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the agent suggested someone else, and said to watch that person's workload closely because they were already stretched.",
+   "code": "S1",
+   "severity": "must",
+   "problem": "'The agent' has nothing in the line to say what it is. A recruiter could read it as a person or an agency, not software.",
+   "evidence": "the agent",
+   "fix": "In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the AI agent suggested someone else, and said to watch that person's workload closely because they were already stretched.",
+   "shuffle_id": "L15"
+  },
+  {
+   "id": "SA3",
+   "where": "sections[1].items[3].bullets[1]",
+   "line": "Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. On Flowmingo, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
+   "code": "S3",
+   "severity": "should",
+   "problem": "Nothing shows what Flowmingo is or what candidates were starting and finishing.",
+   "evidence": "Flowmingo",
+   "fix": "Name what Flowmingo is and what the completion rate is for, in a few words (for example, 'On Flowmingo, a ... platform').",
+   "shuffle_id": "L04"
+  },
+  {
+   "id": "SA4",
+   "where": "sections[3].items[0].bullets[1]",
+   "line": "Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask Skydive to do something, one of the hosts says, \"it has access to your computer, it will do it\".",
+   "code": "S3",
+   "severity": "should",
+   "problem": "Nothing says Skydive is an AI agent or whose it is, so the link between the advice and the quote has to be guessed.",
+   "evidence": "Skydive",
+   "fix": "Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask Skydive, OpenAI's new agent, to do something, one of the hosts says, \"it has access to your computer, it will do it\".",
+   "shuffle_id": "L38"
+  }
+ ]
+}

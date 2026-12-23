@@ -1,0 +1,93 @@
+{
+ "id": "AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md",
+ "kind": "tech",
+ "source": "AI & I",
+ "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+ "date": "2026-12-16",
+ "url": "https://www.youtube.com/watch?v=NcPZTut0xPo",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md",
+ "in_window": true,
+ "what_it_is": "A 49 minute interview in which Diogo Almeida, who makes an AI model called Jev that answers in probabilities instead of prose, tells Dan Shipper why he thinks chat models are trained to please people and so can't yet be trusted to run work unattended.",
+ "who": "Diogo Almeida, cofounder and CEO of TypeSafe AI, the company behind Jev, and an early researcher in reinforcement learning from human feedback (RLHF), the training that teaches chat models to answer the way people like. Interviewed by Dan Shipper of Every.",
+ "who_source": "description",
+ "interest": "Almeida sells Jev, the alternative to chat models he is arguing for, and Every, the host's company, uses it. Lovable sponsors the episode.",
+ "for_whom": "You're deciding which AI tasks you can leave running on their own, like outreach or candidate emails, and which still need you to check them.",
+ "announces": [],
+ "best_moment": {
+  "text": "Why AI-written mass outreach exists: a chat model is convincing but can't be trusted with decisions that cost you, so it gets used where the cost lands on the reader. Everyone then does it, and he ignores all of it.",
+  "quote": "the expected value for you is positive if you just spam the entire world with like crappily written inbound emails",
+  "where": "15:05"
+ },
+ "takeaway": {
+  "text": "Before an AI-drafted email goes out, check the facts that have to be right, not the tone. He finds chat models reliably polite but liable to leave out the critical details.",
+  "quote": "there's a couple of bits of information in the email that are like really critical to communicate sometimes and it for some reason doesn't communicate those parts even though it gets everything else really well"
+ },
+ "running_time": "49 min",
+ "where_to_start": "13:50, why chat models write convincingly but decide badly",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Nothing in the episode is about recruiting. Any application to outreach or candidate emails is ours, not his.",
+  "Almeida has a stake: he sells the alternative. His verdicts on other labs and their models are opinion.",
+  "'500 times cheaper and like 300 times faster or whatever' is a rough guess, prefaced 'I don't know what the number'. The captions do not name the speaker: the context suggests the host, speaking of his own company's use. It is not a benchmark.",
+  "'85th percentile' is a figure of speech about research reports, not a measurement.",
+  "Captions carry no speaker names. Who says what in the email exchange (27:32 to 28:04) is inferred from context.",
+  "Captions spell the guest 'Dioga Almeida', the model 'Jeff', 'JF' and 'Jeev', and RLHF 'RHF'. The description gives Diogo Almeida, Jev and RLHF.",
+  "That he helped make ChatGPT possible is the hosts' introduction. The definition of Jev at 1:24 is in the hosts' opening segment and cannot be attributed to a named person.",
+  "Products and events mentioned in passing (other labs' decision models, OpenClaw, a 'hugging face attack') are unchecked. Do not print them."
+ ],
+ "points": [
+  {
+   "point": "How the hosts' introduction explains Jev: a model that makes decisions and gives back probabilities, not paragraphs.",
+   "quote": "Jev is a decision model and you can think of it like a smart if statement",
+   "where": "1:24"
+  },
+  {
+   "point": "His account of the training behind chat models: every part of it is designed to please the person reading.",
+   "quote": "RLHF's north star is please humans. All of the math around it is made to please humans.",
+   "where": "28:48"
+  },
+  {
+   "point": "So, he argues, a chat model can't be trusted with a decision that has real consequences for you.",
+   "quote": "you cannot trust it to make decisions with stakes for you",
+   "where": "15:05"
+  },
+  {
+   "point": "He divides AI work into tasks a person checks and tasks left to run alone, and says chat models are built for the first kind.",
+   "quote": "they are by construction incredible at the human in the loop stuff",
+   "where": "19:30"
+  },
+  {
+   "point": "A demo that works is a long way from something reliable enough that no person ever does the task again.",
+   "quote": "making things for demos or things that are unreliable is extremely different from making it so reliable it can be like trusted for like automation",
+   "where": "17:52"
+  },
+  {
+   "point": "The host lets AI write a lot of his emails. Almeida still counts that as a person in charge, because a draft is not an unchecked send.",
+   "quote": "I count that as still human in the loop.",
+   "where": "27:45"
+  },
+  {
+   "point": "His sanity check on automation claims: accounting has had every incentive to be automated and, as far as he knows, hasn't been.",
+   "quote": "I think there's been a lot of incentive to automate accounting to my understanding that has still not succeeded",
+   "where": "22:13"
+  },
+  {
+   "point": "He thinks the story that AI will automate work is far from proven, while its use for coding and quick research is not in doubt.",
+   "quote": "automating work and all that, that's extremely debatable in my opinion",
+   "where": "42:02"
+  }
+ ],
+ "draft_bullets": [
+  "Diogo Almeida was an early researcher on the training that teaches chat models to please their readers. On the AI & I podcast he argues that's why they write convincingly and decide badly. He now sells Jev, a rival kind of model, so he has a stake.",
+  "Almeida sorts AI work into \"human in the loop\" and \"run in the background\", and says chat models are built for the first. Mass AI-written outreach only pays, he argues, because the cost lands on the reader, and he ignores all of it.",
+  "Before an AI-drafted candidate email goes out, check the facts that must be right. Almeida finds chat models reliably polite but liable to leave out the bits of information that are critical to communicate."
+ ],
+ "send_to_a_friend": "no",
+ "why": "The one idea a recruiter can use (a draft a person checks is a different job from an unchecked send) fits in a bullet, and the rest of the 49 minutes is model-training theory and a founder's case for his own product.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

@@ -1,0 +1,95 @@
+{
+ "id": "How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+ "kind": "tech",
+ "source": "How I AI",
+ "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+ "date": "2026-12-11",
+ "url": "https://www.youtube.com/watch?v=L5Hz5RimWWY",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+ "in_window": true,
+ "what_it_is": "A 34 minute solo review in which Claire Vo, host of How I AI, shows what she built in 72 hours with OpenAI's GPT-6.3 Astra model and a new persistent mode in the Codex app that keeps an AI agent working for hours, and where the model went wrong.",
+ "who": "Claire Vo, host of How I AI, who builds a product called ChatPRD and two other software projects and was given early access to the model by OpenAI",
+ "who_source": "spoken intro (unverified)",
+ "interest": "OpenAI gave her early access to the model she is reviewing. WorkOS and Vanta sponsor the episode.",
+ "for_whom": "You are starting to leave AI agents running on long jobs and want to know which jobs suit that, and how to check the work when you come back.",
+ "announces": [
+  "what I love about this model",
+  "where it still has its problems",
+  "a couple things that I built with it"
+ ],
+ "best_moment": {
+  "text": "After working on one clean-up job for 12 hours, the agent told her the result was ready and would take about 10 minutes to review. She says it took longer than that.",
+  "quote": "I said, when do you want me to review this? And it was like, it's ready for review. I take about 10 minutes to review it before merging.",
+  "where": "9:15"
+ },
+ "takeaway": {
+  "text": "Give an AI agent one big annoying task, such as closing your books or testing a product, and ask it to show the evidence that it did a good job.",
+  "quote": "just ask it to give you the evidence that it did a good job",
+  "where": "31:55"
+ },
+ "running_time": "34 min",
+ "where_to_start": "7:19, the overnight code clean-up and how she checked it",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "The host's name is not in the description or clearly in the captions (they say \"Clara\"). Claire Vo comes from the host line in config/sources.yaml.",
+  "Her own account of 72 hours of use, with early access given by OpenAI. Nothing was tested independently.",
+  "The 12 hours is hedged: \"This probably ran 12 hours, I would say\". Almost a quarter million lines is her total across three code projects; 70 sub agents and the 12 hours belong to one run.",
+  "Captions drop the decimal points in model names (\"GPT-63\", \"62\"). GPT-6.3 Astra and GPT-6.2 are as the title spells them. Other model and product names (Opus 55, Gemini Neon 4, Granola) are from captions only.",
+  "Most of the episode is software engineering and animation. Her non-coding examples (closing her books, a vendor discount) get about a minute at 29:02."
+ ],
+ "points": [
+  {
+   "point": "How it opens: Vo says she has built more in the last 72 hours than in the last seven months.",
+   "quote": "I think I have built more in the last 72 hours than I have built in the last seven months",
+   "where": "1:00"
+  },
+  {
+   "point": "Persistent mode keeps the agent working to a deadline you set, including overnight.",
+   "quote": "I'm going to bed, bro, and I need you to keep working overnight and here are your rules",
+   "where": "4:28"
+  },
+  {
+   "point": "She says she removed almost a quarter million lines of code across three code projects.",
+   "quote": "between these three repos, I removed almost a quarter million lines of code",
+   "where": "7:19"
+  },
+  {
+   "point": "One clean-up run lasted probably 12 hours and used 70 sub agents.",
+   "quote": "This probably ran 12 hours, I would say, definitely overnight into the day",
+   "where": "8:12"
+  },
+  {
+   "point": "She had a second model review the work, then her co-founder reviewed it as nine pull requests before merging.",
+   "quote": "So I bumped it over to Neon for an adversarial review, and Neon only really had nits on this",
+   "where": "10:06"
+  },
+  {
+   "point": "Her headline verdict: an exceptional software engineer, a terrible product manager and thinker.",
+   "quote": "It is a terrible product manager and a thinker",
+   "where": "13:17"
+  },
+  {
+   "point": "Asked to build a product idea from its own research into her meeting transcripts, the agent built something totally different.",
+   "quote": "it turned like a very specific example of how you might use this product we were brainstorming into that specific example being the product itself",
+   "where": "15:27"
+  },
+  {
+   "point": "Left on by accident for a child's multiplication worksheet, persistent mode produced a whole workbook with an answer key and a teaching key.",
+   "quote": "it had made like a workbook of Bugatti based multiplication worksheets plus an answer key plus a teaching key",
+   "where": "30:49"
+  }
+ ],
+ "draft_bullets": [
+  "Claire Vo, who hosts the How I AI podcast, spent 72 hours with OpenAI's new GPT-6.3 Astra model and a mode that keeps an AI agent working overnight. Her verdict is that it's an exceptional software engineer and \"a terrible product manager and a thinker\".",
+  "Vo left an AI agent tidying up one of her code projects for probably 12 hours, and it then told her the result would take about 10 minutes to review. It took longer, so a second AI model and her co-founder checked it first.",
+  "Give an AI agent one big annoying task and ask it for the evidence that it did a good job. Vo's own examples are closing her books and testing a product, and she turns the keep-working mode off for anything quick."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It is an honest, specific account of leaving an AI agent on long jobs, but about two thirds of it is code clean-up and animation that a recruiter cannot repeat.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

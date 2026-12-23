@@ -1,0 +1,113 @@
+{
+ "id": "10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md",
+ "kind": "podcast",
+ "source": "10x Recruiting",
+ "title": "Grading Our 2026 Hiring & Recruiting Predictions",
+ "date": "2026-12-15",
+ "url": "https://www.youtube.com/watch?v=i7qghAHE--Y",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md",
+ "in_window": true,
+ "what_it_is": "A 25 minute episode in which the two hosts of 10x Recruiting, Nolan Church and Siadhal Magos, take the predictions they made a year ago for 2026 and grade each one from A to F.",
+ "who": "Nolan Church and Siadhal Magos, the show's two hosts. Magos speaks for Metaview, which makes the podcast and sells the AI interviewing and sourcing products he describes.",
+ "who_source": "spoken intro (unverified)",
+ "interest": "Metaview makes this podcast and sells the AI interview and AI sourcing products discussed. The 4.5 out of five candidate rating is Metaview's own customer data.",
+ "for_whom": "You're setting next year's plan and want to know how far AI screening, AI sourcing and automated outreach really got in 2026, from people who sell it and still marked themselves down.",
+ "announces": [
+  "The VC talent partner exodus",
+  "AI becomes the de facto first screen for inbound and candidates love it",
+  "A backlash against human data extraction",
+  "90% of sourcing will be automated by 2026",
+  "Outreach will be an unmitigated disaster because everyone's using AI slop",
+  "The title agent manager will be pervasive inside organizations",
+  "The next era of social unrest comes from white collar tech workers that were laid off",
+  "Foundation labs will move deeper into applications",
+  "Crazy compensation for the elite non-technical talent"
+ ],
+ "best_moment": {
+  "text": "Asked for data on whether candidates really like AI first screens, Magos says candidates give Metaview's AI interviews 4.5 out of five on average, and argues that is because customers use them where the real alternative is that nobody looks at the application at all.",
+  "quote": "The alternative is like no one looks at your application or you don't get to you don't get to tell us anything beyond what's on this piece of paper.",
+  "where": "3:39"
+ },
+ "takeaway": {
+  "text": "Check that your outreach message answers the four things Magos says most candidates look for: the company, the role, who their manager would be and the comp. He rates timing above the wording of the message.",
+  "quote": "It's the same for most candidates, like what's the company? What's the role? Who would be my manager? What's the comp?"
+ },
+ "running_time": "25 min",
+ "where_to_start": "2:37, AI as the first screen for candidates",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "The 4.5 out of five rating and the out of hours share are Metaview's own customer data, given with no sample size, market or list of roles.",
+  "The out of hours share is hedged and spoken as \"something like in our data, 35, 34, 35%\". Do not print it as a firm 35%.",
+  "Captions carry no speaker names. Who said what is inferred: the speaker who \"built a product\" and says \"we have two sourcing solutions\" is Magos, and the one who signs off \"I am Nolan\" is Church.",
+  "Grades are the hosts' own and they do not always agree (the VC exodus gets a C from one and a B minus from the other). The 90% sourcing prediction gets no letter, only \"It's clearly not\".",
+  "Church numbers sourcing and outreach as 2A and 2B, so the episode grades eight or nine predictions depending on how you count. It never states a count.",
+  "Church's line that Microsoft \"essentially offered 67,000 people to quit\", the Andreessen talent team layoffs and the Cursor acquisitions are asides with no source. Do not print them as fact.",
+  "The Metaview product name \"Philmore\" appears only in captions.",
+  "About a third of the episode (data labelling, social unrest, foundation labs) has little to do with recruiting."
+ ],
+ "points": [
+  {
+   "point": "The format: the hosts take turns and grade each of last year's predictions from A to F.",
+   "quote": "We'll go back and forth ping pong.",
+   "where": "0:53"
+  },
+  {
+   "point": "Church gives his own prediction that AI becomes the de facto first screen for inbound a C plus. Magos says adoption is nowhere near that, but that candidates do like it.",
+   "quote": "I'd give myself like a C plus on this one.",
+   "where": "2:35"
+  },
+  {
+   "point": "Candidates give Metaview's AI interviews 4.5 out of five on average, by Metaview's own data.",
+   "quote": "candidates give for their AI interviewing experience is 4.5 out of five",
+   "where": "3:39"
+  },
+  {
+   "point": "Metaview's customers use AI interviews in roles where many applicants would never be spoken to: customer support, SDR and repeatable healthcare roles. For those teams it is now the standard first step.",
+   "quote": "they deploy it in roles where actually there's a high number of applicants who never get spoken to at all",
+   "where": "3:39"
+  },
+  {
+   "point": "Something like 34 or 35% of those AI screens happen outside traditional working hours, and Magos expects that to rise.",
+   "quote": "35, 34, 35% of these screens, these AI screens happen outside of traditional working hours",
+   "where": "4:50"
+  },
+  {
+   "point": "The prediction that 90% of sourcing would be automated is marked a miss: a person still reviews candidates before messages go out.",
+   "quote": "If you use a number, if you say 90%, then unfortunately you're going to have to be graded against this. It's clearly not.",
+   "where": "10:00"
+  },
+  {
+   "point": "Magos thinks AI sourcing has recruiters spending more time on sourcing, not less, because a few minutes calibrating the agent surfaces candidates they would have missed.",
+   "quote": "I think people maybe, funny enough, are spending more time on sourcing um because the yield is higher.",
+   "where": "12:11"
+  },
+  {
+   "point": "On AI-written outreach, Magos says timing matters more than the message, and most candidates look for the same few things.",
+   "quote": "It has always been the case that timing is more important than message.",
+   "where": "14:32"
+  },
+  {
+   "point": "Church expects comp bands to go at pre-IPO startups, driven by companies copying each other's pay.",
+   "quote": "I think the elimination of comp bands is probably coming soonish, like not for huge organizations",
+   "where": "23:07"
+  },
+  {
+   "point": "Their closing verdict: nothing was wrong for good, only early.",
+   "quote": "Like it's all like timing timing wrong.",
+   "where": "24:10"
+  }
+ ],
+ "draft_bullets": [
+  "Nolan Church and Siadhal Magos, who host 10x Recruiting for the AI recruiting vendor Metaview, mark their own predictions for 2026 from A to F. AI as the first screen for inbound candidates gets a C plus, and 90% of sourcing being automated is \"clearly not\" there.",
+  "Candidates give Metaview's AI interviews 4.5 out of five on average, by Metaview's own customer data. Magos puts that down to where they're used: roles where the alternative is that \"no one looks at your application\".",
+  "Check that your outreach message answers the four things Magos says most candidates look for: the company, the role, who their manager would be and the comp. He rates timing above wording."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It is a vendor's own podcast and a third of it is off recruiting, but the hosts mark themselves down honestly and the section on AI first screens (2:37 to 7:32) has real, if self-reported, data.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

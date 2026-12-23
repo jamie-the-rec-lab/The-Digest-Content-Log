@@ -1,0 +1,99 @@
+{
+ "id": "Recruiting Future/2026-12-10-round-up-november-2026.md",
+ "kind": "podcast",
+ "source": "Recruiting Future",
+ "title": "Round Up November 2026",
+ "date": "2026-12-10",
+ "url": "https://www.youtube.com/watch?v=JfzDOtREKLo",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-10-round-up-november-2026.md",
+ "in_window": true,
+ "what_it_is": "A 31 minute recording of a live LinkedIn conversation in which Recruiting Future's host and guest co-host Matt Buckland talk through five of the show's recent episodes, all about AI in hiring, and say which are worth going back to.",
+ "who": "Matt Buckland, described as a Global TA Leader, who says he has been a recruiter and TA leader for about 25 years, including time at Facebook and Bloomberg, and is now writing a book about hiring that went wrong. He talks with the show's host, who is not named in this file.",
+ "who_source": "description",
+ "interest": null,
+ "for_whom": "You are being asked what your team will do with the time AI saves, or you want to know which of the month's Recruiting Future episodes to play.",
+ "announces": [
+  "Ep 834, Six Predictions For AI In HR",
+  "Ep 839, Recruiting From First Principles",
+  "Ep 840, Restoring Trust In Hiring",
+  "Ep 842, Why AI Is Making Hiring More Human",
+  "Ep 843, Building Collective AI Fluency"
+ ],
+ "best_moment": {
+  "text": "Buckland on what really happens to a TA team that AI makes faster: more work, or fewer people.",
+  "quote": "One, you get given more work or two, you get given the door.",
+  "where": "6:50"
+ },
+ "takeaway": {
+  "text": "When you set a take-home test, add a second step: ask the candidate to open whatever AI they used and show you the prompts.",
+  "quote": "as an extension to the test, you ask them bring up Claude or whatever it was that you've used, and I want to see the prompts that you've used",
+  "where": "20:16"
+ },
+ "running_time": "31 min",
+ "where_to_start": "20:16, asking candidates to show the prompts behind a take-home test",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Almost everything about the five episodes is second-hand: the two speakers summarising other guests. Attribute a claim to Buckland or the host only when it is their own view.",
+  "The five guests' names and companies appear only in the captions, never in the description, and at least one is visibly garbled ('Vic O'Cosley'). Do not print any of them. The five episode titles are safe: the description gives them.",
+  "The host is not named in this file. Recruiting Future's host names himself Matt Alder in the spoken intro of Ep 846, a different file.",
+  "The 90% figure is not a finding: Buckland asks 'Was it 90% of the time it's a worse outcome?' and the host answers 'Something like that'. Do not print it as a statistic.",
+  "30% of a team's time freed is a hypothetical the host uses, not a measurement.",
+  "The description says five episodes 'published in November 2026', but Ep 834's link is dated October and the host says one or two may be from the end of October.",
+  "The advice to tell candidates which AI use is allowed comes from an unnamed software maker in a conversation that was not recorded, as retold by the host."
+ ],
+ "points": [
+  {
+   "point": "How the host frames it: a monthly summary of the most interesting recent episodes, to help you pick which to hear.",
+   "quote": "it's basically a summary of um the most interesting episodes that have been on the podcast in the last few weeks",
+   "where": "0:18"
+  },
+  {
+   "point": "Buckland says take-home work now comes back far more polished, and employers lose sight of the candidate's decision making.",
+   "quote": "everything that I've seen that's come back from interviews recently is massively better designed than anything anyone has ever produced in the past",
+   "where": "5:52"
+  },
+  {
+   "point": "Buckland: a TA team with freed-up time gets more work or loses people.",
+   "quote": "TA with more time and opportunity just either there's one of two outcomes. One, you get given more work or two, you get given the door.",
+   "where": "6:50"
+  },
+  {
+   "point": "Buckland says the more TA leaders he speaks to, the fewer are even looking at applications.",
+   "quote": "the more they aren't they aren't even looking at applications",
+   "where": "13:26"
+  },
+  {
+   "point": "The host passes on one guest's advice: one place on your website that says how you use AI in hiring.",
+   "quote": "having a single source of truth on your website about how you use AI",
+   "where": "15:00"
+  },
+  {
+   "point": "Buckland warns that treating everyone as a fraud suspect turns you against direct applicants, the people who most want to work for you.",
+   "quote": "if we start to think everyone is fraudulent, you start to look negatively on the source of application, which is like the highest intent that people want to come and work for your company",
+   "where": "17:10"
+  },
+  {
+   "point": "The host asks leaders what their teams will do with saved time and collects the same non-answers.",
+   "quote": "we'll we'll focus on more high value work. What is that?",
+   "where": "26:37"
+  },
+  {
+   "point": "Buckland says only finance has an answer for the saved time.",
+   "quote": "I don't think anyone has an answer to it apart from the finance team",
+   "where": "27:11"
+  }
+ ],
+ "draft_bullets": [
+  "Recruiting Future's Round Up for November is a 31 minute live chat in which the show's host and TA leader Matt Buckland go back over five recent episodes, among them Six Predictions For AI In HR and Restoring Trust In Hiring, and say which to play.",
+  "Matt Buckland, a recruiter and TA leader for about 25 years, says a TA team that AI makes faster faces one of two outcomes: \"One, you get given more work or two, you get given the door.\" Only the finance team has an answer for the saved time, he says later.",
+  "When you set a take-home test, add a second step: ask the candidate to open Claude, or whatever AI they used, and show you the prompts. Buckland has seen this work, and says what a candidate chose to put in and leave out is becoming more important."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Two moments are worth passing on (show me your prompts, and what happens to the time AI saves), but it is a recap of other episodes, so most of it is second-hand and the guests' names cannot be checked from this file.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

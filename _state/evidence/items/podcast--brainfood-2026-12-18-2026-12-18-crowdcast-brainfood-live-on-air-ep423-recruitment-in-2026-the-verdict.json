@@ -1,0 +1,97 @@
+{
+ "id": "Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md",
+ "kind": "podcast",
+ "source": "Brainfood",
+ "title": "Recruitment in 2026, The Verdict!",
+ "date": "2026-12-18",
+ "url": "https://www.youtube.com/watch?v=oFBK53cxIYo",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md",
+ "in_window": true,
+ "what_it_is": "A live year-end show of an hour and 40 minutes in which Hung Lee and a co-host bring on five guests one at a time, and each gives a verdict on recruiting in 2026 and a forecast for 2027.",
+ "who": "Hung Lee, who hosts Brainfood Live every week, with a co-host who says he runs an ATS and five guests: someone from the Recruitment Events Company, a workforce researcher, two industry analysts and the vice president of research at Veris Insights. Only Hung Lee's name is written in the description; the others are named in captions only.",
+ "who_source": "spoken intro (unverified)",
+ "interest": "The co-host introduces himself as founder of Equitas, an interview intelligence product, and CEO of Screenloop, an ATS, and talks about how ATS buyers behave. Each guest cites their own firm's research.",
+ "for_whom": "You're planning next year's TA budget, tools or team and want evidence on where AI in recruiting is paying off and where it isn't.",
+ "announces": [
+  "A verdict on 2026 from each guest",
+  "A forecast for 2027 from each guest",
+  "An audience poll: how do you rate 2026 versus 2025?"
+ ],
+ "best_moment": {
+  "text": "A Veris Insights researcher describes a study that split the recruiter role into 396 tasks and asked recruiters two things about each: do you use AI for it, and how well does AI fit it. The two had nothing to do with each other.",
+  "quote": "There's no relationship uh between where uh AI is actually being deployed in organizations and how well well it fits the task.",
+  "where": "1:27:12"
+ },
+ "takeaway": {
+  "text": "List the tasks your team uses AI for and ask of each the two questions the Veris Insights study asked: do you use AI for this, and is AI actually good at it?",
+  "quote": "One, do you use AI for for any of these tasks and like how?"
+ },
+ "running_time": "1 hr 40 min",
+ "where_to_start": "1:24:54, the Veris Insights study of where recruiters use AI",
+ "link_opens": "video",
+ "market": "Mixed UK and US. The Veris Insights researcher says his firm works with Fortune 500 companies and convened heads of TA in the US.",
+ "cautions": [
+  "Guest names come from captions only and are spelled inconsistently there: the co-host as Michael Blakelock, the events guest as John Claire, Cheney Hamilton, Bill Bowman or Borman, Kyle Lagunas or Carl Laguna, Andrew Monroe. Do not print them; say the firm or \"one panellist\". The file's summary block spells one \"Boorman\", which the captions never do.",
+  "Firm names are also from captions: Veris Insights (once \"verse insights\"), Bloor Research (once \"Blow Research\"), \"Aim group\", \"Kyle and Co\".",
+  "The Veris study is self-reported, no sample size was given, and it is not published until January. The speaker's own gloss of the negative .02 correlation is \"no relationship\".",
+  "The jump in matches from about 10% to 80% is for \"some of these tools\", which he would not name.",
+  "The 78% of job board and agency hires coming from matching was stated with no source. The 90% of job descriptions being inaccurate is the speaker's own firm's research, with no method given.",
+  "The budget and headcount finding rests on teams rating themselves against peers in a survey of 500 HR executives and 400 heads of talent. No figures for the size of the gap were given.",
+  "The poll is the live audience, which the host calls a \"small poll\", with no count. The shares read out (5, 25, 0, 40 and 25%) do not add up to 100, and he later sums worse and much worse as 60%.",
+  "The five \"key themes\" in the episode description are not how the show runs. The first 18 minutes are the hosts chatting about hair, height and beauty bias before any guest arrives."
+ ],
+ "points": [
+  {
+   "point": "The live audience poll on 2026 against 2025: 40% said worse and 25% much worse.",
+   "quote": "40% have agreed with me to say it's worse. And in fact, much worse, 25% have said it's much worse.",
+   "where": "46:16"
+  },
+  {
+   "point": "The co-host, who runs an ATS, says some buyers he demoed to this year were looking at \"12, 14\" providers where a shortlist used to be three or four.",
+   "quote": "it's gone from like a short list of three or four providers that some folks that we demoed and chatted to this year, 12, 14",
+   "where": "10:27"
+  },
+  {
+   "point": "A workforce researcher says to map the work people really do before any AI transformation, because her firm's research found most job descriptions are wrong.",
+   "quote": "The research found that 90% of job descriptions are inaccurate.",
+   "where": "34:25"
+  },
+  {
+   "point": "An analyst of job boards says an application now mostly buys entry to a matching system, and that candidates must pass ID and authentication checks before they can apply at all.",
+   "quote": "78% of jobs which are won in those environments both in an agency environment and and within a job board is coming from the recommenders and matching",
+   "where": "58:09"
+  },
+  {
+   "point": "The same analyst's 2027 forecast: nobody new is coming into recruiting, so today's recruiters become more valuable.",
+   "quote": "So first thing, this is the last generation of recruiters.",
+   "where": "1:02:27"
+  },
+  {
+   "point": "In a survey of 500 HR executives and 400 heads of talent, teams that rated themselves ahead of peers on AI outcomes were getting more budget and adding TA headcount.",
+   "quote": "The ones who were above were getting more budget. And their teams were growing. They were adding headcount to talent acquisition.",
+   "where": "1:16:21"
+  },
+  {
+   "point": "The Veris Insights study broke the recruiter role into 396 tasks.",
+   "quote": "We kind of broke the the recruiter role down into 396 different individualized tasks",
+   "where": "1:25:57"
+  },
+  {
+   "point": "On some AI matching tools, matches went from about 10% to 80% in a year because candidates learned to game them.",
+   "quote": "we've seen a jump from matches going from about 10% uh to 80% this year for for some of these tools",
+   "where": "1:32:24"
+  }
+ ],
+ "draft_bullets": [
+  "Hung Lee ends the Brainfood Live year by asking five guests, one at a time, for a verdict on recruiting in 2026 and a forecast for 2027. The best of its 100 minutes starts at 1:24:54, with research on where recruiters really use AI.",
+  "Where recruiters use AI has nothing to do with where AI is any good, a study by the consultancy Veris Insights found. It split the recruiter's job into 396 tasks and asked recruiters whether they use AI for each and how well it fits.",
+  "List the tasks your team uses AI for and ask of each what Veris Insights asked recruiters: is AI actually good at this one? On some matching tools, its researcher says, matches jumped from about 10% to 80% this year once candidates learned to game them."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The last 15 minutes with the Veris Insights researcher and the middle section on apply to apply are worth a recruiter's time, but I'd send the timecodes, not the whole 100 minutes, which opens with 18 minutes of chat.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

@@ -1,0 +1,93 @@
+{
+ "id": "PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md",
+ "kind": "podcast",
+ "source": "PromptMates",
+ "title": "How Camunda Automates Recruiter Assignment | Casey Firey (Head of Talent Ops)",
+ "date": "2026-12-14",
+ "url": "https://www.youtube.com/watch?v=e3nnk9v3PN8",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md",
+ "in_window": true,
+ "what_it_is": "A 7 minute screen demo in which Casey Firey of Camunda walks through an AI agent workflow that recommends which recruiter should take each newly opened role, and shows one real recommendation it produced.",
+ "who": "Casey Firey, Head of Global Talent Operations at Camunda, who built the workflow and demonstrates it. A second, unnamed voice (the host) asks one question at the end.",
+ "who_source": "description",
+ "interest": "The workflow is built in Camunda, the product of the guest's own employer.",
+ "for_whom": "One person decides which recruiter gets each new req by pulling reports and going on memory, and that falls over when a lot of roles open at once.",
+ "announces": [],
+ "best_moment": {
+  "text": "The agent did not just name a recruiter. In the real example shown it said the obvious pick was out of the office for a long time, its own pick was already loaded across functions, and the head of recruiting should watch that person's capacity and think about handing the role back later.",
+  "quote": "we're recommending that you give this person this role, but really watch their capacity closely",
+  "where": "4:38"
+ },
+ "takeaway": {
+  "text": "Before you assign your next role, look at each recruiter's booked time off as well as their open roles and track record.",
+  "quote": "just because the recruiter is like the perfect recruiter on paper, it doesn't matter if they're about to be out for three weeks",
+  "where": "1:15"
+ },
+ "running_time": "7 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Pronouns: nothing in the file says whether Casey Firey is he or she. Use the name.",
+  "The head of recruiting is called 'Denise' only in the captions, with no surname. The description says only 'Camunda's head of recruiting': use that.",
+  "No result is given: no time saved, no number of roles assigned, no accuracy. '50 in a high volume season' is Firey's illustration of when manual assignment breaks, not a count of Camunda's roles.",
+  "The 90% confidence setting is something Camunda's agents can do and is NOT used in this workflow ('we don't have it in these workflows').",
+  "The agent adds trade-offs only on some runs ('this run didn't stop at the recommendation, which sometimes it does').",
+  "The demo is by a Camunda employee of a workflow built in Camunda's own product. Ashby (the ATS) and Bob (the HRIS) are the data sources, not the builder.",
+  "The host is not named anywhere in the file."
+ ],
+ "points": [
+  {
+   "point": "Before the build, the head of recruiting pulled dozens of reports and held a lot in her head to decide who took each role.",
+   "quote": "she was pulling dozens of reports to look at capacity, where our current roles at, historical data, or holding a lot of stuff in her head",
+   "where": "0:00"
+  },
+  {
+   "point": "Manual assignment is fine at one or two roles a week and breaks in a busy season, in Firey's words.",
+   "quote": "It's not a problem when you've got one or two a week, but it is a real problem when you've got 50 in a high volume season",
+   "where": "0:00"
+  },
+  {
+   "point": "The workflow starts by itself the moment an opening is created in the ATS, Ashby.",
+   "quote": "it fires off of a webhook the second an opening is created",
+   "where": "1:15"
+  },
+  {
+   "point": "Firey gave the first agent Ashby's API documentation, an API key and the reports the head of recruiting already used, plus freedom to pull more.",
+   "quote": "I gave it hard coded a lot of the reports that Denise was already using, but I also gave it the freedom to make whatever additional API calls it needed",
+   "where": "1:15"
+  },
+  {
+   "point": "A second agent, called by the first, checks submitted time off in Bob, the HRIS.",
+   "quote": "it hands it off to a second agent that checks Bob, which is our HRIS for submitted time off",
+   "where": "1:15"
+  },
+  {
+   "point": "The recommendation goes to the head of recruiting in Slack: the role, the recommended recruiter, then a rationale covering continuity, track record, role fit and hiring manager feedback.",
+   "quote": "It opens with the role and the recommended recruiter and then it gives the rationale",
+   "where": "2:24"
+  },
+  {
+   "point": "The head of recruiting still decides and can overrule the agent.",
+   "quote": "she has full autonomy to still assign and make the decision herself",
+   "where": "4:38"
+  },
+  {
+   "point": "The agent sometimes recommends a recruiter outside their usual patch, which spreads the load.",
+   "quote": "typically this would go to so-and-so, but because of XYZ hindrances and XYZ factors that like show this person might be able to handle it, you should try them",
+   "where": "6:29"
+  }
+ ],
+ "draft_bullets": [
+  "Deciding which recruiter takes a new role used to mean Camunda's head of recruiting pulling dozens of reports and weighing them up from memory. Casey Firey, who leads talent operations there, shows the AI agent that now does the digging and sends a recommendation to Slack.",
+  "Firey's agent checks booked time off before it recommends a recruiter, and it can name the trade-offs. In the real example shown, the obvious recruiter was away for a long time and the agent's pick was already loaded across functions, so it said to watch that recruiter's capacity closely.",
+  "Before you assign your next role, check each recruiter's booked time off as well as their open reqs. In Firey's words, the perfect recruiter on paper doesn't matter \"if they're about to be out for three weeks\"."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It is short and shows a real output with honest trade-offs, but it gives no results, it is a demo in the guest's employer's own product, and building it needs API keys and documentation most recruiters would hand to someone else.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

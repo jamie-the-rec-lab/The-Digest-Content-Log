@@ -1,0 +1,48 @@
+{
+ "reviewer": "fact-checker",
+ "round": 1,
+ "pass": false,
+ "withdrawn": [],
+ "findings": [
+  {
+   "id": "FC1",
+   "where": "sections[0].items[4].bullets[0]",
+   "line": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends her a recommendation in Slack. She still makes the decision.",
+   "code": "A12",
+   "severity": "must",
+   "problem": "\"Her\" and \"She\" come straight after \"Casey Firey shows\", so a reader takes it that Firey gets the recommendation and makes the decision. The who line (\"Head of Global Talent Operations\") beside \"the head of recruiting\" also lets a reader think they are one person. In the source they are two people: the recommendation goes to the head of recruiting, and she decides. Firey built and demonstrates the agent.",
+   "evidence": "Transcript [0:00]: \"I am Casey Firey and I lead our talent operations team\" and \"Denise, who leads our fantastic recruiting team, had to figure out who was the right recruiter to take this role.\" [2:24]: \"It all gets packaged up and sent to Denise in Slack.\" [4:38]: \"she has full autonomy to still assign and make the decision herself\".",
+   "fix": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends the head of recruiting a recommendation in Slack. The head of recruiting still makes the decision."
+  },
+  {
+   "id": "FC2",
+   "where": "sections[0].items[0].bullets[0]",
+   "line": "For Eitan Sheer, building a recruiting team from scratch meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the academy he explains in this episode.",
+   "code": "A9",
+   "severity": "should",
+   "problem": "Not a clean A9, so raised as a \"should\": \"from scratch\" is the episode's own title, but read literally it says Sheer had no recruiting team when he turned to graduates. He says he already had about five recruiters. Everything else in the line is supported.",
+   "evidence": "Transcript [3:37]: \"I think I must have had a recruiting team of five people at that point. So then I go to market, you know, I I start hitting people up on LinkedIn.\" The header title is \"How to Build an Elite Recruiting Team From Scratch\".",
+   "fix": "For Eitan Sheer, growing a recruiting team meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the academy he explains in this episode."
+  },
+  {
+   "id": "FC3",
+   "where": "sections[1].items[2].bullets[1]",
+   "line": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline.",
+   "code": "A1",
+   "severity": "should",
+   "problem": "Raised as a \"should\" because the whole sentence can be read correctly. Read in order, though, \"That's why Eaton would use one for seasonal hiring\" makes the 38% his reason for using an AI interview. In the source the 38% is his reason against one, for a small pipeline. He would use one for seasonal hiring in spite of it.",
+   "evidence": "Newsletter, \"Luke's 2 Cents\": \"I will never ever ever ever ever in a million years risk a 38% drop out rate due to an AI tool for any reason, even if the tool was superb, it could never add more value than the loss of 38% of a 3 person pipeline.\" Then: \"BUT if I was the general manager of a small chain of independent hotels and I spend every April and October doing nothing but interviewing waiters and cleaners and chefs for the busy season, I'd have AI run everything.\"",
+   "fix": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would never use one for his own niche deep tech roles, where he might have three people in the pipeline, though he would for seasonal hiring."
+  }
+ ],
+ "notes": [
+  "Checked and passed, with the reason, where the page departs from a file header or rests on captions. None of these is a finding.",
+  "Colorado title: the page drops \"(hiring included)\" from the file header's title. Every word left is in the Attorney General's letter (page 3: \"The ADMT Act rules take effect on January 14, 2027 ... our office will not take enforcement action under the ADMT Act for the first three months after the effective date\"). The letter never mentions hiring, as the file's own caveat says, so the page's title is the one the source supports.",
+  "Titles less an episode or issue number (\"Ep 847:\", \"2026 12 18 Crowdcast, Brainfood Live On Air Ep423\", \"DDR88 -\") match their headers otherwise. Dates and links match every header. Data Driven Recruiter's header gives no public link, only the subscribe page, and the meta line says so.",
+  "\"Veris Insights\" is in this episode's captions only, once as \"verse insights\" [1:28:55], and its description does not name the firm. The spelling is confirmed in writing by the same show's description of Ep329 (library/podcasts/transcripts/Brainfood/2025-09-12-brainfood-live-on-air-ep329-impact-of-ai-for-the-blue-chip-graduate-career.md, line 28: \"Senior PM (Veris Insights)\").",
+  "\"One-way interviews\" (RecOps) is not the issue's phrase. It is supported by what the issue describes: candidates \"invited by email\" who \"pressed start\" and \"went on to finish\" at an hour they pick, \"an answer recorded at 9pm\", and \"an asynchronous video interview\" named as one kind.",
+  "\"So vacancies at bigger firms rose\" (ONS) follows from the bulletin's own figures, section 7: a decrease of 3,000 in total, \"businesses with 1 to 9 employees (down by 14,000 vacancies)\", and falls in only \"1 of the 5 size bands\". No new number is printed.",
+  "\"The share of applicants rated a match\" (Brainfood) is a reading of [1:32:24] \"a jump from matches going from about 10% uh to 80% this year for for some of these tools\", after \"these are good matches and these are poor matches\". It is the only reading that fits, and the hedge and the attribution are kept.",
+  "Running times are the header durations to the nearest minute (35:45 as 36 min, 1:39:52 as 1 hr 40 min, 17:53 as 18 min). Both timecodes are in the sources: 1:25:57 is the paragraph where the study is introduced, and 12:17 is the chapter \"It tweets and buys things without asking\"."
+ ]
+}

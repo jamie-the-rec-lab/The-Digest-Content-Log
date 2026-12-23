@@ -1,0 +1,14 @@
+{
+ "reviewer": "fact-checker",
+ "round": 3,
+ "pass": true,
+ "withdrawn": [],
+ "findings": [],
+ "notes": [
+  "The three lines in changed-r2.json were checked again in full against their sources. They are the only lines that differ from edition-r2.json, the edition checked in round 2. I had no declined finding to rule on, so nothing is withdrawn.",
+  "The two lines the judge put back are word for word lines already passed: sections[1].items[0].bullets[1] in round 1 and sections[1].items[3].bullets[0] in round 2. The editor's round 2 wording for them (\"This issue also covers ...\" and \"more than half ... took over a day\") is not on the page and was not checked.",
+  "PromptMates Newsletter, bullet 1: \"The human screeners had also marked applicants down for their age. The AI didn't, but employers did when they chose who to hire.\" The source's one sentence is \"The age penalty the AI removed came back when employers made the hire\", on a platform \"that moved screening from human reviewers to an LLM\". That the human screeners applied the age penalty is not said outright. It follows from \"the AI removed\" it: a penalty the AI removed was there under the screeners it replaced. The source does not say which ages, and neither does the line.",
+  "Data Driven Recruiter, bullet 3: the same three facts in a new order. \"He'd also tell candidates that a human reads every result\" is \"Tell candidates what it measures and that a human reads every result.\"",
+  "ONS, bullet 1: the 14,000 is gone, and no figure is left that the bulletin does not print. \"The drop came from firms with 1 to 9 staff\" is section 7: vacancy estimates fell in \"1 of the 5 size bands\", and the decrease named is \"businesses with 1 to 9 employees (down by 14,000 vacancies)\". \"Bigger firms between them had more vacancies than before\" follows from that band falling by more than the total (\"a decrease of 3,000\"), is said in words, and assumes the five size bands add up to the total, as in round 2."
+ ]
+}

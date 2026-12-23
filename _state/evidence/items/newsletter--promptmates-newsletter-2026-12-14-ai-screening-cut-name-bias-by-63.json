@@ -1,0 +1,98 @@
+{
+ "id": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+ "kind": "newsletter",
+ "source": "PromptMates Newsletter",
+ "title": "AI screening cut name bias by 63%",
+ "date": "2026-12-14",
+ "url": "https://promptmates.beehiiv.com/p/ai-screening-cut-name-bias-by-63",
+ "private_url": "https://mail.google.com/mail/u/0/#all/1a274dca216f747c",
+ "source_file": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md",
+ "in_window": true,
+ "what_it_is": "PromptMates' weekly roundup of AI in recruiting: two regulatory changes (the EEOC's vote on the four-fifths rule and the ICO's final guidance on automated decisions), a hiring manager's interview copilot for recruiters, and two working papers on bias in AI screening.",
+ "who": "PromptMates Weekly, unsigned; it draws on Brian Marentette of Berkshire Associates, Martyn Redstone of Warden AI and Tracy St.Dic of Zapier",
+ "who_source": "byline",
+ "interest": "Scede sponsors the issue with a block for its own live session on Claude Plugins on Tuesday 15 December, which has already happened.",
+ "for_whom": "You use AI to screen or rank applicants in the US or the UK and need to know what changed for you this month.",
+ "announces": [
+  "The EEOC scrapped the four-fifths rule",
+  "A hiring manager built an interview copilot for his recruiters",
+  "AI screening cut name bias by 63%",
+  "Google’s agents get work email, Camunda’s agent assigns recruiters & how North Korean IT workers sit US interviews"
+ ],
+ "best_moment": {
+  "text": "On an Italian job platform that swapped human screeners for an LLM, the AI cut the penalty for immigrant-sounding names by 63%, and then the age penalty it had removed came back when employers made the hire.",
+  "quote": "The age penalty the AI removed came back when employers made the hire",
+  "where": "The bias in AI screening may sit with the humans around it"
+ },
+ "takeaway": {
+  "text": "If your US bias audit rests on the four-fifths rule, keep running adverse impact checks beyond it and keep the evidence that each tool is job related.",
+  "quote": "advises keeping up adverse impact checks beyond the 80% test, and holding on to evidence that a tool is job related"
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "US (EEOC, Indeed), UK (ICO, KPMG and REC), Italy (the screening study)",
+ "cautions": [
+  "Never state the law on our authority: the EEOC item is as PromptMates and Berkshire Associates report it, the ICO item as Martyn Redstone reads it.",
+  "The EEOC voted to rescind the guidelines that contain the rule; the change takes effect 30 days after Federal Register publication, so the issue does not say it is in force. Title VII liability and New York City's Local Law 144 audits remain, it says.",
+  "The ICO point is hedged: saying a human makes the final decision 'may not be enough'.",
+  "63% is a cut in the penalty for immigrant-sounding names on one Italian job platform, not a cut in all bias, and both bias studies are working papers, not peer reviewed.",
+  "The second study's country is not given; 'more than 3,000 applicants'.",
+  "Zapier's $30,000 a year is 'roughly', on Tracy St.Dic's own account.",
+  "The Scede session (15 December) and the Claude Duet switch-on (17 December) had passed by the run date.",
+  "The public link is the one recorded in the library file; it was not fetched again in this rehearsal."
+ ],
+ "points": [
+  {
+   "point": "The EEOC vote and when it takes effect.",
+   "quote": "On 8 December the EEOC voted 2 to 1 to rescind the guidelines that contain it, with the change taking effect 30 days after Federal Register publication.",
+   "where": "The EEOC scrapped the four-fifths rule"
+  },
+  {
+   "point": "What the four-fifths rule is.",
+   "quote": "The four-fifths rule flags possible adverse impact when one group’s selection rate falls below 80% of the highest group’s.",
+   "where": "The EEOC scrapped the four-fifths rule"
+  },
+  {
+   "point": "ICO guidance: ranking applicants can itself be a significant decision.",
+   "quote": "The ICO’s own example is a system that scores applicants and so decides which applications recruiters see first, and that ranking can be a significant decision in itself.",
+   "where": "The ICO published final guidance on automated decisions"
+  },
+  {
+   "point": "The Italian platform study: the name penalty under human screeners and the AI's effect.",
+   "quote": "Human screeners shortlisted applicants with immigrant-sounding names 27% less often than otherwise identical candidates, and the AI cut that penalty by 63%, with no fall in hires or employer satisfaction.",
+   "where": "The bias in AI screening may sit with the humans around it"
+  },
+  {
+   "point": "Asynchronous interviews more than halved the share of applicants who carried on, women most of all.",
+   "quote": "asynchronous interviews cut the share of applicants who carried on by over 50%, most of all among women",
+   "where": "The bias in AI screening may sit with the humans around it"
+  },
+  {
+   "point": "A VP of Engineering built his recruiters a teleprompter app for technical screens.",
+   "quote": "he built them a Mac app that listens to the call and shows what to ask next on a floating teleprompter",
+   "where": "It’s rare to see a hiring manager build for their recruiters"
+  },
+  {
+   "point": "Zapier's talent team replaced a paid reference check tool with its own workflow.",
+   "quote": "her team dropped a reference check tool costing roughly $30,000 a year and built its own workflow, which writes reference questions aimed at gaps in interview scorecards",
+   "where": "Zapier’s talent team replaced a $30,000 reference check tool"
+  },
+  {
+   "point": "Camunda's agent recommends which recruiter gets a role and defers to a human when unsure.",
+   "quote": "the agent hands over to a human when it is less than 90% confident",
+   "where": "How Camunda’s agent assigns recruiters"
+  }
+ ],
+ "draft_bullets": [
+  "The PromptMates newsletter leads on two rule changes for anyone screening with AI. In the US, the EEOC voted 2 to 1 on 8 December to rescind the guidelines containing the four-fifths rule, and the UK's ICO published final guidance on automated decisions.",
+  "On an Italian job platform that moved screening from people to an AI model, human screeners had shortlisted applicants with immigrant-sounding names 27% less often. The AI cut that penalty by 63%, says a working paper PromptMates covers, but the age penalty came back when employers made the hire.",
+  "If your US bias audit rests on the four-fifths rule, keep up adverse impact checks beyond the 80% test and hold on to evidence that each tool is job related. That's the advice PromptMates passes on from Brian Marentette of Berkshire Associates."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "Two regulatory changes a TA lead has to know about, each with a named expert's reading, plus a bias study whose sting is in where the bias went next.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

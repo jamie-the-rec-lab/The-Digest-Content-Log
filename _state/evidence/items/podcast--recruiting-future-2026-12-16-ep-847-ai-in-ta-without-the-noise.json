@@ -1,0 +1,98 @@
+{
+ "id": "Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md",
+ "kind": "podcast",
+ "source": "Recruiting Future",
+ "title": "AI In TA Without The Noise",
+ "date": "2026-12-16",
+ "url": "https://www.youtube.com/watch?v=eD-UqwLlOLE",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md",
+ "in_window": true,
+ "what_it_is": "A 23 minute interview in which Tom Hacquoil, who runs the applicant tracking system Pinpoint, tells host Matt Alder how his customers are really using AI in hiring, what the few getting value do differently, and what to do if your own company is holding you back.",
+ "who": "Tom Hacquoil, co-founder and CEO of Pinpoint, an applicant tracking system (ATS). He says Pinpoint is headquartered in the UK and serves about a thousand customers, mainly in the UK and the US. Interviewed by host Matt Alder.",
+ "who_source": "description",
+ "interest": "Pinpoint, the guest's company, sponsors this episode.",
+ "for_whom": "You feel behind on AI in hiring, or legal and procurement won't let you move, and you want to know what to do in the meantime.",
+ "announces": [
+  "how the employers he works with are using AI",
+  "what those getting value from it have in common",
+  "how TA leaders can make sense of a very confusing technology market",
+  "why employers need to tell candidates how AI is being used in their hiring processes",
+  "what a TA team can do when its own organization is the thing slowing it down"
+ ],
+ "best_moment": {
+  "text": "His test for AI in a hiring process: if the recruiter on the role can't say why a candidate was rejected, that is a complete failure. A 'no' to a right to work question is a legitimate reason to reject. A model disliking a word in a CV is not.",
+  "quote": "the recruiter for that wreck can't tell you why Matt got rejected, complete failure. Like absolute abject failure, unacceptable in my opinion.",
+  "where": "16:06"
+ },
+ "takeaway": {
+  "text": "Say on your career site and in your job descriptions where AI is used in your hiring process and where it isn't.",
+  "quote": "we very strongly advocate that you talk very openly in your career site and job descriptions about how AI is used in your process where where it's not used"
+ },
+ "running_time": "23 min",
+ "where_to_start": "15:13, why to tell candidates how you use AI, and his test for a rejection",
+ "link_opens": "video",
+ "market": "UK and US",
+ "cautions": [
+  "Vendor view: Hacquoil sells an ATS and his company sponsors the episode. Several answers end on what Pinpoint does.",
+  "'Very broad, very shallow adoption' is his impression of his own customers. He gives no figures for it.",
+  "'About a thousand customers' and 'about 9 years' are his own hedged figures for Pinpoint.",
+  "The US and UK/Europe difference is hedged ('maybe a slightly early adopter approach') and is his opinion, not data.",
+  "Captions spell the guest 'Tom Hackwell'. The description spells him Tom Hacquoil.",
+  "Captions carry no speaker names. Who says what is inferred from the host's questions and the guest's answers.",
+  "His aside that 'the US just increased rates again yesterday' is unchecked. Do not print it."
+ ],
+ "points": [
+  {
+   "point": "Across Pinpoint's customers he sees lots of teams trying AI and very few getting the big change they were sold.",
+   "quote": "very broad, very shallow adoption, lots of folks trying things, very few yet to see the sort of transformational impact being sold",
+   "where": "3:31"
+  },
+  {
+   "point": "He thinks US employers are adopting a little earlier than those in the UK and Europe, which he puts down to regulation and appetite for risk.",
+   "quote": "maybe a slightly early adopter approach in the US versus European and and UK organizations",
+   "where": "4:12"
+  },
+  {
+   "point": "Teams that get value write down what success would look like before they roll a tool out. Many don't, then can't say whether it made a difference.",
+   "quote": "rolling AI tooling out without actually kind of documenting in advance what success would look like",
+   "where": "5:20"
+  },
+  {
+   "point": "Layering AI on the old process wastes it. His analogy: owning a helicopter and flying it along the road you used to drive.",
+   "quote": "if all I do is fly my helicopter above the exact road I used to drive on, it's far less efficient than just going from A to B",
+   "where": "5:20"
+  },
+  {
+   "point": "He says a lot of 'AI first' messaging from software companies is written for investors, not customers.",
+   "quote": "A lot of the time as a software leader that message is designed to entice an investor or a bank or a financial stakeholder",
+   "where": "8:52"
+  },
+  {
+   "point": "Many customers who ask Pinpoint for AI need plain automation instead: fixed rules, not a model's judgement.",
+   "quote": "a lot of the folks we speak to coming to us asking for AI actually need automation",
+   "where": "9:49"
+  },
+  {
+   "point": "Everyone can buy the same model, so what sets you apart is the context you give it.",
+   "quote": "What matters is the context. Nobody else has your context.",
+   "where": "9:49"
+  },
+  {
+   "point": "If you're blocked, he says worry less about falling behind: AI moves so fast a late starter can catch up. Use the wait to check your tools are integrated and your data is clean.",
+   "quote": "almost everything 3 months ago is irrelevant every time",
+   "where": "17:52"
+  }
+ ],
+ "draft_bullets": [
+  "Tom Hacquoil runs Pinpoint, an applicant tracking system with about a thousand customers, mainly in the UK and US. Most are trying AI, he says, and very few have seen the change they were sold. Here he explains what those few do differently.",
+  "Hacquoil's test for any AI in your hiring process: the recruiter on the role must be able to say why a candidate was rejected. If they can't, he calls it an \"absolute abject failure\".",
+  "Tell candidates on your career site and in your JDs where AI is used in your hiring process and where it isn't. Hacquoil's reason: people usually fear you're doing something far worse than you are."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Clear, sensible advice (say where you use AI, be able to explain every rejection, tidy your data while you wait), but it comes from a vendor CEO on an episode his company sponsors, with no numbers and no named customer example.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

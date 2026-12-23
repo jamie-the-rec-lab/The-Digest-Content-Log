@@ -1,0 +1,90 @@
+{
+ "id": "Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md",
+ "kind": "tech",
+ "source": "Lenny's Podcast",
+ "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+ "date": "2026-12-15",
+ "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md",
+ "in_window": true,
+ "what_it_is": "A 76 minute interview on Lenny's Podcast in which Melvin Johnson, who oversees post-training for Gemini at Google DeepMind, explains how his team shaped the behaviour of Google's Gemini Neon model, from faster releases to watching its harshest reviews and having in-house designers correct it.",
+ "who": "Melvin Johnson, who oversees post-training for Gemini at Google DeepMind and has been on the team since Gemini 1.0. He joined Google 11 years ago as an entry-level L3 engineer on Google Translate.",
+ "who_source": "description",
+ "interest": "Johnson works for Google and is talking about Google's own model. WorkOS and DX sponsor the episode.",
+ "for_whom": "You want to understand how an AI lab decides how its model behaves, or you are curious how Google treats someone who does not fit its career ladders.",
+ "announces": [
+  "a closing segment the host calls fail corner",
+  "a lightning round of five questions"
+ ],
+ "best_moment": {
+  "text": "A Google promotion committee told Johnson more than once that he was on the wrong career ladder, because he was publishing research papers while titled software engineer. He has a masters, and Google's policy used to be no research scientist title without a PhD.",
+  "quote": "hey, this guy is publishing papers and that's not the software engineer's job",
+  "where": "1:03:54"
+ },
+ "takeaway": null,
+ "running_time": "76 min",
+ "where_to_start": "1:02:05, the promotion committee that told him he was on the wrong ladder",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Johnson is a Google employee describing Google's own model. The praise for it at the start is read out by the host.",
+  "The hallucination improvement has no figures: \"double digit percentage\" down to \"lower single digits\", his own description.",
+  "The 2% is conditional and illustrative (\"if there was any tradeoff that had to be made\"), not a measured result.",
+  "Names of critics and colleagues (Theo, Tulsi, Varun, Anka, Logan) are from captions only. Print none of them.",
+  "The promotion story is hedged on length (\"a year and a half, I think. Hard to remember\") and the PhD rule is in the past tense (\"used to be\"). From 1:05:21 the captions run both speakers together.",
+  "Nothing in it is about recruiting. Any use in hiring is ours, not his."
+ ],
+ "points": [
+  {
+   "point": "Where the team had to choose, it picked a nicer model over a more capable one.",
+   "quote": "we went for the other tradeoff of we could make it nicer and lose the 2%",
+   "where": "9:07"
+  },
+  {
+   "point": "Google went back to fast, back to back releases after a slower pace failed.",
+   "quote": "that slow thing doesn't work for us",
+   "where": "3:29"
+  },
+  {
+   "point": "Taste and judgement are useless to the team until they can be measured.",
+   "quote": "how do you convert that subjective feel into objective hill climbable metrics",
+   "where": "10:15"
+  },
+  {
+   "point": "He watches the harshest video reviews of his models in full.",
+   "quote": "I spent the whole 30 minutes watching every one of his videos",
+   "where": "15:02"
+  },
+  {
+   "point": "An AI agent sorts every reply to his public request for complaints, and the team matches the themes to what it measures.",
+   "quote": "I actually have my agent pulling all of the replies there and categorizing it",
+   "where": "16:47"
+  },
+  {
+   "point": "In-house designers correct the model's output, and the team learns from the corrections as well as the finished piece.",
+   "quote": "You see the final artifact that they are happy with, but you also see the process",
+   "where": "31:14"
+  },
+  {
+   "point": "Google's old rule on job titles, which he fell foul of with a masters.",
+   "quote": "So Google's policy used to be you don't get a research scientist title unless you have a PhD.",
+   "where": "1:03:40"
+  },
+  {
+   "point": "He ends by asking for experts from outside AI to help train the next model.",
+   "quote": "we want, you know, real world experts uh across domains with taste and judgment",
+   "where": "1:14:49"
+  }
+ ],
+ "draft_bullets": [
+  "Melvin Johnson oversees post-training for Gemini at Google DeepMind, the stage that decides how the AI model behaves. On Lenny's Podcast he explains how his team improved Gemini Neon: faster releases and, where they had to choose, a nicer model over one that was 2% better.",
+  "A Google promotion committee told Johnson more than once that he was on the wrong career ladder, because he published research papers while holding a software engineer title. He has a masters, and he says Google's policy used to be no research scientist title without a PhD."
+ ],
+ "send_to_a_friend": "no",
+ "why": "It is a good interview about how an AI lab tunes a model, but only about five minutes from 1:02:05, on promotion committees and career ladders, touch anything a recruiter does.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

@@ -1,0 +1,97 @@
+{
+ "id": "Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md",
+ "kind": "podcast",
+ "source": "Recruiting Future",
+ "title": "What Can TA Learn From AI's Trailblazers?",
+ "date": "2026-12-17",
+ "url": "https://www.youtube.com/watch?v=cifw75Tu5ik",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md",
+ "in_window": true,
+ "what_it_is": "A 31 minute interview in which Max Legardez Coquin, CEO of the AI hiring vendor Maki, tells host Matt Alder what he learned writing Trailblazers, a book of interviews with HR leaders at large employers that were among the first to use AI in hiring.",
+ "who": "Max Legardez Coquin, co-founder and CEO of Maki, which he says builds AI agents for hiring at Fortune 500 organisations, and author of the book Trailblazers. Interviewed by host Matt Alder.",
+ "who_source": "description",
+ "interest": "Maki, the guest's company, sponsors this episode. The book is Maki's, its case studies are Maki's clients, and he says Maki will give it to 10,000 HR leaders for Christmas.",
+ "for_whom": "You want AI screening or interviewing at a large employer, and legal, IT and procurement all get a say.",
+ "announces": [
+  "what those leaders have in common",
+  "what they learned early on",
+  "how they went from small experiments to using AI for hiring at scale"
+ ],
+ "best_moment": {
+  "text": "Most of Maki's rollouts do not start big. They start as a 'proof of value' on one role with a few thousand applicants, and the early numbers go back to the HR committee after a few weeks to win the wider rollout.",
+  "quote": "in 80% of the cases we start with a small experiment",
+  "where": "9:15"
+ },
+ "takeaway": {
+  "text": "Before you pitch an AI hiring tool, list everyone who can say no (IT, procurement, finance, legal, compliance, AI security) and bring them in at the start, not after you've chosen.",
+  "quote": "bringing all the stakeholders very very early in the process has been one of the key key learning"
+ },
+ "running_time": "31 min",
+ "where_to_start": "7:48, what the first movers learned about getting legal, IT and procurement on side",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Vendor view: every figure is Maki's own, about Maki's own clients, on an episode Maki sponsors.",
+  "The 40% to 95, 22 days to 5 days and 20% to 12% figures are his example of what a results slide can show after 4, 8 or 12 weeks. No client, sample or market is named. Do not print them as one employer's results.",
+  "The H&M figures are framed as 'if you can' prove them, not stated as achieved, and the hiring volume is garbled in the captions ('20 2200 people per year'). Do not print a volume.",
+  "The proof of value length is garbled ('four to six 8 weeks'). He also says 'after few weeks'. Do not print a number of weeks.",
+  "'93% less car injuries' is an aside about self-driving cars with no source. Do not print it.",
+  "His 'orange flag, almost red flag' for the EU AI Act is his own gloss, not the law's wording.",
+  "Captions spell the guest 'Max Lagarde' and the company 'Mackey', 'Macki' and 'Mackie'. The description gives Max Legardez Coquin and Maki. Client names (Sephora, Delta Airlines and one garbled) and the book's contributors appear only in captions: do not print them. H&M is clear in the captions but appears nowhere in writing.",
+  "The 10,000 copies are a plan ('we will distribute'), not something done."
+ ],
+ "points": [
+  {
+   "point": "The first lesson from the early movers: bring IT, procurement, finance, legal and compliance in at the very start.",
+   "quote": "One of the key learning is to try to bring very very early all the key stakeholders",
+   "where": "7:48"
+  },
+  {
+   "point": "A legal team that arrives late can set the project back months.",
+   "quote": "sometimes we have some process when they arrive very late and here you can go back to three or six months",
+   "where": "7:48"
+  },
+  {
+   "point": "The proof of value is deliberately small: one role and a few thousand applicants, so the risk is low and there are early numbers to show.",
+   "quote": "small experiment in one role few thousands of applicants less risky environment",
+   "where": "9:15"
+  },
+  {
+   "point": "He warns that AI can make a hiring process worse by speeding up a bad one, and says quality of hire should be the measure, not days saved.",
+   "quote": "AI could simply automate a bad process or a bad decision",
+   "where": "13:19"
+  },
+  {
+   "point": "The employers in the book are large: they hire tens of thousands of people a year.",
+   "quote": "They recruit 10 20 plus thousands people per year",
+   "where": "6:00"
+  },
+  {
+   "point": "AI goes in faster than a new ATS because it sits on top of the system of record and connects to it, so nothing has to be replaced.",
+   "quote": "changing a system of records will take ages",
+   "where": "17:18"
+  },
+  {
+   "point": "His example of what a results slide can show within weeks: more candidates answered, faster hiring, lower early attrition. Vendor's illustration, no client named.",
+   "quote": "we were recruiting in 22 days we recruit in 5 days the 3 months attrition was 20% now it's 12%",
+   "where": "18:36"
+  },
+  {
+   "point": "Many of Maki's clients could not get sign-off to appear in the book, because being first with AI in hiring is still seen as risky to talk about.",
+   "quote": "we have a big part of our clients that could not get the approval to be in that book",
+   "where": "22:25"
+  }
+ ],
+ "draft_bullets": [
+  "Max Legardez Coquin, CEO of the AI hiring vendor Maki, has written a book, Trailblazers, from interviews with HR leaders at large employers that put AI into hiring first. On Recruiting Future he explains how they got legal, IT and procurement to say yes.",
+  "Legardez Coquin says 80% of Maki's rollouts start as a small experiment: one role, a few thousand applicants, and early results taken to the HR committee after a few weeks. Bring legal in late, he warns, and you can go back three or six months.",
+  "Before you pitch an AI hiring tool internally, list everyone who can say no, from IT and procurement to legal and compliance, and get them into the first conversation. Legardez Coquin calls bringing them in early one of the key lessons from the first movers."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "A usable playbook for getting AI hiring approved at a big employer (everyone in the room on day one, prove it on one role, measure quality), but it is a vendor promoting his own book on an episode he sponsors, and none of the figures can be tied to a named client.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

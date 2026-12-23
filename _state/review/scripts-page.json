@@ -1,0 +1,69 @@
+{
+ "reviewer": "scripts-page",
+ "round": 3,
+ "pass": true,
+ "findings": [
+  {
+   "id": "P201",
+   "where": "opening",
+   "line": "",
+   "code": "E8",
+   "severity": "should",
+   "problem": "the opening is 226 words (over 220)",
+   "evidence": "",
+   "fix": "drop the weakest point; never squeeze a line to fit"
+  },
+  {
+   "id": "P202",
+   "where": "sections[1].items[2]",
+   "line": "Are AI Interviews BS?",
+   "code": "E8",
+   "severity": "should",
+   "problem": "the entry is 148 words (over 140)",
+   "evidence": "",
+   "fix": "check for a bullet that could be cut with no loss"
+  },
+  {
+   "id": "P203",
+   "where": "_state/public.html",
+   "line": "https://www.linkedin.com/in/jamiejaylyons/",
+   "code": "M3",
+   "severity": "should",
+   "problem": "could not verify this link (HTTP 999, likely a bot check or a login wall)",
+   "evidence": "",
+   "fix": "not counted as dead; open it by hand if the entry leans on it"
+  },
+  {
+   "id": "P204",
+   "where": "_state/public.html",
+   "line": "https://www.robertwalters.co.uk",
+   "code": "M3",
+   "severity": "should",
+   "problem": "could not verify this link (HTTP 403, likely a bot check or a login wall)",
+   "evidence": "",
+   "fix": "not counted as dead; open it by hand if the entry leans on it"
+  },
+  {
+   "id": "P205",
+   "where": "_state/public.html",
+   "line": "https://www.reed.co.uk",
+   "code": "M3",
+   "severity": "should",
+   "problem": "could not verify this link (HTTP 403, likely a bot check or a login wall)",
+   "evidence": "",
+   "fix": "not counted as dead; open it by hand if the entry leans on it"
+  }
+ ],
+ "checked_at": "2026-12-23T12:13:19",
+ "edition": {
+  "version": 14,
+  "run_date": "2026-12-20",
+  "sha256": "00035ffe57bbcc6dd56277477e5970631b2af195696ce29092212c6afa826bb4"
+ },
+ "notes": [
+  "banned list: 29 entries from docs/STYLE.md, the BANNED-LIST block",
+  "links: 42 requested, one GET each; 18 YouTube links not requested (checked against their library files instead)"
+ ],
+ "public": "_state/public.html",
+ "links_checked": true
+}

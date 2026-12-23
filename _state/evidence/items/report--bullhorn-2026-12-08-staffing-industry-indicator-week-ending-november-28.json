@@ -1,0 +1,87 @@
+{
+ "id": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+ "kind": "report",
+ "source": "Bullhorn",
+ "title": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+ "date": "2026-12-08",
+ "url": "https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+ "in_window": true,
+ "what_it_is": "The weekly SIA | Bullhorn Staffing Indicator for Thanksgiving week: a short data bulletin on hours worked by temporary workers at US staffing firms, with index values, year-on-year and week-on-week changes for six segments and a few paragraphs of comment from Staffing Industry Analysts.",
+ "who": "Staffing Industry Analysts (SIA), a staffing industry adviser, with Bullhorn, whose staffing-firm customers supply the hours data",
+ "who_source": "byline",
+ "interest": "Bullhorn sells technology to staffing firms, and the index is built from hours logged by US staffing companies that use it. It is a joint research effort with Staffing Industry Analysts (SIA), which keeps its methodology and further reports for members.",
+ "for_whom": "You run or sell US temp or contract desks and want to know whether demand is up on last year, and in which segment.",
+ "announces": [
+  "a year-over-year comparison for the week that ended ten days before release",
+  "an indexed value benchmarked against the week ending January 13th, 2019",
+  "hours worked per worker, compared with the same week a year ago"
+ ],
+ "best_moment": {
+  "text": "US industrial temp hours are now above where they were at this time of year in each of the last three years.",
+  "quote": "The Industrial Indicator levels are now higher than they were one, two, and three years ago at this time of year.",
+  "where": "Staffing Industry Analysts’ Perspective"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "US",
+ "cautions": [
+  "complete: the weekly report text and both index tables were read on the SIA page (the library file's Extraction line says 'full'). The interactive charts and the members-only methodology were not read, and Bullhorn's own summary page was not read for this week.",
+  "Thanksgiving week: the week-on-week falls (US staffing hours down 16.6%) are holiday closures by the report's own account, not a trend. Only the year-on-year figures say anything about demand.",
+  "No count of staffing firms is published: the source calls it 'a sizable sample' of firms using Bullhorn's technology, weighted against US Bureau of Labor Statistics data. Call it Bullhorn and SIA's index, not the US market.",
+  "The last four weeks of readings are preliminary and subject to revision, the latest week most of all.",
+  "Office/Clerical week-on-week change is -17.3% in the table and 'down 17.6%' in the text. Print neither, or say which.",
+  "Index values (92, 77, 106) are relative to the week ending 13 January 2019, not percentages.",
+  "Superseded on 15 December by the week ending 5 December, which is also in the library."
+ ],
+ "points": [
+  {
+   "point": "US staffing hours were up 13% on a year ago in Thanksgiving week, and down 16.6% on the week before because of holiday closures. The index stood at 92.",
+   "quote": "US Staffing hours were up 13% compared to a year ago. US Staffing hours were down 16.6% on a week-over-week sequential basis, impacted by the Thanksgiving holiday-related business closures.",
+   "where": "Main Indicator Trends"
+  },
+  {
+   "point": "US commercial staffing hours were up 14% on a year ago, professional hours up 12%.",
+   "quote": "Commercial hours were up 14% y/y while Professional hours were up 12% compared to a year ago.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "By skill segment in the US: industrial hours up 19% on a year ago, IT up 4%, office/clerical down 9%.",
+   "quote": "Industrial occupation hours were up 19% y/y, IT occupation hours were up 4% y/y, and Office/Clerical hours were down 9% y/y.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "SIA puts the US industrial run, which began in late April, down to demand from manufacturing, logistics and data centre construction clients.",
+   "quote": "Industrial staffing hours have shown an impressive ramp starting in late April and continuing through November, as demand has returned from clients in manufacturing and logistics, as well as areas related to data center construction.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "SIA says US IT staffing demand is solid because clients are pressing on with digital transformation and AI projects. This is SIA's belief, not a measured cause.",
+   "quote": "Demand for IT staffing remains solid as clients across many industries move forward on projects related to digital transformation and AI.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "US temps averaged 31.1 hours in the holiday week, up 0.9% on a year ago.",
+   "quote": "The average weekly hours worked per worker was 31.1 hours during the week ending November 28th, up 0.9% y/y.",
+   "where": "Staffing Industry Analysts’ Perspective"
+  },
+  {
+   "point": "US temporary help employment is up 58,700 jobs in the year to date, a Bureau of Labor Statistics figure that SIA cites.",
+   "quote": "temporary help services employment levels (up 58,700 jobs year-to-date.)",
+   "where": "Staffing Industry Analysts’ Perspective"
+  }
+ ],
+ "draft_bullets": [
+  "US temp staffing hours dropped 16.6% in Thanksgiving week, and the SIA | Bullhorn Staffing Indicator puts that down to holiday closures. Against the same week a year ago, hours at the US staffing firms it tracks were up 13%.",
+  "Industrial desks are where US temp demand is growing: industrial hours were up 19% on a year ago in the week ending 28 November, against 4% for IT, says the SIA | Bullhorn Staffing Indicator. Office and clerical hours were down 9%."
+ ],
+ "send_to_a_friend": "no",
+ "why": "A holiday week whose big moves are closures, and the next week's edition, with the same story and better figures, is already in the library.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "where": "opening.points[0]",
+  "old": "If AI ranks your UK applicants, saying \"a human makes the final decision\" may not cover you. The UK data regulator's final guidance, out on 9 December, gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can be a significant decision in itself, the PromptMates Newsletter reports.",
+  "new": "If AI ranks your UK applicants, saying \"a human makes the final decision\" may not cover you. The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.",
+  "role": "point",
+  "item": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md"
+ },
+ {
+  "where": "sections[0].items[0].bullets[0]",
+  "old": "For Eitan Sheer, building a recruiting team from scratch meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the academy he explains in this episode.",
+  "new": "For Eitan Sheer, growing his recruiting team meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the training academy he explains in this episode.",
+  "role": "bullet",
+  "item": "10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md"
+ },
+ {
+  "where": "sections[0].items[4].bullets[0]",
+  "old": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends her a recommendation in Slack. She still makes the decision.",
+  "new": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Now an AI agent does the digging and sends her a recommendation in Slack, and she still makes the decision. Casey Firey, who built it in Camunda's own software, shows how it works.",
+  "role": "bullet",
+  "item": "PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md"
+ },
+ {
+  "where": "sections[0].items[4].bullets[1]",
+  "old": "In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the agent suggested someone else, and said to watch that person's workload closely because they were already stretched.",
+  "new": "In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the AI agent suggested someone else, and said to watch that person's workload closely because they were already stretched.",
+  "role": "bullet",
+  "item": "PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md"
+ },
+ {
+  "where": "sections[1].items[0].bullets[0]",
+  "old": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. But an age penalty the AI had removed came back once employers chose who to hire.",
+  "new": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The AI also stopped applicants losing out over their age, but they lost out again once employers chose who to hire.",
+  "role": "bullet",
+  "item": "PromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md"
+ },
+ {
+  "where": "sections[1].items[1].bullets[1]",
+  "old": "LinkedIn scored Jan's credibility on 117 topics. He shares the prompts he used to read those scores with an AI model, and most of the gaps they found pointed to profile sections he'd ignored, like speaking, publications and certifications.",
+  "new": "LinkedIn scored Jan's credibility on 117 topics. He shares the prompts he used to read those scores with an AI model, and most of his weak spots pointed to profile sections he'd ignored, like speaking, publications and certifications.",
+  "role": "bullet",
+  "item": "Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md"
+ },
+ {
+  "where": "sections[1].items[2].bullets[1]",
+  "old": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline.",
+  "new": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would never use one for his own niche deep tech roles, where he might have three people in the pipeline, though he would for seasonal hiring.",
+  "role": "bullet",
+  "item": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md"
+ },
+ {
+  "where": "sections[1].items[2].bullets[2]",
+  "old": "Eaton suggests calling an AI interview a \"voice application\" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.",
+  "new": "Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a \"voice application\" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.",
+  "role": "bullet",
+  "item": "Data Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md"
+ },
+ {
+  "where": "sections[1].items[3].bullets[0]",
+  "old": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finished had done so a day after the invitation, and about 85% had by day three.",
+  "new": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.",
+  "role": "bullet",
+  "item": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md"
+ },
+ {
+  "where": "sections[1].items[3].bullets[1]",
+  "old": "Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. On Flowmingo, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
+  "new": "Decide who you're counting before you report an interview completion rate, Nhi Vu writes in the main article. In one platform's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
+  "role": "bullet",
+  "item": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md"
+ },
+ {
+  "where": "sections[1].items[3].bullets[2]",
+  "old": "Look at each batch of invitations at the same age, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.",
+  "new": "Count how many candidates have finished their interview at the same point for every batch of invitations, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.",
+  "role": "bullet",
+  "item": "RecOps Collective/2026-12-18-week-of-december-14th-2026.md"
+ },
+ {
+  "where": "sections[2].items[1].bullets[0]",
+  "old": "UK vacancies slipped by 3,000 to 704,000 in September to November, the Office for National Statistics (ONS) estimates. Vacancies at the smallest firms, with 1 to 9 staff, fell by 14,000, so vacancies at bigger firms rose. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.",
+  "new": "The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 staff had 14,000 fewer, but rises at bigger firms made up most of that. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.",
+  "role": "bullet",
+  "item": "ONS/2026-12-15-labour-market-overview-uk-december-2026.md"
+ },
+ {
+  "where": "sections[3].items[0].bullets[1]",
+  "old": "Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask Skydive to do something, one of the hosts says, \"it has access to your computer, it will do it\".",
+  "new": "Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask OpenAI's new agent Skydive to do something, one of the hosts says, \"it has access to your computer, it will do it\".",
+  "role": "bullet",
+  "item": "AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md"
+ },
+ {
+  "where": "sections[3].items[1].bullets[0]",
+  "old": "New rules on AI in hiring start in Colorado on 14 January, and they matter if a tool scores or ranks your candidates there. Law firm Ogletree Deakins says they cover employers' use of AI tools. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
+  "new": "New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools. That matters if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
+  "role": "bullet",
+  "item": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "id": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+ "kind": "news",
+ "source": "Colorado Attorney General",
+ "title": "Colorado Attorney General defers enforcement of the state's AI decision-making law for three months after its rules take effect on 14 January 2027",
+ "date": "2026-12-11",
+ "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+ "private_url": null,
+ "source_file": "library/news/transcripts/Colorado Attorney General/2026-12-11-admt-act-final-rules-enforcement-deferred-three-months.md",
+ "in_window": true,
+ "what_it_is": "A three page letter from Colorado's Attorney General, Philip J. Weiser, published with the final rules for the state's Automated Decision-Making Technology Act, saying when the rules start and that his office will hold off enforcing for three months. Saved with it: a write-up by the law firm Ogletree Deakins, which says the law covers tools used in hiring.",
+ "who": "Philip J. Weiser, Colorado Attorney General, whose office wrote the rules and enforces the act. The reading of what it means for employers is by Simone R.D. Francis and Zachary V. Zagger of the US law firm Ogletree Deakins.",
+ "who_source": "byline",
+ "interest": null,
+ "for_whom": "You hire in Colorado, or for an employer doing business there, and a tool scores or ranks your candidates. Public bodies are outside the act, by the Attorney General's own reading.",
+ "announces": [
+  "Application to government entities and schools",
+  "Application of the Colorado Privacy Act exceptions",
+  "Enforcement"
+ ],
+ "best_moment": {
+  "text": "The Attorney General says in writing that his office will not enforce the act for the first three months after the rules take effect on 14 January 2027.",
+  "quote": "Given the complexity of the Act and the time entities will need to come into compliance now that these rules are final, our office will not take enforcement action under the ADMT Act for the first three months after the effective date.",
+  "where": "Attorney General's letter, page 3, section 3 Enforcement"
+ },
+ "takeaway": {
+  "text": "If you hire in Colorado, list every tool that scores or ranks your candidates there. Ogletree Deakins suggests employers check those tools against their existing legal obligations and write internal procedures for the final rules before the Attorney General starts enforcing.",
+  "quote": "Employers doing business in Colorado may want to evaluate their use of covered ADMT tools, or any tool that scores, ranks, or generates other outputs used to make, guide, or assist employment decisions, such as hiring, firing, promoting, or determining compensation for employees or job candidates",
+  "where": "Ogletree Deakins article (National Law Review, 18 December 2026), Key Takeaways"
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "PDF",
+ "market": "US (Colorado only)",
+ "cautions": [
+  "US, Colorado only. Say so in every bullet that carries a date.",
+  "The Attorney General's letter never mentions hiring or employers: it says deployers and consumers. That the act covers hiring comes from Ogletree Deakins and Bloomberg Law, so attribute it to them.",
+  "This is a pause on enforcement, not a delay to the law. Never write that the law or the rules are delayed.",
+  "The letter gives no calendar date for when enforcement starts, only \"the first three months after the effective date\". \"Mid-April\" is Bloomberg Law's wording alone: one source.",
+  "That the law itself takes effect on 1 January 2027 is from Ogletree Deakins alone: one source. The letter gives only the rules' date, 14 January 2027.",
+  "What the act requires (disclosure, a chance to contest inaccurate data, a human review) is from Bloomberg Law's two free sentences alone: one source, and the rest of that article is behind a login and was not read. The final rules and the act itself were not read. Print it only as \"Bloomberg Law reports\".",
+  "The sixty days to cure a violation is from Ogletree Deakins alone, and \"more than 300 written stakeholder comments\" is from the letter alone: one source each.",
+  "The letter has no title of its own. The title here is the scan's description of it. Ogletree Deakins' headline is \"Colorado AI Rules Take Effect January 14, 2027, Amid AG Concerns\".",
+  "The link opens the Attorney General's PDF letter, which does not mention hiring. The Ogletree Deakins article that does is https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
+  "The letter is dated Friday 11 December 2026, before this week; it was reported on 15 and 18 December.",
+  "Do not mention any court case over the law: none of the saved pages covers one.",
+  "The Key Takeaways are Ogletree Deakins' view, not legal advice and not the Attorney General's."
+ ],
+ "points": [
+  {
+   "point": "The rules take effect on 14 January 2027. Two independent sources: the Colorado Attorney General's letter (quoted here) and Ogletree Deakins, which writes that \"the final rules are set to take effect on January 14, 2027\".",
+   "quote": "The ADMT Act rules take effect on January 14, 2027.",
+   "where": "Attorney General's letter, page 3, section 3 Enforcement"
+  },
+  {
+   "point": "The Attorney General's office will not enforce the act for the first three months after that date. Two independent sources: the Attorney General's letter (quoted here) and Ogletree Deakins, which reports the same deferral; Bloomberg Law is a third.",
+   "quote": "our office will not take enforcement action under the ADMT Act for the first three months after the effective date",
+   "where": "Attorney General's letter, page 3, section 3 Enforcement"
+  },
+  {
+   "point": "Ogletree Deakins' confirmation of both, in its own words.",
+   "quote": "The latest actions confirm that the newly adopted final rules implementing the ADMT Act and the Chatbot Safety Act will take effect on January 14, 2027. However, the attorney general has indicated that enforcement will be deferred for a three-month period.",
+   "where": "Ogletree Deakins article (National Law Review, 18 December 2026), Key Takeaways"
+  },
+  {
+   "point": "The act covers employers' use of AI tools, hiring included. Two independent sources, neither of them the Attorney General: Ogletree Deakins (quoted here) and Bloomberg Law, which calls it \"a new rule on businesses’ use of AI in employment decisions\".",
+   "quote": "Colorado published final rules implementing the state’s new law governing employers’ use of artificial intelligence (AI)- powered tools",
+   "where": "Ogletree Deakins article (National Law Review, 18 December 2026), opening paragraph"
+  },
+  {
+   "point": "After the three months, violations go through a notice and cure process, except knowing or repeated ones. Two sources: the Attorney General's letter (quoted here) and Ogletree Deakins.",
+   "quote": "After that period, when appropriate we will address violations consistent with the notice and cure process in section 6-1-1706. Consistent with the statute, this opportunity to cure does not apply to knowing or repeated violations.",
+   "where": "Attorney General's letter, page 3, section 3 Enforcement"
+  },
+  {
+   "point": "The pause does not switch off other law, Ogletree Deakins says: existing rights and remedies stay, including under the Colorado Anti-Discrimination Act. Ogletree Deakins only.",
+   "quote": "Despite deferred enforcement and the absence of a private right of action, the ADMT Act does not limit or reduce any existing rights or remedies under applicable federal or state laws, including the Colorado Anti-Discrimination Act.",
+   "where": "Ogletree Deakins article (National Law Review, 18 December 2026), Key Takeaways"
+  },
+  {
+   "point": "What the act asks for, as Bloomberg Law reports it: disclosure of the AI tools used in hiring, and a chance for rejected people to contest inaccurate data and ask for a human review. Bloomberg Law only.",
+   "quote": "They also must give rejected consumers and workers an opportunity to contest inaccurate data and request a human review.",
+   "where": "Bloomberg Law, 15 December 2026, free opening"
+  },
+  {
+   "point": "The law itself takes effect on 1 January 2027, two weeks before its rules. Ogletree Deakins only.",
+   "quote": "The laws take effect on January 1, 2027, while the final rules are set to take effect on January 14, 2027.",
+   "where": "Ogletree Deakins article (National Law Review, 18 December 2026)"
+  }
+ ],
+ "draft_bullets": [
+  "If you hire in Colorado, the final rules for the state's Automated Decision-Making Technology Act take effect on 14 January 2027. Law firm Ogletree Deakins says the act governs employers' use of AI tools, and points employers to any tool that scores or ranks candidates.",
+  "Colorado's Attorney General, Philip Weiser, says his office will not take enforcement action under the state's AI decision-making act \"for the first three months after the effective date\" of 14 January 2027. Ogletree Deakins adds that existing discrimination law still applies in the meantime.",
+  "Before Colorado starts enforcing, list every tool you use that scores or ranks candidates there. Ogletree Deakins suggests employers check those tools against their existing legal obligations and write internal procedures for the new rules."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "For anyone hiring in Colorado it is a dated rule with a short grace period and a clear first job, confirmed by the regulator's own letter and a law firm; for everyone else it is one US state.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

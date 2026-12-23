@@ -1,0 +1,93 @@
+{
+ "id": "Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+ "kind": "newsletter",
+ "source": "Full Stack Recruiter",
+ "title": "Your Coworkers Already Know Your Next Hire",
+ "date": "2026-12-01",
+ "url": "https://newsletter.fullstackrecruiter.net/p/coworkers-already-know-your-next-hire",
+ "private_url": null,
+ "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+ "in_window": true,
+ "what_it_is": "A paid walkthrough of Metaview's new Referrals feature by the author of Full Stack Recruiter: how it matches candidates for a role to the colleague most likely to know them, what the colleague sees, and where the author still has doubts.",
+ "who": "The author of Full Stack Recruiter, unnamed in this issue, who says he has spent time with the tool and Metaview's team",
+ "who_source": "byline",
+ "interest": "A paid collaboration with Metaview about its Referrals feature, declared in the first line.",
+ "for_whom": "You ask colleagues for referrals and get almost nothing back, or you're weighing up a referral tool.",
+ "announces": [],
+ "best_moment": {
+  "text": "His old manual method in practice: an hour in a meeting room going through a developer's LinkedIn connections one by one, and getting no further than the B's.",
+  "quote": "We went through his connections alphabetically, which was a mistake, because we were still in the B’s when his standup reminder went off.",
+  "where": "The connection list on a borrowed laptop"
+ },
+ "takeaway": {
+  "text": "The no-tool version works this week: sit with one employee, scroll their LinkedIn connections together and ask of each likely name whether they would work with that person again.",
+  "quote": "Sit down with an employee, open their LinkedIn connections, scroll through them together, and ask one question about every name that looks right for your open role: would you work with this person again?"
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "Gartner's fake-profile figure is a worldwide prediction; the New York Fed study covers one US company",
+ "cautions": [
+  "Sponsored: a paid collaboration with Metaview. Everything about what the tool does is the author's account of a vendor's product.",
+  "'One in four' candidate profiles fake is a Gartner prediction for 2028, not a finding.",
+  "6% is the share of 3,000 surveyed candidates who admitted taking part in interview fraud.",
+  "'About 26% less likely to quit' is for referred workers at one high-tech company in a 2015 study of nine large firms: keep 'about'.",
+  "The author has seen no numbers on how often a 'Likely' match becomes a yes, and 'in my tests' is his impression only.",
+  "That an hour with a colleague beat a week of cold sourcing is his experience, not a measurement.",
+  "No author name appears in this file, so name the newsletter, not a person.",
+  "The public link is the one recorded in the library file; it was not fetched again in this rehearsal."
+ ],
+ "points": [
+  {
+   "point": "Declared as paid in the first line, with doubts kept in.",
+   "quote": "This is a paid collaboration with Metaview about their new Referrals feature. I chose the angle and the stories, and I kept my doubts in, near the end.",
+   "where": "First line"
+  },
+  {
+   "point": "What the feature does: finds people who fit a role and shows which colleague most likely knows each, and why.",
+   "quote": "next to each candidate it shows the colleague on your team who most likely knows them, along with the reason",
+   "where": "Who knows Miya?"
+  },
+  {
+   "point": "Nobody uploads a connections list.",
+   "quote": "The great part is that nobody uploads anything.",
+   "where": "Who knows Miya?"
+  },
+  {
+   "point": "Requests are batched into one link per role, with a single reminder.",
+   "quote": "There’s one reminder after 4 days and then it stops.",
+   "where": "Who knows Miya?"
+  },
+  {
+   "point": "Why referrals matter more now: a colleague's memory can't be faked.",
+   "quote": "A referral is the cheapest identity check you’ll ever run!",
+   "where": "Fake candidates made referrals worth more"
+  },
+  {
+   "point": "Survey of 3,000 candidates: 6% admitted taking part in interview fraud.",
+   "quote": "6% admitted to taking part in interview fraud, either posing as someone else or having someone else pose as them",
+   "where": "Fake candidates made referrals worth more"
+  },
+  {
+   "point": "The cost moves to the colleague, so requests have to be rationed.",
+   "quote": "If a team of recruiters sends forty requests a week to the same six senior engineers, those engineers will stop answering, batching or no batching.",
+   "where": "Your colleagues have day jobs"
+  },
+  {
+   "point": "Agree who gets the referral bonus before rollout.",
+   "quote": "Who gets the referral bonus when the candidate also applied directly is still up to your company’s policy.",
+   "where": "Who knows Miya?"
+  }
+ ],
+ "draft_bullets": [
+  "The Full Stack Recruiter newsletter walks through Metaview's new Referrals feature, which finds candidates for a role and shows which of your colleagues probably knows each one, and why. It's a paid collaboration with Metaview, with the author's doubts kept in near the end.",
+  "Metaview's Referrals tool groups requests to a colleague under one link per role and sends one reminder after 4 days. Send forty requests a week to the same six senior engineers and they'll stop answering anyway, Full Stack Recruiter's author warns.",
+  "Before your next hard-to-fill role, sit down with one employee, scroll through their LinkedIn connections together and ask of every name that looks right: would you work with this person again? That needs no tool, only an hour of a colleague's time."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It is sponsored and reads partly as a product tour, but the manual referral method and the warning about spending colleagues' goodwill are useful to anyone, with or without the tool.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

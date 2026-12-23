@@ -1,0 +1,95 @@
+{
+ "id": "Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md",
+ "kind": "tech",
+ "source": "Lenny's Podcast",
+ "title": "88 minutes on the basics of building anything | A necessary reminder",
+ "date": "2026-12-13",
+ "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md",
+ "in_window": true,
+ "what_it_is": "A 77 minute interview on Lenny's Podcast in which Jeff Patton, author of User Story Mapping, argues that AI has not changed the basics of building a product: spend time with the people who use it, and check whether each release made a difference.",
+ "who": "Jeff Patton, author of User Story Mapping, who has coached product teams for over 20 years in industries from insurance companies to SMB software firms",
+ "who_source": "description",
+ "interest": "Patton plugs his book and his own Claude plugin for story mapping. WorkOS and DX sponsor the episode.",
+ "for_whom": "Your team ships changes faster with AI but nobody can say whether anyone used them, or your job has become building whatever you are asked to build.",
+ "announces": [
+  "the two things Patton looks for in a good product team",
+  "four questions from the host's reader community",
+  "a lightning round of five questions"
+ ],
+ "best_moment": {
+  "text": "A client with 2.65 million users overruled teams who said the work could not be done by the end of the year, cut a lot of people, had an outside firm build it with AI, and released something its users hated.",
+  "quote": "They had 2.65 million users and they released the product and people used this product daily every day and people hated it.",
+  "where": "23:16"
+ },
+ "takeaway": {
+  "text": "Of your last release or change, ask what Patton asks teams: did anybody use it, and how do they like it?",
+  "quote": "I said, anybody use it? Uh how do they like it? And I continue to get a blank stare.",
+  "where": "15:36"
+ },
+ "running_time": "77 min",
+ "where_to_start": "27:18, what he looks for when hiring a product person",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "The title says 88 minutes, but the file's Duration is 1:17:28. Use the running time, not the title's figure.",
+  "The company with 2.65 million users is not named, and the story is Patton's own account. He gives no number for the staff cut.",
+  "His hiring advice comes with his own hedge: \"take it for what it's worth because I don't know if I buy it\", after saying he has been terrible at hiring people.",
+  "Everything is about product teams. He never mentions recruiting, so any use in hiring is ours, not his.",
+  "He credits \"dancing bearware\" to Alan Cooper, so it is not his coinage."
+ ],
+ "points": [
+  {
+   "point": "How it opens, in Patton's words.",
+   "quote": "AI allows us to do dumb things faster.",
+   "where": "0:00"
+  },
+  {
+   "point": "What the host says of it: his listeners complain that guests from AI labs work nothing like they do, and Patton is the answer to that.",
+   "quote": "I get all these comments on YouTube of just like this is nothing like we work. Stop bringing these people on.",
+   "where": "7:43"
+  },
+  {
+   "point": "Be a doctor, not a waiter: a doctor handed a prescription request asks where it hurts, and answers for the outcome.",
+   "quote": "you need to be more like a doctor and less like a waiter",
+   "where": "8:05"
+  },
+  {
+   "point": "The two things he looks for in a good team.",
+   "quote": "Do you understand the problems yourself? Can you actually measure whether anything you build makes a difference?",
+   "where": "15:36"
+  },
+  {
+   "point": "How often to talk to the people who use what you build.",
+   "quote": "I expect people to be talking with someone at least every week.",
+   "where": "17:23"
+  },
+  {
+   "point": "On vibe coding (building software by describing it to an AI): people are impressed it works at all, not that it is good.",
+   "quote": "I see them being excited because that's dancing bearware.",
+   "where": "25:14"
+  },
+  {
+   "point": "He admits he has been bad at hiring, then says he looks for motivation, not tech skills.",
+   "quote": "So no, I don't look for the tech skills. I look for the the motivations that that motivate them getting those tech skills.",
+   "where": "29:32"
+  },
+  {
+   "point": "He tells teams to drop the \"as a user, I want\" story template.",
+   "quote": "Never use the proper wording. It's a stupid wording.",
+   "where": "1:00:49"
+  }
+ ],
+ "draft_bullets": [
+  "Jeff Patton wrote User Story Mapping and has coached product teams for over 20 years. On Lenny's Podcast he argues that \"AI allows us to do dumb things faster\", and that the basics still hold: know the people you build for and check whether anyone used it.",
+  "One of Patton's clients had 2.65 million users and teams saying the work couldn't be done by the end of the year. Its leaders cut a lot of people, had an outside firm build it with AI, and released something those users hated.",
+  "After your next launch or process change, ask what Patton asks teams about their last release: \"anybody use it?\" He says he can't count how often the answer is a blank stare."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Patton is funny, honest about his own mistakes and good on order-taking and hiring for motivation, but it is 77 minutes about product teams with a long detour through the history of agile.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

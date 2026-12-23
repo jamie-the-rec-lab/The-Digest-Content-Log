@@ -1,0 +1,20 @@
+{
+ "reviewer": "standards-reviewer",
+ "round": 2,
+ "pass": true,
+ "withdrawn": [
+  "ST1"
+ ],
+ "findings": [
+  {
+   "id": "ST101",
+   "where": "opening.points[0]",
+   "line": "If AI ranks your UK applicants, saying \"a human makes the final decision\" may not cover you. The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.",
+   "code": "E8",
+   "severity": "should",
+   "problem": "The round 1 fix to this point took the top of the page to about 226 words by a plain word count, over the 220 the guide allows. Advisory only: it does not reopen the page.",
+   "evidence": "docs/STYLE.md, The top of the page: \"Write it last, in up to 220 words\" and \"Over 220 words: drop the weakest point. Never squeeze a line to fit.\"",
+   "fix": "The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI."
+  }
+ ]
+}

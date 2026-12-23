@@ -1,0 +1,95 @@
+{
+ "id": "https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt",
+ "kind": "launch",
+ "source": "Greenhouse",
+ "title": "Greenhouse Brings Live Hiring Data and Actions into ChatGPT",
+ "date": "2026-12-15",
+ "url": "https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt",
+ "private_url": null,
+ "source_file": "library/news/transcripts/Greenhouse/2026-12-15-greenhouse-plugin-for-chatgpt.md",
+ "in_window": true,
+ "what_it_is": "A Greenhouse press release announcing a plugin that connects ChatGPT to the candidate, interview and job data in a company's Greenhouse account, so recruiters and hiring managers can ask what is waiting on them and take actions in Greenhouse from the chat.",
+ "who": "Greenhouse's own announcement, quoting Nkem Nwankwo, Vice President of Product Management at Greenhouse, and Arpan Shah, GM, Tech Vertical at OpenAI",
+ "who_source": "byline",
+ "interest": "Greenhouse sells the applicant tracking system the plugin works on, and OpenAI makes ChatGPT. Both quotes are from their own executives.",
+ "for_whom": "You run your hiring in Greenhouse, your company already uses ChatGPT, and you spend the morning clicking through pipelines to find who has gone quiet and which scorecards are missing.",
+ "announces": [
+  "Three workflows built for recruiters: Start the day with one question",
+  "Hand off open roles before time off",
+  "Make informed candidate decisions with confidence"
+ ],
+ "best_moment": {
+  "text": "The first of the three workflows is one question: ask what needs you today, and the plugin lists the candidates, interviews and scorecards waiting on you.",
+  "quote": "ask “What needs me today?” and get the candidates, interviews and scorecards waiting on you, pulled from live Greenhouse data.",
+  "where": "Three workflows built for recruiters"
+ },
+ "takeaway": {
+  "text": "If your company is on a Greenhouse Recruiting Core, Plus or Pro plan, look for the Greenhouse plugin in the ChatGPT directory.",
+  "quote": "The Greenhouse plugin for ChatGPT is available today in the ChatGPT directory for Greenhouse Recruiting customers on Core, Plus and Pro plans."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": null,
+ "cautions": [
+  "Everything here is Greenhouse's own claim from its press release: no independent test, no customer named, no figures given.",
+  "Released, not a beta: the release says 'available today'. No price and no regions are stated, so say neither.",
+  "Greenhouse's claims, to be attributed: that answers come from live data, that ChatGPT can only see and do what the signed-in person already can, and that all activity is auditable.",
+  "Admins decide which information and actions are available, and a skill appears only for users whose permissions cover it, so not every customer on those plans will see every action.",
+  "'The first Orchestrated Hiring Ecosystem' is Greenhouse's own label for itself. Do not repeat it.",
+  "The plugin is built on the existing Greenhouse MCP, so it is close to an integration, which docs/SELECT.md does not count as material. The library also holds 'Greenhouse in Claude' (22 Oct 2026), a near-identical release for another AI tool.",
+  "The candidate decision is written back to Greenhouse 'for your review'. The release says hiring decisions stay with people: do not say ChatGPT decides."
+ ],
+ "points": [
+  {
+   "point": "Who can get it: Greenhouse Recruiting customers on Core, Plus and Pro plans, from the ChatGPT directory. Stated as available on the day of the release, 15 December 2026.",
+   "quote": "The Greenhouse plugin for ChatGPT is available today in the ChatGPT directory for Greenhouse Recruiting customers on Core, Plus and Pro plans.",
+   "where": "Availability"
+  },
+  {
+   "point": "Where it works: ChatGPT on web, desktop and mobile, and Codex in the ChatGPT desktop app.",
+   "quote": "It works in ChatGPT on web, desktop and mobile, and in Codex in the ChatGPT desktop app.",
+   "where": "Availability"
+  },
+  {
+   "point": "What it is: a plugin that connects ChatGPT to the candidate, interview and job data in Greenhouse.",
+   "quote": "The plugin connects ChatGPT to live candidate, interview and job data in Greenhouse",
+   "where": "first paragraph"
+  },
+  {
+   "point": "Before time off you can ask for a handoff brief, and ChatGPT drafts coverage notes for teammates.",
+   "quote": "ask for a handoff brief, and ChatGPT drafts coverage notes for teammates, ready to share in Slack or Gmail.",
+   "where": "Three workflows built for recruiters"
+  },
+  {
+   "point": "For a finalist it pulls interview feedback, scorecards and resume context into one view, then writes the decision back to Greenhouse for the recruiter to review.",
+   "quote": "bring interview feedback, scorecards and resume context for a finalist into one view, then write the decision back to Greenhouse for your review.",
+   "where": "Three workflows built for recruiters"
+  },
+  {
+   "point": "It can also act, not only report: check a candidate's status, find stalled candidates, draft a scorecard from interview notes, move candidates forward, schedule interviews and create jobs and job posts.",
+   "quote": "turn interview notes into a draft scorecard, move candidates forward, schedule interviews and create jobs and job posts without leaving the conversation.",
+   "where": "Three workflows built for recruiters"
+  },
+  {
+   "point": "Greenhouse says each person signs in with their own Greenhouse account and ChatGPT is limited to what that person can already see and do.",
+   "quote": "Each person signs in with their own Greenhouse account, and ChatGPT can only see and do what that person already can in Greenhouse.",
+   "where": "Enterprise controls stay in place"
+  },
+  {
+   "point": "Greenhouse says admins choose which information and actions are available, and that activity is auditable.",
+   "quote": "Admins decide which information and actions are available, and all activity is auditable.",
+   "where": "Enterprise controls stay in place"
+  }
+ ],
+ "draft_bullets": [
+  "You can now ask ChatGPT what needs you in Greenhouse today and get back the candidates, interviews and scorecards waiting on you. Greenhouse's new plugin for ChatGPT can also draft a handoff brief before time off, move candidates forward and schedule interviews, inside the permissions you already have, Greenhouse says.",
+  "If your company is on a Greenhouse Recruiting Core, Plus or Pro plan, look for the Greenhouse plugin in the ChatGPT directory. Your Greenhouse admins decide which information and actions the plugin can use."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Useful to a recruiter whose company runs both Greenhouse and ChatGPT, and the release says plainly what the plugin does, but it is a vendor announcement with no evidence behind it and it repeats October's Greenhouse in Claude story for a second AI tool.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

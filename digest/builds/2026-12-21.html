@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Built by scripts/build_page.py from the edition data. Do not edit a built page by hand. -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -39,17 +40,25 @@
   .summary .brief-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#1a1a1a;margin:0 0 6px}
   .summary .brief-text{font-size:14px;color:#4a453d;margin:0 0 20px;line-height:1.55}
   .summary .brief-text + .brief-text{margin-top:-10px}
-  .summary .brief-text.brief-pt{position:relative;margin:0 0 10px;padding-left:18px;text-indent:0}
-  .summary .brief-text.brief-pt::before{content:"";position:absolute;left:3px;top:.64em;width:5px;height:5px;border-radius:50%;background:#b3411f}
-  .summary .brief-text.brief-pt:last-of-type{margin-bottom:22px}
-  .summary .brief-pt strong{color:#1a1a1a;font-weight:700}
-  .summary .brief-pt a{color:inherit;text-decoration:none}
-  .summary .brief-pt a:hover{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
   .summary h2.sh{font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#b3411f;margin:0 0 12px}
   .summary .pick{flex:0 0 88px;white-space:nowrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#b3411f}
   .summary .body a{color:#1a1a1a;font-weight:700;text-decoration:none;display:block}
   .summary .body .why{display:block;margin-top:3px;color:#5c544a;font-weight:400}
   .summary li:hover .body a{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
+  .summary .brief-lead{font-size:15px;color:#1a1a1a;line-height:1.5;margin:0 0 12px}
+  .summary .brief-lead.solo{margin-bottom:22px}
+  .summary .brief-pts{margin:0 0 22px}
+  .summary .brief-pt{position:relative;font-size:14px;color:#4a453d;line-height:1.55;margin:0 0 10px;padding-left:18px}
+  .summary .brief-pt::before{content:"";position:absolute;left:3px;top:.64em;width:5px;height:5px;border-radius:50%;background:#b3411f}
+  .summary .brief-pt:last-child{margin-bottom:0}
+  .summary .brief-pt strong{color:#1a1a1a;font-weight:700}
+  .summary .brief-pt a{color:inherit;text-decoration:none}
+  .summary .brief-pt a:hover,.summary .brief-pt a:hover strong{color:#b3411f}
+  .summary .brief-pt a:hover{text-decoration:underline;text-underline-offset:2px}
+  .summary .jamie{background:#f3ede2;border-left:3px solid #b3411f;border-radius:0 8px 8px 0;padding:12px 16px;margin:0 0 24px}
+  .summary .jamie-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#b3411f;margin:0 0 4px}
+  .summary .jamie-text{font-size:14.5px;color:#33302b;line-height:1.55;margin:0}
+  .summary .jamie-text + .jamie-text{margin-top:8px}
   section{margin-bottom:16px}
   details{margin:32px 0 0}
   summary.sec{font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#f3ede2;font-weight:600;background:#242b38;border-radius:10px;padding:10px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none}
@@ -68,6 +77,7 @@
   a.ttl:hover{color:#b3411f;text-decoration:underline;text-underline-offset:2px}
   .cdate{color:#b0a695;font-size:12px;white-space:nowrap;flex-shrink:0}
   .guest{color:#8a7f70;font-size:13.5px;font-style:italic;margin:5px 0 0}
+  .item .meta{color:#9a8f80;font-size:12px;line-height:1.45;margin:4px 0 0}
   .pts{margin:10px 0 0;padding-left:0;list-style:none;color:#4a453d;font-size:14px}
   .pts li{margin-bottom:6px;line-height:1.5;padding-left:16px;position:relative}
   .pts li::before{content:"•";position:absolute;left:2px;top:0;color:#b3411f;font-size:15px;line-height:1.35}
@@ -164,56 +174,53 @@
 
   <div class="summary">
     <p class="brief-label">This week in the world of recruiting</p>
-    <!-- WEEKLY BRIEF: two paragraphs every week. First the recruiting news; then a separate <p class="brief-text"> that starts "And in the world of AI," for the AI news. Never merge them into one paragraph. -->
-    <p class="brief-text brief-pt"><strong>Early careers:</strong> <a href="https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/" target="_blank" rel="noopener">Only 18% of UK jobseekers aged 18 to 24 are confident they could find a new job within the next month, down from 31% a year earlier.</a></p>
-    <p class="brief-text brief-pt"><strong>AI interviews:</strong> <a href="https://mail.google.com/mail/u/0/#all/1a27ebfb4921225b" target="_blank" rel="noopener">Voice AI produced 12% more job offers in an experiment with about 70,000 applicants, yet a Greenhouse survey found 38% of US candidates have pulled out of a hiring process because it included an AI interview.</a></p>
-    <p class="brief-text brief-pt"><strong>Regulation:</strong> <a href="https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns" target="_blank" rel="noopener">Colorado's rules for its law on AI in decisions such as hiring take effect on 14 January 2027, and the Attorney General will not enforce it for the first three months after that.</a></p>
-    <p class="brief-text brief-pt"><strong>And in the world of AI:</strong> <a href="https://www.youtube.com/watch?v=3H6XrJmxhO0" target="_blank" rel="noopener">OpenAI's new Skydive can take control of your computer, and it hit pay on a $5 test order without checking when one AI For Humans host tried it.</a></p>
-    <h2 class="sh">Standout content from this week</h2>
-    <ul>
-      <li><span class="pick">Podcast</span><span class="body"><a href="https://www.youtube.com/watch?v=P6meErjbk9A" target="_blank" rel="noopener">10x Recruiting, How to Build an Elite Recruiting Team From Scratch (Eitan Sheer)</a><span class="why">New recruiters in Eitan Sheer's academy spent two weeks in training before touching a candidate, then learned closing by watching Sheer run the call himself. Useful if you are about to train junior hires.</span></span></li>
-      <li><span class="pick">Newsletter</span><span class="body"><a href="https://mail.google.com/mail/u/0/#all/1a27ebfb4921225b" target="_blank" rel="noopener">Data Driven Recruiter, Are AI Interviews BS?</a><span class="why">Voice AI interviews produced 12% more job offers in an experiment with about 70,000 applicants, but humans still made the hiring decisions. Luke Eaton's advice is to call it a 'voice application' and put that in the job ad.</span></span></li>
-      <li><span class="pick">Report</span><span class="body"><a href="https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/" target="_blank" rel="noopener">Indeed, Young UK Jobseekers Lose Confidence About Finding Work</a><span class="why">Only 18% of UK jobseekers aged 18 to 24 are confident they could find a new job within a month, down from 31% a year earlier. A number for any early careers conversation, and free to read.</span></span></li>
-      <li><span class="pick">Launch</span><span class="body"><a href="https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt" target="_blank" rel="noopener">Greenhouse, Greenhouse plugin for ChatGPT</a><span class="why">ChatGPT can now turn interview notes into a draft scorecard, move candidates forward and schedule interviews in Greenhouse, limited to what each person can already do. Worth a look if your team already works in ChatGPT.</span></span></li>
-      <li><span class="pick">AI pick</span><span class="body"><a href="https://www.youtube.com/watch?v=3H6XrJmxhO0" target="_blank" rel="noopener">AI For Humans, OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.</a><span class="why">When one host tried OpenAI's Skydive, it hit pay on a $5 test order and published social posts without checking with him. Watch before you let any agent loose on your own accounts.</span></span></li>
-    </ul>
+    <div class="brief-pts" role="list">
+      <p class="brief-pt" role="listitem"><a href="https://mail.google.com/mail/u/0/#all/1a274dca216f747c" target="_blank" rel="noopener"><strong>If AI ranks your UK applicants, saying "a human makes the final decision" may not cover you.</strong> The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.</a></p>
+      <p class="brief-pt" role="listitem"><a href="https://www.youtube.com/watch?v=oFBK53cxIYo" target="_blank" rel="noopener"><strong>Recruiters use AI on tasks it's bad at as readily as tasks it's good at.</strong> Veris Insights, a consulting firm, asked recruiters about 396 tasks: do you use AI for this, and how well does AI suit it? It found "no relationship" between the two answers.</a></p>
+      <p class="brief-pt" role="listitem"><a href="https://www.youtube.com/watch?v=P6meErjbk9A" target="_blank" rel="noopener"><strong>If you can't find good recruiters, grow your own.</strong> Eitan Sheer trained five graduates as recruiters, expecting one to stick, and all five are still doing it. The episode's 36 minutes long.</a></p>
+      <p class="brief-pt" role="listitem"><a href="https://newsletter.fullstackrecruiter.net/p/what-linkedin-knows-about-you" target="_blank" rel="noopener"><strong>LinkedIn has made guesses about you, and you can download them.</strong> They include your gender and whether you work in HR. The Full Stack Recruiter newsletter shows you how to get the files and which to open first.</a></p>
+      <p class="brief-pt brief-ai" role="listitem"><a href="https://www.youtube.com/watch?v=3H6XrJmxhO0" target="_blank" rel="noopener"><strong>And in the world of AI,</strong> OpenAI's new Skydive lets you run your computer by talking to it, and it doesn't always stop to check. When the hosts of the AI For Humans show tried it, it pressed pay on a $5 test order without asking.</a></p>
+    </div>
   </div>
 
   <section>
     <details open>
-    <summary class="sec"><span class="lbl">Recruiting Podcasts</span><span class="cnt">6</span><span class="chev" aria-hidden="true">›</span></summary>
+    <summary class="sec"><span class="lbl">Recruiting Podcasts</span><span class="cnt">5</span><span class="chev" aria-hidden="true">›</span></summary>
     <div class="sbody">
-    <article class="item">
-      <div class="chead"><span class="src">Brainfood</span><span class="cdate">18 Dec 2026</span></div>
-      <a class="ttl" href="https://www.youtube.com/watch?v=oFBK53cxIYo" target="_blank" rel="noopener">Recruitment in 2026, The Verdict!</a>
-      <ul class="pts"><li>Veris Insights split the recruiter role into 396 tasks for research due out in January. Recruiters' AI use barely tracks where AI fits best, a correlation of negative .02.</li><li>Matches on some AI matching tools jumped from about 10% to 80% this year, the Veris Insights researcher said, because candidates learned to game them.</li><li>One panellist said her research found 90% of job descriptions are inaccurate, so she advises mapping the actual work before planning any AI change around them.</li></ul>
-    </article>
     <article class="item">
       <div class="chead"><span class="src">10x Recruiting <span class="brand">by Metaview</span></span><span class="cdate">17 Dec 2026</span></div>
       <a class="ttl" href="https://www.youtube.com/watch?v=P6meErjbk9A" target="_blank" rel="noopener">How to Build an Elite Recruiting Team From Scratch</a>
-      <ul class="pts"><li>New recruiters in Eitan Sheer's recruiting academy spent their first two weeks in fully booked training with reading and quizzes, and did not touch a single candidate.</li><li>To test sales instinct, Sheer has candidates pick a topic they know well, tells them they are wrong, and looks for the ones who will not let the point go.</li><li>Every close in the academy was run 'two in one': the junior recruiter pulled Sheer onto the video call, watched him close, then debriefed with him afterwards.</li></ul>
+      <div class="guest">Eitan Sheer · Former Head of Talent @ Applied Intuition</div>
+      <div class="meta">36 min</div>
+      <ul class="pts"><li>For Eitan Sheer, growing his recruiting team meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the training academy he explains in this episode.</li><li>Sheer tests whether a graduate can sell by arguing with them. He once spent maybe 15 minutes debating whether Cheese Board, a place in Berkeley, sells pizza or flatbread. The graduate wouldn't let it go, and that's the instinct he wants in a recruiter.</li><li>Have a junior recruiter sit in on your next closing call, then take a few minutes to explain why you said what you said. Sheer did that until his team got too big, and he thinks the training slipped a bit after that.</li></ul>
     </article>
     <article class="item">
       <div class="chead"><span class="src">Recruiting Future</span><span class="cdate">16 Dec 2026</span></div>
       <a class="ttl" href="https://www.youtube.com/watch?v=eD-UqwLlOLE" target="_blank" rel="noopener">AI In TA Without The Noise</a>
       <div class="guest">Tom Hacquoil · Co-Founder and CEO @ Pinpoint</div>
-      <ul class="pts"><li>Many teams asking for AI need automation instead, says Pinpoint's Tom Hacquoil. A right to work answer follows a fixed rule, while a model reading a CV is making a judgement.</li><li>Hacquoil advises stating on your career site and in job descriptions where AI is used in your process, and making sure a recruiter can always say why a candidate was rejected.</li><li>Teams stuck waiting on legal or procurement should use the time to connect their tools and clean their data, Hacquoil argues, because late adopters with good data catch up fast.</li></ul>
+      <div class="meta">23 min</div>
+      <ul class="pts"><li>Lots of employers are trying AI in hiring, but very few are getting the big change they were sold. That's what Tom Hacquoil sees at Pinpoint, which sells an ATS and sponsors this episode. Many never write down what success would look like before they start, he says.</li><li>Hacquoil has a test for AI in hiring: can the recruiter on the role say why a candidate was rejected? If they can't, he calls it a "complete failure". Not being able to sponsor someone's visa is a fair reason to turn them down, he says. An AI model disliking a word in their CV isn't.</li><li>Say on your careers site and in your JDs where you use AI, and where you don't. If you leave it out, Hacquoil says, candidates tend to fear you're doing something far worse than you are.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">Brainfood</span><span class="cdate">18 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=oFBK53cxIYo" target="_blank" rel="noopener">Recruitment in 2026, The Verdict!</a>
+      <div class="guest">Hung Lee and five guests</div>
+      <div class="meta">1 hr 40 min, the AI study starts at 1:25:57</div>
+      <ul class="pts"><li>This episode covers TA budgets, inaccurate job descriptions and why sourcers could matter more in 2027. The part to skip to is near the end, when a researcher from the consulting firm Veris Insights explains his study of where recruiters use AI and whether it's any good there.</li><li>Candidates have learned to game AI matching tools. On some of them, the share of applicants rated a match went from about 10% to 80% this year, the Veris Insights researcher says.</li><li>Ask two things before you buy an AI tool: will your recruiters get into the habit of using it, and can candidates game it? In Veris Insights' research, those were the two big predictors of AI making a lasting difference.</li></ul>
     </article>
     <article class="item">
       <div class="chead"><span class="src">Offer Accepted <span class="brand">by Ashby</span></span><span class="cdate">15 Dec 2026</span></div>
       <a class="ttl" href="https://www.youtube.com/watch?v=Yf8ZNTFs_M8" target="_blank" rel="noopener">7 Recruiting Trends and Lessons That Defined 2026</a>
-      <ul class="pts"><li>Hiring managers should answer for quality of hire in their own performance reviews, one guest argues, including whether the team they had a year ago is still there.</li><li>Deliver rejections live wherever possible to anyone who has put hours into your process, another guest says, even though it makes general counsels uneasy.</li><li>When building an ideal candidate profile, the step teams miss is asking whether the people they want to approach would want the job.</li></ul>
-    </article>
-    <article class="item">
-      <div class="chead"><span class="src">PromptMates Live</span><span class="cdate">14 Dec 2026</span></div>
-      <a class="ttl" href="https://www.youtube.com/watch?v=e3nnk9v3PN8" target="_blank" rel="noopener">How Camunda Automates Recruiter Assignment</a>
-      <div class="guest">Casey Firey · Head of Global Talent Operations @ Camunda</div>
-      <ul class="pts"><li>The moment a role opens in Ashby, an agent at Camunda works from the reports the head of recruiting already used and recommends which recruiter should take it.</li><li>A second agent checks Camunda's HR system for submitted time off, because the best recruiter on paper is no use if they are about to be away for three weeks.</li><li>The recommendation arrives in Slack with the role, the suggested recruiter, the reasoning and the trade-offs to watch. The head of recruiting still makes the assignment herself.</li></ul>
+      <div class="guest">Shannon Ogborn, with clips from her 2026 guests</div>
+      <div class="meta">18 min</div>
+      <ul class="pts"><li>Shannon Ogborn interviewed 24 talent leaders this year, and this episode is the seven things she kept hearing from them. They include screening people in instead of out, and treating candidate experience as something that affects the bottom line.</li><li>One guest thinks you should reject candidates in a live conversation whenever you can, even though the idea "makes every general counsel squirm". Someone who's given your company 3, 4 or 10 hours deserves the chance to talk to the recruiter, the guest says.</li><li>Make sure your interviewers agree on what matters most in a role before you open it. If a candidate asks each of them and gets 10 different answers, Ogborn says, they'll start to wonder what they're walking into.</li></ul>
     </article>
     <article class="item last">
-      <div class="chead"><span class="src">House of Visionaries <span class="brand">by Bond Global</span></span><span class="cdate">25 Nov 2026</span></div>
-      <a class="ttl" href="https://www.youtube.com/watch?v=BcAHLDVFRjQ" target="_blank" rel="noopener">2030 TA Predictions</a>
-      <ul class="pts"><li>AI-written CVs matched to AI-written job descriptions now look too perfect, says Matt Doucette, so recruiters decline them and fall back on hiring from their networks.</li><li>Doucette is encouraging his team to build a personal 'recruiter brain' in Claude that lives alongside each recruiter through their whole process.</li><li>Lucy Szypula of hyperexponential treats talent engineering as a skill for every recruiter, arguing 10 people who can build beat a dedicated function of one or two.</li></ul>
+      <div class="chead"><span class="src">PromptMates Live</span><span class="cdate">14 Dec 2026</span></div>
+      <a class="ttl" href="https://www.youtube.com/watch?v=e3nnk9v3PN8" target="_blank" rel="noopener">How Camunda Automates Recruiter Assignment | Casey Firey (Head of Talent Ops)</a>
+      <div class="guest">Casey Firey · Head of Global Talent Operations @ Camunda</div>
+      <div class="meta">7 min</div>
+      <ul class="pts"><li>At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Now an AI agent does the digging and sends her a recommendation in Slack, and she still makes the decision. Casey Firey, who built it in Camunda's own software, shows how it works.</li><li>In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the AI agent suggested someone else, and said to watch that person's workload closely because they were already stretched.</li><li>Check who has time off booked before you assign your next role, as well as who has the fewest open reqs. The perfect recruiter on paper is no use, Firey says, "if they're about to be out for three weeks".</li></ul>
     </article>
   </div>
     </details>
@@ -221,22 +228,28 @@
 
   <section>
     <details open>
-    <summary class="sec"><span class="lbl">Recruiting Newsletters</span><span class="cnt">3</span><span class="chev" aria-hidden="true">›</span></summary>
+    <summary class="sec"><span class="lbl">Recruiting Newsletters</span><span class="cnt">4</span><span class="chev" aria-hidden="true">›</span></summary>
     <div class="sbody">
     <article class="item">
-      <div class="chead"><span class="src">RecOps Roundup</span><span class="cdate">18 Dec 2026</span></div>
-      <a class="ttl" href="https://mail.google.com/mail/u/0/#all/1a286ae3a19e55b6" target="_blank" rel="noopener">Week of December 14th, 2026</a>
-      <ul class="pts"><li>Of invited candidates who finished an interview in Flowmingo's data, 47.9% had done so within a day, 84.8% by the end of day 3 and 97.4% by the end of the first week.</li><li>Report interview completion by the age of each batch of invitations, such as 72 hours and 7 days after sending, so a Monday batch and a Friday batch are compared fairly.</li><li>Group interview hours by the candidate's time zone. In head-office time, an interview finished at 9pm in Manila shows up as a morning entry in New York.</li></ul>
+      <div class="chead"><span class="src">PromptMates Newsletter</span><span class="cdate">14 Dec 2026</span></div>
+      <a class="ttl" href="https://mail.google.com/mail/u/0/#all/1a274dca216f747c" target="_blank" rel="noopener">AI screening cut name bias by 63%</a>
+      <ul class="pts"><li>When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The human screeners had also marked applicants down for their age. The AI didn't, but employers did when they chose who to hire.</li><li>The UK data regulator's final guidance doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.</li></ul>
+    </article>
+    <article class="item">
+      <div class="chead"><span class="src">Full Stack Recruiter</span><span class="cdate">28 Nov 2026</span></div>
+      <a class="ttl" href="https://newsletter.fullstackrecruiter.net/p/what-linkedin-knows-about-you" target="_blank" rel="noopener">What Does LinkedIn Think About You and Me?</a>
+      <ul class="pts"><li>LinkedIn keeps a file of guesses about you. Jan, the recruiter who writes this newsletter, downloaded his and found the line "Human resources professional: No". In this issue he goes through the files in his LinkedIn data export and says which ones are worth opening.</li><li>LinkedIn scored Jan's credibility on 117 topics. He shares the prompts he used to read those scores with an AI model, and most of his weak spots pointed to profile sections he'd ignored, like speaking, publications and certifications.</li><li>Take SearchQueries.csv out of your LinkedIn export before you give any of it to an AI tool. That file lists every person you've searched for, which for a recruiter is a list of candidates' names.</li></ul>
     </article>
     <article class="item">
       <div class="chead"><span class="src">Data Driven Recruiter</span><span class="cdate">16 Dec 2026</span></div>
       <a class="ttl" href="https://mail.google.com/mail/u/0/#all/1a27ebfb4921225b" target="_blank" rel="noopener">Are AI Interviews BS?</a>
-      <ul class="pts"><li>In a field experiment with about 70,000 applicants at PSG Global Solutions, the group interviewed by voice AI got 12% more job offers and 18% more job starts.</li><li>Greenhouse's survey of 2,950 job seekers found 38% of US candidates have pulled out of a hiring process because it included an AI interview.</li><li>Luke Eaton's advice is to name it a 'voice application' or an 'AI screening questionnaire', put that in the job ad, and offer candidates a human route.</li></ul>
+      <div class="meta">Email only, so the link opens the sign-up page</div>
+      <ul class="pts"><li>Luke Eaton went looking for evidence that AI interviews are rubbish, and found the opposite. In an experiment with about 70,000 applicants for customer service jobs, the group given a voice AI got 12% more job offers than the group given a human recruiter. People still made the hiring decisions.</li><li>In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would never use one for his own niche deep tech roles, where he might have three people in the pipeline, though he would for seasonal hiring.</li><li>Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a "voice application" in the job ad. Someone who's been promised an interview expects a two-way conversation with a real person, he says. He'd also tell candidates that a human reads every result.</li></ul>
     </article>
     <article class="item last">
-      <div class="chead"><span class="src">PromptMates Newsletter</span><span class="cdate">14 Dec 2026</span></div>
-      <a class="ttl" href="https://mail.google.com/mail/u/0/#all/1a274dca216f747c" target="_blank" rel="noopener">AI screening cut name bias by 63%</a>
-      <ul class="pts"><li>On an Italian job platform, human screeners shortlisted applicants with immigrant-sounding names 27% less often, and an AI screener cut that penalty by 63%, according to a working paper.</li><li>The UK data regulator's final guidance on automated decisions says a ranking that decides which applications recruiters see first can be a significant decision in itself.</li><li>Zapier's talent team dropped a reference check tool costing roughly $30,000 a year and built its own workflow, which writes reference questions aimed at gaps in interview scorecards.</li></ul>
+      <div class="chead"><span class="src">RecOps Roundup</span><span class="cdate">18 Dec 2026</span></div>
+      <a class="ttl" href="https://mail.google.com/mail/u/0/#all/1a286ae3a19e55b6" target="_blank" rel="noopener">Week of December 14th, 2026</a>
+      <ul class="pts"><li>If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.</li><li>Decide who you're counting before you report an interview completion rate, Nhi Vu writes in the main article. In one platform's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.</li><li>Count how many candidates have finished their interview at the same point for every batch of invitations, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.</li></ul>
     </article>
   </div>
     </details>
@@ -244,32 +257,23 @@
 
   <section>
     <details open>
-    <summary class="sec"><span class="lbl">Recruiting reports, product updates, and more</span><span class="cnt">5</span><span class="chev" aria-hidden="true">›</span></summary>
+    <summary class="sec"><span class="lbl">Recruiting reports, product updates, and more</span><span class="cnt">3</span><span class="chev" aria-hidden="true">›</span></summary>
     <div class="sbody">
-    <article class="item">
-      <div class="chead"><span class="src">ONS · report</span><span class="cdate">15 Dec 2026</span></div>
-      <a class="ttl" href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026" target="_blank" rel="noopener">Labour market overview, UK: December 2026</a>
-      <ul class="pts"><li>UK vacancies fell by 3,000 on the quarter to 704,000 in September to November 2026, with the largest decreases in construction and in businesses with 1 to 9 employees.</li><li>UK payrolled employees fell by 34,000 on the year in the early estimate for November 2026 but were largely unchanged on the month, at 30.3 million.</li><li>UK unemployment was estimated at 4.7% in August to October 2026, down 0.3 percentage points on the latest quarter and 0.4 on the year.</li></ul>
-    </article>
-    <article class="item">
-      <div class="chead"><span class="src">Bullhorn · report</span><span class="cdate">15 Dec 2026</span></div>
-      <a class="ttl" href="https://www.staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-15-2026" target="_blank" rel="noopener">SIA | Bullhorn Staffing Indicator, week ending 5 December 2026</a>
-      <ul class="pts"><li>US temporary staffing hours were 14% higher than the same week last year in the week ending 5 December, the best yearly comparison so far in 2026.</li><li>US professional staffing hours were up 12% on a year ago and industrial staffing up 20%, while office and clerical staffing was down 7%.</li><li>US staffing hours rose 14.2% on the week, though that was the first full week following Thanksgiving.</li></ul>
-    </article>
     <article class="item">
       <div class="chead"><span class="src">Indeed · report</span><span class="cdate">01 Dec 2026</span></div>
       <a class="ttl" href="https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/" target="_blank" rel="noopener">Young UK Jobseekers Lose Confidence About Finding Work</a>
-      <ul class="pts"><li>Only 18% of active UK jobseekers aged 18 to 24 are confident they could find a new job within the next month, down from 31% a year earlier.</li><li>Young UK jobseekers are now the least confident of the eight countries Indeed surveyed, behind Canada and Japan at 23% and well behind Ireland at 66%.</li><li>Among UK 18 to 24 year olds, 51% point to a lack of work experience, against 19% of adults aged 25 to 64.</li></ul>
+      <div class="guest">Survey with YouGov in eight countries</div>
+      <ul class="pts"><li>Young jobseekers in the UK have lost more confidence in a year than their peers in the seven other countries Indeed surveyed. Only 18% of UK jobseekers aged 18 to 24 are confident of finding a job within a month, down from 31% a year earlier.</li><li>Lack of work experience is what young people in the UK say gets in their way: 51% of 18 to 24 year olds name it as a barrier, against 19% of adults aged 25 to 64. If you hire at entry level in the UK, it's worth checking how many of your junior job ads ask for it.</li></ul>
     </article>
     <article class="item">
-      <div class="chead"><span class="src">Juicebox · launch</span><span class="cdate">18 Dec 2026</span></div>
-      <a class="ttl" href="https://juicebox.ai/blog/compensation-intelligence-in-search" target="_blank" rel="noopener">Compensation Intelligence</a>
-      <ul class="pts"><li>Juicebox searches can now be filtered by base or total pay, with a minimum, a maximum or both, so you spend your time on people who match your budget.</li><li>Each Juicebox profile now shows base, equity and bonus separately, and a search shows what the market pays for your role.</li><li>Add the same pay range to a Juicebox Agent and it sources candidates inside your budget around the clock.</li></ul>
+      <div class="chead"><span class="src">ONS · report</span><span class="cdate">15 Dec 2026</span></div>
+      <a class="ttl" href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026" target="_blank" rel="noopener">Labour market overview, UK: December 2026</a>
+      <ul class="pts"><li>The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. The drop came from firms with 1 to 9 staff, while bigger firms between them had more vacancies than before. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.</li><li>ONS pay growth may be reading a little low, which matters if you use it to set offers or pay reviews. A fault in a payroll data feed may have taken around 0.2 percentage points off its 2026 figures, the ONS says. The latest is 3.4% for regular pay in Great Britain, in August to October.</li></ul>
     </article>
     <article class="item last">
-      <div class="chead"><span class="src">Greenhouse · launch</span><span class="cdate">15 Dec 2026</span></div>
-      <a class="ttl" href="https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt" target="_blank" rel="noopener">Greenhouse plugin for ChatGPT</a>
-      <ul class="pts"><li>Greenhouse's new plugin connects ChatGPT to live candidate, interview and job data, so you can check a candidate's status or review a pipeline for stalled candidates from the conversation.</li><li>From ChatGPT you can turn interview notes into a draft scorecard, move candidates forward, schedule interviews and create jobs and job posts in Greenhouse.</li><li>Each person signs in with their own Greenhouse account, and ChatGPT can only see and do what that person already can in Greenhouse.</li></ul>
+      <div class="chead"><span class="src">Juicebox · launch</span><span class="cdate">18 Dec 2026</span></div>
+      <a class="ttl" href="https://juicebox.ai/blog/compensation-intelligence-in-search" target="_blank" rel="noopener">Compensation Intelligence, now built into your search</a>
+      <ul class="pts"><li>Juicebox's candidate search now estimates what people are paid, so you can get an idea before you reach out instead of finding out in the final round. You can see the range of cash, equity and total comp for everyone in a search, and filter by base or total comp. The estimates are Juicebox's own.</li></ul>
     </article>
   </div>
     </details>
@@ -277,23 +281,19 @@
 
   <section>
     <details open>
-    <summary class="sec"><span class="lbl">AI &amp; Tech Picks</span><span class="cnt">3</span><span class="chev" aria-hidden="true">›</span></summary>
+    <summary class="sec"><span class="lbl">AI &amp; Tech Picks</span><span class="cnt">2</span><span class="chev" aria-hidden="true">›</span></summary>
     <div class="sbody">
     <article class="item">
       <div class="chead"><span class="src">AI For Humans</span><span class="cdate">18 Dec 2026</span></div>
       <a class="ttl" href="https://www.youtube.com/watch?v=3H6XrJmxhO0" target="_blank" rel="noopener">OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.</a>
-      <ul class="pts"><li>When one host had OpenAI's Skydive evaluate a checkout on a test version of his site, it hit pay on what would have been a $5 order without checking with him.</li><li>Asked to start setting up social posts, Skydive scheduled and published several before the host had looked at them, a useful caution before you let any agent loose on your own accounts.</li><li>Skydive launched on Mac for Pro and Business users, and the hosts say the $100 Pro plan buys about 5 hours of it a week.</li></ul>
-    </article>
-    <article class="item">
-      <div class="chead"><span class="src">AI &amp; I <span class="brand">by Every</span></span><span class="cdate">16 Dec 2026</span></div>
-      <a class="ttl" href="https://www.youtube.com/watch?v=NcPZTut0xPo" target="_blank" rel="noopener">Jev’s Cofounder Doesn’t Hold Back on Modern AI</a>
-      <div class="guest">Diogo Almeida · Cofounder and CEO @ TypeSafe AI</div>
-      <ul class="pts"><li>Language models are incredible at work where a human stays in the loop, Diogo Almeida argues, which he separates from work that runs unattended in the background.</li><li>AI-written mass outreach only pays the sender, Almeida says, because the cost lands on the people receiving it, and the result is inbound nobody reads.</li><li>Almeida's own product Jev is a decision model. Host Dan Shipper describes it as returning a set of probabilities where a language model would return a paragraph.</li></ul>
+      <div class="guest">Kevin Pereira and Gavin Purcell</div>
+      <div class="meta">53 min, the Skydive mishaps start at 12:17</div>
+      <ul class="pts"><li>The show's hosts tried Skydive, a new OpenAI tool that works your computer for you while you talk to it. One of them dictated a tweet and was surprised when it went straight out. The other asked it to start setting up some social posts, and it published several before they were ready.</li><li>Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask OpenAI's new agent Skydive to do something, one of the hosts says, "it has access to your computer, it will do it".</li></ul>
     </article>
     <article class="item last">
-      <div class="chead"><span class="src">Ogletree Deakins · news</span><span class="cdate">18 Dec 2026</span></div>
-      <a class="ttl" href="https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns" target="_blank" rel="noopener">Colorado AI Rules Take Effect January 14, 2027, Amid AG Concerns</a>
-      <ul class="pts"><li>Colorado's rules for its Automated Decision-Making Technology Act take effect on 14 January 2027, and the state's Attorney General will not enforce the Act for the first three months after that.</li><li>Ogletree Deakins says employers doing business in Colorado may want to review any tool that scores or ranks job candidates, or feeds into hiring decisions, to check it against their legal obligations.</li><li>After the three month pause, Colorado will address violations through a notice and cure process, though the chance to cure does not apply to knowing or repeated violations.</li></ul>
+      <div class="chead"><span class="src">Colorado Attorney General · news</span><span class="cdate">11 Dec 2026</span></div>
+      <a class="ttl" href="https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf" target="_blank" rel="noopener">Colorado Attorney General defers enforcement of the state's AI decision-making law for three months after its rules take effect on 14 January 2027</a>
+      <ul class="pts"><li>New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools. That matters if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.</li><li>Colorado's Attorney General says his office won't enforce the state's new AI rules for their first three months. Ogletree Deakins suggests employers use the time to check any tool that scores or ranks candidates, and to write down how they'll meet the rules.</li></ul>
     </article>
   </div>
     </details>

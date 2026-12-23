@@ -1,0 +1,20 @@
+[P01]
+A: When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The AI also stopped applicants losing out over their age, but they lost out again once employers chose who to hire.
+B: When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The human screeners had also marked applicants down for their age. The AI didn't, but employers did when they chose who to hire.
+
+[P02]
+A: This issue also covers the UK data regulator's final guidance on automated decisions. It doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.
+B: The UK data regulator's final guidance doesn't ban AI from making hiring decisions, says Martyn Redstone of Warden AI. But candidates must be able to contest them, and you need a lawful basis, a fair and transparent process, and safeguards that work.
+
+[P03]
+A: Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a "voice application" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.
+B: Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a "voice application" in the job ad. Someone who's been promised an interview expects a two-way conversation with a real person, he says. He'd also tell candidates that a human reads every result.
+
+[P04]
+A: If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, more than half of the candidates who finished took over a day to get round to it after being invited.
+B: If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.
+
+[P05]
+A: The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. The drop came from firms with 1 to 9 staff, while bigger firms between them had more vacancies than before. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.
+B: The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 staff had 14,000 fewer, but rises at bigger firms made up most of that. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.
+

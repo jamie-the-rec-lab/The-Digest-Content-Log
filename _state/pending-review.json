@@ -7,24 +7,23 @@
  "run_date": "2026-12-20",
  "previous_live_version": 13,
  "archive": "digest/published/2026-12-21-v14.html",
- "site_commit": "01e9daba5fa03ea511767ae6164d1f04823ecc92",
+ "site_commit": "328eb7589b64516393ce2cfa053ca6299932832b",
  "featured_rows": [
   "2026-12-20\tBrainfood\tBrainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md\tRecruitment in 2026, The Verdict!",
   "2026-12-20\t10x Recruiting\t10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md\tHow to Build an Elite Recruiting Team From Scratch",
   "2026-12-20\tRecruiting Future\tRecruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md\tAI In TA Without The Noise",
   "2026-12-20\tOffer Accepted\tOffer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md\t7 Recruiting Trends and Lessons That Defined 2026",
   "2026-12-20\tPromptMates\tPromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md\tHow Camunda Automates Recruiter Assignment",
-  "2026-12-20\tHouse of Visionaries\tHouse of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md\t2030 TA Predictions",
   "2026-12-20\tRecOps Collective\tRecOps Collective/2026-12-18-week-of-december-14th-2026.md\tWeek of December 14th, 2026",
   "2026-12-20\tData Driven Recruiter\tData Driven Recruiter/2026-12-16-ddr88-are-ai-interviews-bs.md\tAre AI Interviews BS?",
   "2026-12-20\tPromptMates Newsletter\tPromptMates Newsletter/2026-12-14-ai-screening-cut-name-bias-by-63.md\tAI screening cut name bias by 63%",
   "2026-12-20\tONS\tONS/2026-12-15-labour-market-overview-uk-december-2026.md\tLabour market overview, UK: December 2026",
-  "2026-12-20\tBullhorn\tBullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md\tSIA | Bullhorn Staffing Indicator, week ending 5 December 2026",
   "2026-12-20\tIndeed\tIndeed/2026-12-01-young-uk-jobseekers-lose-confidence.md\tYoung UK Jobseekers Lose Confidence About Finding Work",
   "2026-12-20\tJuicebox\thttps://juicebox.ai/blog/compensation-intelligence-in-search\tCompensation Intelligence",
-  "2026-12-20\tGreenhouse\thttps://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt\tGreenhouse plugin for ChatGPT",
   "2026-12-20\tAI For Humans\tAI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md\tOpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.",
-  "2026-12-20\tAI & I\tAI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md\tJev’s Cofounder Doesn’t Hold Back on Modern AI",
-  "2026-12-20\tOgletree Deakins\thttps://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns\tColorado AI Rules Take Effect January 14, 2027, Amid AG Concerns"
- ]
+  "2026-12-20\tFull Stack Recruiter\tFull Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md\tWhat Does LinkedIn Think About You and Me?",
+  "2026-12-20\tColorado Attorney General\thttps://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf\tColorado Attorney General defers enforcement of the state's AI decision-making law for three months after its rules take effect on 14 January 2027"
+ ],
+ "archive_data": "digest/published/2026-12-21-v14.json",
+ "edition_sha256": "00035ffe57bbcc6dd56277477e5970631b2af195696ce29092212c6afa826bb4"
 }

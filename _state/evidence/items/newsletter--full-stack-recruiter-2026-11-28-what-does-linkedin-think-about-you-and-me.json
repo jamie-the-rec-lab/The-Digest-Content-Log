@@ -1,0 +1,105 @@
+{
+ "id": "Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md",
+ "kind": "newsletter",
+ "source": "Full Stack Recruiter",
+ "title": "What Does LinkedIn Think About You and Me?",
+ "date": "2026-11-28",
+ "url": "https://newsletter.fullstackrecruiter.net/p/what-linkedin-knows-about-you",
+ "private_url": null,
+ "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-11-28-what-does-linkedin-think-about-you-and-me.md",
+ "in_window": true,
+ "what_it_is": "A file-by-file guide to the LinkedIn data export by the recruiter behind Full Stack Recruiter, showing which files hold LinkedIn's conclusions about you, with two prompts for reading the credibility scores and a list of files to keep away from AI tools.",
+ "who": "Jan, the recruiter who writes Full Stack Recruiter; the issue gives a first name only",
+ "who_source": "byline",
+ "interest": "No sponsor. The author says he teaches on LinkedIn Learning, one of the things the issue covers.",
+ "for_whom": "You live on LinkedIn, have never looked at what it has on file about you, and might be about to paste your export into an AI tool.",
+ "announces": [
+  "Inferences_about_you.csv",
+  "Inferred_Credibility_Scores.csv",
+  "Ad_Targeting.csv",
+  "Endorsement_Received_Info.csv",
+  "Skills.csv",
+  "Learning.csv",
+  "Votes.csv",
+  "Member_Follows.csv",
+  "Whatsapp_Phone_Numbers.csv",
+  "SearchQueries.csv",
+  "Logins.csv",
+  "Security_Challenges.csv",
+  "a short prompt and an advanced prompt for the credibility scores"
+ ],
+ "best_moment": {
+  "text": "LinkedIn's own file on a career recruiter says he is not a human resources professional, while guessing his gender correctly from his first name.",
+  "quote": "According to LinkedIn, I’m not working as a human resources professional.",
+  "where": "Opening"
+ },
+ "takeaway": {
+  "text": "Before you share a LinkedIn export with an AI tool, take out the search history and the security files: the search file lists every person you looked up.",
+  "quote": "take SearchQueries.csv, Logins.csv and Security_Challenges.csv out of anything you plan to share with AI, and leave them on your own drive"
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": null,
+ "cautions": [
+  "The file counts and scores are from the author's own export (48 files, 117 topics); he says other people's folders will differ.",
+  "How LinkedIn sets the HR label is his guess ('That’s a guess, and I could be wrong about how it works'), and a model change 'around September 7' is his 'likely explanation', not something LinkedIn has said.",
+  "The search file 'seems to cover roughly the last year': keep the hedge.",
+  "The GDPR correction right is for readers in the EU, as he says.",
+  "The author's surname is not in the file: only 'Jan'.",
+  "The public link is the one recorded in the library file; it was not fetched again in this rehearsal."
+ ],
+ "points": [
+  {
+   "point": "The export arrives as dozens of unexplained files.",
+   "quote": "My download came back as 48 CSV files with names like Votes.csv and Security_Challenges.csv, and not one word explaining what any of them contain.",
+   "where": "Opening"
+  },
+  {
+   "point": "Where to get it, and to choose the larger archive.",
+   "quote": "You can get yours under Settings, then Data privacy, then Get a copy of your data. Choose the larger archive.",
+   "where": "Opening"
+  },
+  {
+   "point": "LinkedIn infers gender from the first name without asking.",
+   "quote": "One line from my Inferences_about_you.csv file says “Inferred gender: male.”",
+   "where": "LinkedIn decided my gender and my job"
+  },
+  {
+   "point": "The file he would open first is the credibility scores.",
+   "quote": "Inferred_Credibility_Scores.csv is the file I’ve spent the most time in, and it’s the one I’d tell you to open first.",
+   "where": "LinkedIn scores my credibility on 117 topics"
+  },
+  {
+   "point": "Old sourcing groups still describe him to advertisers.",
+   "quote": "somewhere an advertiser can treat me as a person looking for account executive jobs in Poland",
+   "where": "Why am I still in “Jobs in Poland”?"
+  },
+  {
+   "point": "The gaps the longer prompt found pointed at profile sections he had ignored.",
+   "quote": "Most of those gaps point to profile sections I’ve ignored, like speaking, honors, publications, and certifications.",
+   "where": "LinkedIn scores my credibility on 117 topics"
+  },
+  {
+   "point": "The search file is a list of candidates' names for a recruiter.",
+   "quote": "It also lists every person you searched for. For a recruiter, that’s a list of candidates’ names. Never share it!",
+   "where": "Search history, logins and other things to keep off a chatbot"
+  },
+  {
+   "point": "Security challenges can show a tool or extension acting on your account.",
+   "quote": "ask yourself whether a tool or browser extension was doing things on your account. Recruiters install a lot of those.",
+   "where": "Search history, logins and other things to keep off a chatbot"
+  }
+ ],
+ "draft_bullets": [
+  "LinkedIn keeps a file of its guesses about you, and the one belonging to Jan, the recruiter behind the Full Stack Recruiter newsletter, says \"Human resources professional: No\". His issue goes through the LinkedIn data export file by file and tells you which ones to open.",
+  "LinkedIn scores your credibility topic by topic in a file called Inferred_Credibility_Scores.csv, and Full Stack Recruiter gives two prompts for getting an AI model to read it. Jan's own results pointed to profile sections he'd ignored, like speaking, publications and certifications.",
+  "Before you upload a LinkedIn data export to an AI tool, take out SearchQueries.csv. It lists every person you searched for, which for a recruiter is a list of candidates' names."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "Every recruiter has this export available and almost none has opened it, and the warning about the search file alone is worth passing on.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

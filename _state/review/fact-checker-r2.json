@@ -1,0 +1,20 @@
+{
+ "reviewer": "fact-checker",
+ "round": 2,
+ "pass": true,
+ "withdrawn": [],
+ "findings": [],
+ "notes": [
+  "All 14 lines in changed-r1.json were checked again in full against their sources, whatever the response said about them. Each matches the edition as it now stands, and nothing else on the page differs from edition-r1.json. FC1, FC2 and FC3 were all fixed, none was declined, so nothing is withdrawn.",
+  "FC1 (Camunda, bullet 1): resolved. \"Her\" and \"she\" can now only be the head of recruiting. \"Casey Firey, who built it in Camunda's own software\" is supported at [1:15]: \"the workflow that we built in Camunda\" and \"The way I set this this agent up\".",
+  "FC2 (10x Recruiting, bullet 1): resolved. \"Growing his recruiting team\" fits [3:37] \"I must have had a recruiting team of five people at that point\". \"Training academy\" fits [17:59] \"We turned it into an academy ... two weeks of training every day\".",
+  "FC3 (Data Driven Recruiter, bullet 2): resolved, with the 38% now his reason against.",
+  "Opening point 1: the attribution moved from \"the PromptMates Newsletter reports\" to \"says Martyn Redstone of Warden AI\". Passed: the newsletter's paragraph opens \"Martyn Redstone (Head of Responsible AI and Industry Engagement, Warden AI) has broken it down\" and ends \"Read Martyn's breakdown\", with no other speaker in between. Only \"it doesn't ban AI from making recruitment decisions\" is expressly called \"his point\", so this rests on reading the whole paragraph as his breakdown. \"Can count as a decision in itself\" drops the word \"significant\" from \"that ranking can be a significant decision in itself\" and keeps the meaning. \"Candidates must be able to contest decisions like that\" is from \"Candidates must also be able to contest decisions.\"",
+  "ONS, bullet 1: \"3,000 fewer than in the three months before\" is \"a decrease of 3,000 (0.4%) to 704,000, compared with June to August 2026\". \"Rises at bigger firms made up most of that\" is not stated in the bulletin. It follows from its figures (14,000 fewer at firms with 1 to 9 employees, 3,000 fewer in all, and falls in only \"1 of the 5 size bands\"), is said in words and prints no new number, which docs/STYLE.md allows. It assumes the five size bands add up to the total.",
+  "PromptMates Newsletter, bullet 1: \"The AI also stopped applicants losing out over their age, but they lost out again once employers chose who to hire\" is \"The age penalty the AI removed came back when employers made the hire\". The source does not say which ages, and neither does the line.",
+  "Data Driven Recruiter, bullet 3: \"whose own candidate experience product sponsors this issue\" is from the sponsor block: \"proudly sponsored by CandidHQ\", \"It's my own product!\" and \"candidate experience layer\".",
+  "RecOps, all three bullets: the figures are unchanged (47.9% within a day as \"fewer than half\", \"about 85%\" by day 3, 90.2%, 72 hours and 7 days). \"In one platform's own figures\" is \"the Flowmingo data\".",
+  "Colorado, bullet 1: the claim that the rules cover employers is now inside the sentence that names Ogletree Deakins (\"the state's new law governing employers' use of artificial intelligence (AI)- powered tools\"). The date is the letter's.",
+  "Full Stack Recruiter (\"his weak spots\"), Camunda bullet 2 (\"the AI agent\") and AI For Humans bullet 2 (\"OpenAI's new agent Skydive\"): wording only, all supported."
+ ]
+}

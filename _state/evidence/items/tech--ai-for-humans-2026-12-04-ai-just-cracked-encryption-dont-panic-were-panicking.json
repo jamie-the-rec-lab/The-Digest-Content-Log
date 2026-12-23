@@ -1,0 +1,106 @@
+{
+ "id": "AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+ "kind": "tech",
+ "source": "AI For Humans",
+ "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+ "date": "2026-12-04",
+ "url": "https://www.youtube.com/watch?v=1M9YWUU-Bjo",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+ "in_window": true,
+ "what_it_is": "A 53 minute AI news roundup in which hosts Kevin Pereira and Gavin Purcell explain the week's encryption scare in plain English, then run through Anthropic's training pause, Amazon's open model, a rumoured Claude model, Meta's rule on unlabelled AI content and AI in games and film.",
+ "who": "Kevin Pereira and Gavin Purcell, the two hosts of AI For Humans, a weekly AI news show. They try each week's releases themselves and play much of it for laughs. Neither is a recruiter. They say of the encryption story that a developer of critical software knows far more about it than they do.",
+ "who_source": "description",
+ "interest": null,
+ "for_whom": "A colleague or hiring manager asks whether AI has just broken encryption and you want a two minute answer. Nothing here is about hiring.",
+ "announces": [
+  "the cybersecurity scare and whether to panic",
+  "the heads of OpenAI and Anthropic agreeing on an AI slowdown",
+  "Jeff Bezos and Amazon's open source model",
+  "vibe-coded PC ports of Grand Theft Auto 6",
+  "Jensen Huang",
+  "AI Val Kilmer clips, and Sylvester Stallone clips that are not real"
+ ],
+ "best_moment": {
+  "text": "The plain English version of the scare: Anthropic, as the hosts tell it, announced a recipe for breaking the encryption that was meant to stay safe once quantum computers arrive, but the machine to run it does not exist yet.",
+  "quote": "They don't have the machine to actually bake it just yet",
+  "where": "7:03"
+ },
+ "takeaway": {
+  "text": "If your team posts realistic AI generated content on Meta's platforms, label it as AI. The hosts report Meta will restrict the reach of content that is not labelled.",
+  "quote": "Meta just announced that they're going to restrict uh the reach of realistic AI generated content that isn't properly labeled"
+ },
+ "running_time": "53 min",
+ "where_to_start": "01:59, the encryption story explained",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Captions carry no speaker names. Which host said a line is worked out from the hosts addressing each other by name, so print 'the hosts' or 'one host' unless a line is marked as certain here.",
+  "Everything is the hosts' account of that week's headlines. They read no announcement in full on air except one sentence of the joint statement, and they call parts of the episode 'tin foil hat' guesswork.",
+  "The encryption result is theoretical by their own account: 'not an immediate threat', and no machine can yet run it. Do not write that encryption has been broken, whatever the title says.",
+  "They list eight companies as signing the joint statement (the description says nine tech giants) and say SpaceX 'co-signed'. Print neither count.",
+  "The training pause is 'a six week training pause', which one host thinks started a couple of weeks earlier. It is not a halt to releases.",
+  "Amazon's model: captions write 'Urgo', the description 'Ergo'. The hosts had not used it. '$1 in and $3 out' is given with no unit, and 'as well as Opus 5.5' is their reading of benchmarks.",
+  "Claude Opus 5.6 is a rumour: 'it's really hard to know' which model made the presentation. The claim that Anthropic's tools hide instructions to sabotage work is second-hand ('a lot of folks saying').",
+  "Meta's labelling rule is the hosts' summary of an announcement, with no date or detail of how it is enforced. The description names Instagram; on air it is 'Meta' and 'their platform'.",
+  "The headset price is 'going to be 2,200 bucks', a hedged question from one host, later '$2,200'."
+ ],
+ "points": [
+  {
+   "point": "How it opens: the hosts frame the week as an AI and cybersecurity scare, with labs and the NSA all saying don't panic.",
+   "quote": "AI is taking aim at cybersecurity",
+   "where": "0:00"
+  },
+  {
+   "point": "One host reads out a joint statement, which he says came from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, backing US government guidance to move to post-quantum cryptography.",
+   "quote": "we strongly support the guidance issued by the US government urging organizations to move to algorithms in the National Institute of Standards and Technology post quantum cryptography",
+   "where": "3:21"
+  },
+  {
+   "point": "The hosts stress the Anthropic result is not a threat today.",
+   "quote": "the thing that came out from Anthropic and all this other stuff is not an immediate threat",
+   "where": "9:13"
+  },
+  {
+   "point": "Their advice for an ordinary user is to keep automatic updates on and hope system owners are upgrading; anyone who builds critical software should already be on it.",
+   "quote": "Do we just make sure we have auto updates on?",
+   "where": "8:11"
+  },
+  {
+   "point": "Anthropic's promised pause is short, as the hosts describe it.",
+   "quote": "It is a six week training pause. That is it.",
+   "where": "12:31"
+  },
+  {
+   "point": "Amazon released an open weights model, which the hosts had not yet used, trained on Amazon's own Trainium chips.",
+   "quote": "a 1.1 trillion parameter open source model",
+   "where": "16:35"
+  },
+  {
+   "point": "Meta will limit the reach of realistic AI content that is not labelled; repeat offenders lose discovery and monetisation, as one host puts it.",
+   "quote": "your ability to monetize anything or get discovered on their platform is over",
+   "where": "33:20"
+  },
+  {
+   "point": "One host will accept an AI avatar giving information but not one claiming a feeling or an experience.",
+   "quote": "the moment it says like, I felt X about Y, I'm out",
+   "where": "34:55"
+  },
+  {
+   "point": "On recreating a dead actor or public figure with AI, one host told a Hollywood manager the question is now consent, not capability.",
+   "quote": "you don't have to worry about the technology anymore. What you have to worry about is the people's reaction to this",
+   "where": "49:57"
+  }
+ ],
+ "draft_bullets": [
+  "Kevin Pereira and Gavin Purcell of the AI For Humans show explain the week's encryption scare in plain English. Anthropic, they say, has a recipe for breaking the encryption meant to survive quantum computers, and no machine can run it yet.",
+  "Meta will restrict the reach of realistic AI generated content that isn't labelled, and accounts caught more than once lose the chance to be discovered or make money there, the AI For Humans hosts report.",
+  "If your team posts realistic AI generated content on Meta's platforms, label it as AI. The AI For Humans hosts report that Meta now restricts the reach of content that isn't."
+ ],
+ "send_to_a_friend": "no",
+ "why": "The encryption explainer is clear and funny, but it is second-hand security news from two non-specialists and the only thing a recruiter could act on is one line about labelling AI content on Meta.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}

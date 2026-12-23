@@ -1,0 +1,105 @@
+{
+ "id": "AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+ "kind": "tech",
+ "source": "AI For Humans",
+ "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+ "date": "2026-12-11",
+ "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+ "in_window": true,
+ "what_it_is": "A 54 minute AI news roundup in which hosts Gavin Purcell and Kevin Pereira test Google's Nano Banana 3 image model and Alibaba's HappyWan video model, then cover model rumours, two proposed US AI laws and a startup building a feed of AI-only video.",
+ "who": "Kevin Pereira and Gavin Purcell, the two hosts of AI For Humans, a weekly AI news show. They try each week's releases themselves and play much of it for laughs. Neither is a recruiter.",
+ "who_source": "description",
+ "interest": "One host says he has built Nano Banana 3 into a product at the company he works for, and he promotes his own paid site, Lala Dance, at the end.",
+ "for_whom": "You make your own images or short video for job ads, careers pages or employer brand and want to know which tools got better this week and what they cost.",
+ "announces": [
+  "Google's Nano Banana 3 image model",
+  "a very good but very slow new AI video model",
+  "GPT-6.3 and Opus 5.6 rumours, in a new segment called As the Rumor Mill Turns",
+  "an AI app idea that got $70 million in funding",
+  "Claude inventing its own language",
+  "a robot backflip"
+ ],
+ "best_moment": {
+  "text": "What changed in image editing: Nano Banana 3 can make the same kind of edit over and over without the picture slowly falling apart, and when you move an object its shadow moves with it.",
+  "quote": "what Nano Banana 3 is good at is doing that again and again and again",
+  "where": "2:34"
+ },
+ "takeaway": {
+  "text": "If you make images for work, try Nano Banana 3 on one and edit it several times over to see whether it holds up. The host who tested it thinks a few images are free.",
+  "quote": "please go try it. I think you can get a few images for free"
+ },
+ "running_time": "54 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": "US",
+ "cautions": [
+  "Captions carry no speaker names. Which host said a line is worked out from the hosts addressing each other by name, so print 'the hosts' or 'one host' unless a line is marked as certain here.",
+  "Captions garble names: 'Nano Banana Trace', 'Happy One' and 'Happy Wan' for HappyWan, 'Phau' and 'Fau' for the platform one host rendered on. Model names follow the description. The cold open calls the slow video model 'Runway Gen-2', then corrects to HappyWan.",
+  "HappyWan's figures are one host's single test on its first day: 'about a dollar 20' and 'about 25 minutes' for one 45 second clip. '5 to 20 cents a second' is the price as he states it.",
+  "'I think you can get a few images for free' is a hedge, not a confirmed free tier.",
+  "The rumour segment (GPT-6.3, Opus 5.6) is unconfirmed by the hosts' own account.",
+  "The two US bills are a host's casual summary ('early days'), with no bill text, sponsor or status given. Never state them as law.",
+  "The $70 million raise by a startup called Perfect, the 60 hours in an MRI scanner and the 20 of 25 Catan games are each read from someone else's post or paper, not checked on air.",
+  "The Anthropic research about a model inventing a language is the hosts' retelling, and captions spell the language three ways."
+ ],
+ "points": [
+  {
+   "point": "How it opens: the hosts lead on image tools.",
+   "quote": "imagery got a massive upgrade thanks to Google's Nano Banana Trace",
+   "where": "0:00"
+  },
+  {
+   "point": "Nano Banana 3 keeps track of objects in a scene, so an edit carries its shadow with it, one host says.",
+   "quote": "you move that around and so does the shadow on the table",
+   "where": "3:52"
+  },
+  {
+   "point": "It is weaker on period style: one host could not get an archival look out of it.",
+   "quote": "I tried about five other times to make this look like it was coming from an older image",
+   "where": "6:36"
+  },
+  {
+   "point": "Alibaba's HappyWan made one host a 45 second single-shot clip cheaply.",
+   "quote": "it created a pretty coherent 45 second single shot output for about a dollar 20",
+   "where": "15:23"
+  },
+  {
+   "point": "The same clip was slow to arrive.",
+   "quote": "The problem is that clip took about 25 minutes to get",
+   "where": "16:05"
+  },
+  {
+   "point": "One host now mostly keeps OpenAI's model to check the code another model wrote, and says it catches missed cases.",
+   "quote": "I mostly use it to sanity check the work that I'm getting out of Fable and getting out of Opus",
+   "where": "25:24"
+  },
+  {
+   "point": "A proposed US law, as one host summarises it, would put independent auditors on frontier model makers and on big companies.",
+   "quote": "if you're a company that has 500 million plus in revenue, they want independent auditors",
+   "where": "33:12"
+  },
+  {
+   "point": "A startup called Perfect raised money for a feed of AI-only video, which neither host would want to scroll.",
+   "quote": "they have raised $70 million from a bunch of VCs",
+   "where": "37:21"
+  },
+  {
+   "point": "One host on why a refusal lands worse from a realistic AI avatar than from a chatbot.",
+   "quote": "When it's a human being staring at you saying, I I understand what you're saying, but I'm not going to go there",
+   "where": "44:18"
+  }
+ ],
+ "draft_bullets": [
+  "Gavin Purcell and Kevin Pereira of the AI For Humans show tested Nano Banana 3, Google's new image model. Its strength, they say, is making edit after edit to one picture without it degrading, and moving an object moves its shadow too.",
+  "Alibaba's HappyWan video model made one AI For Humans host a 45 second clip for about a dollar 20, but the clip took about 25 minutes to arrive, on the model's first day out.",
+  "If you make your own images for job ads or a careers page, try Nano Banana 3 on one picture and edit it several times over to see whether it holds up."
+ ],
+ "send_to_a_friend": "no",
+ "why": "It is a lively tour of image and video tools for people who make AI media, with nothing about hiring and most of the back half given to rumours and hobby projects.",
+ "could_not_read": null,
+ "collected": "2026-12-20",
+ "first_collected": "2026-12-20",
+ "carried": false
+}
