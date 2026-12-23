@@ -1332,6 +1332,77 @@ code, out = pre()
 check(code == 0 and not late(out), out)
 EOF
 
+py "run_check --pre and judge_lines (R7): the line judge settles a cold reader's \"cannot say back\": the old line back closes it with a warning; the new line kept, or the line edited again, leaves it open" <<'EOF'
+rdir = os.path.join(SB, "_state/review"); kept = os.path.join(WORK, "review-r7"); shutil.copytree(rdir, kept)
+keep = {f: read(f) for f in ("_state/edition.json", "_state/run-events.jsonl")}
+ed = json.loads(keep["_state/edition.json"])
+entry, place = ed["sections"][0]["items"][0], "sections[0].items[0].bullets[1]"
+old_line, new_line = entry["bullets"][1], "New recruiters at Applied Intuition's graduate academy kept away from candidates for their first fortnight."
+pre = lambda: script("run_check.py", "--pre")
+def checks():
+    check(script("quote_check.py", "_state/edition.json")[0] == 0 and script("page_check.py", "_state/edition.json")[0] == 0, "the two check scripts on the edition as it stands")
+settled = lambda out: [l for l in out.splitlines() if "[settled by the line judge]" in l]
+still_open = lambda out: out.split("[must still open]")[-1] if "[must still open]" in out else ""
+# round 2: the cold reader cannot say a line back (R7), and the editor rewrites it
+save("_state/review/cold-reader-r2.json", {"reviewer": "cold-reader", "round": 2, "pass": False, "withdrawn": [], "findings": [
+    {"id": "CR101", "where": entry["title"], "line": old_line, "code": "R7", "severity": "must", "problem": "p", "evidence": "e", "fix": "f"}]})
+shutil.copy(os.path.join(SB, "_state/edition.json"), os.path.join(rdir, "edition-r2.json"))
+entry["bullets"][1] = new_line; save("_state/edition.json", ed)
+save("_state/review/response-r2.json", {"round": 2, "responses": [{"id": "CR101", "action": "fixed", "new": new_line, "why": "reworded"}]})
+checks()
+code, out = pre()
+check(code == 1 and "CR101 (answered \"fixed\", but the reviewer has not checked it again)" in out and not settled(out), out)
+check(script("changed_lines.py", "_state/review/edition-r2.json", "_state/edition.json")[0] == 0, "changed_lines")
+code, out = script("judge_lines.py", "_state/review/changed-r2.json")
+key = load("_state/review/pairs-r2-key.json")["pairs"]
+check(code == 0 and list(key) == ["P01"] and key["P01"]["where"] == place and key["P01"]["must"] is False and key["P01"]["closes"] == ["CR101"], out + str(key))
+verdict = lambda side: save("_state/review/judge-r2.json", {"round": 2, "verdicts": [{"pair": "P01", "clearer": side, "why": "plainer"}]})
+# the judge finds the NEW line clearer: nothing changes, and the finding waits for the next cold reader as before
+verdict("A" if key["P01"]["old_is"] == "B" else "B")
+code, out = script("judge_lines.py", "--apply", "_state/review/judge-r2.json")
+check(code == 0 and load("_state/review/restored-r2.json")["restored"] == [] and load("_state/edition.json")["sections"][0]["items"][0]["bullets"][1] == new_line, out)
+code, out = pre()
+check(code == 1 and "CR101" in still_open(out) and not settled(out), "the new line stands, so the R7 is still open\n" + out)
+# the judge finds the OLD line clearer: it goes back, and that closes the finding
+verdict(key["P01"]["old_is"])
+code, out = script("judge_lines.py", "--apply", "_state/review/judge-r2.json")
+res = load("_state/review/restored-r2.json")
+check(code == 0 and [(x["pair"], x["where"], x["text"], x["closes"]) for x in res["restored"]] == [("P01", place, old_line, ["CR101"])]
+      and load("_state/edition.json")["sections"][0]["items"][0]["bullets"][1] == old_line, out + str(res))
+code, out = pre()
+check(code == 1 and out.count("check out of date") == 2, "the restore changed the edition, so the two checks must run again\n" + out)
+checks()
+code, out = pre()
+check(code == 0 and len(settled(out)) == 1 and "CR101" in settled(out)[0] and "must still open" not in out, "the old line is back: closed, with a warning\n" + out)
+result = load("_state/run-check.json")
+check(result["pass"] is True and any("settled by the line judge" in json.dumps(w) and "CR101" in json.dumps(w) for w in result["warnings"]), result)
+# a "closes" that does not hold: another round's file, another code, another reviewer, a line edited again
+shutil.move(os.path.join(rdir, "restored-r2.json"), os.path.join(rdir, "restored-r1.json"))
+code, out = pre()
+check(code == 1 and "CR101" in still_open(out) and not settled(out), "restored-r1.json says nothing about a finding answered in round 2\n" + out)
+shutil.move(os.path.join(rdir, "restored-r1.json"), os.path.join(rdir, "restored-r2.json"))
+cr = load("_state/review/cold-reader-r2.json"); cr["findings"][0]["code"] = "R1"; save("_state/review/cold-reader-r2.json", cr)
+code, out = pre()
+check(code == 1 and "CR101" in still_open(out) and not settled(out), "only R7 is the judge's to settle\n" + out)
+cr["findings"][0]["code"] = "R7"; save("_state/review/cold-reader-r2.json", cr)
+st = read("_state/review/standards-reviewer-r2.json")
+save("_state/review/standards-reviewer-r2.json", {"reviewer": "standards-reviewer", "round": 2, "pass": False, "findings": [dict(cr["findings"][0], id="ST150")]})
+res["restored"][0]["closes"] = ["CR101", "ST150"]; save("_state/review/restored-r2.json", res)
+code, out = pre()
+check(code == 1 and "ST150" in still_open(out) and "CR101" not in still_open(out) and "ST150" not in settled(out)[0], "only the cold reader's\n" + out)
+write("_state/review/standards-reviewer-r2.json", st)
+check(pre()[0] == 0, "back to settled")
+e = load("_state/edition.json"); e["sections"][0]["items"][0]["bullets"][1] = old_line + " And they were quizzed again."; save("_state/edition.json", e)
+checks()
+code, out = pre()
+check(code == 1 and "CR101" in still_open(out) and not settled(out), "the restored line has been edited again since: the finding is open again\n" + out)
+for f, text in keep.items():
+    write(f, text)
+shutil.rmtree(rdir); shutil.copytree(kept, rdir)
+code, out = pre()
+check(code == 0 and not settled(out), out)
+EOF
+
 py "run_check: clean only after build, record and archive reading; an item missing from the featured log fails it" <<'EOF'
 code, out = script("run_check.py")
 check(code == 1 and "not recorded" in out and "archive reading not finished" in out, out)
@@ -1583,7 +1654,7 @@ def judge_case(name):
     it(new, 0, 0)["meta"] = "36 minutes"                                                          # are never put to the judge
     del it(new, 0, 2)["bullets"][0]                                                               # a bullet cut ...
     it(new, 0, 2)["bullets"][0] = it(new, 0, 2)["bullets"][0].replace("The firm explains", "Veris Insights explains")   # ... above one reworded
-    it(new, 0, 3)["bullets"][2] = "Ask everyone on the interview panel what matters most in the role."   # answers the cold reader's "must" on the entry
+    it(new, 0, 3)["bullets"][2] = "Ask everyone on the interview panel what matters most in the role."   # answers the cold reader's R7 "must" on that line
     it(new, 0, 4)["title"] = it(new, 0, 4)["title"] + ", Updated"                                 # a title is not copy
     it(new, 2, 1)["bullets"][0] = it(new, 2, 1)["bullets"][0].replace("740,000", "704,000").replace("barely moved", "hardly moved")   # answers the quote check's "must"
     dump(os.path.join(R, "edition-r1.json"), old); dump(os.path.join(J, "edition.json"), new)
@@ -1593,17 +1664,19 @@ def judge_case(name):
     findings("fact-checker", ("FC1", "sections[0].items[0].bullets[1]", "A8", "must", it(old, 0, 0)["bullets"][1]))
     findings("standards-reviewer", ("ST1", "sections[0].items[0].bullets[0]", "E8", "should", ""))
     findings("standalone-reviewer", ("SA1", "opening.points[1].text", "S3", "should", ""))
-    findings("cold-reader", ("CR1", it(old, 0, 3)["title"], "R7", "must", ""))
+    findings("cold-reader", ("CR1", it(old, 0, 3)["title"], "R7", "must", it(old, 0, 3)["bullets"][2]),          # R7 alone: the judge settles it
+             ("CR2", it(old, 0, 0)["title"], "R7", "must", it(old, 0, 0)["bullets"][1]))                           # R7 on the line the fact-checker's must is on
     dump(os.path.join(R, "scripts-quotes.json"), {"reviewer": "scripts-quotes", "round": 2, "pass": True, "findings": []})   # run again since the fix
     dump(os.path.join(R, "response-r1.json"), {"round": 1, "responses": [
         {"id": "FC1", "action": "fixed", "new": it(new, 0, 0)["bullets"][1], "why": ""}, {"id": "ST1", "action": "fixed", "new": it(new, 0, 0)["bullets"][0], "why": ""},
         {"id": "SA1", "action": "fixed", "new": "", "why": ""}, {"id": "CR1", "action": "fixed", "new": it(new, 0, 3)["bullets"][2], "why": ""},
+        {"id": "CR2", "action": "fixed", "new": it(new, 0, 0)["bullets"][1], "why": ""},
         {"id": "Q1", "action": "fixed", "new": it(new, 2, 1)["bullets"][0], "why": ""}]})
     code, out = script("changed_lines.py", os.path.join(R, "edition-r1.json"), os.path.join(J, "edition.json"))
     check(code == 0, out)
     case = {"dir": J, "review": R, "edition": os.path.join(J, "edition.json"), "changed": os.path.join(R, "changed-r1.json"),
             "pairs": os.path.join(R, "pairs-r1.txt"), "key": os.path.join(R, "pairs-r1-key.json"), "judge": os.path.join(R, "judge-r1.json"),
-            "restored": os.path.join(R, "restored-r1.json"), "old": old, "new": new, "it": it, "dump": dump}
+            "restored": os.path.join(R, "restored-r1.json"), "old": old, "new": new, "it": it, "dump": dump, "findings": findings}
     case["prepare"] = lambda: subprocess.run([sys.executable, "scripts/judge_lines.py", case["changed"], "--edition", case["edition"]], cwd=SB, capture_output=True, text=True)
     case["apply"] = lambda *more: subprocess.run([sys.executable, "scripts/judge_lines.py", "--apply", case["judge"], "--edition", case["edition"], *more], cwd=SB, capture_output=True, text=True)
     def verdicts(prefer, **other):
@@ -1626,7 +1699,7 @@ exec(open(os.path.join(WORK, "judge_case.py")).read())
 import digestlib as dl
 c = judge_case("blind")
 r = c["prepare"]()
-check(r.returncode == 0 and r.stdout.count("\n") == 1 and "8 pair(s)" in r.stdout and "pairs-r1.txt" in r.stdout and "3 answered a \"must\"" in r.stdout, r.stdout + r.stderr)
+check(r.returncode == 0 and r.stdout.count("\n") == 1 and "8 pair(s)" in r.stdout and "pairs-r1.txt" in r.stdout and "2 answered a \"must\"" in r.stdout, r.stdout + r.stderr)
 text, key = open(c["pairs"], encoding="utf-8").read(), json.load(open(c["key"], encoding="utf-8"))
 blocks = re.findall(r"\[(P\d\d)\]\nA: (.+)\nB: (.+)\n\n", text)
 check("".join(f"[{p}]\nA: {a}\nB: {b}\n\n" for p, a, b in blocks) == text, "the pairs file holds blocks of an id, A, B and a blank line, and nothing else")
@@ -1647,14 +1720,17 @@ r2 = c["prepare"]()
 check(r2.stdout == r.stdout and open(c["pairs"], encoding="utf-8").read() == text and json.load(open(c["key"], encoding="utf-8")) == key, "a rerun must write the same files")
 EOF
 
-py "judge_lines: which pairs answered a \"must\": by place, by the editor's answer, by the entry's title, and by a script check run again on the page before the fix" <<'EOF'
+py "judge_lines: which pairs answered a \"must\": by place, by the editor's answer, by the entry's title, and by a script check run again on the page before the fix; a cold reader's R7 alone is not one" <<'EOF'
 exec(open(os.path.join(WORK, "judge_case.py")).read())
 c = judge_case("links")
 r = c["prepare"]()
 key = json.load(open(c["key"], encoding="utf-8"))
 got = {p: (row["must"], sorted(str(f["id"]) for f in row["findings"] if str(f["severity"]).lower() == "must")) for p, row in key["pairs"].items()}
-check(got["P05"] == (True, ["FC1"]), f"the fact-checker's must, at the line's place and in the editor's answer: {got['P05']}")
-check(got["P07"] == (True, ["CR1"]), f"the cold reader's must, which names the entry by its title: {got['P07']}")
+check(got["P05"] == (True, ["CR2", "FC1"]), f"the fact-checker's must, at the line's place and in the editor's answer, beside the cold reader's R7 on the same line: {got['P05']}")
+check(got["P07"] == (False, ["CR1"]) and key["pairs"]["P07"]["closes"] == ["CR1"] and key["pairs"]["P05"]["closes"] == ["CR2"],
+      f"a cold reader's R7 is linked and recorded, but does not forbid a restore: the judge settles it: {key['pairs']['P07']}")
+check(all(row["closes"] == [] for p, row in key["pairs"].items() if p not in ("P05", "P07")) and not any(f["id"] == "CR2" for f in key["pairs"]["P04"]["findings"]),
+      "an R7 that names its line stays on that line, and no other pair closes anything")
 check(got["P08"][0] is True and "M1" in [f["code"] for f in key["pairs"]["P08"]["findings"]], f"the quote check's must on the page before the fix: {key['pairs']['P08']['findings']}")
 check("quote_check was run again on edition-r1.json" in r.stderr and any("quote_check was run again" in n for n in key["notes"]), r.stderr)
 check(not got["P04"][0] and [f["id"] for f in key["pairs"]["P04"]["findings"] if f["id"] == "ST1"] == ["ST1"], f"a should is linked and does not make a must: {key['pairs']['P04']}")
@@ -1667,6 +1743,16 @@ c["dump"](os.path.join(c["review"], "scripts-quotes.json"), {"reviewer": "script
 r = c["prepare"]()
 row = json.load(open(c["key"], encoding="utf-8"))["pairs"]["P08"]
 check(row["must"] is True and [(f["id"], f["from"]) for f in row["findings"] if f["code"] == "M1"] == [("Q1", "scripts-quotes.json")] and "quote_check was run again" not in r.stderr, (row, r.stderr))
+# only the cold reader's R7 is the judge's to settle: any other code from the cold reader, and an R7 from anyone else, still forbids
+old_line, title = c["old"]["sections"][0]["items"][3]["bullets"][2], c["old"]["sections"][0]["items"][3]["title"]
+P07 = lambda: json.load(open(c["key"], encoding="utf-8"))["pairs"]["P07"]
+c["findings"]("cold-reader", ("CR1", title, "R1", "must", old_line)); c["prepare"]()
+check(P07()["must"] is True and P07()["closes"] == [], f"a cold reader's R1 is a must like any other: {P07()}")
+c["findings"]("cold-reader", ("CR1", title, "r7 ", "MUST", "")); c["prepare"]()
+check(P07()["must"] is False and P07()["closes"] == [] and [f["link"] for f in P07()["findings"] if f["id"] == "CR1"] == ["the entry's title"],
+      f"an R7 that names only the entry does not forbid a restore, and is not closed by one: it may be about another line: {P07()}")
+c["findings"]("cold-reader"); c["findings"]("standards-reviewer", ("ST9", "sections[0].items[3].bullets[2]", "R7", "must", old_line)); c["prepare"]()
+check(P07()["must"] is True and P07()["closes"] == [], f"R7 from another reviewer is still a must: {P07()}")
 EOF
 
 py "judge_lines --apply: a line changed for a \"must\" is never put back, one changed for a \"should\" or for nothing is; \"same\" and \"the new line is clearer\" change nothing; the check scripts still read the edition" <<'EOF'
@@ -1675,21 +1761,25 @@ import digestlib as dl
 c = judge_case("apply"); c["prepare"]()
 key = c["verdicts"]("old", P03="new", P06="same")
 r = c["apply"]()
-check(r.returncode == 0 and "3 old line(s) put back" in r.stdout and "5 new line(s) kept" in r.stdout and "3 where the old line was clearer" in r.stdout, r.stdout + r.stderr)
+check(r.returncode == 0 and "4 old line(s) put back" in r.stdout and "4 new line(s) kept" in r.stdout and "2 where the old line was clearer" in r.stdout and "(settles CR1)" in r.stdout, r.stdout + r.stderr)
 now, old, new, it = json.load(open(c["edition"], encoding="utf-8")), c["old"], c["new"], c["it"]
 res = json.load(open(c["restored"], encoding="utf-8"))
-check([x["pair"] for x in res["restored"]] == ["P01", "P02", "P04"] and res["kept"] == 5 and res["blocked_by_must"] == ["P05", "P07", "P08"] and res["skipped"] == [] and res["round"] == 1, res)
-check(all(set(x) == {"pair", "where", "text", "why"} and x["where"] == PLACES[x["pair"]] and x["text"] == key[x["pair"]]["old"] and x["why"] == "why " + x["pair"] for x in res["restored"]), res["restored"])
+check([x["pair"] for x in res["restored"]] == ["P01", "P02", "P04", "P07"] and res["kept"] == 4 and res["blocked_by_must"] == ["P05", "P08"] and res["skipped"] == [] and res["round"] == 1, res)
+check({x["pair"]: x["closes"] for x in res["restored"]} == {"P01": [], "P02": [], "P04": [], "P07": ["CR1"]}, f"the restored line the cold reader's R7 was on closes it: {res['restored']}")
+check(all(set(x) == {"pair", "where", "text", "why", "closes"} and x["where"] == PLACES[x["pair"]] and x["text"] == key[x["pair"]]["old"] and x["why"] == "why " + x["pair"] for x in res["restored"]), res["restored"])
 check(now["opening"]["points"][1] == old["opening"]["points"][1], f"the point comes back as its own lead, text and item: {now['opening']['points'][1]}")
 check(it(now, 0, 0)["bullets"][0] == it(old, 0, 0)["bullets"][0] and now["opening"]["lead"] == old["opening"]["lead"], "the line changed for a should, and the one changed for nothing, go back")
-for p in ("P05", "P07", "P08"):
+for p in ("P05", "P08"):
     check(dl.line_at(now, PLACES[p]) == dl.line_at(new, PLACES[p]) != key[p]["old"], f"{p} answered a must: the new line stays although the judge preferred the old one")
+check(it(now, 0, 3)["bullets"][2] == it(old, 0, 3)["bullets"][2], "the line changed for the cold reader's R7 alone goes back when the judge finds it clearer")
+check(it(now, 0, 0)["bullets"][1] == it(new, 0, 0)["bullets"][1], "the line with an R7 and the fact-checker's must on it is never put back")
 check(now["picks"][0] == new["picks"][0] and it(now, 0, 2)["bullets"] == it(new, 0, 2)["bullets"], "the new line is clearer, or the two are the same: nothing changes")
 check(now["picks"][1] == new["picks"][1] and it(now, 0, 4)["title"] == it(new, 0, 4)["title"] and it(now, 0, 1)["who"] == it(new, 0, 1)["who"] and it(now, 0, 0)["meta"] == it(new, 0, 0)["meta"],
       "nothing that was not a pair is touched")
 expected = copy.deepcopy(new)
 expected["opening"]["points"][1] = old["opening"]["points"][1]; it(expected, 0, 0)["bullets"][0] = it(old, 0, 0)["bullets"][0]; expected["opening"]["lead"] = old["opening"]["lead"]
-check(now == expected, "the edition differs from the saved one in exactly the three lines put back")
+it(expected, 0, 3)["bullets"][2] = it(old, 0, 3)["bullets"][2]
+check(now == expected, "the edition differs from the saved one in exactly the four lines put back")
 for name in ("quote_check.py", "page_check.py"):
     out_file = os.path.join(c["dir"], name + ".json")
     code, out = script(name, c["edition"], "--out", out_file)
@@ -1702,6 +1792,13 @@ stamp = open(c["edition"], "rb").read()
 r = c["apply"]()
 check(r.returncode == 0 and json.load(open(c["restored"], encoding="utf-8")) == res and open(c["edition"], "rb").read() == stamp and "The edition has changed" not in r.stdout,
       f"run twice: nothing more is written and the record stays as it was: {r.stdout}")
+# the judge prefers the new line of the R7 pair: nothing changes, and nothing is closed
+c = judge_case("r7-new"); c["prepare"]()
+c["verdicts"]("new")
+r = c["apply"]()
+res = json.load(open(c["restored"], encoding="utf-8"))
+check(r.returncode == 0 and res["restored"] == [] and res["kept"] == 8 and res["blocked_by_must"] == [] and json.load(open(c["edition"], encoding="utf-8")) == c["new"] and "CR1" not in json.dumps(res),
+      f"the new line is clearer: the editor's rewrite stands and the R7 is left to the next cold reader: {res}")
 EOF
 
 py "judge_lines --apply: --dry-run leaves the edition untouched; an unknown pair, a missing verdict and an unreadable one are skipped with a message; a line edited since is not overwritten" <<'EOF'
@@ -1716,7 +1813,7 @@ c["dump"](c["judge"], j)
 before = open(c["edition"], "rb").read()
 r = c["apply"]("--dry-run")
 check(r.returncode == 0 and open(c["edition"], "rb").read() == before and not os.path.exists(c["restored"]), "a dry run must write nothing")
-check("3 old line(s) would be put back" in r.stdout and all(f"would put back  {p}" in r.stdout for p in ("P02", "P04", "P06")) and "Dry run" in r.stdout, r.stdout)
+check("4 old line(s) would be put back" in r.stdout and all(f"would put back  {p}" in r.stdout for p in ("P02", "P04", "P06", "P07")) and "Dry run" in r.stdout, r.stdout)
 for pair, why in (("P77", "not in the key"), ("P03", "no verdict"), ("P01", "not A, B or same")):
     check(re.search(rf"skipped\s+{pair}\s+.*{why}", r.stdout), f"{pair} should be skipped, saying '{why}': {r.stdout}")
 e = json.load(open(c["edition"], encoding="utf-8"))
@@ -1724,7 +1821,7 @@ e["sections"][0]["items"][0]["bullets"][0] = "The editor has rewritten this line
 c["dump"](c["edition"], e)
 r = c["apply"]()
 now, res = json.load(open(c["edition"], encoding="utf-8")), json.load(open(c["restored"], encoding="utf-8"))
-check(r.returncode == 0 and [x["pair"] for x in res["restored"]] == ["P02", "P06"] and res["kept"] == 6 and res["blocked_by_must"] == ["P05", "P07", "P08"], res)
+check(r.returncode == 0 and [x["pair"] for x in res["restored"]] == ["P02", "P06", "P07"] and res["kept"] == 5 and res["blocked_by_must"] == ["P05", "P08"], res)
 check(sorted(s["pair"] for s in res["skipped"]) == ["P01", "P03", "P04", "P77"] and any("no longer holds the new line" in s["why"] for s in res["skipped"]), res["skipped"])
 check(now["sections"][0]["items"][0]["bullets"][0].startswith("The editor has rewritten") and now["opening"]["points"][1] == c["old"]["opening"]["points"][1], "only a line still as the key has it goes back")
 check(now["sections"][0]["items"][2]["bullets"] == c["old"]["sections"][0]["items"][2]["bullets"][1:], "the bullet reworded under a cut one goes back at its new place, and the cut stays cut")

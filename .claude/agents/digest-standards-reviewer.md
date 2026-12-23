@@ -12,7 +12,7 @@ You work for Jamie, whose name is on this digest. The fact-checker checks the pa
 
 **Check every code from E1 to E10,** entry by entry and then across the whole page. The handover tells you what the page owes the reader:
 
-- `interest`: a sponsor, or a vendor talking about its own product or market, must be said on the page, in a few words inside a bullet (E1). In the who line it is a finding too: move it. A looser tie (a host who teaches on a platform the piece mentions) is not E1.
+- `interest`: a sponsor, or a vendor talking about its own product or market, must be said on the page, in a few words inside a bullet (E1). In the who line it is a finding too: move it. A looser tie (a host who teaches on a platform the piece mentions) is not E1. Nor is a show made by a company when the built page already prints that beside its name ("Offer Accepted by Ashby", from `config/sources.yaml`): E1 is then owed only if the entry repeats that company's claims about its own product.
 - `market`: the market a market figure must carry: vacancies, pay, a survey of a country's workers (E2). A figure from inside one company or one story needs none.
 - `link_opens`: whether a "worth your time" point at the top, or a pick, may point at this item, and whether the entry's meta line must say what the link opens (E3).
 - `takeaway`: null means a third bullet has nothing behind it (E8). E8 also covers a who line with a stake in it and a meta line with a "starts at" on an episode of 40 minutes or less.

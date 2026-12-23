@@ -57,7 +57,14 @@ When a "must" is closed (docs/REVIEW.md):
     reviewer runs again); or
   * the answer was "declined" and a later file from that reviewer names its id
     in "withdrawn". A finding the reviewer keeps is listed again under its old
-    id, and is then judged by the answer to that later round.
+    id, and is then judged by the answer to that later round; or
+  * it is the cold reader's R7 ("a line the reader cannot say back"), the line
+    judge found the line before the fix clearer, and that line is back: the
+    finding's id is in a "closes" list in _state/review/restored-r<N>.json for
+    the round it was answered in, and the edition still holds that restored
+    text at that place. Reported as the warning "settled by the line judge",
+    with the ids. If the line has been edited again since, it is not closed.
+
 One "must" never blocks. In the last round a cold reader's "must"
 (cold-reader-r3.json) blocks only when its "line" is the new text of a line
 listed in _state/review/changed-r2.json, the lines the second fix changed. On
@@ -94,6 +101,7 @@ RESULT = "run-check.json"
 NO_WITHDRAWAL = ("cold-reader",)        # a fresh helper each round: it cannot rule on a decline
 LAST_ROUND = 3                          # two fix rounds at most, then one last look that can only cut
 LATE = "late cold-reader finding, not blocking"
+SETTLED = "settled by the line judge"
 
 
 def read_json(path):
@@ -184,17 +192,33 @@ def on_a_changed_line(finding, changed):
     return any(len(t) >= 8 and t in where for t in titles)
 
 
+def judge_settled(rdir, rnd, fid, edition):
+    """Did the line judge settle this finding? True when restored-r<round>.json
+    lists its id under "closes" for a line it put back, and the edition still
+    holds that line at that place (scripts/judge_lines.py)."""
+    data = read_json(os.path.join(rdir, f"restored-r{rnd}.json"))
+    rows = data.get("restored") if isinstance(data, dict) else None
+    for r in rows if isinstance(rows, list) else []:
+        if isinstance(r, dict) and isinstance(r.get("closes"), list) and fid in [str(x) for x in r["closes"]] \
+                and squash(r.get("text")) and isinstance(edition, dict) \
+                and squash(dl.line_at(edition, r.get("where"))) == squash(r.get("text")):
+            return True
+    return False
+
+
 def review_state(root):
     """What the review folder says. Returns a dict:
     {reviewers: {name: {rounds, findings, must, should, open_must: [ids], open_why: {id: why}}},
      missing: [reviewers with no usable findings file], unusable: ["file: why"],
      rounds, responses: {fixed, cut, declined},
      scripts: {name: {pass, must, should, sha256, public, links}},
-     late: [ids of the cold reader's last-round "must" findings that do not block]}"""
+     late: [ids of the cold reader's last-round "must" findings that do not block],
+     settled: [ids of the cold reader's R7 findings the line judge settled]}"""
     rdir = os.path.join(root, "_state", "review")
     responses, counts, new_lines = {}, {"fixed": 0, "cut": 0, "declined": 0}, {}
-    on_page = page_strings(read_json(os.path.join(root, "_state", "edition.json")))
-    changed, late = last_fix_lines(root), []
+    edition = read_json(os.path.join(root, "_state", "edition.json"))
+    on_page = page_strings(edition)
+    changed, late, settled = last_fix_lines(root), [], []
     for path in glob.glob(os.path.join(rdir, "response-r*.json")):
         m = re.search(r"response-r(\d+)\.json$", path)
         data = read_json(path)
@@ -228,7 +252,7 @@ def review_state(root):
             continue
         last = max(files)
         rounds = max(rounds, last)
-        seen, fixes = {}, {}                        # id -> (latest round it is listed in, is it a must)
+        seen, fixes, codes = {}, {}, {}             # id -> (latest round it is listed in, is it a must)
         total = {}
         for rnd in sorted(files):
             for n, f in enumerate(files[rnd]):
@@ -240,6 +264,7 @@ def review_state(root):
                     late.append(fid)
                 seen[fid] = (rnd, must)
                 fixes[fid] = squash(f.get("fix"))
+                codes[fid] = str(f.get("code") or "").strip().upper()
                 total.setdefault(fid, must)
         open_must, why = [], {}
         for fid, (rnd, must) in seen.items():
@@ -247,6 +272,9 @@ def review_state(root):
                 continue
             action = responses.get(rnd, {}).get(fid)
             if action == "cut":
+                continue
+            if name == "cold-reader" and codes.get(fid) == "R7" and judge_settled(rdir, rnd, fid, edition):
+                settled.append(fid)                 # the judge found the old line clearer, and it is back
                 continue
             if action == "fixed" and any(r > rnd for r in files):
                 continue          # the reviewer has been back since and did not list it again
@@ -277,7 +305,7 @@ def review_state(root):
                             "sha256": (data.get("edition") or {}).get("sha256"),
                             "public": data.get("public"), "links": bool(data.get("links_checked"))}
     return {"reviewers": reviewers, "missing": missing, "unusable": unusable, "rounds": rounds,
-            "responses": counts, "scripts": scripts, "late": late}
+            "responses": counts, "scripts": scripts, "late": late, "settled": settled}
 
 
 def edition_due(root, iso, events):
@@ -500,6 +528,10 @@ def check(root, today, pre):
         if r["open_must"]:
             bad.append(("must still open", f"{name}: " + "; ".join(
                 f"{fid} ({r['open_why'].get(fid, 'open')})" for fid in r["open_must"])))
+    if review["settled"]:
+        warn.append((SETTLED, f"cold-reader: {', '.join(review['settled'])}. The cold reader could not say the "
+                     f"line back (R7), the editor rewrote it, and the line judge found the line before the fix "
+                     f"clearer. That line is back on the page and the finding is closed"))
     if review["late"]:
         warn.append((LATE, f"cold-reader: {', '.join(review['late'])}. Raised as \"must\" in round {LAST_ROUND} "
                      f"on a line the second fix did not change (it is not in changed-r{LAST_ROUND - 1}.json). "

@@ -146,7 +146,8 @@ python3 scripts/judge_lines.py _state/review/changed-r<N>.json
 Start a new `digest-line-judge` with `_state/review/pairs-r<N>.txt`, the round
 number and nothing else. It writes `_state/review/judge-r<N>.json`. Then
 `python3 scripts/judge_lines.py --apply _state/review/judge-r<N>.json` puts
-back each old line the judge found clearer, unless a "must" forced the change.
+back each old line the judge found clearer, unless a "must" other than a cold
+reader's R7 forced the change.
 Log each line it put back (`_state/review/restored-r<N>.json`) with
 `log_decision.py`.
 If the judge writes no file, go on without it and log it with `--problem`.

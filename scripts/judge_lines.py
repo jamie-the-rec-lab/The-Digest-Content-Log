@@ -19,8 +19,9 @@ in the same folder:
                           rerun writes the same file.
     pairs-r<N>-key.json   not for the judge. For each pair: "where" (its place
                           in the edition), "old_is" (A or B), "old", "new",
-                          "role", "item", "must" and the "findings" the change
-                          is taken to have answered.
+                          "role", "item", "must", the "findings" the change
+                          is taken to have answered, and "closes" (the cold
+                          reader's R7 findings a restore would settle).
 
 It prints one line: how many pairs, and the file to hand to the judge. With no
 pairs it writes an empty pairs file, says so and exits 0.
@@ -48,7 +49,15 @@ is linked to a pair when:
     it, and its "line" is no pair's old line.
 
 The links are wide on purpose: a "must" that might have forced a change keeps
-it. Findings are read from every <reviewer>-r<N>.json in the folder and from
+it. One "must" does not: the cold reader's R7, "a line the reader cannot say
+back". That is one reader's view of how clear a line is, which is the very
+question the judge is asked, so the judge settles it. An R7 from the cold reader
+never forbids a restore. Every other "must" does: any other reviewer's, any
+other code from the cold reader, any script's. When a line is put back, the R7
+findings linked to it are closed: the pair's "closes" lists their ids, and
+scripts/run_check.py reads them from restored-r<N>.json. An R7 linked by the
+entry's title alone is not in "closes", because it may be about another line of
+that entry. Findings are read from every <reviewer>-r<N>.json in the folder and from
 scripts-quotes.json and scripts-page.json. If one of those two is missing or
 was written after the fix (its "round" is no longer N), that check is run again
 on edition-r<N>.json, in memory, to get the findings the editor answered. A
@@ -66,9 +75,12 @@ white space in a verdict do not matter. A verdict for a pair that is not in the
 key, a pair with no verdict and a verdict that is not A, B or same are each
 reported and skipped. It writes restored-r<N>.json beside the judge's file:
 
-    {"round": N, "restored": [{"pair", "where", "text", "why"}], "kept": n,
-     "blocked_by_must": [pairs where the old line was clearer but a "must"
-     forced the change], "skipped": [{"pair", "why"}]}
+    {"round": N, "restored": [{"pair", "where", "text", "why", "closes"}],
+     "kept": n, "blocked_by_must": [pairs where the old line was clearer but a
+     "must" forced the change], "skipped": [{"pair", "why"}]}
+
+"closes" holds the ids of the cold reader's R7 findings that the restore
+settles, and is empty for most lines.
 
 "kept" counts every pair whose new line stays. Run the two check scripts and
 scripts/changed_lines.py again after a restore: the edition has changed.
@@ -264,6 +276,14 @@ def round_findings(folder, rnd, old_edition, root):
     return found, notes
 
 
+def judge_settles(finding):
+    """Is this the cold reader's R7, "a line the reader cannot say back"? One
+    reader's view of how clear a line is: the judge is asked the same question
+    blind, so the judge's answer settles it and it never forbids a restore."""
+    return str(finding.get("file", "")).startswith("cold-reader-r") and \
+        str(finding.get("code", "")).strip().upper() == "R7"
+
+
 def inside(a, b):
     """Is place a the same as place b, or a part of it?"""
     return a == b or a.startswith(b + ".") or a.startswith(b + "[")
@@ -299,7 +319,7 @@ def answered(pair, findings, responses, titles, pinned=()):
             if str(r.get("id")) not in by_id:
                 unknown.append(str(r.get("id")))
     return [{"id": f.get("id"), "code": f.get("code"), "severity": f.get("severity"), "from": f.get("file"),
-             "link": link} for f, link in hits.values()], unknown
+             "link": link, "judge_settles": judge_settles(f)} for f, link in hits.values()], unknown
 
 
 # ---------------------------------------------------------------- step one ---
@@ -353,7 +373,9 @@ def prepare(a):
         unknown |= set(missing)
         row = {"where": p["where"], "role": p["role"], "item": p.get("item"), "old_is": side,
                "old": p["old"], "new": p["new"],
-               "must": any(dl.is_must(f["severity"]) for f in linked), "findings": linked}
+               "must": any(dl.is_must(f["severity"]) and not f["judge_settles"] for f in linked),
+               "closes": [str(f["id"]) for f in linked if f["judge_settles"] and f["link"] != "the entry's title"],
+               "findings": linked}
         if p.get("old_where") and p["old_where"] != p["where"]:
             row["old_where"] = p["old_where"]
         if p.get("old_parts"):
@@ -416,13 +438,15 @@ def apply(a):
         elif row.get("must"):
             blocked.append(pid)
         elif dl.even(dl.line_at(edition, row.get("where"))) == dl.even(row.get("old")):
-            restored.append({"pair": pid, "where": row["where"], "text": row["old"], "why": why})   # put back by an earlier try
+            restored.append({"pair": pid, "where": row["where"], "text": row["old"], "why": why,   # put back by an earlier try
+                             "closes": list(row.get("closes") or [])})
         elif dl.even(dl.line_at(edition, row.get("where"))) != dl.even(row.get("new")):
             skipped.append({"pair": pid, "why": f"the edition no longer holds the new line at {row.get('where')}"})
         elif not dl.set_line(edition, row["where"], row.get("old"), row.get("old_parts")):
             skipped.append({"pair": pid, "why": f"the old line could not be written at {row['where']}"})
         else:
-            restored.append({"pair": pid, "where": row["where"], "text": row["old"], "why": why})
+            restored.append({"pair": pid, "where": row["where"], "text": row["old"], "why": why,
+                             "closes": list(row.get("closes") or [])})
             wrote = True
 
     kept = len(pairs) - len(restored)
@@ -440,7 +464,8 @@ def apply(a):
           + (f", {len(skipped)} skipped" if skipped else "") + "."
           + (" Dry run: nothing was written." if a.dry_run else ""))
     for r in restored:
-        print(f"  {'would put back' if a.dry_run else 'put back'}  {r['pair']}  {r['where']}: {r['text'][:110]}")
+        print(f"  {'would put back' if a.dry_run else 'put back'}  {r['pair']}  {r['where']}: {r['text'][:110]}"
+              + (f"  (settles {', '.join(r['closes'])})" if r["closes"] else ""))
     for pid in blocked:
         print(f"  kept for a must  {pid}  {pairs[pid].get('where')}")
     for s in skipped:

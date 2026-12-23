@@ -27,6 +27,7 @@ Every reviewer writes `_state/review/<reviewer>-r<round>.json`. The scripts writ
 - **should:** advice. Take it only when the line is plainer afterwards. Otherwise decline it in one line: that is expected, not a failure. Never make a line vaguer or more abstract to satisfy one. A declined "should" is not raised again.
 - **At most six "should" findings from each reviewer in a round**, the ones that matter most. No reviewer asks for more than the few words its fix needs.
 - **No declining** a "must" from a script or the cold reader: reword the line until it passes, or cut it.
+- **The line judge settles an R7.** "I could not say it back" is one reader's judgement of clarity. The editor rewrites the line, the judge compares old and new without knowing which is which, and if it finds the old line clearer, the old line stands and the finding is closed. Every other "must" outranks the judge.
 - **Hints.** A script may raise a must code as a "should". The editor answers a hint like any "should". A hint never blocks.
 
 A code is a "should" unless marked must below.
@@ -70,7 +71,7 @@ Each line gives the fault, a real case where one helps, and the standard fix. V4
 
 **Standards** (`digest-standards-reviewer`)
 
-- **E1 a sponsor's stake, or a vendor talking about its own product or market, not on the page** (must). Say so in a few words inside a bullet, never in the who line (call C10).
+- **E1 a sponsor's stake, or a vendor talking about its own product or market, not on the page** (must). Say so in a few words inside a bullet, never in the who line (call C10). A credit the page already prints beside a show's name ("by Ashby") is said.
 - **E2 a market figure with no market** (must): vacancies, pay, a survey of a country's workers. Add `market`. A figure from inside one company or one story needs none.
 - **E3 a "worth your time" point or a pick that does not open the piece itself, or an entry whose link does not and whose meta line does not say so** (must). Choose another, or say so.
 - **E4 one figure three times on the page.** Keep two.
@@ -95,7 +96,7 @@ The R and S codes are copied into the cold reader's and the standalone reviewer'
 2. **Round 1.** The four reviewers run in parallel on the whole page, each given only its own input, and write `-r1.json`.
 3. **No file.** A reviewer that writes none is resumed once and asked for it, then replaced once by a fresh helper with the same brief. If the fact-checker still writes nothing, nothing is proposed. If another does, the run goes on and the report says which review did not happen.
 4. **Fix.** Skipped only when no file holds a finding of either kind. The edition is copied to `edition-r<N>.json`, then the same editor is resumed and answers every finding in `response-r<N>.json`.
-5. **Old line against new.** A fix must never leave a line worse than it found it: call C02's bad line was made by a fix. `scripts/judge_lines.py` lays out each changed line beside the line it replaced, unlabelled, and a fresh `digest-line-judge` says which is clearer. Where the old line is clearer and no "must" forced the change, the script puts the old line back.
+5. **Old line against new.** A fix must never leave a line worse than it found it: call C02's bad line was made by a fix. `scripts/judge_lines.py` lays out each changed line beside the line it replaced, unlabelled, and a fresh `digest-line-judge` says which is clearer. Where the old line is clearer and no "must" other than a cold reader's R7 forced the change, the script puts the old line back.
 6. **Re-check.** The scripts run on the whole page, and `scripts/changed_lines.py` writes every line that now differs to `changed-r<N>.json`. Each re-check covers exactly that list, whatever the response says, plus the reviewer's own declined findings. The fact-checker, the standards reviewer and the standalone reviewer (who gets the changed lines shuffled) are resumed. The cold reader never is: a fresh one reads the new `_state/page.txt` and nothing else. Each writes the next round's file, even when nothing changed. From round 2 only a "must" reopens the page.
 7. **Two fix rounds at most.** After the second, the reviewers check once more (`-r3.json`) and nothing is rewritten. The editor writes nothing new for whatever still fails a "must" (`response-r3.json`). It takes the reviewer's own `fix` word for word when that is a whole line, or it cuts: the unsupported words alone when what is left is still a whole sentence, otherwise the line, or the whole item when the line is its first bullet. Then both scripts run once more, and no reviewer is started. In this last round a cold reader's "must" blocks only on a line that changed in the second fix round. On a line two earlier cold readers passed unchanged it is logged and does not block: by then the only remedy is a cut.
 
