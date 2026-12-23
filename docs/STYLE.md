@@ -67,6 +67,11 @@ How to pass without sounding like a wire report:
 > BAD (rewrite): "Applied Intuition's former head of talent once argued with one for about 15 minutes".
 > FIX: "Sheer once argued with a candidate for about 15 minutes over whether a place in Berkeley sells pizza or flatbread."
 
+**Say it so a reader could say it back.** One idea a sentence. Say who did what before you say what it showed, and never squeeze a finding into a link between two abstractions.
+
+> BAD (Jamie: "for me this is gibberish"): "Where recruiters use AI has nothing to do with where it's any good. That's from recruiters' own answers on 396 tasks, says consultancy Veris Insights."
+> GOOD: "Recruiters use AI on tasks it's bad at as readily as tasks it's good at. Veris Insights, a consulting firm, asked recruiters about 396 tasks: do you use AI for this, and how well does AI suit it? It found "no relationship" between the two answers."
+
 **No two entries open alike.** A device that works once ("that's only half the story", "everyone else can skip this one", opening on a question) is used once a page.
 
 ### Bullet 1 by kind

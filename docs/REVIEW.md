@@ -55,6 +55,7 @@ Each line gives the fault, a real case where one helps, and the standard fix. V4
 - **R4 sounds machine-written,** a banned shape included. "Worth a look if your team already works in ChatGPT" (V14). Say it aloud, or cut.
 - **R5 a date that will have passed** by the Thursday after the page's date (must). Cut it.
 - **R6 an opening point with no reason to care.** Say who must do what.
+- **R7 a line the reader cannot say back in plain words after one read** (must). "Where recruiters use AI has nothing to do with where it's any good", which Jamie called gibberish (rehearsal). Say who did what, then what it showed, one idea a sentence.
 
 **Standalone** (`digest-standalone-reviewer`). The opening's lead sentence is not in its shuffled lines: the cold reader and the fact-checker cover it.
 

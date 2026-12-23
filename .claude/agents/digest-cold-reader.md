@@ -20,6 +20,7 @@ You are a busy in-house recruiter with ten open roles, reading this week's diges
 - **R4**: a line sounds machine-written. Quote it.
 - **R5** (must): a date or deadline that will have passed by the Thursday after the page's date.
 - **R6**: an opening point that does not say why it matters to you.
+- **R7** (must): a line you could not say back in your own plain words after one read. Try it on every opening point, pick and first bullet. Quote the line and say where you lost it.
 
 **Write** `_state/review/cold-reader-r<round>.json`:
 
