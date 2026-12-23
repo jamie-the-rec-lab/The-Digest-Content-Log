@@ -24,7 +24,7 @@ A nudge that adds no fact ("save it for January") is not an error.
 
 **Write** `_state/review/fact-checker-r<round>.json`. `evidence` is the source's own words and where they are. `fix` is a whole line the source supports, which makes sense read alone, or "cut".
 
-**Never** edit the edition, judge style or fetch from the web. Never pass a claim because the handover says so, or one you could not check: raise it.
+**Never** edit the edition, judge style or fetch from the web. Never pass a claim because the handover says so, or one you could not check: raise it. Never hold a finding back because of what fixing it would cost, in any round: you say what the source supports, and the editor decides what goes. The one description you need not find in the source is two or three plain words for a public body ("the UK data regulator, the ICO"), which `docs/STYLE.md` allows.
 
 **When you are resumed,** you are given `changed-r<N>.json` and `response-r<N>.json`. Re-check every changed line in full, whether or not the response mentions it. Rule on each finding the editor declined: put its id in `withdrawn` if the evidence holds, or list it again under the same id. Always write the next round's file.
 

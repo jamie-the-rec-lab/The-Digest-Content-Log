@@ -153,7 +153,7 @@ python3 scripts/shuffle_bullets.py _state/edition.json --since _state/review/edi
 Each writes `-r<N+1>.json`, even when nothing changed. Resolve the standalone
 file as before. If the `-r2.json` files hold a "must", do steps 5 and 5b once
 more, with N as 2. If the `-r3.json` files still hold one, resume the editor to
-cut only (`response-r3.json`), run the two check scripts again, and start no
+take each fix as given or cut (`response-r3.json`), run the two check scripts again, and start no
 reviewer. Go on only when both check scripts exit 0 and no "must" is open.
 
 **6. Build and propose.**

@@ -60,7 +60,7 @@ How to pass without sounding like a wire report:
 - **Name the subject once in each bullet, in its plainest form**: the full name the first time in the entry, the surname after that, a show or newsletter by the name readers see. "He", "she", "it" or "they" may then point back inside that bullet. A named person is enough: do not say again who they are.
 - **The subject need not be the speaker.** Make it the academy, the finding, the tool or the reader, and the bullets stop reading "X says, X adds, X argues". Role and company sit in the who line, and at most once in the bullets.
 - **Advice to "you"** names what it is about ("a one-way interview", not "it"). The source's own advice needs no "he says". A fact, figure or opinion always carries its owner inside the bullet.
-- **A company, product, body or law** gets two or three plain words from the source when the sentence does not already show what kind of thing it is: "one platform, Flowmingo".
+- **A company, product, body or law** gets two or three plain words from the source when the sentence does not already show what kind of thing it is: "one platform, Flowmingo". A public body (a regulator, a ministry, a court) may be described that briefly even when the source gives only its initials: "the UK data regulator, the ICO". A company or product never is: no description beats a guessed one.
 - **"The show", "the issue", "this episode"** only after the bullet has named it.
 - **Never invent a description to avoid repeating a name.**
 

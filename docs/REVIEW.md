@@ -18,6 +18,7 @@ Every reviewer writes `_state/review/<reviewer>-r<round>.json`. The scripts writ
 - `where`: the place in `_state/edition.json`. The cold reader gives the entry's title, the standalone reviewer the bracketed id from its input.
 - `fix`: a whole replacement line that stands alone, or "cut".
 - `withdrawn`: the ids of declined findings the reviewer now accepts. One it keeps goes in `findings` again under its old id.
+- A real fault that is none of your codes still goes in the file: a "should" under the nearest code, with `problem` saying so. The editor reads files, never your reply.
 - The cold reader adds `"choices":{"would_open":[three titles],"would_skip":[three titles]}`. It gives no scores and never asks for more length.
 
 ## Must and should
@@ -74,6 +75,7 @@ Each line gives the fault, a real case where one helps, and the standard fix. V4
 - **E7 anything written as Jamie** (must). Cut it.
 - **E8 a padded entry.** A third bullet listing an issue's job adverts (rewrite). Cut the bullet.
 - **E9 a report the reader must pay for** (must). The free summary and its figures only, or drop the item.
+- **E10 a caution in the handover that the page ignores** (must). "Hiring included" stated flat when the caution said it was a law firm's reading (rehearsal). Attribute, hedge as the caution says, or cut.
 
 **Mechanical, all must** (the scripts, whose findings carry their own fix)
 
@@ -90,7 +92,7 @@ The R and S codes are copied into the cold reader's and the standalone reviewer'
 3. **No file.** A reviewer that writes none is resumed once and asked for it, then replaced once by a fresh helper with the same brief. If the fact-checker still writes nothing, nothing is proposed. If another does, the run goes on and the report says which review did not happen.
 4. **Fix.** Skipped only when no file holds a finding of either kind. The edition is copied to `edition-r<N>.json`, then the same editor is resumed and answers every finding in `response-r<N>.json`.
 5. **Re-check.** The scripts run on the whole page, and `scripts/changed_lines.py` writes every line that now differs to `changed-r<N>.json`. Each re-check covers exactly that list, whatever the response says, plus the reviewer's own declined findings. The fact-checker, the standards reviewer and the standalone reviewer (who gets the changed lines shuffled) are resumed. The cold reader never is: a fresh one reads the new `_state/page.txt` and nothing else. Each writes the next round's file, even when nothing changed. From round 2 only a "must" reopens the page.
-6. **Two fix rounds at most.** After the second, the reviewers check once more (`-r3.json`) and nothing is rewritten. The editor cuts whatever still fails a "must" (`response-r3.json`): the line, or the whole item when the line is its first bullet. Then both scripts run once more, and no reviewer is started.
+6. **Two fix rounds at most.** After the second, the reviewers check once more (`-r3.json`) and nothing is rewritten. The editor writes nothing new for whatever still fails a "must" (`response-r3.json`). It takes the reviewer's own `fix` line word for word, or it cuts: the unsupported words alone when what is left is still a whole sentence, otherwise the line, or the whole item when the line is its first bullet. Then both scripts run once more, and no reviewer is started.
 
 ## Answering findings
 
