@@ -5,31 +5,31 @@ Use this to find relevant items before opening the full document.
 
 ## 10x Recruiting (56 episodes)
 
-### 2026-12-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=P6meErjbk9A)
+### 2026-12-17 — [How to Build an Elite Recruiting Team From Scratch](https://www.youtube.com/watch?v=P6meErjbk9A)
 Eitan Sheer on the recruiting academy he built at Applied Intuition: hire new graduates for smart, ambitious and gritty at half or a third of a senior recruiter's cost, test sales instinct by arguing with them for 15 minutes about a topic they chose, give two weeks of quizzed training with no candidate contact, then volume reps on new grad hiring, two in one closing calls and a public scoreboard of inputs and hires.
 Company: Applied Intuition (Eitan Sheer, former head of talent; show is produced by Metaview)
 Tags: recruiter training, early career talent, ta leadership, interview design, recruiting metrics, offer closing, talent density, startup hiring, recruiter career growth
 File: `transcripts/10x Recruiting/2026-12-17-how-to-build-an-elite-recruiting-team-from-scratch.md`
 
-### 2026-12-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i7qghAHE--Y)
+### 2026-12-15 — [Grading Our 2026 Hiring & Recruiting Predictions](https://www.youtube.com/watch?v=i7qghAHE--Y)
 Nolan Church and Metaview's Siadhal Magos grade last year's 2026 predictions: AI first screens are the default only in high-volume roles (Metaview's own data puts candidate ratings at 4.5 out of five, with about 35% of screens outside working hours), sourcing is far from 90% automated and recruiters may be spending more time on it, timing still beats message in outreach, the agent manager title never arrived, and comp bands may go at pre-IPO startups.
 Company: Metaview (hosts Nolan Church and Siadhal Magos; show is produced by Metaview, whose products are discussed)
 Tags: ai interviewing, ai screening, ai sourcing, outbound sourcing, candidate experience, high-volume hiring, compensation, rec tech, ai strategy
 File: `transcripts/10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md`
 
-### 2026-11-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WFVhef_26sM)
+### 2026-11-19 — [AI in Recruiting: How Moniepoint Raises the Hiring Bar with Chloe Seeley](https://www.youtube.com/watch?v=WFVhef_26sM)
 Moniepoint's Chloe Seeley on an interviewer coaching agent built by an exec recruiter in about two months: it checks each Metaview-recorded interview against the stage rubric, sends private Slack feedback within five minutes, flags missed rubric areas to the next interviewer, and is checked by a second devil's advocate agent.
 Company: Moniepoint (Chloe Seeley, VP and Global Head of Talent; show is produced by Metaview, whose product she uses)
 Tags: ai interview notes, ai agents, building ai tools, interviewer training, scorecards, structured interviewing, values interviews, quality of hire, ai upskilling, recruiting operations
 File: `transcripts/10x Recruiting/2026-11-19-ai-in-recruiting-how-moniepoint-raises-the-hiring-bar-with-chloe-seeley.md`
 
-### 2026-09-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=YSUjLACVfek)
+### 2026-09-30 — [Inside Metaview’s $60M Raise with Siadhal Magos](https://www.youtube.com/watch?v=YSUjLACVfek)
 Vendor-produced episode: Metaview CEO Siadhal Magos discusses his own company's $60M raise led by Insight Partners ($110M total) and its connected-agents platform thesis; all traction claims are self-reported and unverified.
 Company: Metaview, Insight Partners
 Tags: ai strategy, rec tech, ai agents, ta leadership
 File: `transcripts/10x Recruiting/2026-09-30-inside-metaviews-60m-raise-with-siadhal-magos.md`
 
-### 2026-09-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qJElyrYa4nM)
+### 2026-09-04 — [Airwallex's Richard Yan on What's Really Behind AI Layoffs](https://www.youtube.com/watch?v=qJElyrYa4nM)
 Airwallex's Head of People argues most "AI layoffs" are overhiring in disguise, and explains decentralised AI adoption plus back-channel references for judging senior hires
 Company: Airwallex
 Tags: ai strategy, human-ai collaboration, building ai tools, reference checks, candidate calibration, executive search, ta leadership, interview design
@@ -71,19 +71,19 @@ Company: Craft Ventures
 Tags: claude code, building ai tools, ai upskilling, custom gpts, recruiting enablement, ai agents
 File: `transcripts/10x Recruiting/2026-05-05-why-to-prioritize-ai-learnings-as-your-new-hobby.md`
 
-### 2026-04-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fs8h2LiuGl4)
+### 2026-04-21 — [Why taste is the moat in recruiting with Hebbia's Scott Bianco](https://www.youtube.com/watch?v=fs8h2LiuGl4)
 Hebbia's Scott Bianco argues AI is killing bad recruiters while making great ones lethal, that "taste" and follow-up instincts are the unteachable moat, and the "doorman fallacy."
 Company: Hebbia
 Tags: ai strategy, candidate calibration, recruiter training, recruiter career growth, candidate experience, talent density
 File: `transcripts/10x Recruiting/2026-04-21-why-taste-is-the-moat-in-recruiting-with-hebbias-scott-bianco.md`
 
-### 2026-04-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=5D_JR2RedhI)
+### 2026-04-07 — [Why being human is still an edge in hiring](https://www.youtube.com/watch?v=5D_JR2RedhI)
 Arsenal Pulse's Mike Moriarty on recruiting for defense/aerospace, why recruiters should be embedded operators, involving spouses in senior offers, and domain knowledge as a human edge.
 Company: Arsenal Pulse
 Tags: executive search, offer closing, sourcing, candidate experience, engineering hiring, recruiter training
 File: `transcripts/10x Recruiting/2026-04-07-why-being-human-is-still-an-edge-in-hiring.md`
 
-### 2026-03-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=E6ifGoog9FA)
+### 2026-03-26 — [What we're cooking: Claude Code, MCPs, & AI Sourcing](https://www.youtube.com/watch?v=E6ifGoog9FA)
 A "what we're cooking" segment demoing Metaview's AI sourcing agent (ATS sourcing, vintage filtering, sub-agent search) and a custom exec-search dashboard built in 45 minutes with Claude Code and an MCP.
 Company: Metaview
 Tags: ai sourcing, ai agents, claude code, building ai tools, executive search, recruiting enablement
@@ -185,7 +185,7 @@ Company: Swing Search
 Tags: executive search, gtm hiring, talent mapping, candidate experience, hiring manager alignment, sourcing, employer branding
 File: `transcripts/10x Recruiting/2025-09-24-the-recruiter-behind-the-best-gtm-execs.md`
 
-### 2025-09-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XaUfTO9qEcE)
+### 2025-09-16 — [CEO hot takes + Nolan’s AI hacks](https://www.youtube.com/watch?v=XaUfTO9qEcE)
 Nolan shares unfiltered CEO quotes from Day One Ventures' Converge event then demos two AI workflow hacks: a custom GPT for LinkedIn posts and Metaview write-up templates.
 Company: Metaview
 Tags: custom gpts, ai interview notes, building ai tools, recruiter productivity, recruiting enablement, employer branding
@@ -215,7 +215,7 @@ Company: Neuralink
 Tags: candidate calibration, interview design, talent density, engineering hiring, global hiring, employer branding
 File: `transcripts/10x Recruiting/2025-08-04-hardcore-hiring-an-inside-look-at-how-elon-companies-recruit.md`
 
-### 2025-07-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=EsDnMge3pFw)
+### 2025-07-30 — [Toast's Jeff Moore on what Big Tech gets wrong about recruiting](https://www.youtube.com/watch?v=EsDnMge3pFw)
 Ex-Google, now Toast VP Jeff Moore on exec recruiting via long-term relationships, scaling TA from 22 to 80, why sourcing is less needed, and art-vs-science recruiter performance.
 Company: Toast
 Tags: executive search, ta leadership, talent density, sourcing, recruiter productivity, recruiting metrics, capacity planning
@@ -269,7 +269,7 @@ Company: Metaview
 Tags: deepfake candidates, candidate fraud, interview design, candidate experience, recruiting operations, ai bias
 File: `transcripts/10x Recruiting/2025-04-25-fighting-the-rise-of-fake-candidates.md`
 
-### 2025-04-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=HFvGOaAas9s)
+### 2025-04-17 — [How Coinbase builds a 10x talent culture](https://www.youtube.com/watch?v=HFvGOaAas9s)
 Coinbase VP of Talent Greg Garrison on building "top talent in every seat": competitive recruiters, leaderboards, CEO review of every offer, assessments as data, and work trials.
 Company: Coinbase
 Tags: talent density, recruiter training, work trials, scorecards, quality of hire, recruiting metrics, candidate calibration
@@ -287,37 +287,37 @@ Company: Metaview
 Tags: candidate calibration, talent density, structured interviewing, executive search, recruiting metrics, ta leadership
 File: `transcripts/10x Recruiting/2025-04-02-key-takeaways-from-arthur-matuszewski.md`
 
-### 2025-04-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mqijcGN3oVs)
+### 2025-04-02 — [Arthur Matuszewski (ex Bridgewater, Better) on the cost of playing it safe in hiring](https://www.youtube.com/watch?v=mqijcGN3oVs)
 Carrara's Arthur Matuszewski makes the case for minimizing false negatives over false positives, using a "hiring anti-portfolio," and argues pedigree is dead.
 Company: Carrara
 Tags: candidate calibration, structured interviewing, talent density, executive search, hiring manager alignment, recruiting metrics
 File: `transcripts/10x Recruiting/2025-04-02-arthur-matuszewski-ex-bridgewater-better-on-the-cost-of-playing-it-safe-in-hirin.md`
 
-### 2025-03-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ru9L2CH0Yw0)
+### 2025-03-28 — [Live from Transform: Learnings from leaders at Affirm, Greenhouse, & more](https://www.youtube.com/watch?v=ru9L2CH0Yw0)
 A live-from-Transform compilation of booth interviews covering AI in hiring, DEI rollback resentment, the fractional-talent-leader debate, sourcing instinct, and headcount planning.
 Company: Metaview
 Tags: ai strategy, dei, fractional recruiting, sourcing, headcount planning, ta leadership, recruiting operations
 File: `transcripts/10x Recruiting/2025-03-28-live-from-transform-learnings-from-leaders-at-affirm-greenhouse-more.md`
 
-### 2025-03-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zMOg6R68eBk)
-Greenhouse CEO Daniel Chait on anonymizing resumes for fairer hiring, debunking the ATS auto-reject myth, and Greenhouse Verified as a way out of the AI application arms race.
-Company: Greenhouse
-Tags: ai screening, ai bias, inbound recruiting, recruiting operations, candidate experience, dei, candidate fraud
-File: `transcripts/10x Recruiting/2025-03-27-daniel-chait-greenhouse-ceo.md`
-
-### 2025-03-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=y8u9VaAFntQ)
-Affirm's Emerson Croxton argues AI only amplifies existing process strength or weakness, and details Affirm's Slack-driven "silver medalist" process for rerouting strong runner-up candidates.
-Company: Affirm
-Tags: ai strategy, recruiting operations, talent pools, candidate experience, recruiter productivity, hiring manager alignment
-File: `transcripts/10x Recruiting/2025-03-27-emerson-croxton-director-of-ta-at-affirm.md`
-
-### 2025-03-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i7RdGHlgmJ4)
+### 2025-03-27 — [Melanie Naranjo | CPO at Ethena](https://www.youtube.com/watch?v=i7RdGHlgmJ4)
 Ethena CPO Melanie Naranjo pushes HR to drop the victim mentality, take ownership when proposals get rejected, and calls on CEOs to give HR direct feedback.
 Company: Ethena
 Tags: ta leadership, stakeholder management, recruiter career growth, hiring manager alignment, recruiting operations, recruiter training
 File: `transcripts/10x Recruiting/2025-03-27-melanie-naranjo-cpo-at-ethena.md`
 
-### 2025-03-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hP6mRCsJG38)
+### 2025-03-27 — [Emerson Croxton | Director of TA at Affirm](https://www.youtube.com/watch?v=y8u9VaAFntQ)
+Affirm's Emerson Croxton argues AI only amplifies existing process strength or weakness, and details Affirm's Slack-driven "silver medalist" process for rerouting strong runner-up candidates.
+Company: Affirm
+Tags: ai strategy, recruiting operations, talent pools, candidate experience, recruiter productivity, hiring manager alignment
+File: `transcripts/10x Recruiting/2025-03-27-emerson-croxton-director-of-ta-at-affirm.md`
+
+### 2025-03-27 — [Daniel Chait | Greenhouse CEO](https://www.youtube.com/watch?v=zMOg6R68eBk)
+Greenhouse CEO Daniel Chait on anonymizing resumes for fairer hiring, debunking the ATS auto-reject myth, and Greenhouse Verified as a way out of the AI application arms race.
+Company: Greenhouse
+Tags: ai screening, ai bias, inbound recruiting, recruiting operations, candidate experience, dei, candidate fraud
+File: `transcripts/10x Recruiting/2025-03-27-daniel-chait-greenhouse-ceo.md`
+
+### 2025-03-27 — [Cassie Leemans | VP Talent at Craft Ventures](https://www.youtube.com/watch?v=hP6mRCsJG38)
 Craft Ventures VP of Talent Cassie Leemans on calibrating founders on top 1% talent, why you must talk to candidates as AI muddies resumes, and headcount fading as a vanity metric.
 Company: Craft Ventures
 Tags: candidate calibration, ai strategy, talent density, headcount planning, executive search, hiring manager alignment
@@ -343,115 +343,115 @@ File: `transcripts/10x Recruiting/2025-03-06-introducing-the-10x-recruiting-podc
 
 ## Brainfood (168 episodes)
 
-### 2026-12-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=oFBK53cxIYo)
+### 2026-12-18 — [2026 12 18 Crowdcast — Brainfood Live On Air   Ep423   Recruitment in 2026, The Verdict!](https://www.youtube.com/watch?v=oFBK53cxIYo)
 Hung Lee's year-end verdict panel on 2026: a Veris Insights study splitting the recruiter role into 396 tasks found AI adoption and AI fit unrelated, match scores on some tools jumped from about 10% to 80% as candidates gamed them, Bill Boorman on the apply to apply layer and matching engines deciding who gets hired, Kyle Lagunas on teams with AI outcomes winning budget and headcount, Cheney Hamilton on mapping work before AI, and 2027 forecasts of prove it pressure and the return of the sourcer.
 Company: Brainfood (host Hung Lee; co-host Michael of Equitas and Screenloop; panel: Kyle Lagunas of Kyle & Co, Bill Boorman, Cheney Hamilton of Bloor Research, Andrew Monroe of Veris Insights, John of the Recruitment Events Company; names from captions, unverified)
 Tags: ai agents, ai screening, candidate ai tools, candidate fraud, rec tech, talent market data, recruiting operations, job advertising, early career talent, sourcing
 File: `transcripts/Brainfood/2026-12-18-2026-12-18-crowdcast-brainfood-live-on-air-ep423-recruitment-in-2026-the-verdict.md`
 
-### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=H_VzQCoiVlQ)
+### 2026-12-11 — [Brainfood Live On Air   Ep422   Talent Ops & Workflow Automation   Reviewing](https://www.youtube.com/watch?v=H_VzQCoiVlQ)
 Hung Lee's year-in-review panel on talent operations: build for hiring managers and push briefings into Slack instead of asking people to open a tool, centralise the AI skills that carry risk, set up each person's assistant to surface the day's urgent item, talent ops versus talent engineering, security and fraud signals that punish careful candidates, and 2027 forecasts of headless tools and a return to basics. GoodTime sponsored.
 Company: RecOps Collective, Hyper Exponential, PhantomBuster and others (panel: Jeremy Lyons, Jamie Lyons, Casey, Diane, Will; sponsor GoodTime)
 Tags: recruiting operations, building ai tools, context engineering, human-ai collaboration, ai governance, candidate fraud, hiring manager alignment, recruiter workflow, rec tech
 File: `transcripts/Brainfood/2026-12-11-brainfood-live-on-air-ep422-talent-ops-workflow-automation-reviewing.md`
 
-### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3ZMaFQ81ENA)
+### 2026-12-04 — [Brainfood Live On Air   Ep421   Top of Funnel   Reviewing TA & EB in 2026](https://www.youtube.com/watch?v=3ZMaFQ81ENA)
 Hung Lee's year-in-review on talent attraction and employer brand: AI answers and Reddit now make the first impression, leavers' accounts carry weight so offboarding is part of attraction, Canva's layoff package as the model, and target advertising narrowly; opens with a Joveo demo of its Tandem recruiting agent. Joveo sponsors and sells in this space.
 Company: Joveo and People Brand Collective (Yaz Dalal, Chief Growth Officer at Joveo and show sponsor; Brian Cheney, employer brand consultant)
 Tags: employer branding, evp, recruitment marketing, job advertising, candidate experience, ai agents, ai sourcing, candidate ai tools, rec tech, candidate communication
 File: `transcripts/Brainfood/2026-12-04-brainfood-live-on-air-ep421-top-of-funnel-reviewing-ta-eb-in-2026.md`
 
-### 2026-12-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=iW1Vafk31l4)
+### 2026-12-02 — [Brainfood Live On Air   Ep424   AI Agents Throughout Your Recruiting Ops - candidate.fyi Live Demo](https://www.youtube.com/watch?v=iW1Vafk31l4)
 Vendor live demo: candidate.fyi's co-founder shows its coordination agent scheduling interviews autonomously across candidate email and interviewer Slack, with per-profile skills, shadow or autonomous modes and pricing only on a completed booking; claims one customer had 90% of interviews scheduled autonomously and another booked 4,000 interviews in two days.
 Company: candidate.fyi (Kyle Connors, co-founder and CEO; vendor live demo)
 Tags: ai agents, recruiting operations, candidate experience, rec tech, human-ai collaboration, recruiter productivity, high-volume hiring, candidate communication, ai interview notes, ai governance
 File: `transcripts/Brainfood/2026-12-02-brainfood-live-on-air-ep424-ai-agents-throughout-your-recruiting-ops-candidatefy.md`
 
-### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=nIEUOM7wE3I)
+### 2026-11-27 — [Brainfood Live On Air   Ep420   Sourcing & AI Sourcing Agents](https://www.youtube.com/watch?v=nIEUOM7wE3I)
 Hung Lee's year-in-review panel on AI sourcing agents: Archer's CEO on agents that run outreach end to end and stay pre-apply for EU AI Act reasons, a Datadog sourcer's reusable 'taste file', Adobe's guardrails on ranking, and why sourcers now spend their time on context and judgement.
 Company: Brainfood Live On Air (Hung Lee; panel from Archer, Adobe, Datadog and Jane)
 Tags: ai sourcing, ai agents, sourcing, outbound sourcing, building ai tools, context engineering, ai governance, rec tech, talent pools, in-person sourcing
 File: `transcripts/Brainfood/2026-11-27-brainfood-live-on-air-ep420-sourcing-ai-sourcing-agents.md`
 
-### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XEu7UCjq-Wg)
+### 2026-11-20 — [Brainfood Live on Air   Ep419   Skill Based Hiring   Where Are We At in 2026?](https://www.youtube.com/watch?v=XEu7UCjq-Wg)
 Brainfood panel on skills-based hiring in 2026: Greenhouse survey says 86% of employers changed hiring because of fake or AI applications and 48% of those added a live skills test, yet career history still decides who advances; CodeSignal on letting candidates use AI in assessments and scoring real work artefacts.
 Company: Brainfood (panel: Adam of CodeSignal, episode sponsor; Daniel Chait of Greenhouse; Kat Kibben of Three Ears Media; Rachel Gully)
 Tags: skills-based hiring, ai interviewing, interview cheating, candidate experience, candidate communication, talent market data, ai job descriptions, talent intelligence, rec tech, human-ai collaboration
 File: `transcripts/Brainfood/2026-11-20-brainfood-live-on-air-ep419-skill-based-hiring-where-are-we-at-in-2026.md`
 
-### 2026-11-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=0Z2_M41FYHw)
+### 2026-11-13 — [Brainfood Live On Air   Ep418   How to Hire in New Zealand in 2026](https://www.youtube.com/watch?v=0Z2_M41FYHw)
 Hung Lee and a Kiwi panel on hiring in New Zealand: Australia outbids on pay (senior medical officers 1.5x, 13.5% vs 3.5% super), migration has collapsed, nobody answers the phone, and reputation and referrals rule a two degrees of separation market.
 Company: Brainfood (panel: Dale Cleaver of Accordant, Raj Singh of Health New Zealand, Vanessa Reddicliffe, Ben Tinker of Haynes; host Hung Lee)
 Tags: regional hiring, global hiring, compensation, employer storytelling, candidate communication, outbound sourcing, candidate experience, talent market data, candidate fraud, dei
 File: `transcripts/Brainfood/2026-11-13-brainfood-live-on-air-ep418-how-to-hire-in-new-zealand-in-2026.md`
 
-### 2026-11-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=q-rytZJNYu8)
+### 2026-11-06 — [Brainfood Live On Air   Ep417   GEO, What Do We Know](https://www.youtube.com/watch?v=q-rytZJNYu8)
 Hung Lee hosts a Jovio-led panel on GEO: track share of voice and sentiment per AI engine, keep career site, reviews and press consistent, add job posting schema, and fix candidate feedback first.
 Company: Brainfood (Jen Terry Tharp, Jovio; panel Alexander Chukovski, Kareem of Perception X, Devin; host Hung Lee)
 Tags: job advertising, employer branding, recruitment marketing, candidate ai tools, candidate experience, rec tech, talent market data, evp
 File: `transcripts/Brainfood/2026-11-06-brainfood-live-on-air-ep417-geo-what-do-we-know.md`
 
-### 2026-10-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=l7ulRFqNU3U)
+### 2026-10-30 — [Brainfood Live On Air   Ep415   How to Use Claude for Talent Acquisition](https://www.youtube.com/watch?v=l7ulRFqNU3U)
 Panel on turning repeat recruiter prompts into reusable Claude skills: a Clay-powered intake calibration play, an Exa sourcing connector, scheduled tasks, plus a four-level AI adoption scale and a 162-person survey.
 Company: Move (Adriano Herdman, co-founder, promotes own skills marketplace) and Alla Pavlov (trainer)
 Tags: claude code, context engineering, recruiter workflow, hiring manager alignment, building ai tools, ai upskilling, ai agents, outbound sourcing
 File: `transcripts/Brainfood/2026-10-30-brainfood-live-on-air-ep415-how-to-use-claude-for-talent-acquisition.md`
 
-### 2026-10-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=azW3Oa6smDo)
+### 2026-10-28 — [Brainfood Live On Air  - Ep416 - The Next Generation of Background Screening](https://www.youtube.com/watch?v=azW3Oa6smDo)
 Fama CEO Ben Mones pitches policy-based, agent-run social media screening (Fama Lens) and argues identity checks have moved to the top of the funnel; all outcome figures are his own vendor claims.
 Company: Fama (Ben Mones, CEO; Fama Lens, vendor pitching own product)
 Tags: rec tech, ai agents, ai governance, ai bias, deepfake candidates, candidate fraud, reference checks, talent market data
 File: `transcripts/Brainfood/2026-10-28-brainfood-live-on-air-ep416-the-next-generation-of-background-screening.md`
 
-### 2026-10-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=GgQJ1ZwITfA)
+### 2026-10-23 — [Brainfood Live On Air   Ep414   New Series  How AI is Changing My Job  as A Software Engineer](https://www.youtube.com/watch?v=GgQJ1ZwITfA)
 Hung Lee hosts three practising engineers on how AI changed software engineering work: specify design choices or the agent flips a coin, judgement beats syntax, and junior hiring is the open problem.
 Company: Brainfood (panel: Andrew Lawson of Monzo, Josh, fractional CTO, Simon Hammond; host Hung Lee)
 Tags: engineering hiring, ai coding tools, human-ai collaboration, early career talent, ai upskilling, talent market data, skills-based hiring
 File: `transcripts/Brainfood/2026-10-23-brainfood-live-on-air-ep414-new-series-how-ai-is-changing-my-job-as-a-software-e.md`
 
-### 2026-10-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IMYZm_tSsi8)
+### 2026-10-16 — [Brainfood Live On Air   Ep413   Sourcing  Dead or Alive  Reviewing SOSU 2026](https://www.youtube.com/watch?v=IMYZm_tSsi8)
 Hung Lee and a panel of SOSU 2026 attendees debate whether sourcing survives AI, with Metaview's Fillmore autonomous sourcer demoed by a sponsor employee and the panel concluding that manual searching is automated while talent intelligence, relationships and building skills remain.
 Company: Brainfood
 Tags: sourcing, ai sourcing, ai agents, talent intelligence, recruiting operations, candidate fraud, recruiter career growth, talent pools, outbound sourcing, ai upskilling
 File: `transcripts/Brainfood/2026-10-16-brainfood-live-on-air-ep413-sourcing-dead-or-alive-reviewing-sosu-2026.md`
 
-### 2026-10-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=5tfCzDX2IGY)
+### 2026-10-09 — [Brainfood Live On Air  - Ep412 -  How to Assess for Human Judgement](https://www.youtube.com/watch?v=5tfCzDX2IGY)
 Hung Lee hosts a panel on whether human judgement can be assessed in hiring: it is domain specific, built through reps, hard to read from CVs, and best seen in live work, with a "no-brainer to AI, needs a brain to a human" rule.
 Company: Brainfood
 Tags: human-ai collaboration, skills-based hiring, work trials, interview design, ai screening, ai bias, early career talent, candidate calibration, recruiter career growth, ai strategy
 File: `transcripts/Brainfood/2026-10-09-brainfood-live-on-air-ep412-how-to-assess-for-human-judgement.md`
 
-### 2026-10-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WanPCZUvq3w)
+### 2026-10-02 — [Brainfood Live On Air   Ep411  - Employer Branding in the Era of AI - Who Owns the Story?](https://www.youtube.com/watch?v=WanPCZUvq3w)
 Panel on vibe coded career sites and employer brand control, with LLM visibility tests (A to E bias, Reddit and third party content) and a Jovio demo; Jovio is a sponsor and three panellists are Jovio staff or advisers.
 Company: Jovio, Boston Consulting Group, People Brand Collective
 Tags: employer branding, employer storytelling, evp, recruitment marketing, ai governance, building ai tools, job advertising, rec tech, candidate experience, talent market data
 File: `transcripts/Brainfood/2026-10-02-brainfood-live-on-air-ep411-employer-branding-in-the-era-of-ai-who-owns-the-stor.md`
 
-### 2026-09-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xNQfNsOP0UI)
+### 2026-09-18 — [Brainfood Live On Air   Ep409   Vibe Coding your TA Tech Stack   How Viable Is It Really?](https://www.youtube.com/watch?v=xNQfNsOP0UI)
 Panel on recruiters vibe coding their own TA tools: build micro apps for single problems, set guard rails by blast radius (self, team, candidate), watch maintenance cost; several panellists are vendors (Scalus, Lovable, Crowdcast).
 Company: Scalus, Lovable, Crowdcast, Monzo, Worktech
 Tags: building ai tools, rec tech, ai governance, recruiter workflow, recruiter productivity, context engineering, ai agents, recruiting operations, talent intelligence, human-ai collaboration
 File: `transcripts/Brainfood/2026-09-18-brainfood-live-on-air-ep409-vibe-coding-your-ta-tech-stack-how-viable-is-it-real.md`
 
-### 2026-09-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=t4YvH-6Xc-g)
+### 2026-09-17 — [Brainfood Live On Air   Ep408    Assessing the 'Skillful Use of AI'](https://www.youtube.com/watch?v=t4YvH-6Xc-g)
 David House (G2I, vendor) on assessing engineers' skilful use of AI: test delegation, prompting and verification, keep take-homes but follow with a detail interview, and keep the final hiring call human.
 Company: G2I
 Tags: ai coding tools, interview design, take-home assessments, structured interviewing, skills-based hiring, ai upskilling, human-ai collaboration, candidate calibration, engineering hiring
 File: `transcripts/Brainfood/2026-09-17-brainfood-live-on-air-ep408-assessing-the-skillful-use-of-ai.md`
 
-### 2026-09-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=OxDOBMsw2mk)
+### 2026-09-15 — [Brainfood Live On Air   Ep410   Future of Hiring with CEO Matt Wilson, CEO of Jack & Jill](https://www.youtube.com/watch?v=OxDOBMsw2mk)
 Jack & Jill CEO Matt Wilson on paired candidate and employer AI agents, announced on the day of a ~$40m Series A, with Jack now working for close to 400,000 jobseekers
 Company: Jack & Jill
 Tags: ai agents, ai sourcing, candidate ai tools, recruitment marketing, human-ai collaboration, ai strategy
 File: `transcripts/Brainfood/2026-09-15-brainfood-live-on-air-ep410-future-of-hiring-with-ceo-matt-wilson-ceo-of-jack-ji.md`
 
-### 2026-09-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zcrWeBz8Vgs)
+### 2026-09-11 — [Brainfiood Live On Air   Ep407   Disconnected AI vs Multi Agent Ecosystems](https://www.youtube.com/watch?v=zcrWeBz8Vgs)
 Panel on disconnected AI point tools versus a single orchestrating multi-agent platform, with Jovio pitching 20% admin / 80% high-value work and Morning Star describing its in-house AI academy and dedicated AI adoption role
 Company: Jovio
 Tags: ai agents, rec tech, human-ai collaboration, ai strategy, recruiting operations, claude code
 File: `transcripts/Brainfood/2026-09-11-brainfiood-live-on-air-ep407-disconnected-ai-vs-multi-agent-ecosystems.md`
 
-### 2026-09-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ke83NeQDN1I)
+### 2026-09-04 — [Brainfood Live On Air - Ep405  - What the EU AI Act Means for Recruiters](https://www.youtube.com/watch?v=ke83NeQDN1I)
 Panel with a Fieldfisher tech lawyer and Warden AI's head of responsible AI unpacks the EU AI Act's real 2027 deadline, transparency rules already live, and how internal vibe-coded tools can accidentally become high-risk systems
 Company: Brainfood
 Tags: ai governance, ai bias, candidate fraud, rec tech, talent market data, ai screening, recruiting operations, ta leadership
@@ -499,13 +499,13 @@ Company: Textio
 Tags: talent density, recruiting operations, hiring manager alignment, quality of hire, candidate calibration, recruiter productivity, retention, ai interview notes
 File: `transcripts/Brainfood/2026-07-31-brainfood-live-on-air-ep399-essential-guide-for-increasing-talent-density.md`
 
-### 2026-07-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xnpvclFgb7U)
+### 2026-07-24 — [Brainfood Live On Air   Ep397   Calculating Employee Lifetime Value](https://www.youtube.com/watch?v=xnpvclFgb7U)
 ELTV demystified: treating employees as lifetime capital investments measured through performance trajectory, retention value, and knowledge transfer rather than just cost-per-hire metrics.
 Company: Brainfood
 Tags: retention, quality of hire, talent density, recruiting metrics, ai strategy, human-ai collaboration, internal mobility, talent intelligence
 File: `transcripts/Brainfood/2026-07-24-brainfood-live-on-air-ep397-calculating-employee-lifetime-value.md`
 
-### 2026-07-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i_0cxyudPys)
+### 2026-07-17 — [Brainfood Live On Air   Ep395   The Death of the Junior Recruiter ?](https://www.youtube.com/watch?v=i_0cxyudPys)
 Companies have stopped hiring junior recruiters, forcing the industry to rethink entry points and requiring future talent acquisition leaders to bring diverse skills from other domains.
 Company: Brainfood
 Tags: ta leadership, recruiter career growth, recruiter training, ai sourcing, recruiting operations, recruiting enablement, early career talent, human-ai collaboration, talent density
@@ -523,7 +523,7 @@ Company: Brainfood
 Tags: ta leadership, employer branding, evp, internal mobility, ai strategy, recruiting operations, stakeholder management, talent market data
 File: `transcripts/Brainfood/2026-07-08-brainfood-live-on-air-ep392-the-recfest-2026-recap.md`
 
-### 2026-07-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=P04iGCvvn8c)
+### 2026-07-03 — [Brainfood Live On Air   Ep391   Evolution of the Talent CRM's](https://www.youtube.com/watch?v=P04iGCvvn8c)
 Panel on how autonomous AI agents are reshaping talent CRMs, turning passive candidate databases into self-orchestrating systems that nurture, match and engage talent at scale.
 Company: Brainfood
 Tags: ai agents, rec tech, talent pools, talent intelligence, ai sourcing, recruiter workflow
@@ -535,7 +535,7 @@ Company: Brainfood
 Tags: recruiting operations, ta leadership, recruiting enablement, ai bias, ai strategy, headcount planning, retention, recruiter career growth
 File: `transcripts/Brainfood/2026-06-27-brainfood-live-on-air-ep389-hr-vs-people-ops-semantic-or-substantive-difference.md`
 
-### 2026-06-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=f4spakWP3z0)
+### 2026-06-19 — [Brainfood Live On Air   Ep390   How AI Enabled Recruiters Spend Their Time](https://www.youtube.com/watch?v=f4spakWP3z0)
 A cross-section of agency and in-house recruiters discuss how AI is redistributing recruiter time, the shift to building your own tools, and the looming training gap for junior recruiters whose reps are now automated.
 Company: Brainfood
 Tags: recruiter workflow, ai sourcing, recruiter productivity, building ai tools, ai agents, recruiter training, staffing and agencies, ai upskilling
@@ -583,17 +583,17 @@ Company: Brainfood
 Tags: structured interviewing, interview design, ai interviewing, ai bias, ai strategy, interviewer training, candidate calibration, ta leadership
 File: `transcripts/Brainfood/2026-05-08-brainfood-live-on-air-ep379-ai-recommendations-vs-human-judgement-pt2.md`
 
+### 2026-05-08 — [Brainfood Live On Air   Ep378   How to Hire in China in 2026](https://www.youtube.com/watch?v=1lcOhEqGbx0)
+Local experts explain how recruiting works in mainland China in 2026, covering WeChat, Boss Zhipin, Maimai and RedNote, employer branding via employee content, AI-native recruitment platforms and graduate-hiring shifts.
+Company: Brainfood
+Tags: regional hiring, global hiring, recruitment marketing, employer branding, ai screening, ai sourcing, talent market data, early career talent
+File: `transcripts/Brainfood/2026-05-08-brainfood-live-on-air-ep378-how-to-hire-in-china-in-2026.md`
+
 ### 2026-05-08 — [Brainfood Live On Air   Ep377   Social Media Job Advertising in 2026](https://www.youtube.com/watch?v=RcOgcS7O2pk)
 Joveo and an IO-psychologist guest break down how to advertise jobs on social platforms in 2026, covering targeting, video-first creative, apply-flow friction and how AI-assisted apply tools reshape volume.
 Company: Joveo
 Tags: job advertising, recruitment marketing, high-volume hiring, employer branding, candidate ai tools, talent market data, candidate experience, ai screening
 File: `transcripts/Brainfood/2026-05-08-brainfood-live-on-air-ep377-social-media-job-advertising-in-2026.md`
-
-### 2026-05-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1lcOhEqGbx0)
-Local experts explain how recruiting works in mainland China in 2026, covering WeChat, Boss Zhipin, Maimai and RedNote, employer branding via employee content, AI-native recruitment platforms and graduate-hiring shifts.
-Company: Brainfood
-Tags: regional hiring, global hiring, recruitment marketing, employer branding, ai screening, ai sourcing, talent market data, early career talent
-File: `transcripts/Brainfood/2026-05-08-brainfood-live-on-air-ep378-how-to-hire-in-china-in-2026.md`
 
 ### 2026-04-25 — [Brainfood Live on Air   Ep376   We're Going to do an OpenClaw Install](https://www.youtube.com/watch?v=gQIfWTN6fm8)
 A Juicebox sourcing demo followed by a panel walkthrough of installing and running the open-source autonomous agent OpenClaw for recruiting, weighing its capabilities against serious compliance and data-security risks.
@@ -631,13 +631,13 @@ Company: Joveo
 Tags: ai interviewing, candidate experience, ai bias, dei, neuroinclusive hiring, structured interviewing, high-volume hiring, rec tech
 File: `transcripts/Brainfood/2026-04-10-brainfood-live-on-air-ep372-do-candidates-really-prefer-ai-interviewers.md`
 
-### 2026-04-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qQXZAiS7NSk)
+### 2026-04-02 — [Brainfood Live On Air   Ep371   How AI is Reshaping Sourcing in 2026](https://www.youtube.com/watch?v=qQXZAiS7NSk)
 Pin CEO Stephen Liu on how AI is reshaping sourcing in 2026, rebuilding the search engine with AI "shadow resumes" to surface the top fits instantly, shifting recruiter time from volume outreach to high-touch "sports agent" engagement.
 Company: Pin
 Tags: ai sourcing, outbound sourcing, sourcing, ai agents, rec tech, recruiter workflow, candidate communication, talent mapping
 File: `transcripts/Brainfood/2026-04-02-brainfood-live-on-air-ep371-how-ai-is-reshaping-sourcing-in-2026.md`
 
-### 2026-03-31 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PiG4RMntMhI)
+### 2026-03-31 — [Brainfood Live On Air   Ep370   AI Sourcing Agents & AI Job Search Agents - Archer Live Demo](https://www.youtube.com/watch?v=PiG4RMntMhI)
 Live demo and metrics from hackajob CEO Mark Chaffey on Archer, a 24/7 multi-domain AI sourcing agent that calibrates roles, reaches out, qualifies and invites candidates to apply while blocking fraudulent applicants.
 Company: hackajob
 Tags: ai sourcing, ai agents, outbound sourcing, candidate fraud, rec tech, candidate ai tools, high-volume hiring, recruiter workflow
@@ -649,7 +649,7 @@ Company: Brainfood
 Tags: recruiter workflow, recruiter productivity, building ai tools, ai sourcing, ai upskilling, ai agents, talent intelligence, prompt engineering
 File: `transcripts/Brainfood/2026-03-27-brainfood-live-on-air-ep369-optimising-your-recruiter-workflow-with-ai-real-exam.md`
 
-### 2026-03-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=4vgWsIt_iHA)
+### 2026-03-20 — [Brainfood Live On Air   Ep368   LinkedIn Content Intelligence Report Q1 2026](https://www.youtube.com/watch?v=4vgWsIt_iHA)
 ViralBrain's analysis of the LinkedIn algorithm, how profile-as-classifier, hooks, post formats and consistency drive reach, plus a panel of personal-brand builders on founder marketing for recruiters.
 Company: ViralBrain
 Tags: recruitment marketing, employer branding, recruiter career growth, employer storytelling, ai bias, building ai tools, talent intelligence, ai upskilling
@@ -1353,43 +1353,43 @@ File: `transcripts/Brainfood/2024-01-05-brainfood-live-on-air-ep239-forecasting-
 
 ## Building the Talent Machine (53 episodes)
 
-### 2026-12-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=G6YU5GGFiM0)
+### 2026-12-08 — [Brandon Jeffs Matt Texeira Building the Talent Machine](https://www.youtube.com/watch?v=G6YU5GGFiM0)
 Komodo Health's TA leader argues not every recruiter needs to be an AI builder: name the career tracks (talent engineering, delivery, operations) and say which one the business needs now, why an internal app got low adherence, the efficiency tax and liability of vibe coded tools versus buying, surveying every candidate who reaches panel stage (candidate NPS 82% against a 70% target), and a 60 day new hire impact check instead of quality of hire.
 Company: Komodo Health (Matt Texeira, Senior Director of Global Talent Acquisition)
 Tags: ta leadership, building ai tools, recruiter career growth, candidate experience, recruiting metrics, hiring manager alignment, rec tech, ai governance, recruiting operations
 File: `transcripts/Building the Talent Machine/2026-12-08-brandon-jeffs-matt-texeira-building-the-talent-machine.md`
 
-### 2026-10-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xY2OLbPRskw)
+### 2026-10-29 — [Episode 047: Talent Engineering Hard Truths w/ Brandon Jeffs & Dan McCarthy](https://www.youtube.com/watch?v=xY2OLbPRskw)
 Zapier talent engineer Dan McCarthy on what the role is: the key skill is knowing what not to build, mostly buy enterprise software, check stakeholders and maintenance first, and spend saved time on candidates.
 Company: Zapier (Dan McCarthy, Senior Talent Engineer; host Brandon Jeffs)
 Tags: recruiting operations, building ai tools, rec tech, recruiter career growth, ai upskilling, ta leadership, recruiter productivity, human-ai collaboration
 File: `transcripts/Building the Talent Machine/2026-10-29-episode-047-talent-engineering-hard-truths-w-brandon-jeffs-dan-mccarthy.md`
 
-### 2026-09-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=R4uBXvhE9LE)
+### 2026-09-01 — [Episoe 046: The AI Reckoning in HR Tech w/ George LaRocque & Brandon Jeffs](https://www.youtube.com/watch?v=R4uBXvhE9LE)
 Most AI recruiting tool pricing is currently subsidised by frontier AI labs token costs, so weigh build versus buy on scale, compliance exposure and vendor liability buffer rather than demo appeal.
 Company: WorkTech
 Tags: rec tech, ai governance, building ai tools, ai strategy, recruiting metrics, ai bias, talent market data, ta leadership
 File: `transcripts/Building the Talent Machine/2026-09-01-episoe-046-the-ai-reckoning-in-hr-tech-w-george-larocque-brandon-jeffs.md`
 
-### 2026-08-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=FMbZ_6WSfX8)
+### 2026-08-28 — [Episode 045: What Makes a Great Hire w/ Colby Kennedy Nesbitt & Brandon Jeffs](https://www.youtube.com/watch?v=FMbZ_6WSfX8)
 Quality of hire and top 1% claims lack universal definitions and any counterfactual data, so use the typical versus maximum performance distinction and references or work samples to get closer to real signal.
 Company: Netflix
 Tags: recruiting metrics, quality of hire, ta leadership, talent market data, retention, employer branding, human-ai collaboration, ai strategy
 File: `transcripts/Building the Talent Machine/2026-08-28-episode-045-what-makes-a-great-hire-w-colby-kennedy-nesbitt-brandon-jeffs.md`
 
-### 2026-08-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=tqpdgg3YYcU)
+### 2026-08-27 — [Episode 044: Talent Engineering w/ Bryan Lee & Brandon Jeffs](https://www.youtube.com/watch?v=tqpdgg3YYcU)
 Judge any AI sourcing build or buy decision by whether it produces more actual hires rather than pipeline size, and target one specific repetitive task instead of trying to automate the whole recruiting workflow.
 Company: Subgraph
 Tags: building ai tools, ai sourcing, rec tech, sourcing, talent mapping, recruiter workflow, startup hiring, staffing and agencies
 File: `transcripts/Building the Talent Machine/2026-08-27-episode-044-talent-engineering-w-bryan-lee-brandon-jeffs.md`
 
-### 2026-08-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1GGjvodq1cs)
+### 2026-08-26 — [Episode 043: Recruiter Enablement w/ Molly Sly & Brandon Jeffs](https://www.youtube.com/watch?v=1GGjvodq1cs)
 Have your enablement or ops team use a new AI sourcing tool themselves for a month before rolling it to recruiters, then coach adoption with monthly try-this-prompt updates instead of one big launch.
 Company: Sage
 Tags: recruiting enablement, recruiter productivity, ai sourcing, recruiting operations, recruiter workflow, recruiting metrics, quality of hire, rec tech
 File: `transcripts/Building the Talent Machine/2026-08-26-episode-043-recruiter-enablement-w-molly-sly-brandon-jeffs.md`
 
-### 2026-08-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=HDVkkYyuuyU)
+### 2026-08-25 — [Episode 042: The Craft of Great Recruiting w/ Cameron Murray & Brandon Jeffs](https://www.youtube.com/watch?v=HDVkkYyuuyU)
 Great startup recruiting is judgment: understand the real business problem, challenge the prescribed solution, and treat candidates like clients.
 Company: Venture Talent
 Tags: startup hiring, early-stage hiring, recruiter productivity, candidate experience, sourcing, gtm hiring, employer storytelling
@@ -1401,7 +1401,7 @@ Company: Moderna
 Tags: recruiting operations, human-ai collaboration, recruiter workflow, recruiting enablement, ai strategy, recruiting metrics, recruiter training, ai upskilling
 File: `transcripts/Building the Talent Machine/2026-07-22-episode-041-the-missing-skill-of-recruiting-with-ai-wrebecca-fagan-brandon-jeffs.md`
 
-### 2026-07-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-7K9XUCXdwk)
+### 2026-07-20 — [How GEO shapes Recruitment Marketing | 12 Part Series w/ Maria Christopoulos Katris, CEO, Built In](https://www.youtube.com/watch?v=-7K9XUCXdwk)
 Companies must optimize their content for LLM-based candidate discovery or risk losing visibility to uncontrollable external sources like Glassdoor and Reddit.
 Company: Built In
 Tags: job advertising, recruitment marketing, ai market research, employer branding, rec tech, talent market data, ai sourcing
@@ -1425,7 +1425,7 @@ Company: Madison Butler
 Tags: retention, onboarding, ta leadership, recruiter career growth, dei, talent mapping, employer branding, recruitment marketing, quality of hire
 File: `transcripts/Building the Talent Machine/2026-06-10-episode-038-combating-burnout-w-madison-butler.md`
 
-### 2026-03-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RkseuklSGW0)
+### 2026-03-28 — [Episode 037: The Future of Sourcing w/ Brian Fink](https://www.youtube.com/watch?v=RkseuklSGW0)
 Rework Group's Brian Fink argues recruiting is sales, sourcing is evolving not dying, why talent engineering will hit a token-cost wall, and creative analog sourcing tactics.
 Company: Brian Fink (Rework Group)
 Tags: sourcing, outbound sourcing, ai sourcing, recruiting operations, candidate fraud, talent density, recruitment marketing, recruiter workflow, engineering hiring
@@ -1437,7 +1437,7 @@ Company: Steve Levy
 Tags: sourcing, outbound sourcing, ai sourcing, talent density, rec tech, in-person sourcing, dei, recruiter training, talent market data
 File: `transcripts/Building the Talent Machine/2026-03-26-episode-036-ai-sourcing-talent-engineering-w-steve-levy.md`
 
-### 2026-03-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WTwoxe1HFxU)
+### 2026-03-25 — [Episode 035: The Real Work of a Founding Recruiter w/ Elena Stefanopol](https://www.youtube.com/watch?v=WTwoxe1HFxU)
 Talent leader Elena Stefanopol on the founding-recruiter role, the recruiter and hiring-manager partnership, team-design intake, SLAs, and why quality of hire belongs to the hiring manager.
 Company: Elena Stefanopol (Rundoo)
 Tags: startup hiring, early-stage hiring, hiring manager alignment, quality of hire, recruiting metrics, interview design, talent density, recruiting operations, ta leadership
@@ -1455,47 +1455,47 @@ Company: Tyler Knell (HireScribe)
 Tags: ai interview notes, building ai tools, recruiting operations, startup hiring, engineering hiring, scorecards, ai bias, talent market data, hiring manager alignment
 File: `transcripts/Building the Talent Machine/2026-03-14-episode-033-talent-engineering-the-future-of-recruiting-w-tyler-knell.md`
 
-### 2026-02-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mXpgEs3r2F4)
-Cleared defense recruiter Stephanie Holman demystifies security-clearance hiring, ATS knockout questions, scheduling SCIF-bound engineers, and bringing humanity to high-volume rejections.
-Company: Stephanie Holman (Defense Unicorns)
-Tags: regional hiring, engineering hiring, high-volume hiring, candidate experience, rejections, employer branding, candidate fraud, ai screening, candidate communication
-File: `transcripts/Building the Talent Machine/2026-02-28-episode-031-the-hidden-side-of-cleared-hiring-w-stephanie-holman.md`
-
-### 2026-02-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=OrSO_1DZdkI)
+### 2026-02-28 — [Episode 032: Is Recruiting Sales? w/ Maggie Bedrosian](https://www.youtube.com/watch?v=OrSO_1DZdkI)
 Bedrock Talent founder Maggie Bedrosian on building talent functions in a venture studio, competency-based structured interviewing, measured hiring, and her reverse-sell philosophy.
 Company: Maggie Bedrosian (Bedrock Talent)
 Tags: startup hiring, early-stage hiring, structured interviewing, take-home assessments, talent density, employer branding, recruiting metrics, fractional recruiting, engineering hiring
 File: `transcripts/Building the Talent Machine/2026-02-28-episode-032-is-recruiting-sales-w-maggie-bedrosian.md`
 
-### 2026-02-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=CU6qJJJTeCg)
-Fractional ta leadership Brooke Wheeler on rapidly diagnosing broken hiring systems, eliminating agency spend without burning bridges, injecting smart friction into the funnel, clarity in job ads, and grassroots employer-brand rebuilding.
-Company: Brooke Wheeler
-Tags: fractional recruiting, recruiting operations, staffing and agencies, employer branding, high-volume hiring, candidate experience, skills-based hiring, hiring manager alignment
-File: `transcripts/Building the Talent Machine/2026-02-27-episode-029-recops-the-new-advantage-w-brooke-wheeler.md`
+### 2026-02-28 — [Episode 031: The Hidden Side of Cleared Hiring w/ Stephanie Holman](https://www.youtube.com/watch?v=mXpgEs3r2F4)
+Cleared defense recruiter Stephanie Holman demystifies security-clearance hiring, ATS knockout questions, scheduling SCIF-bound engineers, and bringing humanity to high-volume rejections.
+Company: Stephanie Holman (Defense Unicorns)
+Tags: regional hiring, engineering hiring, high-volume hiring, candidate experience, rejections, employer branding, candidate fraud, ai screening, candidate communication
+File: `transcripts/Building the Talent Machine/2026-02-28-episode-031-the-hidden-side-of-cleared-hiring-w-stephanie-holman.md`
 
-### 2026-02-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=9pDclZvBCdE)
+### 2026-02-27 — [Episode 030: Recruiting Like it Counts w/ Daniella Bodansky](https://www.youtube.com/watch?v=9pDclZvBCdE)
 Startup recruiting operator Daniella Bodansky on raising the bar during hyper-growth, building scalable recruiting infrastructure, and balancing data with judgment in quality-of-hire decisions.
 Company: Daniella Bodansky (Dandy)
 Tags: startup hiring, high-volume hiring, scorecards, structured interviewing, quality of hire, recruiting operations, hiring manager alignment, values interviews, retention
 File: `transcripts/Building the Talent Machine/2026-02-27-episode-030-recruiting-like-it-counts-w-daniella-bodansky.md`
 
-### 2026-02-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qeM_KwyAaQU)
+### 2026-02-27 — [Episode 029: RecOps: The New Advantage w/ Brooke Wheeler](https://www.youtube.com/watch?v=CU6qJJJTeCg)
+Fractional ta leadership Brooke Wheeler on rapidly diagnosing broken hiring systems, eliminating agency spend without burning bridges, injecting smart friction into the funnel, clarity in job ads, and grassroots employer-brand rebuilding.
+Company: Brooke Wheeler
+Tags: fractional recruiting, recruiting operations, staffing and agencies, employer branding, high-volume hiring, candidate experience, skills-based hiring, hiring manager alignment
+File: `transcripts/Building the Talent Machine/2026-02-27-episode-029-recops-the-new-advantage-w-brooke-wheeler.md`
+
+### 2026-02-23 — [Episode 028: Sourcing: Curiosity as a Skill w/ Martel Howard](https://www.youtube.com/watch?v=qeM_KwyAaQU)
 Coalfire's Martel Howard frames sourcing as reading the gray subtext of profiles, building candidate personas for institutional memory, Boolean as the foundation beneath AI tools, and sourcing evolving into a strategic talent-intelligence advisory role.
 Company: Martel Howard
 Tags: sourcing, outbound sourcing, talent intelligence, talent mapping, ai sourcing, recruiter workflow, talent pools, recruiting metrics
 File: `transcripts/Building the Talent Machine/2026-02-23-episode-028-sourcing-curiosity-as-a-skill-w-martel-howard.md`
+
+### 2026-02-11 — [Episode 027: Sourcing: Man vs. Machine w/ Chris Carver](https://www.youtube.com/watch?v=A1Jx6rhmTMQ)
+Senior sourcer Chris Carver defends Boolean and X-ray search, explains A/B testing sourcing tools, radically transparent outreach for high response rates, sourcing metrics, and where AI helps versus where human judgment wins.
+Company: Chris Carver
+Tags: sourcing, outbound sourcing, ai sourcing, recruiter workflow, talent intelligence, recruiting metrics, custom gpts, recruiter career growth
+File: `transcripts/Building the Talent Machine/2026-02-11-episode-027-sourcing-man-vs-machine-w-chris-carver.md`
 
 ### 2026-02-11 — [Episode 026: RecOps Owns the Experience w/ Michael Goldberg](https://www.youtube.com/watch?v=vUToIF5tH2s)
 US Renal Care's Michael Goldberg frames retention as a recruiting design problem, detailing red-carpet onboarding, day-45 and first-paycheck check-ins, explaining the why to stakeholders, and building dashboards with AI tools like Lovable.
 Company: US Renal Care
 Tags: recruiting operations, retention, onboarding, high-volume hiring, stakeholder management, building ai tools, recruiting metrics, candidate experience
 File: `transcripts/Building the Talent Machine/2026-02-11-episode-026-recops-owns-the-experience-w-michael-goldberg.md`
-
-### 2026-02-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=A1Jx6rhmTMQ)
-Senior sourcer Chris Carver defends Boolean and X-ray search, explains A/B testing sourcing tools, radically transparent outreach for high response rates, sourcing metrics, and where AI helps versus where human judgment wins.
-Company: Chris Carver
-Tags: sourcing, outbound sourcing, ai sourcing, recruiter workflow, talent intelligence, recruiting metrics, custom gpts, recruiter career growth
-File: `transcripts/Building the Talent Machine/2026-02-11-episode-027-sourcing-man-vs-machine-w-chris-carver.md`
 
 ### 2026-01-28 — [Episode 025: The Art & Science of Hiring w/ Erin Wilson](https://www.youtube.com/watch?v=du9XOsdImmY)
 Rox's Erin Wilson argues AI compresses headcount rather than replacing recruiters, that understanding the business separates recruiting from sourcing, and pitches video outreach and peer-to-peer recruiter collaboration over AI hype.
@@ -1515,13 +1515,13 @@ Company: Visier
 Tags: ai strategy, talent intelligence, recruiting metrics, ai bias, quality of hire, rec tech, recruiting operations
 File: `transcripts/Building the Talent Machine/2025-12-18-why-ai-keeps-failing-recruiters-w-ike-bennion-vp-product-management-at-visier.md`
 
-### 2025-12-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=OvL-8OLoZsA)
+### 2025-12-18 — [Episode 017: Doing the Real Work in Recruiting w/ Cailean Bailey](https://www.youtube.com/watch?v=OvL-8OLoZsA)
 Founding recruiter Cailean Bailey on staying hands-on in early-stage hiring, assessing character and behavior over pedigree, reducing candidate anxiety with creative questions, and his Overflow Talent recruiter-endorsed marketplace.
 Company: Cailean Bailey
 Tags: startup hiring, early-stage hiring, candidate calibration, candidate experience, recruiter training, quality of hire, offer closing, hiring manager alignment
 File: `transcripts/Building the Talent Machine/2025-12-18-episode-017-doing-the-real-work-in-recruiting-w-cailean-bailey.md`
 
-### 2025-12-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=lBWyxbxtqMw)
+### 2025-12-16 — [Episode 016: The Human Advantage in Recruiting w/ Heather Colvin](https://www.youtube.com/watch?v=lBWyxbxtqMw)
 Heather Colvin on the human advantage in recruiting: building community and LinkedIn presence, in-person connection, showing up imperfectly, and mindset over metrics.
 Company: Heather Colvin (Smart Data)
 Tags: recruitment marketing, recruiter career growth, employer storytelling, in-person sourcing, sourcing, ta leadership, candidate communication, staffing and agencies
@@ -1605,7 +1605,7 @@ Company: Andrew Gadomski
 Tags: candidate fraud, recruiting metrics, talent intelligence, high-volume hiring, ai screening, skills-based hiring, recruiting operations, hiring manager alignment, talent market data
 File: `transcripts/Building the Talent Machine/2025-10-03-episode-006-is-one-click-apply-ruining-recruiting-w-andrew-gadomski.md`
 
-### 2025-10-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=jes9atw2B-4)
+### 2025-10-03 — [Episode 005: Are Recruiters Expendable w/ Mike Peditto](https://www.youtube.com/watch?v=jes9atw2B-4)
 Mike Peditto on building TA from scratch, recruiter upskilling, values interviews, and growing a creator brand while staying a practitioner.
 Company: Mike Peditto
 Tags: ta leadership, values interviews, work trials, recruiter training, recruitment marketing, ai strategy, recruiter career growth, interview design, recruiting enablement
@@ -1641,6 +1641,12 @@ Company: Gem
 Tags: rec tech, ai strategy, recruiting operations, ai bias, recruiter workflow, stakeholder management, talent intelligence
 File: `transcripts/Building the Talent Machine/2025-08-18-unleash-conference-coverage-gem-ai-native-ats-part-i.md`
 
+### 2025-08-18 — [Transform Conference Coverage: AI Interviewer (Talent Llama)](https://www.youtube.com/watch?v=J35_aNsZaaQ)
+Recruiters at Transform weigh in on AI interviewing while a Talent Llama founder addresses bias audits, compliance, and how to vet AI vendors.
+Company: Talent Llama
+Tags: ai interviewing, ai bias, candidate experience, rec tech, executive search, structured interviewing, ai strategy
+File: `transcripts/Building the Talent Machine/2025-08-18-transform-conference-coverage-ai-interviewer-talent-llama.md`
+
 ### 2025-08-18 — [RecFest USA 2024: Tim Sackett](https://www.youtube.com/watch?v=KtX0BeZLdYM)
 Quick man-on-the-street interviews from RecFest USA capturing why the outdoor recruiting conference fosters down-to-earth networking and learning.
 Company: Tim Sackett
@@ -1659,12 +1665,6 @@ Company: Gem
 Tags: rec tech, ai sourcing, recruiting operations, candidate experience, talent pools, recruiter workflow, talent intelligence, outbound sourcing
 File: `transcripts/Building the Talent Machine/2025-08-18-conference-coverage-gem-ai-native-ats-part-iii.md`
 
-### 2025-08-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=J35_aNsZaaQ)
-Recruiters at Transform weigh in on AI interviewing while a Talent Llama founder addresses bias audits, compliance, and how to vet AI vendors.
-Company: Talent Llama
-Tags: ai interviewing, ai bias, candidate experience, rec tech, executive search, structured interviewing, ai strategy
-File: `transcripts/Building the Talent Machine/2025-08-18-transform-conference-coverage-ai-interviewer-talent-llama.md`
-
 ### 2025-08-08 — [Pilot: Building the Talent Machine w/ Eric Friedman](https://www.youtube.com/watch?v=QZVqK0_dVcg)
 Brandon Jeffs and co-founder Eric Friedman launch the podcast, sharing its origin story and vision for telling behind-the-scenes talent and hiring stories.
 Company: Eric Friedman
@@ -1673,85 +1673,85 @@ File: `transcripts/Building the Talent Machine/2025-08-08-pilot-building-the-tal
 
 ## House of Visionaries (14 episodes)
 
-### 2026-11-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BcAHLDVFRjQ)
+### 2026-11-25 — [House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt](https://www.youtube.com/watch?v=BcAHLDVFRjQ)
 Bond Global's Ryan O'Hara runs the same six 2030 predictions past Lucy Szypula and Matt Doucette: neither thinks AI will out-decide recruiters, Doucette's test of asking how many of a vendor's product managers ever recruited, AI CVs so perfectly matched that recruiters decline them and fall back on networks, everyone a builder versus a separate ops team orchestrating agents, reinvesting saved time in quality of hire, and recruiters building a recruiter brain in Claude.
 Company: hyperexponential (Lucy Szypula) and Matt Doucette, talent consultant; host Ryan O'Hara of Bond Global
 Tags: ai agents, building ai tools, ai upskilling, human-ai collaboration, candidate ai tools, ta leadership, recruiter career growth, capacity planning, rec tech, quality of hire
 File: `transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md`
 
-### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IZ5sZ7P1Lpw)
+### 2026-11-24 — [House of Visionaries UK | Board of Visionaries Podcast | 2030 Talent Acquisition Predictions](https://www.youtube.com/watch?v=IZ5sZ7P1Lpw)
 Bond Global's Ryan O'Hara puts six 2030 predictions to three UK people leaders with thumbs up or down paddles: all three vote that TA teams halve but argue for redeploying recruiters, OakNorth built its own performance tool for 700 plus people using two technical HR hires, why a regulator makes the hiring decision stay human, a recruiter role split between closers and agent orchestrators, tailored candidate prep as the next build, and under 1% of candidates opting out of interview recording.
 Company: Primer, Deliveroo, OakNorth (Caitriona Staunton, Jamie Edwards, Alan Cairns; host Ryan O'Hara of Bond Global)
 Tags: ai agents, building ai tools, human-ai collaboration, ai interview notes, ta leadership, recruiter career growth, capacity planning, rec tech, candidate experience
 File: `transcripts/House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md`
 
-### 2026-07-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3ZePqojFQhg)
+### 2026-07-30 — [House of Visionaries | "I saved $1M in 6 months. That's how I got a seat at the table."](https://www.youtube.com/watch?v=3ZePqojFQhg)
 Outlook Therapeutics' Danielle Greene on winning a seat at the table with money saved: tracking agency fees avoided as a contract coordinator until the total reached a million dollars in six months, filling six critical roles herself in 45 days at a 22 person biotech, a front of house and back of house TA model with contract recruiters behind one business partner, and writing a 90 day plan during the interview process.
 Company: Outlook Therapeutics (Danielle Greene, VP Head of People)
 Tags: ta leadership, stakeholder management, recruiting metrics, hiring manager alignment, recruiter career growth, staffing and agencies, startup hiring, recruiting operations
 File: `transcripts/House of Visionaries/2026-07-30-house-of-visionaries-i-saved-1m-in-6-months-thats-how-i-got-a-seat-at-the-table.md`
 
-### 2026-06-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RJX7-Ivccwg)
+### 2026-06-17 — [House of Visionaries | What does it take to build world-class robotic teams?](https://www.youtube.com/watch?v=RJX7-Ivccwg)
 Three Boston robotics leaders on running technical teams: a weekly all-team update document and a 'just say it' principle, Locus's six-month MBO review plus a values-based annual review, 100 day feedback periods, renaming 'AI first' to a '10x org' of people, process and tools, dual-track careers that let managers step back without penalty, and hiring from adjacent industries to make robots producible.
 Company: Locus Robotics, Rise Robotics, Familiar Machines & Magic (Tracy Simek, Hiten Sonpal, Ira Renfrew)
 Tags: engineering hiring, startup hiring, talent density, dei, early career talent, ai governance, human-ai collaboration, evp
 File: `transcripts/House of Visionaries/2026-06-17-house-of-visionaries-what-does-it-take-to-build-world-class-robotic-teams.md`
 
-### 2026-06-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=o0b6gRXxhBo)
+### 2026-06-15 — [Get to know Alan Cairns | Board of Visionaries UK](https://www.youtube.com/watch?v=o0b6gRXxhBo)
 CPO Alan Cairns on starting as a new people leader with two questions and a dated roadmap, why workforce planning is where people and TA most often fall out (50 sales hires land about 12 a quarter, so revenue has to be phased too), setting talent density as a stated target such as 10% to 20%, the three inputs behind an executive pay number, and his view that an ATS could be replaced by a CRM, an AI model with plugins, a note-taker and a sourcing tool.
 Company: OakNorth (Alan Cairns, CPO per the host's spoken intro)
 Tags: ta leadership, headcount planning, talent density, compensation, quality of hire, hiring manager alignment, ai upskilling, human-ai collaboration, rec tech
 File: `transcripts/House of Visionaries/2026-06-15-get-to-know-alan-cairns-board-of-visionaries-uk.md`
 
-### 2026-06-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=gKAkiF9FUCw)
+### 2026-06-08 — [Get to know Lucy Szypula | Board of Visionaries UK](https://www.youtube.com/watch?v=gKAkiF9FUCw)
 Hyper Exponential's talent lead Lucy Szypula on two gates before any role goes live (a scoped role and an interview process that matches the job), asking "what's the least human could do in this workflow", a talent career framework with an AI and automation builder competency, starting AI adoption from what you protect, build and optimise for plus your constraints, adding external referral as a source of hire, and closing as helping candidates make an informed decision.
 Company: Hyper Exponential (Lucy Szypula, leads talent acquisition)
 Tags: ai upskilling, building ai tools, human-ai collaboration, ai screening, structured interviewing, interview design, offer closing, ta leadership, recruiter career growth, startup hiring
 File: `transcripts/House of Visionaries/2026-06-08-get-to-know-lucy-szypula-board-of-visionaries-uk.md`
 
-### 2026-06-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hggvHpv1keI)
+### 2026-06-01 — [Get to know Matt Doucette | Board of Visionaries UK](https://www.youtube.com/watch?v=hggvHpv1keI)
 Talent leader Matt Doucette, then at Nebius, on the step TA skips between strategy and execution, the military idea of commander's intent applied to recruiting teams, planning headcount with 20 to 30% load because scaling companies run 15 to 20% behind, a senior talent partner backed by candidate-facing recruiters, presenting like a revenue function instead of a service, and why an embedded recruiter still out-predicts a tool.
 Company: Nebius (Matt Doucette; the description says he has since left)
 Tags: ta leadership, recruiting operations, recruiting metrics, capacity planning, headcount planning, stakeholder management, talent intelligence, rec tech, human-ai collaboration, startup hiring
 File: `transcripts/House of Visionaries/2026-06-01-get-to-know-matt-doucette-board-of-visionaries-uk.md`
 
-### 2026-05-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1u5Fi1rq6Go)
+### 2026-05-28 — [Get to know Caitriona Staunton | Board of Visionaries UK](https://www.youtube.com/watch?v=1u5Fi1rq6Go)
 People leader Caitriona Staunton on how early Google held its hiring bar (a 30 page packet on every hire, decision by committee, no single veto, a founder's referral rejected), designing policy for the 95% who will not abuse it, the ice cream freezer lesson on restrictions, the rituals that hold a fully remote company together at Primer (weekly 15 minute donut calls, use it or lose it peer recognition, workations paid from the office budget), and why AI on the org chart is overhyped.
 Company: Primer (Caitriona Staunton, VP of People per the host's spoken intro)
 Tags: ta leadership, talent density, hiring manager alignment, values interviews, evp, employer branding, retention, global hiring, ai upskilling, dei
 File: `transcripts/House of Visionaries/2026-05-28-get-to-know-caitriona-staunton-board-of-visionaries-uk.md`
 
-### 2026-05-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WmhTwODmDh4)
+### 2026-05-21 — [Get to know Jamie Edwards | Board of Visionaries UK](https://www.youtube.com/watch?v=WmhTwODmDh4)
 Deliveroo's Jamie Edwards, a former software co-founder and product lead, on why he would protect TA operations above all and keep it separate from delivery recruiting, building for 12 to 18 months ahead, candidate experience as effort reduction and self-serve instead of more personal touch, refusing "Google does it" as a business case, hiring for values and raw potential over matching experience, and his worry that AI outreach will push candidates into paid walled gardens.
 Company: Deliveroo (Jamie Edwards, talent and organisational development lead)
 Tags: recruiting operations, recruiting enablement, candidate experience, ta leadership, startup hiring, rec tech, candidate ai tools, building ai tools, outbound sourcing
 File: `transcripts/House of Visionaries/2026-05-21-get-to-know-jamie-edwards-board-of-visionaries-uk.md`
 
-### 2026-04-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=KobhMe5vDX0)
+### 2026-04-15 — [What do you think the people function may look like in 5 years?](https://www.youtube.com/watch?v=KobhMe5vDX0)
 Five minute panel clip on the people function in five years: one panellist expects big growth in TA ops and people ops until half of these teams are technical people running systems and AI, with full automation more like a 10, 15 or 20 year journey; another sees careers splitting into a builder path and a strategy path; a third wants HR to shed its tactical, reactive image. Predictions only, no data.
 Company: Bond Global / House of Visionaries panel (with Kymera Therapeutics and Door3 Talent)
 Tags: ai strategy, recruiting operations, ai upskilling, human-ai collaboration, ta leadership, recruiter career growth, rec tech
 File: `transcripts/House of Visionaries/2026-04-15-what-do-you-think-the-people-function-may-look-like-in-5-years.md`
 
-### 2026-04-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=11UW8j1nomE)
+### 2026-04-15 — [Do you think companies have pulled back on the important of people and culture?](https://www.youtube.com/watch?v=11UW8j1nomE)
 Five minute panel clip on whether companies have pulled back on people and culture: one panellist blames a weak economy plus leaders asking whether they still need people and warns of the most disengaged workforce of a generation, another says firms that tell staff AI will replace them get a workforce that feels temporary, and Door3 Talent's Mike says fear messaging is the wrong path and AI is commoditising parts of the people function. Opinion only, no data.
 Company: Bond Global / House of Visionaries panel (with Kymera Therapeutics and Door3 Talent)
 Tags: ai strategy, ai upskilling, human-ai collaboration, retention, ta leadership, recruiter career growth
 File: `transcripts/House of Visionaries/2026-04-15-do-you-think-companies-have-pulled-back-on-the-important-of-people-and-culture.md`
 
-### 2026-03-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=o82w40eZcSU)
+### 2026-03-26 — [House of Visionaries Podcast: Redefining People & Culture in the age of AI](https://www.youtube.com/watch?v=o82w40eZcSU)
 Bond Global's Ben Rutter and Sabrina with Sybil Solis and Mike Brown on AI in people teams: why 'we can replace you' messaging risks a disengaged workforce, centralised versus decentralised adoption and how both fail, shadow AI on personal phones, an 'AI summer camp' progression from play to building for your team, starting with your own idea before using AI, and Rutter's view that the real shift is a 10 to 20 year journey.
 Company: Kymera Therapeutics and Door3 Talent (Sybil Solis, Mike Brown; with Ben Rutter and Sabrina of Bond Global)
 Tags: ai strategy, ai governance, ai upskilling, human-ai collaboration, building ai tools, ta leadership, recruiting operations
 File: `transcripts/House of Visionaries/2026-03-26-house-of-visionaries-podcast-redefining-people-culture-in-the-age-of-ai.md`
 
-### 2026-02-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=T-cYujmlLo4)
+### 2026-02-20 — [Sabrina & Brooke | House of Visionaries Scale | Candidate Fraud](https://www.youtube.com/watch?v=T-cYujmlLo4)
 Hyperproof's Brooke Sullivan on fake applicants at a remote startup: a quarter when every other candidate her recruiter spoke to was fake, the free pattern check of new LinkedIn profile, new email address and VoIP number, layered situational questions and a local weather question, the fake connection drop when a candidate is caught, pausing onboarding to verify employment yourself, Tofu and a Greenhouse identity feature, and not letting suspicion turn into bias.
 Company: Hyperproof (Brooke Sullivan)
 Tags: deepfake candidates, candidate fraud, interview cheating, interview design, reference checks, hiring manager alignment, startup hiring, engineering hiring, neuroinclusive hiring, rec tech
 File: `transcripts/House of Visionaries/2026-02-20-sabrina-brooke-house-of-visionaries-scale-candidate-fraud.md`
 
-### 2026-01-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=OeIYKJkidBw)
+### 2026-01-28 — [House of Visionaries Scale | The Launch | Sabrina and Christina](https://www.youtube.com/watch?v=OeIYKJkidBw)
 A nine minute launch promo for Bond Global's Scale community in which Christina, a Boston people leader formerly at Rapid7, previews her 'scaling with soul' talk: how CEO Corey Thomas challenged her after the 2015 IPO to keep the company a great place to work, adding process without bureaucracy, and why builders who do it for the love of the game outlast those in it for money.
 Company: Rapid7 (Christina, former people leader; surname not given) and Bond Global's Scale community
 Tags: startup hiring, early-stage hiring, ta leadership, retention, evp, employer branding
@@ -1759,49 +1759,49 @@ File: `transcripts/House of Visionaries/2026-01-28-house-of-visionaries-scale-th
 
 ## Offer Accepted (90 episodes)
 
-### 2026-12-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Yf8ZNTFs_M8)
+### 2026-12-15 — [7 Recruiting Trends and Lessons That Defined 2026](https://www.youtube.com/watch?v=Yf8ZNTFs_M8)
 Shannon Ogborn's year-end solo review of 24 guest conversations in seven trends, with unnamed guest clips: settle intake and ask whether your target candidates want the job, screen people in, treat candidate drop-off as a leaky funnel and deliver rejections live, put quality of hire in hiring managers' performance reviews, start small with AI on scheduling and feedback chasing, carry interview findings into onboarding, and stop adding steps after about five.
 Company: Offer Accepted (host Shannon Ogborn; show is produced by Ashby)
 Tags: hiring manager alignment, skills-based hiring, candidate experience, rejections, interviewer training, quality of hire, ta leadership, onboarding, internal mobility, recruiter productivity
 File: `transcripts/Offer Accepted/2026-12-15-7-recruiting-trends-and-lessons-that-defined-2026.md`
 
-### 2026-12-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IlSt1mnNF94)
+### 2026-12-01 — [Taking Candidate NPS From -11 to +55 With Empathy-Led Hiring](https://www.youtube.com/watch?v=IlSt1mnNF94)
 Trainline's head of TA on taking candidate NPS from about minus 11 to plus 55 in two years: hiring recruiters for empathy and resilience with scenarios, offering every interviewed reject detailed feedback by email or call, tying low interviewer feedback completion to probation fails, and rehiring more silver medallists; Ashby customer on Ashby's show.
 Company: Trainline (Aaron Walker, Head of Talent Acquisition; Ashby customer on Ashby's own show)
 Tags: candidate experience, rejections, candidate communication, recruiting metrics, interviewer training, quality of hire, talent pools, ta leadership, recruiter training, ai agents
 File: `transcripts/Offer Accepted/2026-12-01-taking-candidate-nps-from-11-to-55-with-empathy-led-hiring.md`
 
-### 2026-11-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RJYJriNIuZs)
+### 2026-11-17 — [Training Stronger Interviewers With Rubrics and AI Feedback with Perpetual Ibe, Moniepoint Inc.](https://www.youtube.com/watch?v=RJYJriNIuZs)
 Moniepoint's Perpetual Ibe on piloting an interviewer quality agent after building rubrics and a license to hire programme: it scores question quality, talk time, candidate experience and skill coverage out of 10 and sends it privately in Slack; some interviewers talked 70% of the time against a target of the candidate talking 60%; no impact numbers yet.
 Company: Moniepoint (Perpetual Ibe, Head of Talent Acquisition)
 Tags: interviewer training, ai interview notes, ai agents, scorecards, structured interviewing, candidate experience, hiring manager alignment, stakeholder management, human-ai collaboration, building ai tools
 File: `transcripts/Offer Accepted/2026-11-17-training-stronger-interviewers-with-rubrics-and-ai-feedback-with-perpetual-ibe-m.md`
 
-### 2026-11-03 — [<!--SUMMARY-->]()
+### 2026-11-03 — [Hiring for AI Skills Beyond Prompting with Maksym Dziarmaga, Loop Earplugs]()
 Loop Earplugs sets a required AI level (Zapier's 2 capable, 3 adaptive, 4 transformative) at intake, checks it at screen, hiring manager interview and an AI-permitted business case, and finds 63% of feedback forms never mention AI.
 Company: Loop Earplugs (Maksym Dziarmaga; show: Offer Accepted, sponsor Ashby)
 Tags: ai upskilling, interview design, skills-based hiring, hiring manager alignment, candidate calibration, ai governance, quality of hire, recruiting enablement
 File: `transcripts/Offer Accepted/2026-11-03-hiring-for-ai-skills-beyond-prompting-with-maksym-dziarmaga-loop-earplugs.md`
 
-### 2026-10-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=N500zEoKH7M)
+### 2026-10-20 — [Halving Attrition With a Connected Career Framework with Nic Weatherhead, The Stepstone Group](https://www.youtube.com/watch?v=N500zEoKH7M)
 Stepstone's people lead built a scope, knowledge, autonomy and complexity career framework from roles first, piloted it in recruiting, and says attrition in one area more than halved (self-reported, multi-factor); AI agents force scope and autonomy to be redefined.
 Company: The Stepstone Group (Nic Weatherhead; show: Offer Accepted, sponsor Ashby)
 Tags: retention, internal mobility, quality of hire, human-ai collaboration, ta leadership, stakeholder management, interview design, onboarding
 File: `transcripts/Offer Accepted/2026-10-20-halving-attrition-with-a-connected-career-framework-with-nic-weatherhead-the-ste.md`
 
-### 2026-10-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=6fjVWhs3EXk)
+### 2026-10-06 — [Cutting a 5-Round Sales Interview Process Down to 3 with Mike Clapson, Ashby](https://www.youtube.com/watch?v=6fjVWhs3EXk)
 Mike Clapson (VP Sales, Ashby, a vendor) on cutting an AE interview process from five rounds to three: remove rounds that add no unique signal, a two stage demo role play, scenario questions and shadow calibration; results are self reported.
 Company: Ashby
 Tags: interview design, structured interviewing, scorecards, candidate calibration, interviewer training, gtm hiring, candidate experience, hiring manager alignment, retention, internal mobility
 File: `transcripts/Offer Accepted/2026-10-06-cutting-a-5-round-sales-interview-process-down-to-3-with-mike-clapson-ashby.md`
 
-### 2026-09-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-AX6hwt1gcA)
+### 2026-09-22 — [What Recruiting Teams Can Learn From Customer Support with Natalie Mercuri, Plaid](https://www.youtube.com/watch?v=-AX6hwt1gcA)
 Plaid's two-person recruiting ops team centralised all Slack questions into Linear tickets, added Glean for a self-reported 85% first-reply resolution rate, and coached recruiters to self-serve before escalating.
 Company: Plaid
 Tags: recruiting operations, recruiter workflow, recruiter productivity, human-ai collaboration, building ai tools, recruiting metrics, candidate experience, rec tech
 File: `transcripts/Offer Accepted/2026-09-22-what-recruiting-teams-can-learn-from-customer-support-with-natalie-mercuri-plaid.md`
 
-### 2026-09-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=wmCUxPFe_Vc)
+### 2026-09-07 — [Building an Ideal Candidate Profile from Zero to Scale with Maggie Fish, Grafana Labs](https://www.youtube.com/watch?v=wmCUxPFe_Vc)
 Grafana Labs' recruiting director walks through building an evidence-based ideal candidate profile and an AI guiding-principles engine that cut interview stages from six to five and hit zero non-regretted attrition in its first cohort
 Company: Grafana Labs
 Tags: candidate calibration, scorecards, structured interviewing, interview design, recruiting metrics, retention, building ai tools, recruiter workflow
@@ -1813,7 +1813,7 @@ Company: GrowthAssistant
 Tags: quality of hire, skills-based hiring, recruiter training, retention, onboarding, recruiting operations, internal mobility, human-ai collaboration
 File: `transcripts/Offer Accepted/2026-08-25-hiring-for-durable-skills-to-build-teams-that-last-with-veronica-salcido-growtha.md`
 
-### 2026-08-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ZOv0dLipEyk)
+### 2026-08-11 — [The North Star Metric Every Hiring Team Needs with Liz Woodfield, SentiLink](https://www.youtube.com/watch?v=ZOv0dLipEyk)
 A single north star metric (50 hires) backed by transparent weekly progress dashboards (volume + velocity + calibration) flips skeptical teams into aligned performers.
 Company: Liz Woodfield
 Tags: recruiting metrics, recruiting operations, quality of hire, recruiter productivity, hiring manager alignment
@@ -1831,7 +1831,7 @@ Company: Mike Bettley · StackAdapt
 Tags: ta leadership, stakeholder management, hiring manager alignment, headcount planning, capacity planning, recruiter career growth, recruiting operations
 File: `transcripts/Offer Accepted/2026-07-14-ashbythe-leadership-reset-behind-a-high-performing-talent-team-with-mike-bettley.md`
 
-### 2026-07-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=m8Au1ABO2Gs)
+### 2026-07-01 — [The Executive Interview Format That Reduces Mis-hire Risk with Cristina Navarro, Tubi](https://www.youtube.com/watch?v=m8Au1ABO2Gs)
 Tubi's Cristina Navarro on building a structured leadership assessment co-created with senior leaders, using prompt design and debrief structure to cut executive mis-hire risk and groupthink.
 Company: Cristina Navarro / Tubi
 Tags: executive search, structured interviewing, interview design, scorecards, candidate calibration, quality of hire, hiring manager alignment
@@ -1861,31 +1861,31 @@ Company: Sierra
 Tags: candidate experience, offer closing, employer branding, candidate communication, talent density, recruiting operations
 File: `transcripts/Offer Accepted/2026-05-05-differentiating-candidate-experience-through-unreasonable-hospitality-with-greg-.md`
 
-### 2026-04-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WrKL9uRDVus)
+### 2026-04-21 — [3 Steps to Make Skills-Based Hiring Predictable with Alessandra Pegnim, Udemy](https://www.youtube.com/watch?v=WrKL9uRDVus)
 Udemy's Alessandra Pegnim lays out three steps for predictable skills-based hiring: top-performer personas, validating skills with managers and data, and rubrics plus AI role-play training.
 Company: Udemy
 Tags: skills-based hiring, structured interviewing, scorecards, candidate calibration, building ai tools, internal mobility
 File: `transcripts/Offer Accepted/2026-04-21-3-steps-to-make-skills-based-hiring-predictable-with-alessandra-pegnim-udemy.md`
 
-### 2026-04-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=jahmNuum3fM)
+### 2026-04-07 — [The Recruiter's Guide to Selling Pre-IPO Equity with Hannah Spellmeyer, Slingshot Aerospace](https://www.youtube.com/watch?v=jahmNuum3fM)
 Slingshot Aerospace's Hannah Spellmeyer teaches recruiters how to confidently sell pre-IPO equity: knowing strike price, preferred price and intrinsic value, secondary markets, and tailoring the pitch.
 Company: Slingshot Aerospace
 Tags: equity, compensation, offer closing, negotiation, candidate communication, offer acceptance
 File: `transcripts/Offer Accepted/2026-04-07-the-recruiters-guide-to-selling-pre-ipo-equity-with-hannah-spellmeyer-slingshot-.md`
 
-### 2026-03-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=O20sN_huiLg)
+### 2026-03-24 — [Rebuilding Engineering Hiring for the Rise of AI with Jonathan Durnford-Smith, Synthesia](https://www.youtube.com/watch?v=O20sN_huiLg)
 Synthesia's Jonathan Durnford-Smith (ex-DeepMind) describes redesigning engineering interviews for the AI era: allowing AI coding tools and prioritizing product sense and requirements-gathering over raw code.
 Company: Synthesia
 Tags: engineering hiring, ai coding tools, interview design, skills-based hiring, structured interviewing, candidate calibration
 File: `transcripts/Offer Accepted/2026-03-24-rebuilding-engineering-hiring-for-the-rise-of-ai-with-jonathan-durnford-smith-sy.md`
 
-### 2026-03-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mdoZNB4Gd7E)
+### 2026-03-10 — [Building Interviewer Scorecards to Raise Your Talent Bar with Vanessa Paladini, Nubank](https://www.youtube.com/watch?v=mdoZNB4Gd7E)
 Nubank's Vanessa Paladini explains how interviewer scorecards tied to 90-day ramp, 12-month performance and retention measure interviewer assertiveness, and how calibrating the pool raises quality.
 Company: Nubank
 Tags: scorecards, interviewer training, quality of hire, structured interviewing, recruiting metrics, candidate calibration
 File: `transcripts/Offer Accepted/2026-03-10-building-interviewer-scorecards-to-raise-your-talent-bar-with-vanessa-paladini-n.md`
 
-### 2026-02-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xRk24kClhHk)
+### 2026-02-24 — [The 4-Pillar System Behind a 93% Offer Acceptance Rate with Jordan Trott](https://www.youtube.com/watch?v=xRk24kClhHk)
 TapTap Send's Jordan Trott breaks down four levers behind a 93% offer acceptance rate: sharp candidate profiles, interviewing for culture over content, comp benchmarking, and a partnership mindset.
 Company: TapTap Send
 Tags: offer acceptance, offer closing, compensation, candidate calibration, candidate experience, retention
@@ -1903,7 +1903,7 @@ Company: Coursera
 Tags: internal mobility, retention, recruiting operations, ai agents, recruiting metrics, stakeholder management
 File: `transcripts/Offer Accepted/2026-01-27-turning-internal-mobility-into-a-durable-capability-with-angie-peterson-coursera.md`
 
-### 2026-01-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=j6X-UIK7dMg)
+### 2026-01-13 — [Making Interviews an Accurate Job Preview with Tianna Johnson, People Culture Talent](https://www.youtube.com/watch?v=j6X-UIK7dMg)
 Tianna Johnson (ex-Notion, Lyft, GitHub) explains how to infuse a company's product and real-work problems into interviews to give accurate job previews and lift acceptance and retention.
 Company: People Culture Talent
 Tags: interview design, candidate experience, offer acceptance, employer branding, retention, structured interviewing
@@ -2263,7 +2263,7 @@ Company: Help Scout
 Tags: recruiting operations, recruiting metrics, stakeholder management, hiring manager alignment, candidate experience, quality of hire
 File: `transcripts/Offer Accepted/2023-08-08-increasing-internal-transparencyaccountability-leads-to-recruiting-team-success-.md`
 
-### 2023-07-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=_kisF2i6GGM)
+### 2023-07-25 — [Harnessing the Power of External Partnerships to Increase Talent Pools with Jermaine Murray](https://www.youtube.com/watch?v=_kisF2i6GGM)
 Jupiter HR's Jermaine Murray (the "Jobfather") on building community partnerships to source Black tech talent, the business case for DEI, and vetting companies as safe workplaces.
 Company: Jupiter HR
 Tags: dei, sourcing, talent pools, employer branding, candidate experience, in-person sourcing
@@ -2287,213 +2287,219 @@ Company: Mentra
 Tags: neuroinclusive hiring, dei, interview design, inbound recruiting, sourcing, onboarding, candidate experience
 File: `transcripts/Offer Accepted/2023-06-12-why-neuroinclusive-hiring-is-crucial-and-how-to-excel-at-it-with-jhillika-kumar.md`
 
+### 2023-06-12 — [Taking Recruiting Functions From Service Providers to Trusted Advisors with Adam Ward](https://www.youtube.com/watch?v=4R_UUYBDKLo)
+Growth by Design's Adam Ward explains four attributes that turn a recruiting team from order-taker into trusted advisor: influencing with data, market insights, accountability, relationships.
+Company: Growth by Design
+Tags: stakeholder management, recruiting metrics, ta leadership, hiring manager alignment, market mapping, talent density
+File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-service-providers-to-trusted-advisors-with-adam.md`
+
 ### 2023-06-12 — [Creating Powerful Recruiting Workflows You Can Repeat Every Time with Benji Encz](https://www.youtube.com/watch?v=MdGdJASvTG8)
 Ashby co-founder Benji Encz unpacks the "hiring excellence" framework of four competencies and three pillars, using data and automation to make recruiting more efficient and predictive.
 Company: Ashby
 Tags: recruiting operations, recruiting metrics, structured interviewing, stakeholder management, recruiting enablement, inbound recruiting
 File: `transcripts/Offer Accepted/2023-06-12-creating-powerful-recruiting-workflows-you-can-repeat-every-time-with-benji-encz.md`
 
-### 2023-06-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=4R_UUYBDKLo)
-Growth by Design's Adam Ward explains four attributes that turn a recruiting team from order-taker into trusted advisor: influencing with data, market insights, accountability, relationships.
-Company: Growth by Design
-Tags: stakeholder management, recruiting metrics, ta leadership, hiring manager alignment, market mapping, talent density
-File: `transcripts/Offer Accepted/2023-06-12-taking-recruiting-functions-from-service-providers-to-trusted-advisors-with-adam.md`
+## PromptMates (83 episodes)
 
-## PromptMates (82 episodes)
+### 2026-12-21 — [What Is Grok Bot & How Recruiters Use It](https://www.youtube.com/watch?v=aSlBi0Grq-o)
+Joe Atkinson and Jason Miller explain how an autonomous agent (Grok Bot) differs from a chatbot, the guardrails to set first (ask before acting, public data only, one lead agent with a sub agent per task, facts stay in your tools), then build an events agent that finds London events for a company's open roles, makes a Notion calendar and drafts Slack messages to each recruiter on a weekly routine.
+Company: PromptMates (hosts Joe Atkinson and Jason Miller)
+Tags: ai agents, human-ai collaboration, ai governance, in-person sourcing, recruiter workflow, recruiter productivity, ai upskilling, rec tech
+File: `transcripts/PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md`
 
-### 2026-12-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=e3nnk9v3PN8)
+### 2026-12-14 — [How Camunda Automates Recruiter Assignment | Casey Firey (Head of Talent Ops)](https://www.youtube.com/watch?v=e3nnk9v3PN8)
 Camunda's Casey Firey demos an agent that recommends which recruiter should take each new role: a webhook fires when an opening is created in Ashby, one agent reads capacity, pipeline and past performance through Ashby's API, a second checks time off in Bob, and the recommendation with rationale and trade-offs lands in Slack for the head of recruiting to decide.
 Company: Camunda (Casey Firey, Head of Global Talent Operations)
 Tags: ai agents, building ai tools, recruiting operations, capacity planning, human-ai collaboration, recruiter workflow, rec tech
 File: `transcripts/PromptMates/2026-12-14-how-camunda-automates-recruiter-assignment-casey-firey-head-of-talent-ops.md`
 
-### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=K-UvNCEiQlM)
-Grafana Labs' VP of TA demos the tools he built with Claude on Greenhouse and BrightHire data: coaching hiring managers one to one from their last 12 interviews, checking interviews against the ideal candidate profile, Slack agents that flag scorecards under 20 words, an eight-area recruiter score with coaching report, an attrition predictor that triggers confidential sourcing, and a recruiter portal with competitor battle cards. Opens with a Juicebox Blends demo; Juicebox sponsored.
-Company: Grafana Labs (Shane Hicks, VP Global Talent Acquisition; sponsor demo by David Paffenholz, Juicebox)
-Tags: recruiting enablement, interviewer training, recruiting metrics, building ai tools, claude code, scorecards, hiring manager alignment, talent intelligence, ai interview notes, recruiting operations
-File: `transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md`
-
-### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=803MaEktkVI)
+### 2026-12-09 — [How Model ML Hires with AI Agents](https://www.youtube.com/watch?v=803MaEktkVI)
 Bonus show co-hosted with Jack & Jill: Model ML's talent lead on agentic job intake, pointing a sourcing agent at requisitions before jobs open, mapping employee networks for referrals at scale, planning backwards from UK notice periods, and why he would hire a recruiter who can build over one with a big network; plus Jack & Jill's own startup hiring report (big tech losing close to seven people to startups for each one back) and the a16z upside down recruiting article. Vendor partnered.
 Company: Model ML and Jack & Jill (Tom Russell-Hughes, Talent, Model ML; Joe Leggat, Founding Talent Operator, Jack & Jill, co-host and partner)
 Tags: ai agents, ai sourcing, startup hiring, talent market data, building ai tools, human-ai collaboration, rec tech, recruiting operations, talent mapping
 File: `transcripts/PromptMates/2026-12-09-how-model-ml-hires-with-ai-agents.md`
 
-### 2026-12-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=UJJG7lRYA28)
+### 2026-12-09 — [AI for Recruiter Enablement](https://www.youtube.com/watch?v=K-UvNCEiQlM)
+Grafana Labs' VP of TA demos the tools he built with Claude on Greenhouse and BrightHire data: coaching hiring managers one to one from their last 12 interviews, checking interviews against the ideal candidate profile, Slack agents that flag scorecards under 20 words, an eight-area recruiter score with coaching report, an attrition predictor that triggers confidential sourcing, and a recruiter portal with competitor battle cards. Opens with a Juicebox Blends demo; Juicebox sponsored.
+Company: Grafana Labs (Shane Hicks, VP Global Talent Acquisition; sponsor demo by David Paffenholz, Juicebox)
+Tags: recruiting enablement, interviewer training, recruiting metrics, building ai tools, claude code, scorecards, hiring manager alignment, talent intelligence, ai interview notes, recruiting operations
+File: `transcripts/PromptMates/2026-12-09-ai-for-recruiter-enablement.md`
+
+### 2026-12-07 — [2027 Hiring Predictions & AI Agents | Dan McCarthy (Zapier Senior Talent Engineer)](https://www.youtube.com/watch?v=UJJG7lRYA28)
 Clip from the 19 Nov 2026 San Francisco live show: Zapier's Dan McCarthy and the PromptMates co-founders give 2027 predictions on junior recruiters, a ratio of one talent engineer for every 10 or 20 recruiters, inbound getting worse and friction as the response, candidate agents with their own inbox, and the hardest roles to hire (top account executives, and roles that do not exist yet).
 Company: Zapier (Dan McCarthy, Senior Talent Engineer; hosts Joe Atkinson and Jason Miller)
 Tags: ai strategy, ai agents, candidate ai tools, inbound recruiting, candidate fraud, early career talent, gtm hiring, building ai tools, recruiter career growth, human-ai collaboration
 File: `transcripts/PromptMates/2026-12-07-2027-hiring-predictions-ai-agents-dan-mccarthy-zapier-senior-talent-engineer.md`
 
-### 2026-12-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-0MM0PwhsQI)
+### 2026-12-03 — [State of HR Tech 2026 Recap](https://www.youtube.com/watch?v=-0MM0PwhsQI)
 Second State of HR Tech show with Stakkd and Statista: 91% of knowledge workers use AI weekly but only 28% of enterprises report strong ROI and 17% run agents end to end; Statista data on candidates hiding AI use; Stakkd's count of 450 plus HR tech products, where AI recruiter tools are almost 10%, 19% have an MCP server and under half publish pricing; 2027 predictions; Ashby and Shapes sponsored.
 Company: Stakkd and Statista (Jessie Schofer, Founder; Annika in der Beek, Chief People Officer; sponsors Ashby and Shapes)
 Tags: rec tech, ai agents, ai upskilling, ai governance, candidate ai tools, talent market data, building ai tools, ai interviewing, candidate fraud, recruiting operations
 File: `transcripts/PromptMates/2026-12-03-state-of-hr-tech-2026-recap.md`
 
-### 2026-11-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=JtDI2LNtOzI)
+### 2026-11-30 — [How Clay's Founder Approves Hires in Slack | Ryan Ellis (Recruiting Operations)](https://www.youtube.com/watch?v=JtDI2LNtOzI)
 Clip from the PromptMates Live Clay show: how Clay's co-founder still reviews every hire through a Slack approve, deny or discuss flow fed by a hiring manager's thesis scorecard, built on Ashby, Zapier, Clay and Notion; hiring managers write the thesis, not recruiters, and may not use AI to write it.
 Company: Clay (Jen Ayala, Head of Recruiting; Ryan Ellis, Recruiting Operations Manager)
 Tags: recruiting operations, hiring manager alignment, stakeholder management, scorecards, building ai tools, recruiter workflow, startup hiring, talent density
 File: `transcripts/PromptMates/2026-11-30-how-clays-founder-approves-hires-in-slack-ryan-ellis-recruiting-operations.md`
 
-### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=SCXYrEKSXjU)
+### 2026-11-27 — [AI Interviewers & the Future of ATS | Benjamin Encz (Ashby CEO)](https://www.youtube.com/watch?v=SCXYrEKSXjU)
 Clip from the 19 Nov 2026 San Francisco live show: Ashby's CEO on its new AI Interviewer, run opt-in with a second look path for runner-up and previously rejected candidates that produced hires, 92.9% positive candidate responses by Ashby's own count, and why he stays frustratingly patient when hiring.
 Company: Ashby (Benji Encz, co-founder and CEO; vendor discussing own product)
 Tags: ai interviewing, candidate experience, candidate communication, rec tech, ai agents, inbound recruiting, high-volume hiring, interview design, talent density, ai interview notes
 File: `transcripts/PromptMates/2026-11-27-ai-interviewers-the-future-of-ats-benjamin-encz-ashby-ceo.md`
 
-### 2026-11-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Uyrg0U92-1I)
+### 2026-11-26 — [How People Teams Should Use AI in Performance Reviews | PM Live](https://www.youtube.com/watch?v=Uyrg0U92-1I)
 Juro's VP People runs reviews every two months with no formal peer reviews and 100% participation, uses Claude for review prep and 90-day plans, and says ratings now track net dollar retention; Airbnb's Jennifer McCarthy has AI argue against her view before calibration; Shapes sponsored.
 Company: Juro and Airbnb (Thomas Forstner, Jennifer McCarthy; sponsor Shapes)
 Tags: human-ai collaboration, ai governance, ai bias, onboarding, talent density, stakeholder management, context engineering, building ai tools
 File: `transcripts/PromptMates/2026-11-26-how-people-teams-should-use-ai-in-performance-reviews-pm-live.md`
 
-### 2026-11-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=FWfW0cX3sI0)
+### 2026-11-26 — [AI & Performance Reviews](https://www.youtube.com/watch?v=FWfW0cX3sI0)
 Unedited livestream of the 26 Nov performance review show (duplicate of the PM Live edited cut): Juro reviews every two months with no formal peer reviews and 100% participation, AI may recommend but a human decides, and Airbnb's Jennifer McCarthy has AI argue against her view; Shapes sponsored.
 Company: Juro and Airbnb (Thomas Forstner, Jennifer McCarthy; sponsor Shapes; duplicate, canonical copy is the PM Live cut)
 Tags: human-ai collaboration, ai governance, ai bias, onboarding, talent density, stakeholder management, context engineering, building ai tools
 File: `transcripts/PromptMates/2026-11-26-ai-performance-reviews.md`
 
-### 2026-11-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i3duTK1WOxQ)
+### 2026-11-25 — [Sourcing Agents & the Future of Outreach | Ishan Gupta (Juicebox CTO)](https://www.youtube.com/watch?v=i3duTK1WOxQ)
 Clip from the 19 Nov 2026 San Francisco live show: Juicebox's CTO says agent sourced leads get 30% higher response rates on the same sequence because agents narrow on tenure, vesting and relocation signals, so teams contact fewer people; vendor discussing its own product.
 Company: Juicebox (Ishan Gupta, co-founder and CTO; vendor discussing own product)
 Tags: ai sourcing, ai agents, outbound sourcing, sourcing, rec tech, hiring manager alignment, human-ai collaboration
 File: `transcripts/PromptMates/2026-11-25-sourcing-agents-the-future-of-outreach-ishan-gupta-juicebox-cto.md`
 
-### 2026-11-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Ura0p6le8hA)
+### 2026-11-22 — [How DeepL Runs Engineering Hiring with Claude Skills](https://www.youtube.com/watch?v=Ura0p6le8hA)
 Clip from the 16 Sep 2026 show: DeepL's lead talent partner maps about 20 Claude skills to each hiring stage, from a five tab kickoff toolkit and a 200 company talent map to screen summaries with no recommendation, all human approved under GDPR, the EU AI Act and a works council.
 Company: DeepL (Jake Lamb, Lead Talent; tools: Claude Enterprise, Ashby, Granola, Confluence)
 Tags: building ai tools, context engineering, ai governance, ai job descriptions, talent mapping, hiring manager alignment, engineering hiring, recruiter productivity, outbound sourcing
 File: `transcripts/PromptMates/2026-11-22-how-deepl-runs-engineering-hiring-with-claude-skills.md`
 
-### 2026-11-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ldRyBCD6Ius)
+### 2026-11-19 — [Inside the Hiring Stack: Live from San Francisco](https://www.youtube.com/watch?v=ldRyBCD6Ius)
 Live two hour special: Juicebox's CTO says agent sourced leads get 30% higher response rates, Zapier's Dan McCarthy benchmarks Haiku, Sonnet and Opus on a recruiting task ($4 against $41 per 1,000 runs), and Ashby's CEO explains its opt in AI interviewer with 92.9% positive candidate responses.
 Company: Juicebox, Zapier and Ashby (Ishan Gupta, Dan McCarthy, Benji Encz; Juicebox and Ashby are session sponsors discussing own products)
 Tags: ai sourcing, ai agents, ai interviewing, building ai tools, claude code, outbound sourcing, inbound recruiting, candidate experience, rec tech, candidate ai tools
 File: `transcripts/PromptMates/2026-11-19-inside-the-hiring-stack-live-from-san-francisco.md`
 
-### 2026-11-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WIwwp06Lejs)
+### 2026-11-16 — [How ElevenLabs Sources Top Designers with AI](https://www.youtube.com/watch?v=WIwwp06Lejs)
 ElevenLabs grew its design team from 8 to 35 (60% sourced) with simple LLM scripts for signals, enrichment, classification and scoring, and a saved pool of about 300 designers that booked about 25 interviews for 17 new openings.
 Company: ElevenLabs (Bence Gedai, Talent Engineer)
 Tags: ai sourcing, building ai tools, talent pools, outbound sourcing, talent mapping, context engineering, ai agents, recruiter productivity
 File: `transcripts/PromptMates/2026-11-16-how-elevenlabs-sources-top-designers-with-ai.md`
 
-### 2026-11-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=SBJYxr_k0Oo)
+### 2026-11-12 — [Hiring Fraud: The $6bn Interview](https://www.youtube.com/watch?v=SBJYxr_k0Oo)
 Crypto recruiters Luke Eaton and Evan Palmer on state backed fake candidates and fake recruiters after the $6.3bn Binance hack: publish a never list and your real hiring stack, verify with human questions, sandbox tests; opens with a SCALIS sponsor demo.
 Company: Ava Labs and Harmonic (Luke Eaton, Evan Palmer); sponsor SCALIS
 Tags: candidate fraud, deepfake candidates, take-home assessments, candidate communication, interviewer training, engineering hiring, ai bias, rec tech, talent market data
 File: `transcripts/PromptMates/2026-11-12-hiring-fraud-the-6bn-interview.md`
 
-### 2026-11-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BxL-h9Q29YY)
+### 2026-11-09 — [How Clay Turned Job Applications Into Projects](https://www.youtube.com/watch?v=BxL-h9Q29YY)
 Clay replaced the CV screen for high volume and early career roles with a three part work simulation graded by AI against hiring manager rubrics, scorecards pushed to Ashby, recruiters deciding, and an AI opt out.
 Company: Clay (Jen Ayala, Head of Recruiting; Ryan Ellis, Recruiting Ops Manager; own product used as grading engine)
 Tags: ai screening, building ai tools, work trials, skills-based hiring, high-volume hiring, early career talent, scorecards, inbound recruiting, ai governance
 File: `transcripts/PromptMates/2026-11-09-how-clay-turned-job-applications-into-projects.md`
 
-### 2026-11-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=UyOLQ6KKXs4)
+### 2026-11-04 — [Grok Bot for Recruiters](https://www.youtube.com/watch?v=UyOLQ6KKXs4)
 Joe Atkinson and Jason Miller show how to start with Grok Bot personal agents: a chief of staff plus one bot per task, approval-first guardrails, an events agent for open roles, and Metaview via MCP.
 Company: PromptMates (hosts Joe Atkinson and Jason Miller; sponsor Metaview, Elise)
 Tags: ai agents, recruiter workflow, human-ai collaboration, outbound sourcing, ai sourcing, context engineering, ai governance, building ai tools, rec tech, recruiter productivity
 File: `transcripts/PromptMates/2026-11-04-grok-bot-for-recruiters.md`
 
-### 2026-11-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=wI-TYLIO9ic)
+### 2026-11-02 — [How to Automate Hiring Launches (Claude + Slack)](https://www.youtube.com/watch?v=wI-TYLIO9ic)
 A one-person recruiting and people-ops lead built a /newrole Slack command with Claude that creates the Ashby job and opening, names and populates the Slack channel, invites stakeholders and pins hiring manager resources.
 Company: Kit (Emily Paik, Senior People Operations Manager; tools: Slack, Ashby, Notion, Replit, Claude)
 Tags: building ai tools, claude code, recruiter workflow, recruiting operations, hiring manager alignment, stakeholder management, recruiting enablement, ai job descriptions, recruiter productivity
 File: `transcripts/PromptMates/2026-11-02-how-to-automate-hiring-launches-claude-slack.md`
 
-### 2026-10-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NoPWOBVtFZA)
-Leapsome's people lead shows HRIS-based vibe coding (feedback network analysis, 28% to almost 40% cross-team links), an MCP-built competency tool and an in-house case-study platform scoring AI fluency; guest works for the HRIS vendor and a Juicebox sponsor demo is included.
-Company: Leapsome (Jessica Zwaan; show: PromptMates, sponsor Juicebox)
-Tags: building ai tools, ai upskilling, take-home assessments, interview design, recruiting operations, talent density, recruiting enablement, ai sourcing
-File: `transcripts/PromptMates/2026-10-29-ai-for-people-operations.md`
-
-### 2026-10-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=KK334ebIreE)
+### 2026-10-29 — [Build an AI Chief of Staff with Claude and Obsidian](https://www.youtube.com/watch?v=KK334ebIreE)
 A TA leader shows her Claude and Obsidian "chief of staff": small single-job agents that each check only what changed since their last run, triaged three times a day by an orchestrator that takes only reversible actions.
 Company: Formation Bio (Emily Gransky, VP of Talent; tools: Claude, Obsidian, Greenhouse)
 Tags: building ai tools, claude code, ai agents, recruiter productivity, recruiter workflow, context engineering, human-ai collaboration, ta leadership
 File: `transcripts/PromptMates/2026-10-29-build-an-ai-chief-of-staff-with-claude-and-obsidian.md`
 
-### 2026-10-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=U2uF9S58uFM)
+### 2026-10-29 — [AI for People Operations](https://www.youtube.com/watch?v=NoPWOBVtFZA)
+Leapsome's people lead shows HRIS-based vibe coding (feedback network analysis, 28% to almost 40% cross-team links), an MCP-built competency tool and an in-house case-study platform scoring AI fluency; guest works for the HRIS vendor and a Juicebox sponsor demo is included.
+Company: Leapsome (Jessica Zwaan; show: PromptMates, sponsor Juicebox)
+Tags: building ai tools, ai upskilling, take-home assessments, interview design, recruiting operations, talent density, recruiting enablement, ai sourcing
+File: `transcripts/PromptMates/2026-10-29-ai-for-people-operations.md`
+
+### 2026-10-21 — [Talent Engineering: Sourcing Frameworks](https://www.youtube.com/watch?v=U2uF9S58uFM)
 Two talent engineers share AI sourcing frameworks: a signals, enrichment, classification, evaluation and talent-pool flywheel (ElevenLabs design hiring, 8 to 35 in a year) and a parallel-agent Claude Cowork plugin for recruiter enablement; first 12 minutes is a Stitch sponsor pitch.
 Company: ElevenLabs (Bence Gedai) and Wizard (Bryan Hong); show: PromptMates, sponsor Stitch
 Tags: ai sourcing, building ai tools, claude code, talent pools, outbound sourcing, talent mapping, recruiter workflow, rec tech
 File: `transcripts/PromptMates/2026-10-21-talent-engineering-sourcing-frameworks.md`
 
-### 2026-10-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=wp_c3DlpZ7o)
+### 2026-10-16 — [Building a Slack Recruiting Agent with Claude Code](https://www.youtube.com/watch?v=wp_c3DlpZ7o)
 A recruiting operations lead at Luma builds a /chase Slack command with Claude Code that pulls Ashby, Metaview and Slack data to find why a role's pipeline is stuck and what to do about each candidate.
 Company: Luma
 Tags: ai agents, claude code, building ai tools, recruiter workflow, recruiting operations, recruiter productivity, hiring manager alignment, scorecards, context engineering
 File: `transcripts/PromptMates/2026-10-16-building-a-slack-recruiting-agent-with-claude-code.md`
 
-### 2026-10-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fPLzPKP75ts)
+### 2026-10-15 — [Recruiting at Clay: Scaling the Personal Touch](https://www.youtube.com/watch?v=fPLzPKP75ts)
 Clay's head of recruiting and recruiting operations manager show three Clay and Ashby builds: a Slack approval flow that keeps a co-founder in the hiring loop, a simulation-based application for high-volume roles, and a tool that finds current staff who overlapped with a late-stage candidate; opens with a Jack and Jill sponsor demo.
 Company: Clay
 Tags: ai agents, building ai tools, recruiting operations, recruiter workflow, hiring manager alignment, high-volume hiring, skills-based hiring, work trials, offer closing, candidate experience
 File: `transcripts/PromptMates/2026-10-15-recruiting-at-clay-scaling-the-personal-touch.md`
 
-### 2026-10-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zW5-ns_w5LA)
+### 2026-10-04 — [If I Were Recruiting Today, I’d Use ChatGPT Like This](https://www.youtube.com/watch?v=zW5-ns_w5LA)
 Clip of Leandro Gomez Silva's 30 Sep PromptMates Live session: preparing a hiring manager kickoff with an agent, shared skills, ATS-first sourcing, and rules for keeping decisions human and traceable.
 Company: Remade.md, Noble Recruitment
 Tags: ai agents, context engineering, human-ai collaboration, ai sourcing, recruiter workflow, ai governance, building ai tools, recruiter productivity, ai interview notes, hiring manager alignment
 File: `transcripts/PromptMates/2026-10-04-if-i-were-recruiting-today-id-use-chatgpt-like-this.md`
 
-### 2026-10-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zW5-ns_w5LA)
+### 2026-10-04 — [From Hiring Brief to Offer: ChatGPT Dots for Recruiting](https://www.youtube.com/watch?v=zW5-ns_w5LA)
 Noble's head of AI operations walks through a hypothetical Buffer infrastructure hire to show how OpenAI's Dots agent, skills and ChatGPT voice could handle intake prep, scorecards, sourcing from your own ATS, scheduling and offer rehearsal, with explicit human sign-off points.
 Company: Noble
 Tags: ai agents, recruiter workflow, context engineering, scorecards, ai sourcing, hiring manager alignment, offer closing, negotiation, ai governance, human-ai collaboration
 File: `transcripts/PromptMates/2026-10-04-from-hiring-brief-to-offer-chatgpt-dots-for-recruiting.md`
 
-### 2026-09-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=CVtcI_RLBVU)
+### 2026-09-30 — [ChatGPT for Recruiters](https://www.youtube.com/watch?v=CVtcI_RLBVU)
 Leandro Gomez Silva (Remade.md, Noble Recruitment) shows how to run intake, scorecards, ATS-first sourcing, interview admin and offer rehearsal through ChatGPT, Dots and shared skills, with Archer (vendor) pitching its free tier.
 Company: Remade.md, Noble Recruitment, Archer
 Tags: ai agents, context engineering, human-ai collaboration, ai sourcing, recruiter workflow, ai governance, building ai tools, recruiter productivity, rec tech, ai interview notes
 File: `transcripts/PromptMates/2026-09-30-chatgpt-for-recruiters.md`
 
-### 2026-09-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=pRda4CG1q08)
+### 2026-09-23 — [How to Increase AI Adoption](https://www.youtube.com/watch?v=pRda4CG1q08)
 PromptMates Live on moving teams from personal to governed AI: Statista's private monthly usage coaching emails, a central AI team, guardrails first, and Warden AI's view that hiring regulation now covers decision influence not just final decisions. Date not recorded in source.
 Company: Statista, Warden AI, Shapes
 Tags: ai strategy, ai governance, ai upskilling, human-ai collaboration, ai bias, recruiting operations, ta leadership, recruiter productivity
 File: `transcripts/PromptMates/2026-09-23-how-to-increase-ai-adoption.md`
 
-### 2026-09-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=gpPhW4Hvfko)
+### 2026-09-16 — [How to Build Claude Skills for Recruiting](https://www.youtube.com/watch?v=gpPhW4Hvfko)
 Jake Lamb and Shay Mcintosh of Seed demo building Claude skills, from a recruiter screen summary skill to a 20 skill hiring funnel and Seed's practice of locking skill instructions in Supabase against drift.
 Company: Seed
 Tags: building ai tools, claude code, context engineering, ai governance, talent mapping, recruiter workflow, global hiring
 File: `transcripts/PromptMates/2026-09-16-how-to-build-claude-skills-for-recruiting.md`
 
-### 2026-09-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=C3TOnYRcjvg)
+### 2026-09-14 — [Build A Candidate Landing Page With Claude (Live Talent Engineering)](https://www.youtube.com/watch?v=C3TOnYRcjvg)
 Zapiers Dan and Talent Collectives Viet build a branded candidate landing page from a JD and a design screenshot live in Claude, then turn the workflow into a reusable skill
 Company: PromptMates
 Tags: building ai tools, claude code, ai job descriptions, candidate experience, recruitment marketing, prompt engineering, recruiter workflow
 File: `transcripts/PromptMates/2026-09-14-build-a-candidate-landing-page-with-claude-live-talent-engineering.md`
 
-### 2026-09-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=2UhU06_sFwM)
+### 2026-09-10 — [AI Talent Operations at ElevenLabs](https://www.youtube.com/watch?v=2UhU06_sFwM)
 ElevenLabs' talent ops lead walks through pre-kickoff automation that cut role prep from 7 days to under an hour, a human-reviewed AI offer page, and a self-serve AI voice pre-screen that landed its first hire live on air
 Company: ElevenLabs
 Tags: building ai tools, ai agents, recruiting operations, ai interviewing, human-ai collaboration, offer closing, recruiter workflow, talent intelligence
 File: `transcripts/PromptMates/2026-09-10-ai-talent-operations-at-elevenlabs.md`
 
-### 2026-09-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ILoWTexz54s)
+### 2026-09-07 — [How Lovable Runs Hiring Debriefs](https://www.youtube.com/watch?v=ILoWTexz54s)
 A Lovable recruiter demos his vibe-coded, anonymised debrief tool that forces a synchronised panel vote after final interviews, plus the team's buy-versus-build rule for tools touching candidate data
 Company: Lovable
 Tags: candidate calibration, scorecards, building ai tools, recruiter workflow, recruiting operations, structured interviewing, human-ai collaboration
 File: `transcripts/PromptMates/2026-09-07-how-lovable-runs-hiring-debriefs.md`
 
-### 2026-09-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NQ8GnIY2ub8)
+### 2026-09-04 — [How to Partner with Technical Teams](https://www.youtube.com/watch?v=NQ8GnIY2ub8)
 OpenGov's applied AI lead shares a describe-the-problem-not-the-solution playbook and a three-bucket triage model for when non-technical teams should self-serve versus need real engineering, plus an Oleeo screening demo
 Company: OpenGov
 Tags: building ai tools, human-ai collaboration, stakeholder management, recruiter workflow, ai screening, ai upskilling, context engineering, recruiting enablement
 File: `transcripts/PromptMates/2026-09-04-how-to-partner-with-technical-teams.md`
 
-### 2026-09-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dh02CSdp3OQ)
+### 2026-09-03 — [How to Partner With Tech Teams (to build what you need)](https://www.youtube.com/watch?v=dh02CSdp3OQ)
 Sort every AI request into do-it-yourself, light build, or real engineering, and describe the actual problem before naming a solution, since a request for a chatbot often really means data on a dashboard.
 Company: OpenGov
 Tags: building ai tools, ai strategy, recruiter workflow, ai agents, rec tech, human-ai collaboration, ta leadership
 File: `transcripts/PromptMates/2026-09-03-how-to-partner-with-tech-teams-to-build-what-you-need.md`
 
-### 2026-08-31 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=r1iSo-50mrE)
+### 2026-08-31 — [Claude + Greenhouse MCP: What Can Recruiting Teams Build?](https://www.youtube.com/watch?v=r1iSo-50mrE)
 Build named Claude Skills on top of the Greenhouse MCP for repeat recruiter tasks like debrief prep and pipeline TLDR, teaching the skill your ATS's own nuance first so every output corrects for it.
 Company: Komodo Health
 Tags: claude code, ai agents, building ai tools, recruiting operations, recruiter productivity, rec tech, human-ai collaboration
@@ -2517,7 +2523,7 @@ Company: PromptMates
 Tags: rec tech, recruiting operations, capacity planning, stakeholder management, recruiter workflow
 File: `transcripts/PromptMates/2026-08-20-how-to-pick-your-recruiting-tech.md`
 
-### 2026-08-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=bHADge_kEzQ)
+### 2026-08-13 — [Personal Branding for Recruiting & HR](https://www.youtube.com/watch?v=bHADge_kEzQ)
 Personal brand becomes MORE critical (not less) as AI commoditises generic content; unique, consistent voice is now the only real differentiator in recruiting.
 Company: Bonnie Dilber
 Tags: employer branding, recruitment marketing, recruiter career growth, employer storytelling, human-ai collaboration
@@ -2541,43 +2547,43 @@ Company: Lovable
 Tags: ai job descriptions, ai interview notes, building ai tools, prompt engineering, recruiting enablement, recruiter productivity, hiring manager alignment, dei
 File: `transcripts/PromptMates/2026-07-28-how-lovables-recruiting-team-vibe-codes-their-ai-kickoff-tool.md`
 
-### 2026-07-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WGCK22860Po)
+### 2026-07-22 — [How To Use AI for Recruiting Operations](https://www.youtube.com/watch?v=WGCK22860Po)
 RecOps leaders can scale themselves by identifying friction points, shadowing recruiters, building data fluency, and automating only the most impactful bottlenecks.
 Company: Verkada & Kit
 Tags: recruiting operations, ai agents, recruiter workflow, ai strategy, context engineering, building ai tools, recruiting metrics, talent intelligence
 File: `transcripts/PromptMates/2026-07-22-how-to-use-ai-for-recruiting-operations.md`
 
-### 2026-07-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=LJ-6-IB1320)
+### 2026-07-20 — [How to Install Claude Code (Live Beginner Walkthrough)](https://www.youtube.com/watch?v=LJ-6-IB1320)
 Non-technical talent professionals can build AI agents using Claude Code by starting simple, debugging iteratively, and providing context about their role and use case.
 Company: Move
 Tags: claude code, building ai tools, prompt engineering, ai upskilling, recruiter workflow, custom gpts
 File: `transcripts/PromptMates/2026-07-20-how-to-install-claude-code-live-beginner-walkthrough.md`
 
-### 2026-07-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=jRDrtznfyBU)
-ElevenLabs' Oscar Gibbon shows a voice AI agent that preps candidates before screens, cloning his own voice from a 2-minute upload to answer the same repeat questions in 100 languages, cutting call time and powering multilingual outreach; next up is an "Interview Angel" fed by Ashby interview feedback.
-Company: Oscar Gibbon · ElevenLabs
-Tags: building ai tools, candidate experience, candidate communication, outbound sourcing, ai agents, recruiter workflow, context engineering
-File: `transcripts/PromptMates/2026-07-16-elevenlabs-built-an-ai-clone-of-their-recruiters-heres-how.md`
-
-### 2026-07-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fy8-BNCF6tg)
+### 2026-07-16 — [How Talent Teams Are Using MCP](https://www.youtube.com/watch?v=fy8-BNCF6tg)
 PromptMates Live with Greenhouse and Komodo Health's Matt Texeira demos MCP for recruiters: connect an ATS to Claude in plain language to pull pipeline reports and move candidates; the panel frames MCP as "USB for AI", warns vendor-built beats random GitHub repos on security, and shows Greenhouse's beta MCP catching a non-existent interview stage.
 Company: Matt Texeira · Komodo Health / Greenhouse
 Tags: building ai tools, claude code, context engineering, ai agents, recruiter workflow, rec tech, ai upskilling
 File: `transcripts/PromptMates/2026-07-16-how-talent-teams-are-using-mcp.md`
 
-### 2026-07-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IpzW_-ndiTw)
+### 2026-07-16 — [ElevenLabs Built an AI Clone of Their Recruiters (Here's How)](https://www.youtube.com/watch?v=jRDrtznfyBU)
+ElevenLabs' Oscar Gibbon shows a voice AI agent that preps candidates before screens, cloning his own voice from a 2-minute upload to answer the same repeat questions in 100 languages, cutting call time and powering multilingual outreach; next up is an "Interview Angel" fed by Ashby interview feedback.
+Company: Oscar Gibbon · ElevenLabs
+Tags: building ai tools, candidate experience, candidate communication, outbound sourcing, ai agents, recruiter workflow, context engineering
+File: `transcripts/PromptMates/2026-07-16-elevenlabs-built-an-ai-clone-of-their-recruiters-heres-how.md`
+
+### 2026-07-08 — [Prompting & AI Tips for Recruiting & HR](https://www.youtube.com/watch?v=IpzW_-ndiTw)
 Zapier's Dan McCarthy shares tactical, model-agnostic prompting techniques that immediately improve AI output quality for everyday recruiting and HR tasks across Claude, Gemini, and ChatGPT.
 Company: Zapier
 Tags: prompt engineering, ai upskilling, context engineering, recruiter workflow, building ai tools, ai strategy
 File: `transcripts/PromptMates/2026-07-08-prompting-ai-tips-for-recruiting-hr.md`
 
-### 2026-07-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XFpixKN5CTY)
+### 2026-07-01 — [How Zapier Tests AI Skills in Every Job Interview (Full Framework)](https://www.youtube.com/watch?v=XFpixKN5CTY)
 Zapier's Global Head of Talent Tracy St. Dic breaks down the three-level AI-fluency framework the company uses to assess every candidate, testing for growth over current ability.
 Company: Tracy St. Dic / Zapier
 Tags: ai upskilling, skills-based hiring, structured interviewing, interview design, work trials, quality of hire
 File: `transcripts/PromptMates/2026-07-01-how-zapier-tests-ai-skills-in-every-job-interview-full-framework.md`
 
-### 2026-06-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ClzJt9c8YyI)
+### 2026-06-17 — [How to Build with Claude Code for Recruiters](https://www.youtube.com/watch?v=ClzJt9c8YyI)
 Returning guest Matt Parker demos two real recruiting builds in Claude Code using Plan Mode and Skills, showing how recruiters past the basics can ship working tools plus a Metaview sourcing-agent demo.
 Company: Fleek
 Tags: claude code, building ai tools, ai agents, ai sourcing, context engineering, prompt engineering, recruiter workflow
@@ -2613,19 +2619,19 @@ Company: Lovable
 Tags: building ai tools, ai job descriptions, candidate calibration, hiring manager alignment, scorecards, dei, context engineering
 File: `transcripts/PromptMates/2026-04-22-vibe-coding-lovable-for-recruiting.md`
 
-### 2026-04-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=7BX6NC1PekE)
+### 2026-04-08 — [How ElevenLabs Use AI to Improve Candidate Experience](https://www.youtube.com/watch?v=7BX6NC1PekE)
 ElevenLabs' Oscar Gibbon built a multilingual candidate-facing voice agent using his own cloned voice to answer repetitive pre-screen questions, cutting 10-15 minutes off every screening call and freeing recruiters for substance.
 Company: ElevenLabs
 Tags: candidate experience, candidate communication, ai agents, building ai tools, context engineering, high-volume hiring
 File: `transcripts/PromptMates/2026-04-08-how-elevenlabs-use-ai-to-improve-candidate-experience.md`
 
-### 2026-03-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dud9L9oxb2g)
+### 2026-03-24 — [AI for Builds for Talent Leaders with Luke Eaton](https://www.youtube.com/watch?v=dud9L9oxb2g)
 Ava Labs' Luke Eaton vibe-codes his own Ashby sourcing extension and a market-mapping engine, arguing recruiters should build bottom-up tools and decouple sourcing from reqs to become a strategic intelligence function.
 Company: Ava Labs
 Tags: building ai tools, ai sourcing, market mapping, talent mapping, talent intelligence, claude code, rec tech
 File: `transcripts/PromptMates/2026-03-24-ai-for-builds-for-talent-leaders-with-luke-eaton.md`
 
-### 2026-03-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=D2GYCPXsSs4)
+### 2026-03-18 — [How to Lead AI Adoption (That Actually Sticks)](https://www.youtube.com/watch?v=D2GYCPXsSs4)
 A four-VP panel argues AI adoption sticks only when grassroots experimentation is paired with structure, champions, a readiness sprint, and baking AI into career frameworks and reviews to escape pilot purgatory.
 Company: PromptMates
 Tags: ai upskilling, recruiting enablement, ta leadership, stakeholder management, context engineering, ai strategy
@@ -2649,13 +2655,13 @@ Company: Metaview
 Tags: ai sourcing, ai agents, ai screening, rec tech, outbound sourcing, talent pools, recruiter workflow, ai interview notes
 File: `transcripts/PromptMates/2026-02-25-metaview-demo-ats-sourcing-ai-outreach-application-review.md`
 
-### 2026-02-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=wfhCICWIBgU)
+### 2026-02-23 — [Inside Zapier: How Brandon Sammut Uses Cursor to Build an AI Digital Twin](https://www.youtube.com/watch?v=wfhCICWIBgU)
 Zapier's Chief People & AI Officer breaks down building an "AI digital twin" in Cursor with a context layer, multi-LLM intelligence, MCP connectors and reusable Anthropic Skills for coaching and change management at scale.
 Company: Zapier
 Tags: context engineering, claude code, building ai tools, ai agents, ai upskilling, recruiting enablement, ta leadership, ai strategy
 File: `transcripts/PromptMates/2026-02-23-inside-zapier-how-brandon-sammut-uses-cursor-to-build-an-ai-digital-twin.md`
 
-### 2026-02-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=56g0kWDPMWM)
+### 2026-02-18 — [How Zapier CPO Uses AI | PromptMates Live #009](https://www.youtube.com/watch?v=56g0kWDPMWM)
 Zapier's Brandon Sammut argues leaders must model AI's messy version-1-to-20 process and demos a Cursor-built "digital twin" companion layering context, multiple LLMs and MCP connections into one pane of glass.
 Company: Zapier
 Tags: context engineering, building ai tools, ai agents, ai upskilling, recruiter workflow, ai strategy
@@ -2769,7 +2775,7 @@ Company: PromptMates
 Tags: ai upskilling, recruiter workflow, ai sourcing, prompt engineering, custom gpts, context engineering, ai market research, recruiter productivity
 File: `transcripts/PromptMates/2025-10-23-google-gemini-for-recruiters-promptmates-live-002.md`
 
-### 2025-10-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=vcLvVLvx768)
+### 2025-10-14 — [How to Clone a Writing Style with ChatGPT-5 Agents](https://www.youtube.com/watch?v=vcLvVLvx768)
 Demo of ChatGPT-5 Agent mode scraping a public figure's website, YouTube and socials to generate a reusable tone-of-voice guide for recruiter and company outreach.
 Company: PromptMates
 Tags: building ai tools, ai agents, prompt engineering, recruiter workflow, recruitment marketing, ai upskilling
@@ -2787,201 +2793,207 @@ Company: PromptMates
 Tags: ai upskilling, prompt engineering, building ai tools, custom gpts, recruiter workflow, ai market research, ai sourcing, ai job descriptions
 File: `transcripts/PromptMates/2025-09-30-gpt-5-for-recruiters-hosted-by-the-talent-community.md`
 
-### 2025-08-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xKXELZtNMHE)
+### 2025-08-26 — [Finding Hidden Talent with SDI Scout](https://www.youtube.com/watch?v=xKXELZtNMHE)
 Walkthrough of SDI Scout, a free custom GPT that turns a job description into a sourcing "battle card" with target companies, titles, talent-density scores and Boolean strings.
 Company: SDI Scout
 Tags: building ai tools, custom gpts, ai sourcing, ai market research, sourcing, talent mapping, recruiter workflow, talent intelligence
 File: `transcripts/PromptMates/2025-08-26-finding-hidden-talent-with-sdi-scout.md`
 
-## Recruiting Future (319 episodes)
+## Recruiting Future (320 episodes)
 
-### 2026-12-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=cifw75Tu5ik)
+### 2026-12-22 — [Ep 849: Recruiting Through Talent Communities](https://www.youtube.com/watch?v=5ffPMdgo-bY)
+Andreea Lungulescu on building a real talent community: database versus audience versus community, building around professional interests not employer brand, the stop-advertising test, principles of belonging, her Zalando pilot keeping silver and bronze medallists in touch through engineering meetups (no results given), and three layers of measures.
+Company: The Principal Recruiter and Talent Crunch (Andreea Lungulescu)
+Tags: talent pools, inbound recruiting, in-person sourcing, employer branding, recruiting metrics, engineering hiring, recruitment marketing, ta leadership, human-ai collaboration
+File: `transcripts/Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md`
+
+### 2026-12-17 — [Ep 848: What Can TA Learn From AI's Trailblazers?](https://www.youtube.com/watch?v=cifw75Tu5ik)
 Maki CEO Max Legardez Coquin (also the episode's sponsor) on his book Trailblazers, drawn from Maki's own enterprise clients: bring legal, IT, procurement and finance in at the start, begin with a four to eight week proof of value on one role (80% of his cases), scale in waves by country or business unit, and judge AI on hiring quality and attrition, not only time saved. All results quoted are vendor figures.
 Company: Maki (Max Legardez Coquin, Co-Founder and CEO; Maki sponsors the episode)
 Tags: ai interviewing, ai screening, ai governance, high-volume hiring, stakeholder management, quality of hire, retention, rec tech, context engineering, ta leadership
 File: `transcripts/Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md`
 
-### 2026-12-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=eD-UqwLlOLE)
+### 2026-12-16 — [Ep 847: AI In TA Without The Noise](https://www.youtube.com/watch?v=eD-UqwLlOLE)
 Pinpoint CEO Tom Hacquoil (also the episode's sponsor) on where AI in TA really stands: adoption is "very broad, very shallow", teams that gain define success first and redesign the process, many asking for AI need automation, context matters more than the model, career sites should state how AI is used, a recruiter must be able to say why anyone was rejected, and blocked teams should clean and connect their data now.
 Company: Pinpoint (Tom Hacquoil, Co-Founder and CEO; Pinpoint sponsors the episode)
 Tags: ai strategy, ai governance, context engineering, rec tech, candidate experience, candidate communication, rejections, ta leadership, ai upskilling, human-ai collaboration
 File: `transcripts/Recruiting Future/2026-12-16-ep-847-ai-in-ta-without-the-noise.md`
 
-### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1XPQcbVAYb4)
+### 2026-12-11 — [EP 846: Are You Getting Real Value From AI?](https://www.youtube.com/watch?v=1XPQcbVAYb4)
 AI advisor and former HR leader Johannes Sundlo on what the few organisations ahead on AI do differently: state the why (one client's goal is a 30 hour week), find where value is created and remove what slows it (a sales team dictating CRM admin in the car to gain two more meetings a week), offer two or three approved models, and treat lack of knowledge as the main barrier; plus his warning that HR will be bypassed unless it learns the tools.
 Company: FullStack HR (Johannes Sundlo, AI advisor and newsletter author)
 Tags: ai strategy, ai upskilling, ai governance, human-ai collaboration, building ai tools, ta leadership, rec tech
 File: `transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md`
 
-### 2026-12-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=JfzDOtREKLo)
+### 2026-12-10 — [Round Up November 2026](https://www.youtube.com/watch?v=JfzDOtREKLo)
 Matt Alder and TA leader Matt Buckland review five November episodes: live exercises and asking candidates to show the prompts behind a take-home test, why telling candidates which AI use is allowed beats banning it, trust in hiring and a single public statement of how you use AI, not treating every applicant as a fraud suspect, and the unanswered question of what TA teams do with time AI frees up before finance takes the headcount.
 Company: Recruiting Future (host Matt Alder; co-host Matt Buckland, TA leader)
 Tags: take-home assessments, work trials, interview cheating, candidate fraud, ai governance, candidate ai tools, recruiter productivity, candidate experience, hiring manager alignment, ai upskilling
 File: `transcripts/Recruiting Future/2026-12-10-round-up-november-2026.md`
 
-### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3fQadCs5woE)
+### 2026-12-09 — [Ep 845: Is AI Driving Bad Hiring Decisions?](https://www.youtube.com/watch?v=3fQadCs5woE)
 Assessment psychologist Charles Handler argues the first risk of unvalidated AI hiring tools is hiring the wrong person, not only bias: his five categories of vendor AI use with risk rising once the AI scores or ranks, three pillars (job related, measured well, fair), the documentation and explainability questions to ask vendors, his 575 vendor database rebuilt with Claude, and vendors using AI as their scientist. Sponsored by Maki, an AI interview vendor.
 Company: Rocket-Hire (Charles Handler, President and Founder; sponsor Maki)
 Tags: ai governance, ai bias, ai screening, ai interviewing, rec tech, quality of hire, ai agents, building ai tools
 File: `transcripts/Recruiting Future/2026-12-09-ep-845-is-ai-driving-bad-hiring-decisions.md`
 
-### 2026-12-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BsCE77MujvA)
+### 2026-12-05 — [What AI Is Really Doing In Recruiting](https://www.youtube.com/watch?v=BsCE77MujvA)
 Alfa AI's co-founder, a former Hays recruiter, on what recruiting agents already do from job posting to screening interviews, why most teams give up before the agent is trained, and anonymised shortlists with a human deciding; cites his own 4.7 out of 5 candidate rating for optional five-minute AI interviews. Vendor view throughout.
 Company: Alfa AI (Alfie Whattam, co-founder and CEO; vendor discussing own product)
 Tags: ai agents, ai screening, ai interviewing, ai bias, human-ai collaboration, candidate experience, staffing and agencies, rec tech, ai sourcing, high-volume hiring
 File: `transcripts/Recruiting Future/2026-12-05-what-ai-is-really-doing-in-recruiting.md`
 
-### 2026-11-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mO9UgJwF-Y4)
+### 2026-11-27 — [Ep 843: Building Collective AI Fluency](https://www.youtube.com/watch?v=mO9UgJwF-Y4)
 Clarinet co-founder Diane Sadowski-Joseph on moving a team from individual AI use to collective use: 'decision-grade fluency', assessing it in hiring by having candidates walk through how they used AI, tackling shadow AI with psychological safety, and the 30% capacity question for leaders.
 Company: Clarinet (Diane Sadowski-Joseph, Co-Founder)
 Tags: ai upskilling, ai governance, human-ai collaboration, take-home assessments, interview design, ta leadership, recruiter productivity
 File: `transcripts/Recruiting Future/2026-11-27-ep-843-building-collective-ai-fluency.md`
 
-### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=GH7Avr4xRjM)
+### 2026-11-24 — [Ep 842: Why AI Is Making Hiring More Human](https://www.youtube.com/watch?v=GH7Avr4xRjM)
 Form3 CHRO Anna Savage on hiring remote engineers when AI writes the applications: recruiters as part verifier, the tells they watch for, taking every candidate off script on their own test or presentation, and training hiring managers without turning into the HR police.
 Company: Form3 (Anna Savage, CHRO)
 Tags: candidate fraud, interview cheating, candidate ai tools, take-home assessments, interview design, candidate experience, interviewer training, engineering hiring, global hiring
 File: `transcripts/Recruiting Future/2026-11-24-ep-842-why-ai-is-making-hiring-more-human.md`
 
-### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=i5XeamN7IZ8)
+### 2026-11-20 — [Ep 841: What Candidate Fraud Looks Like In Practice](https://www.youtube.com/watch?v=i5XeamN7IZ8)
 Cyberr CMO Samantha Swift walks through a deepfake candidate with suspected North Korea links caught in a backend engineer interview: the tells, the fake phone number and degree, how job adverts leak the tech stack, and why first calls should be on video.
 Company: Cyberr (Samantha Swift, Chief Marketing Officer)
 Tags: deepfake candidates, candidate fraud, interview cheating, engineering hiring, job advertising, reference checks, onboarding, recruiting operations
 File: `transcripts/Recruiting Future/2026-11-20-ep-841-what-candidate-fraud-looks-like-in-practice.md`
 
-### 2026-11-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=usGjFN1ncgc)
+### 2026-11-19 — [Ep 840: Restoring Trust In Hiring](https://www.youtube.com/watch?v=usGjFN1ncgc)
 Article's head of TA Bradley Clark on rebuilding candidate trust: one page on AI use linked from every stage, a warn-once rule for LLM use in interviews, human-made rejections stated in writing, and the strictest jurisdiction as the compliance baseline.
 Company: Article (Bradley Clark, Head of Talent Acquisition)
 Tags: ai governance, interview cheating, candidate ai tools, candidate experience, candidate communication, rejections, ai bias, rec tech, work trials
 File: `transcripts/Recruiting Future/2026-11-19-ep-840-restoring-trust-in-hiring.md`
 
-### 2026-11-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=25Bbq7EYPPU)
+### 2026-11-18 — [Ep 839: Recruiting From First Principles](https://www.youtube.com/watch?v=25Bbq7EYPPU)
 Economist Andrew Marritt on why AI collapsed the signal in applications, why cost per hire drives the wrong budget cuts (dropping structured interviews loses about £48 of value per £1 saved in his model), why manager overrides usually do worse, and what the evidence says on AI interviews.
 Company: Working Ideas (Andrew Marritt, economist; host Matt Alder)
 Tags: recruiting metrics, structured interviewing, ai interviewing, employer branding, job advertising, retention, quality of hire, hiring manager alignment, ai bias, candidate ai tools
 File: `transcripts/Recruiting Future/2026-11-18-ep-839-recruiting-from-first-principles.md`
 
-### 2026-11-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=5IIa4MWaE3I)
+### 2026-11-16 — [Ep 838: Job Seekers Are Driving Recruiting Innovation](https://www.youtube.com/watch?v=5IIa4MWaE3I)
 AIApply CEO Aidan Cramer argues candidate-side agents beat bulk apply, says resume tailoring made no difference on his data, and urges employers to publish machine-readable, transparent requirements; all data claims are unquantified vendor claims.
 Company: AIApply (Aidan Cramer, co-founder and CEO; vendor discussing own product)
 Tags: candidate ai tools, ai agents, ai sourcing, interview cheating, ai job descriptions, skills-based hiring, job advertising, candidate fraud
 File: `transcripts/Recruiting Future/2026-11-16-ep-838-job-seekers-are-driving-recruiting-innovation.md`
 
-### 2026-11-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=nw6fS2Bf_8k)
+### 2026-11-13 — [Ep 837: What Has Changed In Executive Hiring?](https://www.youtube.com/watch?v=nw6fS2Bf_8k)
 Simon Mullins of ESIX shares 30 years of executive hiring benchmark data: search firm use nearly halved, succession planning involvement 36% to 76%, AI use near universal but only 14% see better candidate quality.
 Company: ESIX (Simon Mullins)
 Tags: executive search, ta leadership, talent market data, ai job descriptions, ai market research, dei, internal mobility, talent intelligence
 File: `transcripts/Recruiting Future/2026-11-13-ep-837-what-has-changed-in-executive-hiring.md`
 
-### 2026-11-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=AiO_3dvyPtA)
+### 2026-11-08 — [Ep 836: Continuous Improvement In TA](https://www.youtube.com/watch?v=AiO_3dvyPtA)
 Tony de Graaf of the Recruiting Excellence Foundation says high performing TA teams rank every improvement by its effect on delivering the right person on time, treat improvement as continuous, and cost AI tools against time saved.
 Company: Recruiting Excellence Foundation (Tony de Graaf; host Matt Alder)
 Tags: recruiting operations, recruiting metrics, ta leadership, talent market data, rec tech, ai strategy, hiring manager alignment, recruiter career growth, recruiter productivity
 File: `transcripts/Recruiting Future/2026-11-08-ep-836-continuous-improvement-in-ta.md`
 
-### 2026-11-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ho8pVkZJA24)
+### 2026-11-03 — [Ep 835: How AI Is Reshaping Work And Hiring](https://www.youtube.com/watch?v=ho8pVkZJA24)
 Four Unleash Paris interviews, mostly from HR tech vendors: a SmartRecruiters executive predicts the standalone TA function dissolves, the Hibob CEO describes agents on org charts, Glimpse pitches game-based assessment, and Mervyn Dinnin says the human versus AI debate is missing.
 Company: Unleash Paris roundup (SmartRecruiters, Hibob, Glimpse, Mervyn Dinnin)
 Tags: ai strategy, ta leadership, internal mobility, headcount planning, human-ai collaboration, rec tech, skills-based hiring, talent intelligence
 File: `transcripts/Recruiting Future/2026-11-03-ep-835-how-ai-is-reshaping-work-and-hiring.md`
 
-### 2026-10-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=B17AWzJYUW0)
+### 2026-10-30 — [Ep 834: Six Predictions For AI In HR](https://www.youtube.com/watch?v=B17AWzJYUW0)
 Cloudflare's Vic Akosile gives six 2027 predictions: HR builds its own agents, appoints an internal AI product lead, judges AI on six value dimensions, sees hidden AI use, plans work before headcount, and assesses judgment with live work samples.
 Company: Cloudflare (Vic Akosile)
 Tags: building ai tools, ai governance, ai strategy, headcount planning, capacity planning, recruiting metrics, work trials, skills-based hiring, ta leadership, human-ai collaboration
 File: `transcripts/Recruiting Future/2026-10-30-ep-834-six-predictions-for-ai-in-hr.md`
 
-### 2026-10-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XOoGEMQHDCQ)
+### 2026-10-26 — [Ep 833: Deciding What Not To Automate In Hiring](https://www.youtube.com/watch?v=XOoGEMQHDCQ)
 Rob Devlin argues human-in-the-loop is not human agency, offers six lenses (humane, efficacious, distributed, viable, adaptive, steerable) for deciding what not to automate, and suggests starting with a single problem such as intake calls.
 Company: Devlin Talent (Rob Devlin)
 Tags: human-ai collaboration, ai governance, recruiting operations, hiring manager alignment, candidate experience, candidate communication, ta leadership, recruiter productivity, building ai tools
 File: `transcripts/Recruiting Future/2026-10-26-ep-833-deciding-what-not-to-automate-in-hiring.md`
 
-### 2026-10-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=9YK2J4mFaoo)
+### 2026-10-22 — [Round Up September 2026](https://www.youtube.com/watch?v=9YK2J4mFaoo)
 Matt Alder and Ashby's Jim Miller review four September episodes: how to frame AI pilots around redeployed time, a cohort-based hiring process, candidate fraud (Ashby's 16% flag figure), and agent-to-agent recruiting.
 Company: Recruiting Future (host Matt Alder; co-host Jim Miller, Ashby)
 Tags: early career talent, candidate fraud, candidate ai tools, ai agents, talent density, ai screening, recruiting operations, ta leadership, ai strategy
 File: `transcripts/Recruiting Future/2026-10-22-round-up-september-2026.md`
 
-### 2026-10-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NPDEV68W1BY)
+### 2026-10-15 — [Ep 832: The Human Side Of AI Readiness](https://www.youtube.com/watch?v=NPDEV68W1BY)
 AI Performance Lab founder Michael Housman argues AI readiness is a mindset and skills problem, execution beats strategy decks, talent leaders should lead it, and recommends an hour a day of AI play time and human-in-the-loop to start.
 Company: AI Performance Lab
 Tags: ai upskilling, ta leadership, recruiting enablement, human-ai collaboration, ai strategy, recruiter training, early career talent
 File: `transcripts/Recruiting Future/2026-10-15-ep-832-the-human-side-of-ai-readiness.md`
 
-### 2026-10-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=_9WDe9q8BKM)
-Adecco Group UK and Ireland president JC Townend says redundancies are now annual and smaller, only about 20% are attributed to AI, and the case for redeploying staff over fire and rehire has strengthened because perfectly trained external candidates no longer exist.
-Company: Adecco Group
-Tags: internal mobility, headcount planning, skills-based hiring, talent market data, ta leadership, recruiter career growth, retention
-File: `transcripts/Recruiting Future/2026-10-14-ep-831-the-talent-employers-are-throwing-away.md`
-
-### 2026-10-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=VWUqUyb5440)
+### 2026-10-14 — [Recruiting Future Round Up Live](https://www.youtube.com/watch?v=VWUqUyb5440)
 Matt Alder and Ashby's Jim Miller review four September episodes: how to frame AI pilots around redeployed time, a cohort-based hiring process, candidate fraud (Ashby's 16% flag figure), and agent-to-agent recruiting.
 Company: Recruiting Future (host Matt Alder; co-host Jim Miller, Ashby)
 Tags: early career talent, candidate fraud, candidate ai tools, ai agents, talent density, ai screening, recruiting operations, ta leadership, ai strategy
 File: `transcripts/Recruiting Future/2026-10-14-recruiting-future-round-up-live.md`
 
-### 2026-10-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=D5I0FYYildI)
+### 2026-10-14 — [Ep 831: The Talent Employers Are Throwing Away](https://www.youtube.com/watch?v=_9WDe9q8BKM)
+Adecco Group UK and Ireland president JC Townend says redundancies are now annual and smaller, only about 20% are attributed to AI, and the case for redeploying staff over fire and rehire has strengthened because perfectly trained external candidates no longer exist.
+Company: Adecco Group
+Tags: internal mobility, headcount planning, skills-based hiring, talent market data, ta leadership, recruiter career growth, retention
+File: `transcripts/Recruiting Future/2026-10-14-ep-831-the-talent-employers-are-throwing-away.md`
+
+### 2026-10-09 — [Ep 830: Is AI Anxiety Holding TA Teams Back?](https://www.youtube.com/watch?v=D5I0FYYildI)
 McLean & Company's Jennifer Rozon explains why AI anxiety stops teams experimenting, what leaders should do about it, cognitive debt, and why entry-level roles should be redesigned around the work AI creates rather than cut.
 Company: McLean & Company
 Tags: ai upskilling, ta leadership, human-ai collaboration, early career talent, recruiter training, ai strategy, recruiting enablement, quality of hire
 File: `transcripts/Recruiting Future/2026-10-09-ep-830-is-ai-anxiety-holding-ta-teams-back.md`
 
-### 2026-10-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=pL0KhkTzZ8o)
+### 2026-10-08 — [Ep 829: What TA Leaders Are Talking About Now](https://www.youtube.com/watch?v=pL0KhkTzZ8o)
 Matt Alder's seven short interviews from RecFest USA in Nashville on TA alignment with the business, quality of hire ownership, AI lawsuit and candidate fraud risk, and agent-to-agent hiring.
 Company: RecFest
 Tags: ta leadership, quality of hire, candidate fraud, ai governance, ai agents, job advertising, recruitment marketing, talent market data, recruiting metrics
 File: `transcripts/Recruiting Future/2026-10-08-ep-829-what-ta-leaders-are-talking-about-now.md`
 
-### 2026-09-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NyFoM2DUvYg)
+### 2026-09-29 — [Ep 828: Managing Career Transitions](https://www.youtube.com/watch?v=NyFoM2DUvYg)
 Heidrick partner on why senior leaders lose roles: saying no to approaches, letting emotion drive decisions, and skipping references, plus using an LLM as an interview coach and his view that AI has not shortened executive hiring.
 Company: Heidrick & Struggles
 Tags: executive search, candidate experience, interview design, reference checks, ai interviewing, recruiter career growth, talent market data, ta leadership
 File: `transcripts/Recruiting Future/2026-09-29-ep-828-managing-career-transitions.md`
 
-### 2026-09-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=YCtkl78d5Sk)
-Ribbon co-founder Dave Vu gives vendor-reported enterprise data on AI interviewing: 4.5 plus candidate ratings, 35% faster hiring at one automaker, and 85% of hiring flow at Extra Space Storage. Sponsored episode.
-Company: Ribbon
-Tags: ai interviewing, candidate experience, high-volume hiring, quality of hire, retention, recruiter productivity, rec tech, global hiring
-File: `transcripts/Recruiting Future/2026-09-23-ep-826-do-ai-interviews-work.md`
-
-### 2026-09-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=UhHbY_uT3EQ)
+### 2026-09-23 — [Ep 827: Agent To Agent Recruiting](https://www.youtube.com/watch?v=UhHbY_uT3EQ)
 Jack and Jill CEO (vendor-reported, sponsor of the show) on why AI that speeds up applications and outreach adds noise, how to question vendors on bias audits, and a startup process of two calls plus a paid working day.
 Company: Jack and Jill
 Tags: ai agents, ai sourcing, ai screening, ai bias, ai governance, candidate experience, startup hiring, compensation, candidate ai tools
 File: `transcripts/Recruiting Future/2026-09-23-ep-827-agent-to-agent-recruiting.md`
 
-### 2026-09-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=0w1eNSYhjjw)
+### 2026-09-23 — [Ep 826: Do AI Interviews Work?](https://www.youtube.com/watch?v=YCtkl78d5Sk)
+Ribbon co-founder Dave Vu gives vendor-reported enterprise data on AI interviewing: 4.5 plus candidate ratings, 35% faster hiring at one automaker, and 85% of hiring flow at Extra Space Storage. Sponsored episode.
+Company: Ribbon
+Tags: ai interviewing, candidate experience, high-volume hiring, quality of hire, retention, recruiter productivity, rec tech, global hiring
+File: `transcripts/Recruiting Future/2026-09-23-ep-826-do-ai-interviews-work.md`
+
+### 2026-09-18 — [Ep 825: The Real Risks Of Candidate Fraud](https://www.youtube.com/watch?v=0w1eNSYhjjw)
 Proof's Lauren Furey explains how organised operations use stolen identities and proxy interviewers to infiltrate remote roles, and how TA builds identity continuity through the funnel. Sponsored episode, vendor guest.
 Company: Proof
 Tags: candidate fraud, deepfake candidates, candidate experience, recruiting operations, stakeholder management, recruiter workflow, rec tech
 File: `transcripts/Recruiting Future/2026-09-18-ep-825-the-real-risks-of-candidate-fraud.md`
 
-### 2026-09-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=_LQSrSSdMk0)
+### 2026-09-17 — [Round Up August 2026](https://www.youtube.com/watch?v=_LQSrSSdMk0)
 Matt Alder and Rona Pierce review six July and August episodes: Miracle's transparent AI screening, Zapier's auditions and learn-ability tests, and James Ellis's Fortune 100 career site scrape showing identical employer brands.
 Company: Recruiting Future
 Tags: ai screening, ai interviewing, interview design, ai governance, human-ai collaboration, ta leadership, employer branding, employer storytelling
 File: `transcripts/Recruiting Future/2026-09-17-round-up-august-2026.md`
 
-### 2026-09-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=_DQjyybxLMk)
+### 2026-09-11 — [Ep 824: Is AI Creating Talent Debt?](https://www.youtube.com/watch?v=_DQjyybxLMk)
 Alvarez & Marsals Matt Campbell on why 80% of AI projects fail, his five As model (avoid, assist, augment, automate, autonomous), and the talent debt created by cutting headcount too fast
 Company: Alvarez & Marsal
 Tags: ai strategy, ai agents, headcount planning, capacity planning, recruiting operations, human-ai collaboration, ta leadership
 File: `transcripts/Recruiting Future/2026-09-11-ep-824-is-ai-creating-talent-debt.md`
 
-### 2026-09-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=vS9nlThT51E)
+### 2026-09-09 — [Ep 823: How AI Is Disrupting Entry Level Jobs](https://www.youtube.com/watch?v=vS9nlThT51E)
 Marcy Lab School's founder explains why AI has raised the entry-level bar to managing and judging AI output, tracks a code-authored-by-agents metric across employer partners, and reworks interviews around open-ended AI-assisted problems
 Company: The Marcy Lab School
 Tags: early career talent, ai coding tools, ai upskilling, interview design, skills-based hiring, talent market data, human-ai collaboration, ai strategy
 File: `transcripts/Recruiting Future/2026-09-09-ep-823-how-ai-is-disrupting-entry-level-jobs.md`
 
-### 2026-09-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3PRhlI5vQqc)
+### 2026-09-02 — [Ep 822: How To Win Investment For Employer Branding](https://www.youtube.com/watch?v=3PRhlI5vQqc)
 Tie employer brand work directly to a named business objective and report impact in the format each stakeholder actually uses, spreadsheets for finance and cost per qualified lead over social engagement metrics.
 Company: Atomic
 Tags: employer branding, evp, recruiting metrics, stakeholder management, ta leadership, recruitment marketing, hiring manager alignment, retention
 File: `transcripts/Recruiting Future/2026-09-02-ep-822-how-to-win-investment-for-employer-branding.md`
 
-### 2026-08-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=vbh_cELw314)
+### 2026-08-28 — [Ep 821: Why Every Employer Brand Sounds The Same](https://www.youtube.com/watch?v=vbh_cELw314)
 Scrape your own and competitors career sites and LinkedIn posts to find where your employer brand claims overlap, then attach a real internal number to a vague values claim to make it provable.
 Company: Employer Brand Labs
 Tags: employer branding, employer storytelling, evp, recruitment marketing, ai market research, candidate experience, rec tech, ta leadership
@@ -2993,13 +3005,13 @@ Company: Talent Sherpa
 Tags: ta leadership, stakeholder management, recruiting operations, ai strategy
 File: `transcripts/Recruiting Future/2026-08-26-ep-820-what-strategic-hr-really-means.md`
 
-### 2026-08-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ZzjLCpjauC4)
+### 2026-08-21 — [Ep 819: Who Gets The Biggest Job In HR?](https://www.youtube.com/watch?v=ZzjLCpjauC4)
 The Head of TA role is evolving from sourcing manager to strategic business partner orchestrating strategy, technology, candidate experience, and employer brand across the organisation.
 Company: Recruiting Future
 Tags: ta leadership, internal mobility, recruiter training, hiring manager alignment
 File: `transcripts/Recruiting Future/2026-08-21-ep-819-who-gets-the-biggest-job-in-hr.md`
 
-### 2026-08-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=aH07QsXStaM)
+### 2026-08-20 — [Ep 818: The New Hiring Decision](https://www.youtube.com/watch?v=aH07QsXStaM)
 Hiring decisions are evolving from gut feel to data-driven scoring: structured scorecards, clear criteria, and speed now trump consensus and extended deliberation.
 Company: Recruiting Future
 Tags: structured interviewing, candidate calibration, hiring manager alignment, recruiter workflow
@@ -3011,29 +3023,29 @@ Company: SmartRecruiters
 Tags: talent market data, rec tech, ai agents, recruiting operations
 File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-5-the-market.md`
 
-### 2026-08-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=e4iz9mjzolA)
+### 2026-08-18 — [Decoding the C-Suite: Part 4 - The Product](https://www.youtube.com/watch?v=e4iz9mjzolA)
 SmartRecruiters product strategy: AI agents should handle end-to-end workflows with explainability and integrate seamlessly with existing stacks rather than force rip-and-replace.
 Company: SmartRecruiters
 Tags: building ai tools, ai agents, rec tech, candidate experience
 File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-4-the-product.md`
 
-### 2026-08-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=H0PzITUQLHU)
-Matt Bailey on AI adoption in hiring: psychological safety and vision drive change, not business cases; the real competition comes from candidate-side AI innovation already in motion.
+### 2026-08-18 — [Decoding the C-Suite: Part 3 - The Money](https://www.youtube.com/watch?v=AaTTapE5Xa8)
+Tom DiDesidero (CFO) on getting AI investment approved: run short pilots with measurable proof-of-concept, not big commitments; AI gross margins are far lower than SaaS.
 Company: SmartRecruiters
-Tags: ai strategy, ai governance, ai upskilling, ta leadership, stakeholder management
-File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-1-the-thesis.md`
+Tags: recruiting operations, ai governance, recruiting metrics, capacity planning
+File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-3-the-money.md`
 
-### 2026-08-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Cp5XPehzRbI)
+### 2026-08-18 — [Decoding the C-Suite: Part 2 - The People](https://www.youtube.com/watch?v=Cp5XPehzRbI)
 Layla Stonebreaker on bringing people along AI journeys: leadership must create psychological safety for experimentation, use AI to free time for judgment and complexity, not replace people.
 Company: SmartRecruiters
 Tags: ai upskilling, internal mobility, recruiter training, human-ai collaboration
 File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-2-the-people.md`
 
-### 2026-08-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=AaTTapE5Xa8)
-Tom DiDesidero (CFO) on getting AI investment approved: run short pilots with measurable proof-of-concept, not big commitments; AI gross margins are far lower than SaaS.
+### 2026-08-18 — [Decoding the C-Suite: Part 1 - The Thesis](https://www.youtube.com/watch?v=H0PzITUQLHU)
+Matt Bailey on AI adoption in hiring: psychological safety and vision drive change, not business cases; the real competition comes from candidate-side AI innovation already in motion.
 Company: SmartRecruiters
-Tags: recruiting operations, ai governance, recruiting metrics, capacity planning
-File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-3-the-money.md`
+Tags: ai strategy, ai governance, ai upskilling, ta leadership, stakeholder management
+File: `transcripts/Recruiting Future/2026-08-18-decoding-the-c-suite-part-1-the-thesis.md`
 
 ### 2026-08-13 — [Ep 817: The Human Bias Fueling Talent Shortages](https://www.youtube.com/watch?v=w7Tt6ifZ8qE)
 Talent 'shortage' is often a matching problem: candidates filtered via weak proxies (pedigree, resume keywords) never surface, and AI bias just encodes human hiring team preferences at scale.
@@ -3065,25 +3077,25 @@ Company: Juicebox
 Tags: ai sourcing, sourcing, outbound sourcing, talent mapping, skills-based hiring, recruiting operations, inbound recruiting, recruiting metrics, talent market data
 File: `transcripts/Recruiting Future/2026-08-05-ep-813-the-strategic-case-for-sourcing.md`
 
-### 2026-07-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=x8N-s05_B-U)
+### 2026-07-29 — [Ep 812: Who Trains The Human In The Loop?](https://www.youtube.com/watch?v=x8N-s05_B-U)
 Johan Roos challenges organizations automating junior work without building the next generation's judgment; proposes task-based thinking, the five C's, and apprenticeship models to amplify human capability rather than erode it.
 Company: Hult International Business School
 Tags: human-ai collaboration, recruiter training, recruiter career growth, ta leadership, ai governance, quality of hire, onboarding, ai upskilling
 File: `transcripts/Recruiting Future/2026-07-29-ep-812-who-trains-the-human-in-the-loop.md`
 
-### 2026-07-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=JaKaMZTsD5E)
+### 2026-07-28 — [Ep 811: The Hiring Problems Technology Can't Fix](https://www.youtube.com/watch?v=JaKaMZTsD5E)
 Jalpa Tavady, Global Head of TA, argues TA leaders must audit internal processes before investing in technology; most AI and ATS failures stem from process problems or lack of governance, not missing tools.
 Company: House of Shipping
 Tags: recruiting operations, ai governance, ai bias, hiring manager alignment, employer branding, evp, recruiting metrics, global hiring
 File: `transcripts/Recruiting Future/2026-07-28-ep-811-the-hiring-problems-technology-cant-fix.md`
 
-### 2026-07-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RvsDN68wSs8)
+### 2026-07-24 — [Ep 810: End-to-End Hiring Intelligence](https://www.youtube.com/watch?v=RvsDN68wSs8)
 End-to-end hiring intelligence connects sourcing, screening, interviewing and assessment into one system where each stage learns from the others to improve quality.
 Company: Maki
 Tags: ai sourcing, ai screening, ai interviewing, candidate experience, recruiting operations, human-ai collaboration, recruiting metrics, talent pools
 File: `transcripts/Recruiting Future/2026-07-24-ep-810-end-to-end-hiring-intelligence.md`
 
-### 2026-07-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=96WTWMdqaCQ)
+### 2026-07-17 — [Ep 809: The Data Foundation For AI In Hiring](https://www.youtube.com/watch?v=96WTWMdqaCQ)
 Large organizations must establish a single source of truth and "anchor product" strategy before deploying agentic AI, or risk multiplying integration debt and adoption failures.
 Company: Sanofi
 Tags: ai strategy, recruiting operations, rec tech, recruiting metrics, ai agents, human-ai collaboration, global hiring, context engineering
@@ -3131,13 +3143,13 @@ Company: Zapier (Tracy St. Dic)
 Tags: ai interviewing, ai upskilling, ai screening, deepfake candidates, interview cheating, ai agents, structured interviewing, skills-based hiring, recruiter career growth
 File: `transcripts/Recruiting Future/2026-06-28-ep-803-ai-native-recruiting.md`
 
-### 2026-06-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ZO7XvqYHDVU)
+### 2026-06-25 — [Ep 802: How LLMs Are Redefining Job Search](https://www.youtube.com/watch?v=ZO7XvqYHDVU)
 SonicJobs co-founder Ben Russell describes how LLMs like ChatGPT are redefining job search, with employer apps and connectors delivering high-intent, well-informed candidates and a chance to win back brand-owned traffic.
 Company: SonicJobs (Ben Russell)
 Tags: candidate ai tools, job advertising, recruitment marketing, employer branding, inbound recruiting, rec tech, candidate experience, talent market data
 File: `transcripts/Recruiting Future/2026-06-25-ep-802-how-llms-are-redefining-job-search.md`
 
-### 2026-06-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=6ZsDgx8LfbI)
+### 2026-06-22 — [Ep 801: What Does AI-First Really Mean?](https://www.youtube.com/watch?v=6ZsDgx8LfbI)
 IA founder Mark Stelzner explains that "AI-first" only works once data, authoritative content and end-to-end process ownership are fixed, since AI amplifies existing organizational mess rather than fixing it.
 Company: IA (Mark Stelzner)
 Tags: ai strategy, context engineering, recruiting operations, onboarding, ta leadership, stakeholder management, recruiter productivity
@@ -3149,31 +3161,31 @@ Company: Recruiting Future
 Tags: ai strategy, ai screening, candidate ai tools, employer branding, recruiting operations, recruiting metrics, ai bias, recruiter productivity, candidate experience
 File: `transcripts/Recruiting Future/2026-06-12-ep-800-will-ai-break-recruiting.md`
 
-### 2026-06-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=tl1s_yZpaMU)
+### 2026-06-03 — [Ep 799: Growing the Talent You Can't Hire](https://www.youtube.com/watch?v=tl1s_yZpaMU)
 Caliber's Chief People Officer shares how a competency-based apprenticeship program builds the skilled auto-body technicians an aging trades workforce can no longer supply, anchored by mentoring, culture and retention.
 Company: Caliber Holdings (David Dart)
 Tags: talent pools, onboarding, retention, recruiter training, high-volume hiring, quality of hire, talent market data
 File: `transcripts/Recruiting Future/2026-06-03-ep-799-growing-the-talent-you-cant-hire.md`
 
-### 2026-05-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=KAo1hV_Ip58)
+### 2026-05-30 — [Ep 798 The Frontline of AI Recruiting](https://www.youtube.com/watch?v=KAo1hV_Ip58)
 Fountain's CPO explains how high-volume frontline hiring became the cutting edge of AI recruiting, with autonomous voice agents and orchestration tool "Q" running sourcing, screening and scheduling end-to-end.
 Company: Fountain (Salim Jernite)
 Tags: high-volume hiring, ai agents, ai interviewing, candidate experience, recruiter workflow, ai bias, rec tech, ai screening
 File: `transcripts/Recruiting Future/2026-05-30-ep-798-the-frontline-of-ai-recruiting.md`
 
-### 2026-05-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hzPLSREEw0s)
+### 2026-05-23 — [Ep 797: Hiring The Humans Behind The Robots](https://www.youtube.com/watch?v=hzPLSREEw0s)
 Humanoid's TA lead Kathrin Selezneva describes building a hiring function from zero in the scarce AI-robotics talent market, selling mission over salary to passive experts.
 Company: Kathrin Selezneva, Humanoid
 Tags: engineering hiring, startup hiring, outbound sourcing, talent mapping, global hiring, ai market research, structured interviewing, talent intelligence
 File: `transcripts/Recruiting Future/2026-05-23-ep-797-hiring-the-humans-behind-the-robots.md`
 
-### 2026-05-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PKU9drOv020)
+### 2026-05-20 — [Ep 796: How Hiring Shapes Employee Engagement](https://www.youtube.com/watch?v=PKU9drOv020)
 Dr. Roz Cohen argues employee engagement starts in hiring, outlining three engagement types and why teams should reassess roles to the task level before recruiting.
 Company: Dr. Roz Cohen
 Tags: retention, quality of hire, onboarding, interview design, values interviews, candidate calibration, ai screening
 File: `transcripts/Recruiting Future/2026-05-20-ep-796-how-hiring-shapes-employee-engagement.md`
 
-### 2026-05-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=aWYRBAAcysg)
+### 2026-05-19 — [Ep 795: AI, Humans and Frontline Hiring](https://www.youtube.com/watch?v=aWYRBAAcysg)
 Ace Hardware and 7-Eleven TA leaders explain how they automated frontline hiring with Paradox, saving thousands of hours, and where they keep humans in the process.
 Company: Stef Nikitas (Ace Hardware) & Rachel Allen (7-Eleven)
 Tags: high-volume hiring, ai screening, ai agents, candidate experience, recruiting operations, retention, stakeholder management, ai bias
@@ -3257,37 +3269,37 @@ Company: Recruiting Future
 Tags: candidate ai tools, ai strategy, employer branding, ai screening, talent density, quality of hire, skills-based hiring, recruiter career growth
 File: `transcripts/Recruiting Future/2026-04-11-round-up-march-2026.md`
 
-### 2026-04-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=t7nlIBvraR4)
+### 2026-04-04 — [Ep 782: Building Trust With Employee-Generated Content](https://www.youtube.com/watch?v=t7nlIBvraR4)
 Workfluencer Media's Rhona Barnett-Pierce explains why authentic employee-generated video content builds trust as AI floods feeds with sameness, how to enable employee creators, and which retailers do it well.
 Company: Workfluencer Media
 Tags: employer branding, employer storytelling, evp, recruitment marketing, candidate experience, ai strategy
 File: `transcripts/Recruiting Future/2026-04-04-ep-782-building-trust-with-employee-generated-content.md`
 
-### 2026-04-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=UcOpcOb9EgE)
+### 2026-04-03 — [Ep 781: The Gap Between AI Adoption and TA Transformation](https://www.youtube.com/watch?v=UcOpcOb9EgE)
 Workable CEO Nikos Moraitakis argues AI productivity gains haven't driven organizational transformation, demos an agentic recruiter that owns the top of funnel like an agency, and predicts recruiters shift to the bottom of the funnel.
 Company: Workable
 Tags: ai agents, ai sourcing, ai screening, candidate ai tools, recruiter workflow, candidate experience, ai bias, rec tech
 File: `transcripts/Recruiting Future/2026-04-03-ep-781-the-gap-between-ai-adoption-and-ta-transformation.md`
 
-### 2026-04-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=TVeFQh5Pn9M)
+### 2026-04-03 — [Ep 780: Cutting Through The AI Hype](https://www.youtube.com/watch?v=TVeFQh5Pn9M)
 From UNLEASH and Transform, Greenhouse's Meredith Johnson and Solutions Driven's Nicki Paterson give honest takes on AI adoption, trust, fraud detection, and the confusing vendor landscape.
 Company: Greenhouse (Meredith Johnson) & Solutions Driven (Nicki Paterson)
 Tags: rec tech, ai screening, candidate fraud, deepfake candidates, employer branding, hiring manager alignment, quality of hire, recruiter workflow
 File: `transcripts/Recruiting Future/2026-04-03-ep-780-cutting-through-the-ai-hype.md`
 
-### 2026-03-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RfGjMRC8obQ)
+### 2026-03-26 — [Ep 779: Can AI Democratize Hiring?](https://www.youtube.com/watch?v=RfGjMRC8obQ)
 Coinbase CPO LJ Brock describes deploying AI across five recruiting areas to assess 1.5 million applicants, evaluating AI fluency and using talent density to raise the bar.
 Company: Coinbase (LJ Brock)
 Tags: ai screening, ai interviewing, ai sourcing, talent density, ai upskilling, work trials, high-volume hiring, quality of hire
 File: `transcripts/Recruiting Future/2026-03-26-ep-779-can-ai-democratize-hiring.md`
 
-### 2026-03-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fP2OflISMyE)
+### 2026-03-23 — [Ep 778: What Makes Talent Acquisition Truly Strategic?](https://www.youtube.com/watch?v=fP2OflISMyE)
 Amentum's Jason Cerrato explains how TA must speak the CFO's language of business value and assess tech fit over features to reposition itself as a strategic function.
 Company: Amentum (Jason Cerrato)
 Tags: ta leadership, recruiting metrics, rec tech, recruiting operations, stakeholder management, ai interviewing, recruiting enablement, candidate fraud
 File: `transcripts/Recruiting Future/2026-03-23-ep-778-what-makes-talent-acquisition-truly-strategic.md`
 
-### 2026-03-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Os7U2EK8BqQ)
+### 2026-03-23 — [Ep 777: Why AI Needs To Drive Value Not Efficiency](https://www.youtube.com/watch?v=Os7U2EK8BqQ)
 Labour economist Kelly Monahan warns against using AI as a cost-cutting scapegoat, defining AI readiness as domain expertise, data literacy and buy-versus-build fluency while protecting talent pipelines.
 Company: Beyond the Desk (Kelly Monahan)
 Tags: ai strategy, ai upskilling, ai sourcing, early career talent, talent market data, quality of hire, ai bias, recruiter workflow
@@ -3305,13 +3317,13 @@ Company: Theo Smith
 Tags: interview design, job advertising, neuroinclusive hiring, dei, onboarding, structured interviewing, candidate experience, recruiter workflow
 File: `transcripts/Recruiting Future/2026-03-13-ep-776-designing-hiring-for-humans.md`
 
-### 2026-03-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=2yluzCLGJMM)
+### 2026-03-12 — [Round Up February 2026](https://www.youtube.com/watch?v=2yluzCLGJMM)
 Matt Alder and Vonq's Ritu Mohanka review six February episodes, drawing out themes on TA metrics, AI risk and defensibility, selection science, and reimagining hiring processes.
 Company: Recruiting Future (host Matt Alder, with Ritu Mohanka, Vonq)
 Tags: recruiting metrics, ai screening, ai bias, quality of hire, skills-based hiring, employer branding, ai upskilling, recruiter workflow
 File: `transcripts/Recruiting Future/2026-03-12-round-up-february-2026.md`
 
-### 2026-03-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1nn5wkXPFlI)
+### 2026-03-11 — [Ep 775: What Makes An Excellent Workplace?](https://www.youtube.com/watch?v=1nn5wkXPFlI)
 Statista's Annika in der Beek and Giovanni Di Felice share a self-determination-theory framework for excellent workplaces and explain how hiring and retention are merging.
 Company: Statista (Annika in der Beek & Giovanni Di Felice)
 Tags: retention, internal mobility, employer branding, candidate experience, interview cheating, engineering hiring, quality of hire, onboarding
@@ -4103,7 +4115,7 @@ Company: Mervyn Dinnen
 Tags: talent market data, retention, ai strategy, skills-based hiring, ai upskilling, recruiter workflow
 File: `transcripts/Recruiting Future/2025-01-07-work-has-changed-and-there-are-big-implications.md`
 
-### 2025-01-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=2KCxq9N0hrU)
+### 2025-01-05 — [The Resume Is Officially Dead](https://www.youtube.com/watch?v=2KCxq9N0hrU)
 Allyn Bailey of SmartRecruiters and Matt Alder debate why the resume has had its day and how AI and new tools could replace it, plus global talent and autonomy at work.
 Company: Allyn Bailey (SmartRecruiters)
 Tags: ai strategy, ai screening, global hiring, candidate experience, rec tech, ai upskilling, recruiter workflow
@@ -4547,17 +4559,17 @@ Company: Keith Sonderling (US EEOC)
 Tags: ai bias, ai screening, ai job descriptions, skills-based hiring, dei, rec tech, ai strategy
 File: `transcripts/Recruiting Future/2024-04-04-can-ai-be-biased-keith-sonderling-on-the-legal-implications-for-hiring.md`
 
+### 2024-04-03 — [Why CVs Are Useless For Recruitment](https://www.youtube.com/watch?v=ctoBSG9E7zc)
+A short takeaway clip arguing that CVs and unstructured interviews poorly predict job success and that potential to learn matters more than past experience.
+Company: Recruiting Future
+Tags: skills-based hiring, structured interviewing, interview design, quality of hire, staffing and agencies, take-home assessments
+File: `transcripts/Recruiting Future/2024-04-03-why-cvs-are-useless-for-recruitment.md`
+
 ### 2024-04-03 — [Ep 604: Building Talent Pipelines With Internships](https://www.youtube.com/watch?v=06Zc5mVJgBI)
 Leah Bourdon of ALKU explains how the staffing firm built its hiring strategy around year-round campus internships to grow a long-term pipeline of recruiters.
 Company: Leah Bourdon (ALKU)
 Tags: talent pools, early career talent, staffing and agencies, employer branding, onboarding, retention, recruiter training
 File: `transcripts/Recruiting Future/2024-04-03-ep-604-building-talent-pipelines-with-internships.md`
-
-### 2024-04-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ctoBSG9E7zc)
-A short takeaway clip arguing that CVs and unstructured interviews poorly predict job success and that potential to learn matters more than past experience.
-Company: Recruiting Future
-Tags: skills-based hiring, structured interviewing, interview design, quality of hire, staffing and agencies, take-home assessments
-File: `transcripts/Recruiting Future/2024-04-03-why-cvs-are-useless-for-recruitment.md`
 
 ### 2024-04-02 — [Round Up March 2024](https://www.youtube.com/watch?v=nWSZEsEITeE)
 Matt Alder's monthly roundup recapping the March 2024 episodes on TA excellence, in-house exec search, data, future-of-work predictions, quiet hiring, skills and elite sport.
@@ -4703,7 +4715,7 @@ Company: Jason Cerrato / Eightfold
 Tags: talent intelligence, skills-based hiring, ai sourcing, internal mobility, talent mapping, recruiter workflow, ai market research, ta leadership
 File: `transcripts/Recruiting Future/2024-01-11-ep-584-talent-centered-design.md`
 
-### 2024-01-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=G5gWkKBkjUo)
+### 2024-01-07 — [Round Up December 2023](https://www.youtube.com/watch?v=G5gWkKBkjUo)
 Matt Alder's monthly round-up of December 2023 episodes covering EVPs, employer branding, generative AI in TA, skills-based hiring and the future of recruiting.
 Company: Recruiting Future
 Tags: ai strategy, employer branding, evp, skills-based hiring, recruitment marketing, ta leadership, rec tech, retention
@@ -4711,35 +4723,41 @@ File: `transcripts/Recruiting Future/2024-01-07-round-up-december-2023.md`
 
 ## Recruiting Roadshow (21 episodes)
 
-### 2026-09-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=gosfZkYwZRw)
+### 2026-09-29 — [Judgment is the superpower | Kelsey Biggs, Gong | The Recruiting Roadshow S2E10](https://www.youtube.com/watch?v=gosfZkYwZRw)
 Gong TA VP on shifting from inbound to sourcing and referrals, coaching recruiters on compensation via call recordings, recruiter-built scorecard agents, and starting sourcing in the ATS.
 Company: Gong
 Tags: recruiting enablement, recruiter productivity, outbound sourcing, talent pools, quality of hire, candidate calibration, candidate fraud, human-ai collaboration, rec tech, ta leadership
 File: `transcripts/Recruiting Roadshow/2026-09-29-judgment-is-the-superpower-kelsey-biggs-gong-the-recruiting-roadshow-s2e10.md`
 
-### 2026-09-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=0f4mswVsXcg)
+### 2026-09-22 — [Candidate fraud Is a business problem | Adrian Russo, Swish Analytics | The Recruiting Roadshow S2E9](https://www.youtube.com/watch?v=0f4mswVsXcg)
 VP of Talent Adrian Russo argues candidate fraud is a business and security risk needing executive and infrastructure ownership, and uses funnel maths as the tripwire that detects it.
 Company: Swish Analytics
 Tags: candidate fraud, recruiting metrics, capacity planning, outbound sourcing, recruitment marketing, rec tech, recruiter workflow, ta leadership, stakeholder management
 File: `transcripts/Recruiting Roadshow/2026-09-22-candidate-fraud-is-a-business-problem-adrian-russo-swish-analytics-the-recruitin.md`
 
-### 2026-09-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=LVzGG5aCO-M)
+### 2026-09-16 — [The recruiter's judgment call | Stefanie Fackrell, Glimpse  | The Recruiting Roadshow S2E8](https://www.youtube.com/watch?v=LVzGG5aCO-M)
 Glimpses Stefanie Fackrell on using AI to screen the top of a 200-candidate funnel down to the top 10-15%, spotting AI-written resumes, and growing a client headcount 65% in nine weeks solo
 Company: Glimpse
 Tags: ai screening, sourcing, recruiter career growth, candidate fraud, structured interviewing, human-ai collaboration, early-stage hiring
 File: `transcripts/Recruiting Roadshow/2026-09-16-the-recruiters-judgment-call-stefanie-fackrell-glimpse-the-recruiting-roadshow-s.md`
 
-### 2026-09-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=76NY_-wbw50)
+### 2026-09-10 — [Time to fill Is not the metric | Erin Walsh-Beguin, GoDaddy  | The Recruiting Roadshow S2E7](https://www.youtube.com/watch?v=76NY_-wbw50)
 GoDaddys Erin Walsh-Beguin argues time-to-fill is only a health metric, not the signal recruiting works, and covers stage conversion tracking, offer-to-onboarding AI use, and where to place fraud checks in the funnel
 Company: GoDaddy
 Tags: recruiting operations, recruiting metrics, employer branding, candidate fraud, candidate experience, ai screening, human-ai collaboration
 File: `transcripts/Recruiting Roadshow/2026-09-10-time-to-fill-is-not-the-metric-erin-walsh-beguin-godaddy-the-recruiting-roadshow.md`
 
-### 2026-09-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=wBAlJy8zJ_A)
+### 2026-09-01 — [Information Is currency | Clifton Jadoo II, formerly at Robinhood | The Recruiting Roadshow S2E6](https://www.youtube.com/watch?v=wBAlJy8zJ_A)
 AI removes admin load like scheduling and market research but the close still needs a human reading hesitation, and inbound success sits around 2.5% versus 20-30% for skilled cold outbound.
 Company: Robinhood
 Tags: ai sourcing, ai strategy, recruiting operations, structured interviewing, candidate experience, recruiter productivity, ta leadership, candidate fraud
 File: `transcripts/Recruiting Roadshow/2026-09-01-information-is-currency-clifton-jadoo-ii-formerly-at-robinhood-the-recruiting-ro.md`
+
+### 2026-08-25 — [Fast in the right direction | Andrew Delabar, RecOps Expert | The Recruiting Roadshow S2E5](https://www.youtube.com/watch?v=h2NsBnfamfI)
+RecOps expert Andrew Delabar on why every hiring stage must earn its place, using Goodharts law and reschedule/decline/pass-through rates instead of time-to-fill to decide what to cut
+Company: Andrew Delabar
+Tags: recruiting operations, recruiting metrics, structured interviewing, sourcing, human-ai collaboration, ai agents, recruiter workflow
+File: `transcripts/Recruiting Roadshow/2026-08-25-fast-in-the-right-direction-andrew-delabar-recops-expert-the-recruiting-roadshow.md`
 
 ### 2026-08-25 — [Fast in the right direction | Andrew Delabar, Hudson River Trading  | The Recruiting Roadshow S2E5](https://www.youtube.com/watch?v=h2NsBnfamfI)
 Every hiring process step must earn its signal; use data to ask better questions, not to dictate decisions; speed without direction is burnout.
@@ -4747,41 +4765,41 @@ Company: Hudson River Trading
 Tags: recruiting operations, recruiting metrics, interview design, recruiter productivity, ai strategy, human-ai collaboration, quality of hire
 File: `transcripts/Recruiting Roadshow/2026-08-25-fast-in-the-right-direction-andrew-delabar-hudson-river-trading-the-recruiting-r.md`
 
-### 2026-08-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=h2NsBnfamfI)
-RecOps expert Andrew Delabar on why every hiring stage must earn its place, using Goodharts law and reschedule/decline/pass-through rates instead of time-to-fill to decide what to cut
-Company: Andrew Delabar
-Tags: recruiting operations, recruiting metrics, structured interviewing, sourcing, human-ai collaboration, ai agents, recruiter workflow
-File: `transcripts/Recruiting Roadshow/2026-08-25-fast-in-the-right-direction-andrew-delabar-recops-expert-the-recruiting-roadshow.md`
-
-### 2026-08-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=nhcPfBOblhs)
+### 2026-08-14 — [A business acumen gap in recruiting | Laurie David, The Fedcap Group  | The Recruiting Roadshow S2E4](https://www.youtube.com/watch?v=nhcPfBOblhs)
 Laurie David: recruiters lack recruiter training and can't uncover what hiring managers really need; ask 'What's not on the job description?' to win searches and reduce rejection rates.
 Company: FedCap Group
 Tags: executive search, hiring manager alignment, recruiter training, talent density
 File: `transcripts/Recruiting Roadshow/2026-08-14-a-business-acumen-gap-in-recruiting-laurie-david-the-fedcap-group-the-recruiting.md`
 
-### 2026-08-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dYM0dNpspQQ)
+### 2026-08-11 — [Sourcing is still the job | Beth Marceau, Fractional Recruiting Co. | The Recruiting Roadshow S2E3](https://www.youtube.com/watch?v=dYM0dNpspQQ)
 Sourcing (targeted relationship-building, not spray-and-pray outreach) is 99% of fractional recruiting; 10-20:1 yield ratios outperform 1000:1 bulk messaging by orders of magnitude.
 Company: Beth Marceau
 Tags: sourcing, outbound sourcing, recruiting operations, recruiter productivity, skills-based hiring, talent pools, recruiting metrics
 File: `transcripts/Recruiting Roadshow/2026-08-11-sourcing-is-still-the-job-beth-marceau-fractional-recruiting-co-the-recruiting-r.md`
 
-### 2026-08-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=mL9paipQ2qI)
+### 2026-08-03 — [Stop measuring quality of hire | Katie Wagner, TBD Collective | The Recruiting Roadshow S2E2](https://www.youtube.com/watch?v=mL9paipQ2qI)
 Quality of hire has been undefined for 15 years and gets weaponised to blame recruiters; revenue per employee is a clearer metric, and the real diagnostic tool is pass-through rate by funnel stage, which interview intelligence now lets recruiters dig into and fix.
 Company: TBD Collective
 Tags: quality of hire, recruiting operations, recruiting metrics, candidate experience, recruiting enablement, interviewer training, ai interviewing, high-volume hiring
 File: `transcripts/Recruiting Roadshow/2026-08-03-stop-measuring-quality-of-hire-katie-wagner-tbd-collective-the-recruiting-roadsh.md`
 
-### 2026-07-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=tdK2ry2WaxU)
+### 2026-07-28 — [Human experience in hiring | Julianne Streff, BW Bacon Group | The Recruiting Roadshow S2E1](https://www.youtube.com/watch?v=tdK2ry2WaxU)
 Julianne Streff argues empathy and listening are irreplaceable in recruiting; automation works for sourcing and triage, but human connection—seeing, hearing, and valuing candidates—drives both candidate experience and hiring outcomes.
 Company: BW Bacon Group
 Tags: candidate experience, hiring manager alignment, recruiter training, quality of hire, structured interviewing, values interviews, employer branding, recruiter career growth
 File: `transcripts/Recruiting Roadshow/2026-07-28-human-experience-in-hiring-julianne-streff-bw-bacon-group-the-recruiting-roadsho.md`
 
-### 2026-05-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=l65RF0zgUsc)
+### 2026-05-05 — [TA orchestration: The future of hiring  | Tracy St.Dic, Zapier | The Recruiting Roadshow Ep. 10](https://www.youtube.com/watch?v=l65RF0zgUsc)
 Tracy shares how Zapier reached 97% daily AI adoption across its people team, why they encourage candidates to use AI during hiring, and makes the case for redesigning recruiting from the ground up around orchestration rather than layering tools on old processes.
 Company: Zapier
 Tags: ai agents, ai strategy, recruiter workflow, ai upskilling, recruiter productivity, ta leadership, talent density, candidate experience
 File: `transcripts/Recruiting Roadshow/2026-05-05-ta-orchestration-the-future-of-hiring-tracy-stdic-zapier-the-recruiting-roadshow.md`
+
+### 2026-04-28 — [The ROI of recruiting  | Nicole Cibella, Lincoln Property Company | The Recruiting Roadshow Ep. 9](https://www.youtube.com/watch?v=vi7lIc7Qxjc)
+Having built Lincoln's first-ever in-house recruiting function, Nicole structured her team by role specialization and later by region, meets every report twice weekly, and leans on gut instinct when it conflicts with the data.
+Company: Lincoln Property Company
+Tags: ta leadership, recruiting operations, hiring manager alignment, stakeholder management, recruiting metrics, capacity planning, recruiter training, recruiter career growth
+File: `transcripts/Recruiting Roadshow/2026-04-28-the-roi-of-recruiting-nicole-cibella-lincoln-property-company-the-recruiting-roa.md`
 
 ### 2026-04-28 — [Scaling your RecOps posture | Jessica Sims-Gousse | The Recruiting Roadshow Ep. 8](https://www.youtube.com/watch?v=3jjWv2q_hCw)
 Jessica argues data integrity is the first thing to break when teams scale too fast, that diversity data should be tracked well beyond sourcing and hires, and that every process should be designed for someone having the worst day of their career.
@@ -4789,31 +4807,25 @@ Company: -
 Tags: recruiting operations, recruiting metrics, dei, recruiting enablement, ai screening, ai job descriptions, recruiter productivity, candidate experience
 File: `transcripts/Recruiting Roadshow/2026-04-28-scaling-your-recops-posture-jessica-sims-gousse-the-recruiting-roadshow-ep-8.md`
 
-### 2026-04-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=vi7lIc7Qxjc)
-Having built Lincoln's first-ever in-house recruiting function, Nicole structured her team by role specialization and later by region, meets every report twice weekly, and leans on gut instinct when it conflicts with the data.
-Company: Lincoln Property Company
-Tags: ta leadership, recruiting operations, hiring manager alignment, stakeholder management, recruiting metrics, capacity planning, recruiter training, recruiter career growth
-File: `transcripts/Recruiting Roadshow/2026-04-28-the-roi-of-recruiting-nicole-cibella-lincoln-property-company-the-recruiting-roa.md`
-
-### 2026-04-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Z6wiogkiwsE)
+### 2026-04-20 — [RecOps defined | Jeremy Lyons, RecOps Collective | The Recruiting Roadshow Ep. 7](https://www.youtube.com/watch?v=Z6wiogkiwsE)
 Jeremy pushes past the RecOps buzzword to argue sourcing and operations are converging, and warns that copying another company's hiring process without its cultural roots—or scoring candidates just because AI can—invites ethical and legal trouble.
 Company: RecOps Collective
 Tags: recruiting operations, sourcing, ai bias, ai strategy, ta leadership, recruiting enablement, recruiter training, recruiting metrics
 File: `transcripts/Recruiting Roadshow/2026-04-20-recops-defined-jeremy-lyons-recops-collective-the-recruiting-roadshow-ep-7.md`
 
-### 2026-04-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=AQ6UWvMMp6E)
+### 2026-04-17 — [The craft of great reruiting | Cailean Bailey, Radix | The Recruiting Roadshow Ep. 6](https://www.youtube.com/watch?v=AQ6UWvMMp6E)
 Cailean argues the biggest point of failure in hiring is still communication breakdown with hiring managers, that ATS workflows must be designed for busy stakeholders, and that recruiter intuition is the one thing AI will never replicate.
 Company: Radix
 Tags: hiring manager alignment, stakeholder management, candidate experience, recruiting operations, recruiting metrics, candidate fraud, early-stage hiring, ai screening
 File: `transcripts/Recruiting Roadshow/2026-04-17-the-craft-of-great-reruiting-cailean-bailey-radix-the-recruiting-roadshow-ep-6.md`
 
-### 2026-04-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=x49t5QEadOU)
+### 2026-04-14 — [RecOps and the candidate journey | Kellie McCann, Cloop | The Recruiting Roadshow Ep. 5](https://www.youtube.com/watch?v=x49t5QEadOU)
 Kellie makes the case that employer brand and consumer brand are now one and the same, and that candidates increasingly form impressions through AI tools like ChatGPT before reaching a career site, so teams must optimize for GEO/AEO.
 Company: Cloop
 Tags: employer branding, employer storytelling, evp, recruitment marketing, job advertising, candidate experience, recruiting operations, recruiting metrics
 File: `transcripts/Recruiting Roadshow/2026-04-14-recops-and-the-candidate-journey-kellie-mccann-cloop-the-recruiting-roadshow-ep-.md`
 
-### 2026-04-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1znmNOoCU58)
+### 2026-04-10 — [Sourcing in the Age of AI | Vanessa Raath, The Talent Hunter | The Recruiting Roadshow Ep 4](https://www.youtube.com/watch?v=1znmNOoCU58)
 Vanessa argues AI adoption is no more advanced in the US than anywhere else, so foundational sourcing skills matter more than ever against hallucinating LLMs, and urges recruiters to self-upskill and build personal brand as a trust signal.
 Company: The Talent Hunter
 Tags: sourcing, ai sourcing, ai upskilling, recruiter training, global hiring, candidate fraud, recruitment marketing, recruiter career growth
@@ -4825,13 +4837,13 @@ Company: Mount Indie
 Tags: candidate fraud, deepfake candidates, staffing and agencies, recruiting operations, recruitment marketing, building ai tools, recruiting metrics, ai upskilling
 File: `transcripts/Recruiting Roadshow/2026-04-08-when-recruiting-is-a-security-risk-tommy-weinert-mount-indie-the-recruiting-road.md`
 
-### 2026-04-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=pFJsHYKGywY)
+### 2026-04-07 — [The real work of a founding recruiter | Nicole Sgarlato, Momentic | The Recruiting Roadshow Ep. 2](https://www.youtube.com/watch?v=pFJsHYKGywY)
 As Momentic's sixth hire and founding recruiter, Nicole had to triage a broken in-flight pipeline before rebuilding it, insisting candidate experience stays non-negotiable at the earliest stage even as AI reshapes the top of funnel.
 Company: Momentic
 Tags: early-stage hiring, startup hiring, candidate experience, engineering hiring, gtm hiring, dei, employer storytelling, recruiter career growth
 File: `transcripts/Recruiting Roadshow/2026-04-07-the-real-work-of-a-founding-recruiter-nicole-sgarlato-momentic-the-recruiting-ro.md`
 
-### 2026-04-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ZgcfLlBi5iY)
+### 2026-04-02 — [What great recruiters do differently | Alan Leung, Boulevard | The Recruiting Roadshow Ep. 1](https://www.youtube.com/watch?v=ZgcfLlBi5iY)
 Boulevard bills clients hourly instead of charging placement fees, and Alan argues great startup recruiters win by mastering the funnel and telling the story of pipeline progress through data.
 Company: Boulevard
 Tags: fractional recruiting, startup hiring, early-stage hiring, outbound sourcing, offer closing, candidate experience, recruiting metrics, gtm hiring
@@ -4839,19 +4851,19 @@ File: `transcripts/Recruiting Roadshow/2026-04-02-what-great-recruiters-do-diffe
 
 ## The Debrief (12 episodes)
 
-### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=I-WNrZuhGDY)
+### 2026-12-09 — [Is Quality of Hire Garbage? What Happens When You Stop Measuring It | The Debrief](https://www.youtube.com/watch?v=I-WNrZuhGDY)
 Toast's Jeff Moore debates the three hosts on whether quality of hire can be measured: why a single score is useless, unmatched new hire and manager surveys, Zapier's weighted model checked at 30, 90 and 180 days, coachable gaps from interviews that never reached onboarding, new managers' reports performing lower early on, and starting with interviewer quality and role clarity. Cites Leadership IQ (46% of new hires fail within 18 months).
 Company: Toast (Jeff Moore; panel hosts Tracy St. Dic of Zapier, Chris Abbass, Ben Sesser)
 Tags: quality of hire, recruiting metrics, onboarding, interviewer training, structured interviewing, hiring manager alignment, ta leadership, recruiting operations
 File: `transcripts/The Debrief/2026-12-09-is-quality-of-hire-garbage-what-happens-when-you-stop-measuring-it-the-debrief.md`
 
-### 2026-11-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PhqO09TL9CA)
+### 2026-11-24 — [What Your CFO Actually Wants From Talent | The Debrief](https://www.youtube.com/watch?v=PhqO09TL9CA)
 The Debrief hosts on partnering with the CFO: argue why a role matters rather than what it saves, vet headcount with Zapier's 'four Bs', bring talent market data finance lacks (the forward deployed engineer example), sit in budget versus actuals meetings, and use AI to learn the finance side.
 Company: The Debrief (Ben Sesser, Chris Abbass, Tracy St. Dic; Zapier examples)
 Tags: stakeholder management, headcount planning, ta leadership, recruiting metrics, quality of hire, talent intelligence, ai market research, global hiring, capacity planning
 File: `transcripts/The Debrief/2026-11-24-what-your-cfo-actually-wants-from-talent-the-debrief.md`
 
-### 2026-11-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zPGi6tJeiIw)
+### 2026-11-10 — [The Geography of Tech Hiring:  Where Work Happens, Who's Moving, and Why It Matters | The Debrief](https://www.youtube.com/watch?v=zPGi6tJeiIw)
 The Debrief panel on where tech companies hire: a location scorecard beyond cost, hidden overhead of entities, token spend equal to one FTE at Zapier, GTM overtaking engineering, and why TA should lead workforce design.
 Company: The Debrief (panel: Ben Sesser, Chris, Tracy of Zapier)
 Tags: global hiring, headcount planning, capacity planning, ta leadership, talent market data, gtm hiring, engineering hiring, human-ai collaboration
@@ -4887,7 +4899,7 @@ Company: The Debrief
 Tags: recruiting operations,recruiting metrics,dei,quality of hire,ai screening,talent density,inbound recruiting,candidate experience,recruiting enablement,talent market data
 File: `transcripts/The Debrief/2026-03-31-rapid-fire-whats-dead-and-whats-next-in-ta-the-debrief.md`
 
-### 2026-03-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=OMVvjEXBE9w)
+### 2026-03-12 — [996 & The Reality of Hard Work: Is It Still the Only Way to Win? | The Debrief](https://www.youtube.com/watch?v=OMVvjEXBE9w)
 The hosts debate whether the 996 workweek (9am-9pm, six days/week) is necessary for startup success. Gen Z reports 87% burnout versus older generations, but research shows performance after 17-19 hours awake drops to 0.05 BAC equivalence. They argue intensity requires transparency, fair pay, time-boxing, and mandatory recovery to avoid burnout debt.
 Company: The Debrief
 Tags: compensation,startup hiring,talent density,retention,quality of hire,employer branding,ta leadership,recruiting operations,recruiter productivity
@@ -4899,7 +4911,7 @@ Company: The Debrief
 Tags: talent density,startup hiring,recruiting operations,gtm hiring,talent market data,recruiting metrics,compensation,ai strategy,ta leadership,headcount planning
 File: `transcripts/The Debrief/2026-02-26-the-concentration-game-the-return-of-hypergrowth-startups-the-debrief.md`
 
-### 2026-02-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=6EMDVRU57Pc)
+### 2026-02-12 — [AI Is Taking the First Recruiter Screen (And Hiring Will Never Be the Same) | The Debrief](https://www.youtube.com/watch?v=6EMDVRU57Pc)
 The panel explores the rise of agentic recruiter screens, with 7% of organizations piloting them to handle top-of-funnel volume. With 20-30% of applications flagged for fraud, the hosts discuss whether AI screening improves hiring quality or just efficiency, and how it reshapes the recruiter role.
 Company: The Debrief
 Tags: ai screening,recruiting operations,recruiting metrics,candidate experience,ai bias,quality of hire,interview design,candidate fraud,ai governance,human-ai collaboration

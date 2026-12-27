@@ -3,7 +3,13 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## Anthropic (1 episodes)
+## Anthropic (2 episodes)
+
+### 2026-12-21 — [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 Dec 2026 at the same prices as their predecessors and made Sonnet 5.6 the default on Claude's free plan; Anthropic says an external tester found Sonnet 5.6 caught 94% of planted errors in 540 pages of company documents against 65% for Sonnet 5.5; all figures are Anthropic's own; general AI story, no recruiting angle
+Company: Anthropic
+Tags: model release, ai agents, automation, human-ai collaboration, global
+File: `transcripts/Anthropic/2026-12-21-introducing-claude-opus-5-6-and-claude-sonnet-5-6.md`
 
 ### 2026-11-23 — [Working with AI](https://www.anthropic.com/research/working-with-ai)
 Anthropic interviewed 58 of its own US enterprise customers (66 interviews, published 23 Nov 2026): two-thirds reported hiring less because of AI, mostly by not adding roles they would otherwise have needed, while only two had seen a job fully eliminated; most AI value was described as more output not lower cost; firms that broadened roles and redeployed people got the most from it; vendor research on its own customers, not a representative sample
@@ -48,6 +54,14 @@ Dayforce agreed to acquire Ribbon AI (announced 23 Oct 2026), adding 24/7 voice 
 Company: Dayforce
 Tags: acquisition, ai interviewing, ai agents, ai sourcing, ai screening, market news, global
 File: `transcripts/Dayforce/2026-10-23-acquires-ribbon-ai.md`
+
+## Duane Morris (1 episodes)
+
+### 2026-12-21 — [Illinois Proposes Rules Implementing AI Notice Requirements for Employers](https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html)
+The Illinois Department of Human Rights published proposed rules in the Illinois Register on 18 Dec 2026 on telling employees and job applicants when AI influences employment decisions, hiring included (confirmed by Duane Morris and Bloomberg Law); per Duane Morris alone, applicants would get the notice in the job posting, resume screening and targeted job advertising would need one, scheduling interviews would not, comments are due on or about 1 Feb 2027 and a hearing is set for 1 Feb 2027; US, Illinois only; a proposal, not in force
+Company: Duane Morris
+Tags: regulation, legal, ai governance, ai transparency, ai screening, job advertising, us
+File: `transcripts/Duane Morris/2026-12-21-illinois-proposes-rules-implementing-ai-notice-requirements-for-employers.md`
 
 ## EDPB (1 episodes)
 
@@ -95,7 +109,7 @@ Company: Jack & Jill
 Tags: product launch, ai agents, ai sourcing, integrations, automation, ats, human-ai collaboration
 File: `transcripts/Jack & Jill/2026-11-30-next-generation-of-jill.md`
 
-### 2026-09-15 — [<!--SUMMARY-->](https://www.jackandjill.ai/blog/series-a)
+### 2026-09-15 — [Jack & Jill raises $40M Series A](https://www.jackandjill.ai/blog/series-a)
 Jack & Jill announced a $40M Series A led by Air Street Capital for its paired candidate (Jack) and employer (Jill) AI agents; company-reported usage of 380,000 professionals and 5,000+ hiring companies, press says 350,000 and 25,000 interviews arranged
 Company: Jack & Jill
 Tags: funding, ai agents, ai sourcing, candidate experience, human-ai collaboration, uk, us
@@ -174,6 +188,14 @@ Teamtailor introduced Smart action (29 Sep 2026), a stage trigger where plain-la
 Company: Teamtailor
 Tags: product launch, ai agents, automation, ats, ai transparency, human-ai collaboration
 File: `transcripts/Teamtailor/2026-09-29-smart-action.md`
+
+## Workable (1 episodes)
+
+### 2026-12-21 — [The Workable Agent goes beyond screening with 360 Agent](https://resources.workable.com/backstage-at-workable/workable-360-agent/)
+Workable added 360 Agent to its Workable Agent (21 Dec 2026): the agent re-scores a candidate against the role's ideal candidate profile as comments, scorecards, interview evaluations and one-way video interview evaluations are added, keeps a dated history of each score change with the evidence behind it, and flags where interviewers disagree; stated as available within the Workable Agent, with no plan, price or region given; vendor's own blog post and press release, all figures Workable's own
+Company: Workable
+Tags: product launch, ai agents, ai screening, ats, assessment, human-ai collaboration
+File: `transcripts/Workable/2026-12-21-360-agent.md`
 
 ## Workday (1 episodes)
 

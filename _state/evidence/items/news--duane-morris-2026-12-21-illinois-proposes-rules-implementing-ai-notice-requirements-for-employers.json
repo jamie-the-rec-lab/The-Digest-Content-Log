@@ -1,0 +1,99 @@
+{
+ "id": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+ "kind": "news",
+ "source": "Duane Morris",
+ "title": "Illinois Proposes Rules Implementing AI Notice Requirements for Employers",
+ "date": "2026-12-21",
+ "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+ "private_url": null,
+ "source_file": "library/news/transcripts/Duane Morris/2026-12-21-illinois-proposes-rules-implementing-ai-notice-requirements-for-employers.md",
+ "in_window": true,
+ "what_it_is": "A client alert from the US law firm Duane Morris setting out what Illinois's newly proposed rules would make employers tell job applicants and employees when an AI tool influences hiring and other employment decisions.",
+ "who": "Duane Morris LLP, a US law firm. The page has no byline; it names Alex W. Karasik, Jennifer Long and Christian Palacios as contacts.",
+ "who_source": "byline",
+ "interest": "Duane Morris is a law firm writing for clients and prospective clients; the alert ends by inviting readers to contact its employment and AI lawyers.",
+ "for_whom": "You hire in Illinois and an AI tool screens CVs, targets your job adverts, scores assessments or analyses interviews. Everyone else can skip it.",
+ "announces": [
+  "When Is Notice Required?",
+  "When Is Notice Not Required?",
+  "When and How Must Notice Be Given?",
+  "What Must the Notice Say?",
+  "What’s Next?",
+  "Takeaways for Employers"
+ ],
+ "best_moment": {
+  "text": "Duane Morris says the draft's own examples of AI use that would need a notice include resume screening, targeted job advertising and analysis of faces, words or voice in interviews, which is most of what a recruiter would call an AI hiring tool.",
+  "quote": "targeted job advertising; resume screening; analysis of facial expressions, word choice or voice in interviews",
+  "where": "Duane Morris alert, 21 December 2026, When Is Notice Required?"
+ },
+ "takeaway": {
+  "text": "Duane Morris suggests employers using AI in HR start now: audit the tools, get the vendor details a notice would need, and update handbooks, postings and job adverts where appropriate. It says the rules could still change.",
+  "quote": "Although the rules remain subject to change, employers using AI in their human resources functions should begin auditing those tools now, obtain the required vendor information and update handbooks, postings and job advertisements where appropriate."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "US, Illinois",
+ "cautions": [
+  "US, Illinois only, and these are proposed rules open for comment, not rules in force. Say \"would\", never \"must\", for anything in the draft.",
+  "Two independent sources (Duane Morris, 21 December 2026, and Bloomberg Law's free opening) confirm only this much: the Illinois Department of Human Rights published a new draft in the Illinois Register on Friday 18 December 2026, and it would have employers tell employees and job applicants which AI tool is used, for which decisions and with what data.",
+  "On Duane Morris alone, with no second source: the comment deadline (\"on or about February 1, 2027\"), the public hearing on February 1, 2027, notice to applicants in the job posting, the annual and 30-day notice to employees, the three-year record keeping, the list of what does and does not need a notice, and the reach to \"every employer with one or more employees\". Print any of these as \"Duane Morris says\".",
+  "The comment deadline is hedged in the source: \"on or about February 1, 2027\". Keep the hedge.",
+  "The proposed rules, the Illinois Register and the Department's own page were not read (the Register refused the fetch last week; the Department's page returned Page Not Found), so nothing here describes the draft except through Duane Morris's and Bloomberg Law's words.",
+  "The underlying law is already in force: Duane Morris says it \"took effect January 1, 2026\" and already requires employers to notify employees and applicants when AI is used. The draft adds the detail; it is not a new duty starting from nothing.",
+  "Duane Morris says the Department \"withdrew its original proposed rules earlier this year\". Bloomberg Law calls this an \"updated draft rule\". Neither saved text gives the date of the earlier draft or of its withdrawal, so do not print one.",
+  "The 18 December 2026 date for the Bloomberg Law article comes from last week's scan record; the saved opening shows only \"published in Friday’s Illinois Register\"."
+ ],
+ "points": [
+  {
+   "point": "The Illinois Department of Human Rights published the proposed rules in the Illinois Register on 18 December 2026 (Duane Morris; Bloomberg Law says they were in \"Friday's Illinois Register\").",
+   "quote": "On December 18, 2026, the Illinois Department of Human Rights (IDHR) published proposed rules in the Illinois Register implementing the notice provisions of Public Act 103-804 (H.B. 3773).",
+   "where": "Duane Morris alert, 21 December 2026, opening"
+  },
+  {
+   "point": "Second source, Bloomberg Law: the draft would have employers tell employees and job applicants the name of the AI software, the decisions it is used for and the data it considers.",
+   "quote": "The rule draft requires employers to disclose to employees and job applicants the name of the AI software, the types of decisions for which it is used, and what types of data the tool considers",
+   "where": "Bloomberg Law, Daily Labor Report, free opening, second paragraph"
+  },
+  {
+   "point": "Bloomberg Law also confirms it is a revised draft from the state's civil rights agency.",
+   "quote": "Illinois businesses relying on AI tools for employment decisions got new details about the state’s requirement to notify workers of their technology use, as the state’s civil rights agency issued an updated draft rule.",
+   "where": "Bloomberg Law, Daily Labor Report, free opening, first paragraph"
+  },
+  {
+   "point": "The law behind it has applied since 1 January 2026, and Duane Morris says it already bans discriminatory use of AI in employment decisions and requires notice to employees and applicants.",
+   "quote": "That law, which took effect January 1, 2026, amended the Illinois Human Rights Act to prohibit the discriminatory use of artificial intelligence (AI) in employment decisions and to require employers to notify employees and applicants when AI is used to make those decisions.",
+   "where": "Duane Morris alert, 21 December 2026, opening"
+  },
+  {
+   "point": "Duane Morris says a notice would be triggered whenever an AI system's output influences a covered decision, and that recruitment and hiring are covered. Duane Morris only.",
+   "quote": "An employer’s obligation to notify an employee or applicant is triggered whenever the output of an AI system influences a “covered employment decision,” including recruitment, hiring, promotion, discharge, discipline and the terms or conditions of employment.",
+   "where": "Duane Morris alert, 21 December 2026, When Is Notice Required?"
+  },
+  {
+   "point": "Duane Morris says applicants would get the notice in the job posting. Duane Morris only.",
+   "quote": "Applicants must receive notice in the job posting.",
+   "where": "Duane Morris alert, 21 December 2026, When and How Must Notice Be Given?"
+  },
+  {
+   "point": "Duane Morris says no notice would be needed where AI designs job postings, sends application confirmations or schedules interviews. Duane Morris only.",
+   "quote": "where AI is used to design job postings or promotional content, send automated application confirmations, schedule interviews",
+   "where": "Duane Morris alert, 21 December 2026, When Is Notice Not Required?"
+  },
+  {
+   "point": "Duane Morris says comments are due on or about 1 February 2027 and a public hearing is set for the same day. Duane Morris only; no second source found for either date.",
+   "quote": "Public comments on the proposed regulations are due within 45 days of publication (on or about February 1, 2027). The IDHR will hold a public hearing on February 1, 2027, in Chicago and online.",
+   "where": "Duane Morris alert, 21 December 2026, What’s Next?"
+  }
+ ],
+ "draft_bullets": [
+  "If you hire in Illinois, the state has proposed that job postings say when AI influences who gets hired, says US law firm Duane Morris. On its reading, screening CVs and targeting job adverts with AI would need a notice, and scheduling interviews would not. Everyone else can skip this one.",
+  "These are proposed rules, not final ones. The draft appeared in the Illinois Register on 18 December, and Duane Morris says comments are due \"on or about February 1, 2027\". It suggests auditing your AI tools now and getting from each vendor the details a notice would need."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "For anyone hiring in Illinois it is the clearest free account of what an AI hiring notice would have to say and where it would go, but it is a draft, the detail rests on one law firm's reading, and it means nothing outside the state.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

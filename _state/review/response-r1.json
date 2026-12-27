@@ -4,134 +4,128 @@
   {
    "id": "FC1",
    "action": "fixed",
-   "new": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Now an AI agent does the digging and sends her a recommendation in Slack, and she still makes the decision. Casey Firey, who built it in Camunda's own software, shows how it works.",
-   "why": "My own order of the same facts, so \"her\" and \"she\" can only be the head of recruiting. Firey now comes last, as the person who built the agent and shows it. Same fault as ST3."
+   "new": "A skill you install into an AI agent gets that agent's full permissions by default, Jan Tegze writes, so a bad one can get at anything the agent can. He expects at least one recruiting team to leak candidate data that way in 2027.",
+   "why": "Your wording, word for word."
   },
   {
    "id": "FC2",
    "action": "fixed",
-   "new": "For Eitan Sheer, growing his recruiting team meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the training academy he explains in this episode.",
-   "why": "True, and plainer: he already had about five recruiters, and \"from scratch\" only repeated the title. This is Jamie's preferred line from call C05. Every other word he chose stays except the CR5 fix."
+   "new": "UK employers gave notice of 50,904 possible redundancies in September, the most in any month since October 2020. The number fell to 26,945 in October, then rose to 32,880 in November. Indeed suggests some cuts planned for 2027 may have been brought forward, because new employment laws in the new year will make it easier for workers to challenge a dismissal.",
+   "why": "Your wording, word for word. The three figures run in date order, so they fit together."
   },
   {
    "id": "FC3",
    "action": "fixed",
-   "new": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would never use one for his own niche deep tech roles, where he might have three people in the pipeline, though he would for seasonal hiring.",
-   "why": "Took the reviewer's order, so the 38% is his reason against using one, not for it."
+   "new": "It finds the events and drafts a Slack message to each recruiter, but won't send any until he says so.",
+   "why": "Your sentence, so the messages plainly go to his own recruiters."
+  },
+  {
+   "id": "FC4",
+   "action": "fixed",
+   "new": "Be careful with the free Claude skills people send you for commenting on their LinkedIn post.",
+   "why": "Same correction in fewer words: the skill is sent to you because you commented."
+  },
+  {
+   "id": "FC5",
+   "action": "fixed",
+   "new": "What companies call a talent community is really a database, says Andreea Lungulescu, who runs a community of her own in Berlin. A database, she says, is a place you search. In a community, the members get something from each other too.",
+   "why": "Your wording, word for word."
   },
   {
    "id": "ST1",
-   "action": "declined",
-   "new": "Shannon Ogborn interviewed 24 talent leaders this year, and this episode is the seven things she kept hearing from them. They include screening people in instead of out, and treating candidate experience as something that affects the bottom line.",
-   "why": "The page already says it. config/sources.yaml gives Offer Accepted \"brand: by Ashby\", and scripts/build_page.py prints that beside the show's name. docs/REVIEW.md, E1: \"A credit the page already prints beside a show's name (\"by Ashby\") is said.\""
+   "action": "fixed",
+   "new": "Playing a head of talent, Joe Atkinson asks an AI agent called Grok Bot to find London events in the next month where his recruiters could meet people for their open roles. It reads the careers page and searches the web. That takes a while, so he shows the results of a run he made earlier, grouped by job.",
+   "why": "The page now says the results come from an earlier run. Kept that the agent reads the careers page and searches the web, which your fix dropped and which is what the demo shows."
   },
   {
    "id": "ST2",
-   "action": "fixed",
-   "new": "Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a \"voice application\" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.",
-   "why": "Said in the third bullet, where it interrupts least. \"Candidate experience product\" is from the source, which calls it a \"candidate experience layer\". The name CandidHQ would mean nothing to a reader without it."
+   "action": "cut",
+   "new": "",
+   "why": "Bullet cut. It also settles CR2."
   },
   {
    "id": "ST3",
-   "action": "fixed",
-   "new": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Now an AI agent does the digging and sends her a recommendation in Slack, and she still makes the decision. Casey Firey, who built it in Camunda's own software, shows how it works.",
-   "why": "Fixed with FC1. No pronoun is used for Firey."
+   "action": "cut",
+   "new": "",
+   "why": "Bullet cut. It gave a figure and then said not to use it for offers."
   },
   {
    "id": "ST4",
    "action": "fixed",
-   "new": "New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools. That matters if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
-   "why": "The first sentence now carries Ogletree Deakins as the owner of the claim that the rules cover employers. The reviewer's wording, split into two sentences because it ran to 35 words."
-  },
-  {
-   "id": "ST5",
-   "action": "fixed",
-   "new": "Decide who you're counting before you report an interview completion rate, Nhi Vu writes in the main article. In one platform's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
-   "why": "Now \"In one platform's own figures\". Flowmingo is still named in the first bullet."
-  },
-  {
-   "id": "ST6",
-   "action": "declined",
-   "new": null,
-   "why": "The letter is the piece itself, and it does say what the second bullet says. The hiring reading is attributed in the bullets to the two firms it comes from. A meta line about what a PDF leaves out would puzzle a reader more than it helped."
-  },
-  {
-   "id": "ST7",
-   "action": "fixed",
-   "new": "The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.",
-   "why": "Now attributed to Martyn Redstone of Warden AI, as in the entry."
+   "new": "Claire Vo tried the two new Claude models on her own work. She'd give big projects to Opus 5.6 and small, clear jobs like email to Sonnet 5.6, but she doesn't think either has good ideas of its own. Most of her demos are software.",
+   "why": "Your wording: the last sentence repeated the meta line."
   },
   {
    "id": "CR1",
    "action": "fixed",
-   "new": "The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.",
-   "why": "Dropped the legal term \"significant decision\" and said what follows: candidates must be able to contest it. \"Out on 9 December\" went to make room."
+   "new": "And in the world of AI, Anthropic has two new Claude models. Claire Vo of How I AI tried both and calls them upgrades, but says you still have to show them what good looks like.",
+   "why": "Both figures are gone. Your fix would repeat the entry's first bullet nearly word for word, so this says what was released and her verdict, both from the episode."
   },
   {
    "id": "CR2",
-   "action": "fixed",
-   "new": "When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The AI also stopped applicants losing out over their age, but they lost out again once employers chose who to hire.",
-   "why": "Says it in plain words. The source does not say whether older or younger applicants lost out, so the line cannot. The first sentence, from call C06, is untouched."
+   "action": "cut",
+   "new": "",
+   "why": "Bullet cut. The issue does not say what the 35% is measured against, so it cannot be made plain truthfully."
   },
   {
    "id": "CR3",
    "action": "fixed",
-   "new": "The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 staff had 14,000 fewer, but rises at bigger firms made up most of that. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.",
-   "why": "Says what the 3,000 is measured against, and how the 14,000 fits with it, so the reader has no sum to do."
+   "new": "Four kinds of work make up roughly 70% of the US postings SHRM counts as unfillable: clinical healthcare, management, computing and maths, and business and finance.",
+   "why": "Your wording, word for word."
   },
   {
    "id": "CR4",
    "action": "fixed",
-   "new": "If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.",
-   "why": "Took out \"who finished had done so\". The first sentence, from call C07, is untouched, and the figures are the same."
+   "new": "In a 15 minute video, Joe Atkinson asks an AI agent for events where his recruiters could meet candidates.",
+   "why": "Your wording, word for word."
   },
   {
    "id": "CR5",
-   "action": "fixed",
-   "new": "For Eitan Sheer, growing his recruiting team meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the training academy he explains in this episode.",
-   "why": "\"Training academy\" says what it is in one word, without telling the reader twice that it is for graduates."
+   "action": "declined",
+   "new": "Employers in Illinois could have to say in their job ads when AI has a part in who gets hired. Rules the state has proposed would cover screening CVs and targeting job ads with AI, but not scheduling interviews, says the law firm Duane Morris. Everyone else can skip this one.",
+   "why": "Jamie chose a line ending in exactly these words for a piece that applies to few readers (call C14), and docs/STYLE.md asks for it."
   },
   {
    "id": "CR6",
-   "action": "declined",
-   "new": "This episode covers TA budgets, inaccurate job descriptions and why sourcers could matter more in 2027. The part to skip to is near the end, when a researcher from the consulting firm Veris Insights explains his study of where recruiters use AI and whether it's any good there.",
-   "why": "docs/STYLE.md asks a long show's first bullet to say what it covers, by name. Without that sentence, a 100 minute show is described only by its last 15 minutes."
-  },
-  {
-   "id": "CR7",
    "action": "fixed",
-   "new": "New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools. That matters if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
-   "why": "The repeat is gone: Ogletree Deakins now makes the claim once, in the first sentence (see ST4)."
-  },
-  {
-   "id": "CR8",
-   "action": "fixed",
-   "new": "LinkedIn scored Jan's credibility on 117 topics. He shares the prompts he used to read those scores with an AI model, and most of his weak spots pointed to profile sections he'd ignored, like speaking, publications and certifications.",
-   "why": "\"His weak spots\" in place of \"the gaps they found\"."
+   "new": "That's from a YouGov survey for the payroll platform Employment Hero, and 34% said they're still in that job.",
+   "why": "The loyalty figure is gone. 34% answers the same question as the bold sentence: people still in the job they thought of leaving."
   },
   {
    "id": "SA1",
    "action": "fixed",
-   "new": "Count how many candidates have finished their interview at the same point for every batch of invitations, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.",
-   "why": "Names what the invitations are to and what to count."
+   "new": "Illinois employers already have to tell applicants when AI is used to make hiring decisions, Duane Morris says, and new draft state rules spell out how. The draft could still change, but the firm suggests checking your AI tools now and getting from each vendor the details a notice would need.",
+   "why": "Now says what the draft is. 'Law firm' is not repeated: the bullet above and the who line both say it."
   },
   {
    "id": "SA2",
-   "action": "fixed",
-   "new": "In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the AI agent suggested someone else, and said to watch that person's workload closely because they were already stretched.",
-   "why": "Took the reviewer's wording."
+   "action": "declined",
+   "new": "Check any Claude skill someone shares with you before you install it, Tegze says, even if it's from a friend. When Snyk audited 3,984 skills in February, it confirmed 76 \"malicious payloads\", including some built to steal logins.",
+   "why": "The source never says what Snyk is, and docs/STYLE.md does not allow describing a company from memory."
   },
   {
    "id": "SA3",
-   "action": "fixed",
-   "new": "Decide who you're counting before you report an interview completion rate, Nhi Vu writes in the main article. In one platform's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
-   "why": "Says it is an interview completion rate, and the platform's name is gone from this line (see ST5)."
+   "action": "declined",
+   "new": "Every new hire at Ro now needs a short written case at the point the role comes up. It covers what the work is, why a hire is the answer and what happens if the role stays empty.",
+   "why": "The bullet above says Ro is a telehealth company, and this line makes sense without it. docs/STYLE.md asks for the description once."
   },
   {
-   "id": "SA4",
-   "action": "fixed",
-   "new": "Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask OpenAI's new agent Skydive to do something, one of the hosts says, \"it has access to your computer, it will do it\".",
-   "why": "\"OpenAI's new agent Skydive\", in place of the reviewer's extra clause."
+   "id": "P1",
+   "action": "declined",
+   "new": "Recruiting Through Talent Communities",
+   "why": "No bullet can go without loss: the definition, the Zalando example and the test each do a different job."
+  },
+  {
+   "id": "P2",
+   "action": "declined",
+   "new": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
+   "why": "One word over, and nothing in it is spare."
+  },
+  {
+   "id": "P3",
+   "action": "declined",
+   "new": "Recruiting in 2027: Finding Is Easy, Proving Real Is Hard",
+   "why": "One word over, and the third bullet needs its date and its 'not a lawyer' caveat."
   }
  ]
 }

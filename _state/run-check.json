@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-27",
+ "mode": "final",
+ "pass": true,
+ "checked_at": "2026-12-27T10:54:11",
+ "edition_sha256": "e6f6cfac2603b644f9eb237dbb8f39778e1df9bbf693e9f919e1b602c57cab3e",
+ "failed": [],
+ "warnings": [
+  {
+   "what": "handover rejected",
+   "detail": "_state/evidence/items/news--openai-2026-12-14-meet-skydive.json: left out of this week's evidence. source_file: library/news/transcripts/OpenAI/2026-12-14-meet-skydive.md does not exist"
+  }
+ ],
+ "notes": [
+  "33 handovers, all collected today (17 carried over from earlier weeks)",
+  "6 episode(s) were due a reader today; none is waiting",
+  "four reviewers, 2 round(s), 24 finding(s), no \"must\" open",
+  "Version 15 recorded: 12 items logged as featured"
+ ]
+}

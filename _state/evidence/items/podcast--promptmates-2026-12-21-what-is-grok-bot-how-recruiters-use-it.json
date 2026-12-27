@@ -1,0 +1,97 @@
+{
+ "id": "PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+ "kind": "podcast",
+ "source": "PromptMates",
+ "title": "What Is Grok Bot & How Recruiters Use It",
+ "date": "2026-12-21",
+ "url": "https://www.youtube.com/watch?v=aSlBi0Grq-o",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+ "in_window": true,
+ "what_it_is": "A 15 minute clip from a PromptMates Live session in which Joe Atkinson and Jason Miller explain how an autonomous AI agent, Grok Bot, differs from a chatbot, set out the guardrails Atkinson uses, and build an agent on screen that finds London events matching a company's open roles.",
+ "who": "Joe Atkinson and Jason Miller, Co-Founders of PromptMates",
+ "who_source": "description",
+ "interest": null,
+ "for_whom": "You keep hearing about AI agents and want to see one do a recruiting task, and to know how to try one safely before it goes anywhere near candidate data.",
+ "announces": [
+  "A three-step framework: work a task with the agent, check the output, turn it into a routine",
+  "Six pieces of set-up advice Atkinson attributes to the tool's makers; he gives one bot per task, start small and check the work, connect only what is needed, start by approving things, a second bot to check the work, and facts live in your tools"
+ ],
+ "best_moment": {
+  "text": "The agent drafts a Slack message to each recruiter with the events for their roles but does not send them, because Atkinson's standing rule makes it ask first.",
+  "quote": "it's done it this way because of my guardrails. If I had none, it could just go straight to messaging.",
+  "where": "13:30"
+ },
+ "takeaway": {
+  "text": "If you want to try an agent like this, start in your own time on a personal account, with public data and no candidate data, and tell it to check with you before it acts.",
+  "quote": "testing them in your own time on personal accounts is probably a good way to start",
+  "where": "0:40"
+ },
+ "running_time": "15 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "The captions never spell the tool's name right (Rockbot, Grogbot, Crockpot, Grobot). 'Grok Bot' comes from the title and description only.",
+  "Captions carry no speaker names. Who says what is inferred from the description (Joe gives the slides and the build) and from the speakers addressing each other as Jason and Joe. The make-up and gift card story is Jason's on that basis.",
+  "The demo is a role play: Atkinson says 'Let's say I've promoted myself to head of talent at Metaview for a moment'. He does not work there, and nothing says Metaview uses this.",
+  "The live run did not finish on air. The 14 roles and eight groups come from a run he had made earlier on a separate agent. Nobody checks the events it found.",
+  "The set-up advice is credited to a team the captions garble ('the Kurser or SpaceX team', then 'a team who made it'). Say 'the tool's makers' at most, and name no company.",
+  "The size of PromptMates is garbled in the captions ('a free person business'). Do not print a headcount.",
+  "The hosts say not to set this up at work without permission from whoever looks after your AI policy. A line that drops that misleads.",
+  "'Shiv', a Metaview recruiter, is named only in captions."
+ ],
+ "points": [
+  {
+   "point": "How Miller puts the difference from a chatbot or a coding assistant: you say what you want, not what to do.",
+   "quote": "Instead of me having to like tell it what to do, I can now tell it what I want and then it goes off and does it.",
+   "where": "2:06"
+  },
+  {
+   "point": "The hosts' disclaimer: this is not something to switch on at work tomorrow.",
+   "quote": "we're definitely not saying that you should spin these up in a company environment tomorrow",
+   "where": "0:40"
+  },
+  {
+   "point": "Atkinson says the agent has not replaced any of his tools; it uses the same ones he does.",
+   "quote": "actually hasn't replaced any of my tools. My claude usage has definitely gone down.",
+   "where": "1:40"
+  },
+  {
+   "point": "His first guardrail: the agent asks before it acts.",
+   "quote": "unless I say otherwise don't take actions. So check with me first.",
+   "where": "6:28"
+  },
+  {
+   "point": "He began with public or personal data, not candidate data.",
+   "quote": "I didn't go for PII or candidate data or anything like this as the starting point",
+   "where": "6:28"
+  },
+  {
+   "point": "Records stay in your own systems; the agent only remembers how to do the task.",
+   "quote": "facts live in your tools, not the bot's memory",
+   "where": "7:31"
+  },
+  {
+   "point": "The demo prompt is one plain sentence: find events for the open roles, for the London team, in the next month, grouped by job.",
+   "quote": "I'm literally just going to say go find all of the events for Medivv's open roles",
+   "where": "10:32"
+  },
+  {
+   "point": "After a calendar in Notion and Slack drafts for each recruiter, one more sentence makes it a weekly routine.",
+   "quote": "great uh run this once per week and have it sent in Slack",
+   "where": "14:21"
+  }
+ ],
+ "draft_bullets": [
+  "Joe Atkinson and Jason Miller show Grok Bot, an AI agent you give an outcome to and leave to work out the steps. Atkinson says it hasn't replaced any of his tools, and that you shouldn't set one up at work without permission from whoever looks after your AI policy.",
+  "In the demo Atkinson plays a head of talent who wants his recruiters at more in-person events. The agent reads the careers page, finds London events in the next month for each group of open roles, builds a shared calendar in Notion and drafts a Slack message to each recruiter. It holds those for his approval, because he's told it to check with him first.",
+  "If you want to try an agent like this, the hosts suggest starting in your own time on a personal account. Atkinson began with public data, not candidate data, and gives each agent only the tools its task needs."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "In 15 minutes it shows a real recruiting task done by an agent from one plain sentence, with the guardrails said first, which is one realistic step ahead for a recruiter who is not a builder.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

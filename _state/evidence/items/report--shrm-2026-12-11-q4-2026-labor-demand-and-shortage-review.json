@@ -1,0 +1,93 @@
+{
+ "id": "SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md",
+ "kind": "report",
+ "source": "SHRM",
+ "title": "Q4 2026 Labor Demand and Shortage Review: Mixed Signals in a Shifting Market",
+ "date": "2026-12-11",
+ "url": "https://www.shrm.org/topics-tools/news/q4-2026-labor-demand-shortage-review-mixed-signals-shifting",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md",
+ "in_window": true,
+ "what_it_is": "SHRM's quarterly review of US labour demand: which regions, occupations and skills are gaining or losing job postings in Lightcast data to October 2026, and where SHRM's own mismatch measures say openings cannot be matched with unemployed people who have done the job.",
+ "who": "Andrea Medici, SHRM",
+ "who_source": "byline",
+ "interest": null,
+ "for_whom": "You hire in the US and need to tell a hiring manager why a role is hard to fill when plenty of people are looking for work.",
+ "announces": [
+  "overall labor demand by region and industry",
+  "demand by occupational group",
+  "skills in and out of demand",
+  "labor shortages and occupational mismatch",
+  "where mismatch is most common"
+ ],
+ "best_moment": {
+  "text": "Four groups of white-collar and clinical occupations account for roughly 70% of US job postings that SHRM counts as unfillable from the pool of unemployed people.",
+  "quote": "Healthcare practitioner and technical occupations, management, computer and mathematical, and business and finance operation roles together account for roughly 70% of all unfillable job postings.",
+  "where": "Where Mismatch Is Most Common"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "US",
+ "cautions": [
+  "complete: the article text was read in full. Its interactive Figures 1 to 3 and industry table were not captured, so only figures stated in the text are held.",
+  "The page opened without a login on the run date. Whether SHRM limits how many articles a non-member can open was not tested, so check the link opens before featuring it.",
+  "The 38% (UJS) and 20.6% (UUS) are SHRM's own 'constrained' mismatch measures. They count only whether enough unemployed people have experience in that occupation, not location, pay or people already in work.",
+  "Postings figures are 12-month averages of Lightcast active job postings, compared with the prior 12 months or with February 2020. They are not monthly changes.",
+  "'Recruiting (+45.6%)' is growth in US postings that mention recruiting as a skill, not in recruiter jobs.",
+  "The byline gives Andrea Medici's name with no job title."
+ ],
+ "points": [
+  {
+   "point": "The article opens by saying the US labour market has become harder to predict, with the November jobs report recording a fall in employment.",
+   "quote": "The U.S. labor market has grown harder to predict through 2026.",
+   "where": "Opening"
+  },
+  {
+   "point": "US job postings, as a 12-month average, edged up from 97.7% of their February 2020 level in July to 98.3% in October.",
+   "quote": "The overall index of job postings edged up from 97.7% in July 2026 to 98.3% in October 2026, consistent with a slow but steady recovery.",
+   "where": "Overall Labor Demand"
+  },
+  {
+   "point": "Demand is above its pre-pandemic level in every US region except the West, where postings are about 25% below.",
+   "quote": "Labor demand exceeds pre-pandemic levels in every region except the West, where job postings still remain about 25% below their February 2020 level.",
+   "where": "Overall Labor Demand"
+  },
+  {
+   "point": "US postings for computer and mathematical roles grew 10.4% and business and financial operations 7.0% over the 12 months to October, though both remain far below pre-pandemic levels.",
+   "quote": "Job postings for computer and mathematical (+10.4%) and business and financial operations (+7.0%) roles are growing again, though both remain far below pre-pandemic levels.",
+   "where": "Occupational Groups"
+  },
+  {
+   "point": "US postings mentioning AI strategy, governance and ethics grew 139% over the past year.",
+   "quote": "Postings mentioning AI strategy, governance, and ethics grew 139% over the past year, and those mentioning machine learning grew 48.3%.",
+   "where": "Skills In and Out of Demand"
+  },
+  {
+   "point": "US postings that mention recruiting as a skill grew 45.6% over the past year.",
+   "quote": "Business leadership (+46.7%), financial modeling (+44.9%), and recruiting (+45.6%) have also expanded at a similar pace",
+   "where": "Skills In and Out of Demand"
+  },
+  {
+   "point": "By SHRM's own measure, 38% of US job openings in October could not be filled by unemployed people with experience in that occupation, up from 31.8% in January.",
+   "quote": "with the UJS at 38% and the UUS at 20.6% as of October 2026. Zooming out to the full year, the trend is more pronounced: the UJS climbed from 31.8% in January, while the UUS fell from 28.9%.",
+   "where": "Occupational Mismatch"
+  },
+  {
+   "point": "SHRM says specialised credentials or experience make these roles hard to match even when many people are looking for work.",
+   "quote": "which makes it harder for employers to find a suitable match even when many people are looking for work",
+   "where": "Where Mismatch Is Most Common"
+  }
+ ],
+ "draft_bullets": [
+  "More US job openings have nobody unemployed with the right experience to fill them. By SHRM's own measure, 38% of US openings in October couldn't be filled by an unemployed person with experience in that occupation, up from 31.8% in January.",
+  "The gap is in white-collar and clinical work. Healthcare practitioner, management, computer and mathematical, and business and finance roles together account for roughly 70% of those unfillable US postings, SHRM says, because they need specialised credentials or experience."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "A sound US read on where roles are hardest to fill, with one new measure worth quoting to a hiring manager, but it is a macro review with nothing a recruiter would do differently on Monday.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

@@ -1,0 +1,87 @@
+{
+ "id": "How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md",
+ "kind": "tech",
+ "source": "How I AI",
+ "title": "He runs Copilot at Microsoft. Here's how he actually uses it",
+ "date": "2026-12-23",
+ "url": "https://www.youtube.com/watch?v=uXWFncEexBQ",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md",
+ "in_window": true,
+ "what_it_is": "A 20 minute interview in which Jacob Andreou, who runs Copilot at Microsoft, tells host Claire Vo how his team improved Copilot's quality, why he thinks an AI model's knowledge of your company matters more than how clever it is, and how Copilot Code lets people who aren't developers build things.",
+ "who": "Jacob Andreou, executive vice president of Copilot, Microsoft",
+ "who_source": "description",
+ "interest": "Andreou runs Copilot at Microsoft and every product he discusses is Microsoft's. Exa and GiveDirectly sponsor the episode.",
+ "for_whom": "Your company has bought AI tools and people have them, but nobody has changed how they work.",
+ "announces": [],
+ "best_moment": {
+  "text": "Microsoft's head of user research, who is not a developer, is one of the people who has made the most things with Copilot Code internally. She built a product that fills with each new piece of user research, so it is read as a morning dashboard in place of PDF attachments.",
+  "quote": "100% of our organization now stays on top of something that otherwise would have been like PDF attachments and emails that you'd like hope people read",
+  "where": "16:25"
+ },
+ "takeaway": null,
+ "running_time": "20 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Despite the title, Andreou never shows or describes how he uses Copilot himself. The one personal use he mentions is an agent at home that fixed his security cameras. Do not write that he demonstrates anything.",
+  "No measured results. \"seven months ago, eight months ago\" is his hedge for when Copilot's quality fell short, and \"100% of our organization\" is his own description of an internal dashboard at Microsoft.",
+  "Captions carry no speaker names. Lines are attributed from context: the 11:49 line about meeting cadence is the host's (Claire Vo, named in the description and config), and the 7:39 line about OpenClaw cannot be attributed.",
+  "Product names are garbled in captions. \"Copilot Code\", \"Work IQ\", \"Autopilot\" and \"Mico\" are as the description spells them; captions say \"Code\", \"the code tab\", \"co-pilot\" and \"Miko\". Walmart and Opus 4.5 are heard in captions only. The home agent is captioned \"AutoGPT\" and may be a mishearing.",
+  "Captions say \"superhuman contact\" where he means context. Paraphrase that line, do not quote it."
+ ],
+ "points": [
+  {
+   "point": "How it opens: an agent Andreou set up at home fixed all his security cameras without his username and password, and his reaction as a Microsoft executive was that it could never be taken to work.",
+   "quote": "But it did that like without my username and password. And so I don't actually know how it did that.",
+   "where": "0:00"
+  },
+  {
+   "point": "He says that seven or eight months ago Copilot's quality and performance weren't where he would call it a great product.",
+   "quote": "it was not really in a place back then where the quality and the performance were at a place where I would say it was like a great product",
+   "where": "3:51"
+  },
+  {
+   "point": "The team improved it in steps: across the board first, then for individual customers, and now by function inside those customers.",
+   "quote": "something that is like specifically awesome for like a finance or a sales or an HR person inside your company",
+   "where": "4:50"
+  },
+  {
+   "point": "He says results are more sensitive to how much the model knows about your company than to how clever the model is.",
+   "quote": "Context seems to be the place right now where there's greater sensitivity to get amazing results from these models.",
+   "where": "9:10"
+  },
+  {
+   "point": "The host says large companies buy the tools and then work exactly as before.",
+   "quote": "They will buy the applications and they will not change their meeting cadence.",
+   "where": "11:49"
+  },
+  {
+   "point": "Microsoft put the Office apps inside Copilot so one person can edit a document with AI while a colleague edits the same document in Word.",
+   "quote": "the only way to do this right is to put the whole office suite inside a co-pilot",
+   "where": "13:21"
+  },
+  {
+   "point": "Copilot Code runs in the cloud inside the customer's own tenant by default, which he says makes it safe to give to people who aren't developers.",
+   "quote": "by default, it's actually running in the cloud. It's running in your secure tenant.",
+   "where": "15:31"
+  },
+  {
+   "point": "He says developers show where other knowledge work is heading and that everyone should code a little more.",
+   "quote": "we all have to be doing a little more coding",
+   "where": "13:44"
+  }
+ ],
+ "draft_bullets": [
+  "Jacob Andreou says Copilot wasn't yet what he'd call a great product seven or eight months ago. His team at Microsoft fixed quality across the board first, then for individual customers, and is now working function by function, with finance, sales and HR as his examples.",
+  "Andreou argues that how much an AI model knows about your company now matters more than how clever it is. He also says that inside Microsoft, the head of user research has built a product with Copilot Code that fills with each new piece of research, so \"100% of our organization\" keeps up with it.",
+  "This is 20 minutes of product strategy from the person who runs Copilot. Despite the title, he doesn't show how he uses it himself."
+ ],
+ "send_to_a_friend": "no",
+ "why": "It is a vendor executive's product thinking with no figures and no demonstration, and the title's promise of how he uses Copilot is not kept.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

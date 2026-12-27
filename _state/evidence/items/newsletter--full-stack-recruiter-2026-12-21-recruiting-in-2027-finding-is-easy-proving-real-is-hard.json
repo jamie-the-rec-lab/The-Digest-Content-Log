@@ -1,0 +1,97 @@
+{
+ "id": "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+ "kind": "newsletter",
+ "source": "Full Stack Recruiter",
+ "title": "Recruiting in 2027: Finding Is Easy, Proving Real Is Hard",
+ "date": "2026-12-21",
+ "url": "https://newsletter.fullstackrecruiter.net/p/recruiting-2027-predictions",
+ "private_url": "https://mail.google.com/mail/u/0/#all/1a298fdc01758ec6",
+ "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+ "in_window": true,
+ "what_it_is": "A long newsletter issue in two parts: Jan Tegze's predictions for recruiting in 2027, each checked against published data, then a separate piece on which recruiting tools an EU team should build itself and which it should buy once the EU AI Act's high-risk rules start.",
+ "who": "Jan Tegze, author of the Full Stack Recruiter newsletter",
+ "who_source": "byline",
+ "interest": null,
+ "for_whom": "You're planning 2027 and want to know where sourcing, LinkedIn, agencies and your own team are heading, or someone on your team has started building their own recruiting tools.",
+ "announces": [
+  "Predictions by section: Sourcing: finding got cheap, reaching got expensive; The prediction the data broke; LinkedIn stays, on its own terms; Agencies: the squeeze is in the middle; Inside the TA team; Vendors at renewal time; Comment “AGENT” and I’ll send you my skills; Volume, bots and the laws that land in 2027",
+  "A second piece, Which recruiting tools to build and which to buy: why, what it obliges you to do, how to split the tool, and a plan by quarter"
+ ],
+ "best_moment": {
+  "text": "Tegze's reading of the EU AI Act is that a TA team which builds its own candidate-scoring tool, or pays a freelancer to, becomes the provider of a high-risk AI system, with the heavier duties a vendor would normally carry.",
+  "quote": "In the EU, building your own candidate-scoring tool can make your TA team the provider of a high-risk AI system on 2 December 2027, with one possible exemption for tools already in service before that date.",
+  "where": "Which recruiting tools to build and which to buy"
+ },
+ "takeaway": {
+  "text": "List every tool that touches candidates, including what recruiters built for themselves, and note next to each whether it evaluates a person. That is the first step of his plan for EU teams, and the split he uses to decide what to build and what to buy.",
+  "quote": "List every tool that touches candidates, including the scripts and spreadsheets recruiters built for themselves. Next to each one, write whether it evaluates a person."
+ },
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "EU law and US labour figures; the LinkedIn seat prices are UK public-sector list prices",
+ "cautions": [
+  "The public link shows the predictions in full, but the second piece (build or buy, the EU AI Act) sits behind a 'Subscribe for free to continue reading' prompt, checked 2026-12-27. Best moment, takeaway and draft bullet 3 come from that part.",
+  "The email is signed only 'Jan'. The surname Tegze comes from the public page's byline.",
+  "These are predictions, in his words 'my bet' and 'my guess'. Never print one as a fact or a result.",
+  "The legal reading is his own: 'as I am not a lawyer', 'in my reading', 'confirm the current wording with counsel'. He says he has not rechecked the amended Article 111(2) text. Do not state the law on our authority.",
+  "The 2 December 2027 date applies to the EU AI Act's high-risk rules only; he says the transparency rules have applied since 2 August 2026.",
+  "Figures are third parties' as he reports them, mostly vendors' own (LinkedIn, Gem, Greenhouse, Instantly, Snyk); none was checked. He flags LinkedIn's 4x figure as LinkedIn's own.",
+  "The five-recruiter team at a 1,500-person company is an invented example: 'read the numbers as an illustration only'.",
+  "The £42,875 figure is his sum for five seats from a LinkedIn UK public-sector price list 'as reported by Landbase and Pin', before add-ons.",
+  "Colorado's SB 26-189 date (1 January 2027) is as this issue gives it. A line in docs/calls.json (C14) gives a Colorado start date of 14 January from another source, so check before printing either."
+ ],
+ "points": [
+  {
+   "point": "How the issue opens: the one-line bet.",
+   "quote": "The hardest part of a recruiter’s 2027 will come after the search: getting a reply, and then proving the person who replied is real.",
+   "where": "Opening"
+  },
+  {
+   "point": "He checked his predictions against data and says which failed.",
+   "quote": "One fell apart once I looked at who is losing jobs and who is being hired, and another had the right law with the wrong date.",
+   "where": "Opening"
+  },
+  {
+   "point": "Rediscovered candidates are a growing share of sourced hires, on Gem's benchmark.",
+   "quote": "Gem’s 2026 benchmarks, built on 165 million applications and 1.2 million hires, found that 46% of sourced hires came from rediscovered candidates already sitting in a company’s CRM or ATS. In 2021 that share was 26%.",
+   "where": "Sourcing: finding got cheap, reaching got expensive"
+  },
+  {
+   "point": "His sourcing prediction: your own database beats a bigger data subscription.",
+   "quote": "the best list you’ll have is the one you already own, and the recruiter who kept it clean will beat the one with the bigger data subscription.",
+   "where": "Sourcing: finding got cheap, reaching got expensive"
+  },
+  {
+   "point": "The prediction the data broke: more applicants has not meant sourcing matters less.",
+   "quote": "So in 2027, inbound will fill most of your requisitions by count, especially entry-level and high-volume roles. Sourcing will fill most of your hard hires by value.",
+   "where": "The prediction the data broke"
+  },
+  {
+   "point": "The prediction he is surest of: a builder on most TA teams.",
+   "quote": "By the end of 2027 I expect most TA teams with more than a handful of recruiters to have one person whose real job is building",
+   "where": "Inside the TA team, The builders"
+  },
+  {
+   "point": "A security warning about Claude skills shared in LinkedIn comments, with Snyk's audit.",
+   "quote": "When Snyk audited 3,984 skills from ClawHub and skills.sh in February 2026, it confirmed 76 malicious payloads, covering credential theft, backdoors and data exfiltration.",
+   "where": "Comment “AGENT” and I’ll send you my skills"
+  },
+  {
+   "point": "Which parts of a home-built agent he would build and which he would buy.",
+   "quote": "Scoring or ranking people against the role. Evaluates a person? Yes, profiling. My call: buy from a provider who carries the duties, or build and accept them.",
+   "where": "Split the tool before you document it"
+  }
+ ],
+ "draft_bullets": [
+  "Jan Tegze's bet for 2027 is that finding candidates gets easy, and the hard part becomes getting a reply and then proving the person who replied is real. He checked each prediction against published data and says where he was wrong: one fell apart, and another had the right law with the wrong date.",
+  "On sourcing, Tegze expects the best list you'll have to be the one you already own. He cites Gem's 2026 benchmarks, where 46% of sourced hires were rediscovered candidates already in a company's CRM or ATS, up from 26% in 2021.",
+  "If recruiters on your EU team have built their own tools, Tegze suggests listing every one that touches candidates and noting whether it evaluates a person. By his reading, and he says he's not a lawyer, scoring candidates with a tool you built can make you the provider of a high-risk AI system from 2 December 2027."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "It is long, but he shows his working, admits which predictions the data broke, and the build or buy section is the clearest account I've read of what the EU AI Act asks of a team that builds its own scoring tool.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

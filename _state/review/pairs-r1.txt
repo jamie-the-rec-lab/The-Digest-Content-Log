@@ -1,56 +1,40 @@
 [P01]
-A: If AI ranks your UK applicants, saying "a human makes the final decision" may not cover you. The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.
-B: If AI ranks your UK applicants, saying "a human makes the final decision" may not cover you. The UK data regulator's final guidance, out on 9 December, gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can be a significant decision in itself, the PromptMates Newsletter reports.
+A: Most UK employees have thought about leaving a job and stayed because moving felt too risky. That's from a YouGov survey for the payroll platform Employment Hero, and 34% said they're still in that job.
+B: Most UK employees have thought about leaving a job and stayed because moving felt too risky. That's from a YouGov survey for the payroll platform Employment Hero. Only 26% said loyalty is what keeps them where they are.
 
 [P02]
-A: For Eitan Sheer, building a recruiting team from scratch meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the academy he explains in this episode.
-B: For Eitan Sheer, growing his recruiting team meant hiring new graduates, because the recruiters he messaged wanted fully remote and something like a 50k sign-on bonus. His first graduate had only applied to be a coordinator, and did so well that he built the training academy he explains in this episode.
+A: Be careful with the free Claude skills people send you for commenting on their LinkedIn post. A skill you install into an AI agent gets that agent's full permissions by default, Jan Tegze writes, so a bad one can get at anything the agent can. He expects at least one recruiting team to leak candidate data that way in 2027.
+B: Be careful with the free Claude skills people hand out in LinkedIn comments. A skill is a folder of instructions for an AI agent, and a bad one can get at anything the agent can. Jan Tegze expects at least one recruiting team to leak candidate data that way in 2027.
 
 [P03]
-A: At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Now an AI agent does the digging and sends her a recommendation in Slack, and she still makes the decision. Casey Firey, who built it in Camunda's own software, shows how it works.
-B: At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends her a recommendation in Slack. She still makes the decision.
+A: You've probably heard plenty about AI agents, and this 15 minute video shows one doing some recruiting. Joe Atkinson asks it for events where his recruiters could meet candidates. It finds them and drafts the Slack messages, but won't send any until he says so.
+B: In a 15 minute video, Joe Atkinson asks an AI agent for events where his recruiters could meet candidates. It finds the events and drafts a Slack message to each recruiter, but won't send any until he says so.
 
 [P04]
-A: In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the agent suggested someone else, and said to watch that person's workload closely because they were already stretched.
-B: In the real example Firey shows, the obvious recruiter for the role was going to be out of the office for a long time. So the AI agent suggested someone else, and said to watch that person's workload closely because they were already stretched.
+A: And in the world of AI, Anthropic's new Claude model, Opus 5.6, can work on one job by itself for hours. Claire Vo of How I AI got almost 12 hours out of it, but she also rejected what it did on five projects.
+B: And in the world of AI, Anthropic has two new Claude models. Claire Vo of How I AI tried both and calls them upgrades, but says you still have to show them what good looks like.
 
 [P05]
-A: When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. The AI also stopped applicants losing out over their age, but they lost out again once employers chose who to hire.
-B: When an Italian job platform swapped human screeners for an AI model, the penalty for having an immigrant-sounding name fell by 63%, says a working paper in the PromptMates Newsletter. But an age penalty the AI had removed came back once employers chose who to hire.
+A: Playing a head of talent, Joe Atkinson asks an AI agent called Grok Bot to find London events in the next month where his recruiters could meet people for their open roles. It reads the careers page and searches the web. That takes a while, so he shows the results of a run he made earlier, grouped by job.
+B: Playing a head of talent, Joe Atkinson asks an AI agent called Grok Bot to find London events in the next month where his recruiters could meet people for their open roles. It reads the careers page, searches the web and comes back with events grouped by job.
 
 [P06]
-A: LinkedIn scored Jan's credibility on 117 topics. He shares the prompts he used to read those scores with an AI model, and most of the gaps they found pointed to profile sections he'd ignored, like speaking, publications and certifications.
-B: LinkedIn scored Jan's credibility on 117 topics. He shares the prompts he used to read those scores with an AI model, and most of his weak spots pointed to profile sections he'd ignored, like speaking, publications and certifications.
+A: What companies call a talent community is really a database, says Andreea Lungulescu, who runs a community of her own in Berlin. A database, she says, is a place you search. In a community, the members get something from each other too.
+B: What companies call a talent community is really a database, says Andreea Lungulescu, who runs a community of her own in Berlin. A database is a place you search, as she puts it. In a community, the members get something from each other too.
 
 [P07]
-A: In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would never use one for his own niche deep tech roles, where he might have three people in the pipeline, though he would for seasonal hiring.
-B: In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline.
+A: Four kinds of work make up roughly 70% of the US postings SHRM counts as unfillable: clinical healthcare, management, computing and maths, and business and finance.
+B: When a US hiring manager can't see why their role is hard to fill with so many people looking, it may be one of four kinds: clinical healthcare, management, computing and maths, or business and finance. Together they make up roughly 70% of the postings SHRM counts as unfillable.
 
 [P08]
-A: Eaton, whose own candidate experience product sponsors this issue, suggests calling an AI interview a "voice application" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.
-B: Eaton suggests calling an AI interview a "voice application" in the job ad, and telling candidates that a human reads every result. Someone who's been promised an interview expects a two-way conversation with a real person, he says.
+A: UK employers gave notice of 50,904 possible redundancies in September, the most in any month since October 2020, and after a dip in October the number rose again in November. Indeed suggests some cuts planned for 2027 may have been brought forward, because new employment laws in the new year will make it easier for workers to challenge a dismissal.
+B: UK employers gave notice of 50,904 possible redundancies in September, the most in any month since October 2020. The number fell to 26,945 in October, then rose to 32,880 in November. Indeed suggests some cuts planned for 2027 may have been brought forward, because new employment laws in the new year will make it easier for workers to challenge a dismissal.
 
 [P09]
-A: If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finished had done so a day after the invitation, and about 85% had by day three.
-B: If candidates seem to be ignoring your one-way interviews, you may be looking too soon. On one platform, Flowmingo, fewer than half of the candidates who finish do it within a day of being invited, but about 85% have finished by day three.
+A: Claire Vo tried the two new Claude models on her own work. She'd give big projects to Opus 5.6 and small, clear jobs like email to Sonnet 5.6, but she doesn't think either has good ideas of its own. Most of her demos are software. If that's not you, go straight to how she briefs them, near the end.
+B: Claire Vo tried the two new Claude models on her own work. She'd give big projects to Opus 5.6 and small, clear jobs like email to Sonnet 5.6, but she doesn't think either has good ideas of its own. Most of her demos are software.
 
 [P10]
-A: Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. On Flowmingo, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.
-B: Decide who you're counting before you report an interview completion rate, Nhi Vu writes in the main article. In one platform's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.
-
-[P11]
-A: Count how many candidates have finished their interview at the same point for every batch of invitations, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.
-B: Look at each batch of invitations at the same age, say after 72 hours and again after 7 days. That way you're comparing Monday's batch and Friday's batch fairly.
-
-[P12]
-A: UK vacancies slipped by 3,000 to 704,000 in September to November, the Office for National Statistics (ONS) estimates. Vacancies at the smallest firms, with 1 to 9 staff, fell by 14,000, so vacancies at bigger firms rose. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.
-B: The UK had 704,000 vacancies in September to November, 3,000 fewer than in the three months before, the Office for National Statistics (ONS) estimates. Firms with 1 to 9 staff had 14,000 fewer, but rises at bigger firms made up most of that. Feedback to the ONS suggests labour costs are one reason small firms may not be recruiting.
-
-[P13]
-A: Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask Skydive to do something, one of the hosts says, "it has access to your computer, it will do it".
-B: Try an AI agent on a test account before you let it near your inbox or your company's social accounts. If you ask OpenAI's new agent Skydive to do something, one of the hosts says, "it has access to your computer, it will do it".
-
-[P14]
-A: New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools. That matters if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.
-B: New rules on AI in hiring start in Colorado on 14 January, and they matter if a tool scores or ranks your candidates there. Law firm Ogletree Deakins says they cover employers' use of AI tools. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.
+A: Illinois employers already have to tell applicants when AI is used to make hiring decisions, Duane Morris says, and the new draft spells out how. It could still change, but the firm suggests checking your AI tools now and getting from each vendor the details a notice would need.
+B: Illinois employers already have to tell applicants when AI is used to make hiring decisions, Duane Morris says, and new draft state rules spell out how. The draft could still change, but the firm suggests checking your AI tools now and getting from each vendor the details a notice would need.
 

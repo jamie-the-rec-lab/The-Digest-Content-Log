@@ -1,0 +1,704 @@
+{
+ "date": "2026-12-27",
+ "collected_at": "2026-12-27T10:54:11",
+ "run_opened": "2026-12-27",
+ "window": {
+  "from": "2026-11-01",
+  "to": "2026-12-27"
+ },
+ "collections": {
+  "podcasts": {
+   "10x Recruiting": 0,
+   "Brainfood": 0,
+   "Building the Talent Machine": 0,
+   "Offer Accepted": 0,
+   "PromptMates": 1,
+   "Recruiting Future": 1,
+   "Recruiting Roadshow": 0,
+   "The Debrief": 0,
+   "House of Visionaries": 0
+  },
+  "tech": {
+   "AI & I": 1,
+   "How I AI": 2,
+   "Lenny's Podcast": 1,
+   "AI For Humans": 0
+  },
+  "newsletters": {
+   "Ashby Community": 0,
+   "Data Driven Recruiter": 0,
+   "Full Stack Recruiter": 1,
+   "Gem Newsletter": 0,
+   "PromptMates Newsletter": 1,
+   "RecOps Collective": 1,
+   "Remade.md": 0,
+   "TA Unboxed": 0
+  },
+  "reports": {
+   "Employment Hero": 1,
+   "Indeed": 1,
+   "REC": 1,
+   "SHRM": 1
+  },
+  "news": {
+   "Anthropic": 1,
+   "Duane Morris": 1,
+   "Workable": 1
+  }
+ },
+ "new_files": {
+  "podcasts": [
+   "library/podcasts/transcripts/PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+   "library/podcasts/transcripts/Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md"
+  ],
+  "tech": [
+   "library/tech/transcripts/AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md",
+   "library/tech/transcripts/How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md",
+   "library/tech/transcripts/How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+   "library/tech/transcripts/Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md"
+  ],
+  "newsletters": [
+   "library/newsletters/transcripts/Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+   "library/newsletters/transcripts/PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+   "library/newsletters/transcripts/RecOps Collective/2026-12-24-week-of-december-21st-2026.md"
+  ],
+  "reports": [
+   "library/reports/transcripts/Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+   "library/reports/transcripts/Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+   "library/reports/transcripts/REC/2026-12-18-labour-market-tracker-november-2026.md",
+   "library/reports/transcripts/SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md"
+  ],
+  "news": [
+   "library/news/transcripts/Anthropic/2026-12-21-introducing-claude-opus-5-6-and-claude-sonnet-5-6.md",
+   "library/news/transcripts/Duane Morris/2026-12-21-illinois-proposes-rules-implementing-ai-notice-requirements-for-employers.md",
+   "library/news/transcripts/Workable/2026-12-21-360-agent.md"
+  ]
+ },
+ "handovers": [
+  {
+   "file": "_state/evidence/items/launch--greenhouse-2026-12-15-greenhouse-plugin-for-chatgpt.json",
+   "id": "https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt",
+   "kind": "launch",
+   "source": "Greenhouse",
+   "title": "Greenhouse Brings Live Hiring Data and Actions into ChatGPT",
+   "date": "2026-12-15",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/news/transcripts/Greenhouse/2026-12-15-greenhouse-plugin-for-chatgpt.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/launch--workable-2026-12-21-360-agent.json",
+   "id": "https://resources.workable.com/backstage-at-workable/workable-360-agent/",
+   "kind": "launch",
+   "source": "Workable",
+   "title": "The Workable Agent goes beyond screening with 360 Agent",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/news/transcripts/Workable/2026-12-21-360-agent.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/news--anthropic-2026-12-21-introducing-claude-opus-5-6-and-claude-sonnet-5-6.json",
+   "id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "kind": "news",
+   "source": "Anthropic",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/news/transcripts/Anthropic/2026-12-21-introducing-claude-opus-5-6-and-claude-sonnet-5-6.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/news--duane-morris-2026-12-21-illinois-proposes-rules-implementing-ai-notice-requirements-for-employers.json",
+   "id": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+   "kind": "news",
+   "source": "Duane Morris",
+   "title": "Illinois Proposes Rules Implementing AI Notice Requirements for Employers",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/news/transcripts/Duane Morris/2026-12-21-illinois-proposes-rules-implementing-ai-notice-requirements-for-employers.md",
+   "send_to_a_friend": "yes",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/newsletter--full-stack-recruiter-2026-12-01-your-coworkers-already-know-your-next-hire.json",
+   "id": "Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+   "kind": "newsletter",
+   "source": "Full Stack Recruiter",
+   "title": "Your Coworkers Already Know Your Next Hire",
+   "date": "2026-12-01",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/newsletter--full-stack-recruiter-2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.json",
+   "id": "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+   "kind": "newsletter",
+   "source": "Full Stack Recruiter",
+   "title": "Recruiting in 2027: Finding Is Easy, Proving Real Is Hard",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+   "send_to_a_friend": "yes",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/newsletter--promptmates-newsletter-2026-12-21-no-annual-hiring-plan-no-local-pay.json",
+   "id": "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+   "kind": "newsletter",
+   "source": "PromptMates Newsletter",
+   "title": "No annual hiring plan, no local pay",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+   "send_to_a_friend": "yes",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/newsletter--recops-collective-2026-12-24-week-of-december-21st-2026.json",
+   "id": "RecOps Collective/2026-12-24-week-of-december-21st-2026.md",
+   "kind": "newsletter",
+   "source": "RecOps Collective",
+   "title": "Week of December 21st, 2026",
+   "date": "2026-12-24",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/newsletters/transcripts/RecOps Collective/2026-12-24-week-of-december-21st-2026.md",
+   "send_to_a_friend": "no",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/newsletter--ta-unboxed-2026-12-18-the-top-5-biggest-ta-ideas-in-2026.json",
+   "id": "TA Unboxed/2026-12-18-the-top-5-biggest-ta-ideas-in-2026.md",
+   "kind": "newsletter",
+   "source": "TA Unboxed",
+   "title": "The top 5 biggest TA ideas in 2026",
+   "date": "2026-12-18",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/newsletters/transcripts/TA Unboxed/2026-12-18-the-top-5-biggest-ta-ideas-in-2026.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--10x-recruiting-2026-12-15-grading-our-2026-hiring-recruiting-predictions.json",
+   "id": "10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md",
+   "kind": "podcast",
+   "source": "10x Recruiting",
+   "title": "Grading Our 2026 Hiring & Recruiting Predictions",
+   "date": "2026-12-15",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/podcasts/transcripts/10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--house-of-visionaries-2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.json",
+   "id": "House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md",
+   "kind": "podcast",
+   "source": "House of Visionaries",
+   "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 Talent Acquisition Predictions",
+   "date": "2026-11-24",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/podcasts/transcripts/House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--house-of-visionaries-2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.json",
+   "id": "House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+   "kind": "podcast",
+   "source": "House of Visionaries",
+   "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
+   "date": "2026-11-25",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--promptmates-2026-12-21-what-is-grok-bot-how-recruiters-use-it.json",
+   "id": "PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+   "kind": "podcast",
+   "source": "PromptMates",
+   "title": "What Is Grok Bot & How Recruiters Use It",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/podcasts/transcripts/PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+   "send_to_a_friend": "yes",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--recruiting-future-2026-12-10-round-up-november-2026.json",
+   "id": "Recruiting Future/2026-12-10-round-up-november-2026.md",
+   "kind": "podcast",
+   "source": "Recruiting Future",
+   "title": "Round Up November 2026",
+   "date": "2026-12-10",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-10-round-up-november-2026.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--recruiting-future-2026-12-11-ep-846-are-you-getting-real-value-from-ai.json",
+   "id": "Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+   "kind": "podcast",
+   "source": "Recruiting Future",
+   "title": "Are You Getting Real Value From AI?",
+   "date": "2026-12-11",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--recruiting-future-2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.json",
+   "id": "Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md",
+   "kind": "podcast",
+   "source": "Recruiting Future",
+   "title": "What Can TA Learn From AI's Trailblazers?",
+   "date": "2026-12-17",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/podcast--recruiting-future-2026-12-22-ep-849-recruiting-through-talent-communities.json",
+   "id": "Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md",
+   "kind": "podcast",
+   "source": "Recruiting Future",
+   "title": "Recruiting Through Talent Communities",
+   "date": "2026-12-22",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/report--bullhorn-2026-12-08-staffing-industry-indicator-week-ending-november-28.json",
+   "id": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "kind": "report",
+   "source": "Bullhorn",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+   "date": "2026-12-08",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/reports/transcripts/Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "send_to_a_friend": "no",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/report--bullhorn-2026-12-15-staffing-industry-indicator-week-ending-december-5.json",
+   "id": "Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md",
+   "kind": "report",
+   "source": "Bullhorn",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending December 5, 2026",
+   "date": "2026-12-15",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/reports/transcripts/Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/report--employment-hero-2026-11-23-annual-jobs-report-2026.json",
+   "id": "Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+   "kind": "report",
+   "source": "Employment Hero",
+   "title": "The Annual Jobs Report 2026",
+   "date": "2026-11-23",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/reports/transcripts/Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+   "send_to_a_friend": "yes",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/report--indeed-2026-12-21-uk-labour-market-snapshot-december-2026.json",
+   "id": "Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+   "kind": "report",
+   "source": "Indeed",
+   "title": "UK Labour Market Snapshot, December 2026",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/reports/transcripts/Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/report--rec-2026-12-18-labour-market-tracker-november-2026.json",
+   "id": "REC/2026-12-18-labour-market-tracker-november-2026.md",
+   "kind": "report",
+   "source": "REC",
+   "title": "Labour Market Tracker: Slowdown in overall hiring as job postings fall 10%",
+   "date": "2026-12-18",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/reports/transcripts/REC/2026-12-18-labour-market-tracker-november-2026.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/report--shrm-2026-12-11-q4-2026-labor-demand-and-shortage-review.json",
+   "id": "SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md",
+   "kind": "report",
+   "source": "SHRM",
+   "title": "Q4 2026 Labor Demand and Shortage Review: Mixed Signals in a Shifting Market",
+   "date": "2026-12-11",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/reports/transcripts/SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "article",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--ai-for-humans-2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.json",
+   "id": "AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+   "kind": "tech",
+   "source": "AI For Humans",
+   "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+   "date": "2026-12-04",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/tech/transcripts/AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+   "send_to_a_friend": "no",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--ai-for-humans-2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.json",
+   "id": "AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+   "kind": "tech",
+   "source": "AI For Humans",
+   "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+   "date": "2026-12-11",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/tech/transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+   "send_to_a_friend": "no",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--ai-i-2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.json",
+   "id": "AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md",
+   "kind": "tech",
+   "source": "AI & I",
+   "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+   "date": "2026-12-16",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/tech/transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md",
+   "send_to_a_friend": "no",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--ai-i-2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.json",
+   "id": "AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md",
+   "kind": "tech",
+   "source": "AI & I",
+   "title": "How Sahil Lavingia Built an IRS App With Claude",
+   "date": "2026-12-23",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/tech/transcripts/AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--how-i-ai-2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.json",
+   "id": "How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+   "kind": "tech",
+   "source": "How I AI",
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "date": "2026-12-11",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/tech/transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--how-i-ai-2026-12-21-opus-56-one-shot-a-devin-clone.json",
+   "id": "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+   "kind": "tech",
+   "source": "How I AI",
+   "title": "Opus 5.6 one shot a Devin clone",
+   "date": "2026-12-21",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/tech/transcripts/How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--how-i-ai-2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.json",
+   "id": "How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md",
+   "kind": "tech",
+   "source": "How I AI",
+   "title": "He runs Copilot at Microsoft. Here's how he actually uses it",
+   "date": "2026-12-23",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/tech/transcripts/How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md",
+   "send_to_a_friend": "no",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--lenny-s-podcast-2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.json",
+   "id": "Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md",
+   "kind": "tech",
+   "source": "Lenny's Podcast",
+   "title": "88 minutes on the basics of building anything | A necessary reminder",
+   "date": "2026-12-13",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--lenny-s-podcast-2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.json",
+   "id": "Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md",
+   "kind": "tech",
+   "source": "Lenny's Podcast",
+   "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+   "date": "2026-12-15",
+   "in_window": true,
+   "carried": true,
+   "first_collected": "2026-12-20",
+   "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md",
+   "send_to_a_friend": "no",
+   "link_opens": "video",
+   "could_not_read": null
+  },
+  {
+   "file": "_state/evidence/items/tech--lenny-s-podcast-2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.json",
+   "id": "Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md",
+   "kind": "tech",
+   "source": "Lenny's Podcast",
+   "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+   "date": "2026-12-22",
+   "in_window": true,
+   "carried": false,
+   "first_collected": "2026-12-27",
+   "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md",
+   "send_to_a_friend": "maybe",
+   "link_opens": "video",
+   "could_not_read": null
+  }
+ ],
+ "refused_handovers": [
+  {
+   "file": "_state/evidence/items/news--openai-2026-12-14-meet-skydive.json",
+   "errors": [
+    {
+     "field": "source_file",
+     "message": "library/news/transcripts/OpenAI/2026-12-14-meet-skydive.md does not exist"
+    }
+   ],
+   "id": "https://openai.com/index/meet-skydive/",
+   "source_file": "library/news/transcripts/OpenAI/2026-12-14-meet-skydive.md",
+   "moved_to": "_state/evidence/rejected/news--openai-2026-12-14-meet-skydive.json",
+   "earlier_today": true
+  }
+ ],
+ "cleared_handovers": [],
+ "index": {
+  "podcasts": {
+   "items": 817,
+   "missing": 0,
+   "blocks": 229,
+   "warnings": []
+  },
+  "tech": {
+   "items": 277,
+   "missing": 0,
+   "blocks": 117,
+   "warnings": []
+  },
+  "newsletters": {
+   "items": 113,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  },
+  "reports": {
+   "items": 116,
+   "missing": 0,
+   "blocks": 2,
+   "warnings": []
+  },
+  "news": {
+   "items": 28,
+   "missing": 0,
+   "blocks": 1,
+   "warnings": []
+  },
+  "adhoc": {
+   "items": 2,
+   "missing": 0,
+   "blocks": 0,
+   "warnings": []
+  }
+ },
+ "sources_with_nothing_new": [
+  "10x Recruiting",
+  "AI For Humans",
+  "Ashby Community",
+  "Brainfood",
+  "Building the Talent Machine",
+  "Data Driven Recruiter",
+  "Gem Newsletter",
+  "House of Visionaries",
+  "Offer Accepted",
+  "Recruiting Roadshow",
+  "Remade.md",
+  "TA Unboxed",
+  "The Debrief"
+ ],
+ "unsummarised": {
+  "in_window": [],
+  "archive": []
+ },
+ "no_handover": [],
+ "tsv": {
+  "side_files": 7,
+  "added": 0,
+  "updated": 0,
+  "unchanged": 16,
+  "refused": 0
+ },
+ "fetch_ran": true,
+ "gather_log": {
+  "newsletters": "ran: 3 issues saved (Full Stack Recruiter 2026-12-21, PromptMates Newsletter 2026-12-21, RecOps Collective 2026-12-24); 4 issues in the last 14 days already held (Data Driven Recruiter 12-16, PromptMates 12-14, RecOps 12-18, TA Unboxed 12-18); nothing from Ashby Community, Gem Newsletter, Remade.md; nothing new from Data Driven Recruiter, TA Unboxed. Full Stack Recruiter's public link shows the predictions but puts its second piece (build or buy under the EU AI Act) behind a free sign-up prompt",
+  "reports": "ran: 4 complete, 0 partial, 0 blocked; could not read HR Dive (403, one lead only), gem.com resource library (503), gbdtalent.com (no response), lighthouse.lsvp.com/reports (404), and the JavaScript listing pages of REC press releases and CIPD (searched instead). Saved: Indeed UK Labour Market Snapshot December (2026-12-21), REC and Lightcast Labour Market Tracker November (2026-12-18), Employment Hero Annual Jobs Report 2026 (2026-11-23), SHRM Q4 2026 Labor Demand and Shortage Review (2026-12-11). No inbox folder. Left for next week: SIA and Bullhorn Staffing Indicator week ending 12 December (not yet published), REC JobsOutlook, APSCo and Bullhorn snapshot, iCIMS December Workforce Report (flipbook, not retried). Flagged in _TO_GRAB.md for Jamie, not ingested: HR Brew reader survey of 273 on 2027 hiring plans, ASA Staffing Index December.",
+  "launch sweep": "ran: 13 vendors read; could not read Gem (blog HTTP 503 twice, search found nothing dated), Lever (HTTP 401), SmartRecruiters (HTTP 403), First.cx (feed 404), Screenloop and Nova (search found nothing); material: Workable 360 Agent (21 Dec, tier B, released)",
+  "AI news": "ran: Illinois proposes rules on AI notices for employers and job applicants (Duane Morris, 21 Dec 2026, confirmed on Bloomberg Law; US, Illinois; a proposal, comment deadline and hearing date on Duane Morris only); general story: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, 21 Dec 2026)"
+ },
+ "launches_swept": true,
+ "launch_sweep": null,
+ "reports": [
+  {
+   "name": "The Annual Jobs Report 2026",
+   "source": "Employment Hero",
+   "extraction": "complete",
+   "path": "library/reports/transcripts/Employment Hero/2026-11-23-annual-jobs-report-2026.md"
+  },
+  {
+   "name": "UK Labour Market Snapshot, December 2026",
+   "source": "Indeed",
+   "extraction": "complete",
+   "path": "library/reports/transcripts/Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md"
+  },
+  {
+   "name": "Labour Market Tracker: Slowdown in overall hiring as job postings fall 10%",
+   "source": "REC",
+   "extraction": "complete",
+   "path": "library/reports/transcripts/REC/2026-12-18-labour-market-tracker-november-2026.md"
+  },
+  {
+   "name": "Q4 2026 Labor Demand and Shortage Review: Mixed Signals in a Shifting Market",
+   "source": "SHRM",
+   "extraction": "complete",
+   "path": "library/reports/transcripts/SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md"
+  }
+ ],
+ "report_counts": {
+  "complete": 4,
+  "partial": 0,
+  "blocked": 0
+ },
+ "to_grab": null,
+ "notes": [],
+ "problems": [
+  {
+   "source": "_state/evidence/items/news--openai-2026-12-14-meet-skydive.json",
+   "severity": "degraded",
+   "what": "handover rejected: source_file: library/news/transcripts/OpenAI/2026-12-14-meet-skydive.md does not exist"
+  }
+ ]
+}

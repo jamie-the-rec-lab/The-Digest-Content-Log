@@ -1,0 +1,95 @@
+{
+ "id": "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+ "kind": "tech",
+ "source": "How I AI",
+ "title": "Opus 5.6 one shot a Devin clone",
+ "date": "2026-12-21",
+ "url": "https://www.youtube.com/watch?v=7ID1BI4H1wM",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+ "in_window": true,
+ "what_it_is": "A 42 minute solo review in which Claire Vo, host of How I AI, shows what she built with Anthropic's new Claude Opus 5.6 and Sonnet 5.6 models, where each went wrong, and how she now briefs them.",
+ "who": "Claire Vo, host of How I AI",
+ "who_source": "description",
+ "interest": "Exa and GiveDirectly sponsor the episode.",
+ "for_whom": "You give an AI model a big job, it works hard on the wrong thing, and you want to know how to brief it so that stops.",
+ "announces": [
+  "what I think of these models",
+  "what you might want to give to Opus",
+  "what you might want to give to Sonnet"
+ ],
+ "best_moment": {
+  "text": "Vo's prompt for a job she leaves running overnight sets a time limit, a spending limit and the evidence she wants at the end. She says she treats the models as if she has kidnapped their daughter.",
+  "quote": "You have 12 hours. I do not want to hear from you until 12 hours. When you are done, you need to show up in this PR with this kind of evidence. You have $15 and no more to spend on AI.",
+  "where": "36:00"
+ },
+ "takeaway": {
+  "text": "When you give an AI model a big job, hold it to one task and one version and make it check in with you, because on high effort Opus will build something without asking.",
+  "quote": "constraining Opus to a single task, do one version, show me an example, that kind of stuff, especially on high effort, it will go off and build something without checking in with you",
+  "where": "35:07"
+ },
+ "running_time": "42 min",
+ "where_to_start": "35:00, her prompting fixes and the overnight budget prompt",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Her own account of a couple of days of use (\"the past couple days\" in the episode; the description says a week). Nothing was tested independently, and she passes on Anthropic's benchmark claims as \"Anthropic's numbers, not mine\".",
+  "The description's \"rewrote 27 courses before checking in\" is not in the transcript. Do not use it. Its \"$0.14 a run\" is spoken as \"It cost me 14 cents right now\", one run she watched.",
+  "Hedges: \"almost 12 hours\", \"from 5:00 p.m. to probably 5:00 a.m.\", \"about five iterations\", \"I would say, three out of these five projects\", the Santa tracker \"a seven or eight out of 10\".",
+  "Captions garble names: \"Devon\" is Devin, \"Chatpurity\" is ChatPRD, \"Homebrew\" is Homeroom, \"World of Warcraft\" is World of Wrapcraft, and model names lose their decimal points (\"Opus 56\", \"63\"). Use the description's spellings. The description calls the Devin clone Shopfloor, a name never spoken.",
+  "Most of the episode is software builds and holiday 3D games. The parts a non-engineer can use are the verdict at 2:14 and the prompting advice from 35:00."
+ ],
+ "points": [
+  {
+   "point": "How it opens: Vo says both models are upgrades, and that she doesn't know what to do with this much intelligence.",
+   "quote": "I don't know what the f to do with all this intelligence, and I'm not sure you do either",
+   "where": "0:00"
+  },
+  {
+   "point": "Her verdict is that engineering ability rises with every release while product and design taste does not keep up.",
+   "quote": "the product and design taste do not accelerate at the same pace",
+   "where": "2:14"
+  },
+  {
+   "point": "Opus 5.6 built a working copy of the AI coding agent Devin from a short prompt in which she explained neither what Devin was nor what she wanted. One run cost 14 cents.",
+   "quote": "It cost me 14 cents right now and it's going to build this thing and open a PR.",
+   "where": "10:19"
+  },
+  {
+   "point": "Opus worked alone on one build for almost 12 hours.",
+   "quote": "it's been working on this for, I would say, almost 12 hours and it is truly just sticking with it",
+   "where": "27:18"
+  },
+  {
+   "point": "It takes feedback too literally: asked where the pink went, it made the whole page pink.",
+   "quote": "when you say, oh, where'd the pink go? It makes the entire page pink",
+   "where": "29:04"
+  },
+  {
+   "point": "She rejected Opus's work on five projects and gave up on about three of them.",
+   "quote": "I ended up rejecting its work on five projects. I gave up on, I would say, three out of these five projects",
+   "where": "30:34"
+  },
+  {
+   "point": "Sonnet 5.6 costs half as much and she will move a lot of her Opus work to it, for clear, repeatable jobs.",
+   "quote": "I will move a lot of my Opus workloads to Sonnet and be pretty happy with with the outcomes",
+   "where": "38:30"
+  },
+  {
+   "point": "She recommends an end of year tidy of your AI set-up, because Sonnet ignored things she already had.",
+   "quote": "get your life right to make these models better able to work with your stuff",
+   "where": "33:23"
+  }
+ ],
+ "draft_bullets": [
+  "Claire Vo tried Anthropic's new Claude Opus 5.6 and Sonnet 5.6 models on her own business and found both build well and judge badly. Opus built her a working copy of Devin, an AI coding agent, from a prompt that never explained what Devin was, but she rejected its work on five other projects.",
+  "Vo says Opus takes feedback too literally: \"when you say, oh, where'd the pink go? It makes the entire page pink.\" Her fix for a job left running overnight is a prompt that sets a limit of 12 hours and $15, and says what evidence she wants at the end.",
+  "If you hand an AI model a big job, Vo suggests holding it to one task and one version and making it check in with you. On high effort, she says, Opus will go off and build something without asking."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The prompting advice in the last seven minutes is specific and usable by a non-engineer, but most of the 42 minutes is code builds and holiday game demos.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

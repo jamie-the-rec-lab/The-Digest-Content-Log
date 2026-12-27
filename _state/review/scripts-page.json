@@ -1,30 +1,60 @@
 {
  "reviewer": "scripts-page",
- "round": 3,
+ "round": 2,
  "pass": true,
  "findings": [
   {
-   "id": "P201",
-   "where": "opening",
-   "line": "",
+   "id": "P101",
+   "where": "sections[2].items[2].bullets[0]",
+   "line": "UK employers gave notice of 50,904 possible redundancies in September, the most in any month since October 2020. The number fell to 26,945 in October, then rose to 32,880 in November. Indeed suggests some cuts planned for 2027 may have been brought forward, because new employment laws in the new year will make it easier for workers to challenge a dismissal.",
    "code": "E8",
    "severity": "should",
-   "problem": "the opening is 226 words (over 220)",
+   "problem": "the bullet is 61 words (over 60)",
    "evidence": "",
-   "fix": "drop the weakest point; never squeeze a line to fit"
+   "fix": "check nothing in it could be cut or moved to another bullet"
   },
   {
-   "id": "P202",
-   "where": "sections[1].items[2]",
-   "line": "Are AI Interviews BS?",
+   "id": "P102",
+   "where": "sections[0].items[0]",
+   "line": "What Is Grok Bot & How Recruiters Use It",
    "code": "E8",
    "severity": "should",
-   "problem": "the entry is 148 words (over 140)",
+   "problem": "the entry is 151 words (over 140)",
    "evidence": "",
    "fix": "check for a bullet that could be cut with no loss"
   },
   {
-   "id": "P203",
+   "id": "P103",
+   "where": "sections[0].items[1]",
+   "line": "Recruiting Through Talent Communities",
+   "code": "E8",
+   "severity": "should",
+   "problem": "the entry is 145 words (over 140)",
+   "evidence": "",
+   "fix": "check for a bullet that could be cut with no loss"
+  },
+  {
+   "id": "P104",
+   "where": "sections[0].items[2]",
+   "line": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
+   "code": "E8",
+   "severity": "should",
+   "problem": "the entry is 141 words (over 140)",
+   "evidence": "",
+   "fix": "check for a bullet that could be cut with no loss"
+  },
+  {
+   "id": "P105",
+   "where": "sections[1].items[1]",
+   "line": "Recruiting in 2027: Finding Is Easy, Proving Real Is Hard",
+   "code": "E8",
+   "severity": "should",
+   "problem": "the entry is 141 words (over 140)",
+   "evidence": "",
+   "fix": "check for a bullet that could be cut with no loss"
+  },
+  {
+   "id": "P106",
    "where": "_state/public.html",
    "line": "https://www.linkedin.com/in/jamiejaylyons/",
    "code": "M3",
@@ -34,7 +64,7 @@
    "fix": "not counted as dead; open it by hand if the entry leans on it"
   },
   {
-   "id": "P204",
+   "id": "P107",
    "where": "_state/public.html",
    "line": "https://www.robertwalters.co.uk",
    "code": "M3",
@@ -44,7 +74,7 @@
    "fix": "not counted as dead; open it by hand if the entry leans on it"
   },
   {
-   "id": "P205",
+   "id": "P108",
    "where": "_state/public.html",
    "line": "https://www.reed.co.uk",
    "code": "M3",
@@ -52,17 +82,27 @@
    "problem": "could not verify this link (HTTP 403, likely a bot check or a login wall)",
    "evidence": "",
    "fix": "not counted as dead; open it by hand if the entry leans on it"
+  },
+  {
+   "id": "P109",
+   "where": "_state/public.html",
+   "line": "https://www.gem.com",
+   "code": "M3",
+   "severity": "should",
+   "problem": "could not verify this link (HTTP 503, likely the server's own error)",
+   "evidence": "",
+   "fix": "not counted as dead; open it by hand if the entry leans on it"
   }
  ],
- "checked_at": "2026-12-23T12:13:19",
+ "checked_at": "2026-12-27T10:53:40",
  "edition": {
-  "version": 14,
-  "run_date": "2026-12-20",
-  "sha256": "00035ffe57bbcc6dd56277477e5970631b2af195696ce29092212c6afa826bb4"
+  "version": 15,
+  "run_date": "2026-12-27",
+  "sha256": "e6f6cfac2603b644f9eb237dbb8f39778e1df9bbf693e9f919e1b602c57cab3e"
  },
  "notes": [
   "banned list: 29 entries from docs/STYLE.md, the BANNED-LIST block",
-  "links: 42 requested, one GET each; 18 YouTube links not requested (checked against their library files instead)"
+  "links: 42 requested, one GET each; 17 YouTube links not requested (checked against their library files instead)"
  ],
  "public": "_state/public.html",
  "links_checked": true

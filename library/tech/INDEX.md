@@ -3,81 +3,87 @@
 Each entry: date, title (links to source), one-line summary, topic tags, and file path.
 Use this to find relevant items before opening the full document.
 
-## AI & I (48 episodes)
+## AI & I (49 episodes)
 
-### 2026-12-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NcPZTut0xPo)
+### 2026-12-23 — [How Sahil Lavingia Built an IRS App With Claude](https://www.youtube.com/watch?v=VjnX5qfQXdk)
+Gumroad founder Sahil Lavingia, now an IT specialist at the IRS, on rebuilding the IRS mobile app mostly with Claude (about 3,000 merged pull requests, about 5 billion tokens): why government software lags, shipping inside a yearly filing season, build it before you ask with a kill switch at the go or no-go meeting, assuming approvers want what you want, Claude over Jira tickets, public sector pay and using AI to apply.
+Company: Sahil Lavingia (IRS, Gumroad); interviewer Brandon Gell, Every
+Tags: ai coding, engineering, leadership, founder stories, careers, productivity
+File: `transcripts/AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md`
+
+### 2026-12-16 — [Jev’s Cofounder Doesn’t Hold Back on Modern AI](https://www.youtube.com/watch?v=NcPZTut0xPo)
 TypeSafe AI cofounder Diogo Almeida on why chat models trained to please people are unreliable at decisions: human in the loop versus run in the background work, a draft versus a full send, decision models as a smart if statement that returns probabilities, AI slop and ignored inbound, north stars at OpenAI and Anthropic, benchmarks that reward bad actors, and his fear of an AI winter.
 Company: TypeSafe AI, maker of Jev (Diogo Almeida, cofounder and CEO); host Dan Shipper
 Tags: ai, ai product, ai agents, machine learning, product strategy, startups, founder stories, future of work
 File: `transcripts/AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md`
 
-### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qnMXWDf4_lQ)
+### 2026-12-09 — [Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In](https://www.youtube.com/watch?v=qnMXWDf4_lQ)
 Sequoia's Lauren Reeder and Walleye Capital's Will England debate whether AI is a bubble on stage at Every's Thesis conference: a bubble that is not evenly distributed, about 3 and a half percent of GDP going on the buildout, why coding wins do not automatically transfer to the physical world, radiologists still not replaced after 30 years, compute rental mark-ups, the corporate adoption gap, and customer-back application companies.
 Company: Sequoia Capital (Lauren Reeder, partner) and Walleye Capital (Will England, CEO and CIO); interviewer Natalia Quintero, Every
 Tags: ai, ai agents, ai product, fundraising, startups, go-to-market, future of work, scaling
 File: `transcripts/AI & I/2026-12-09-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in.md`
 
-### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=8EVMh017XPk)
+### 2026-12-04 — [Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried](https://www.youtube.com/watch?v=8EVMh017XPk)
 Jason Fried on running Basecamp once building is cheap: pitches replaced by working demos, six-week bets cut to days, support staff shipping fixes, agents drowning out people in the product, and why a 79 dollar a month tool is safer from home-built replacements than a 12,000 dollar one; he thinks new general business software can no longer be launched as a paid product.
 Company: 37signals (Jason Fried, co-founder and Basecamp CEO)
 Tags: ai product, product strategy, product management, product design, pricing, startups, ai agents, ai coding, founder stories, future of work
 File: `transcripts/AI & I/2026-12-04-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried.md`
 
-### 2026-12-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=k1HRgjZgCQk)
+### 2026-12-02 — [How OpenAI Decides What to Ship](https://www.youtube.com/watch?v=k1HRgjZgCQk)
 Live at Thesis: 2027, OpenAI's Andrew Ambrosino on building products that the next model may make obsolete: hold features loosely, ship as soon as it works internally, why persistent agents shaped like a coworker reach people that task threads did not, the cost of a bottom-up culture where nobody approves every feature, and Every's separate frontier team for testing new models.
 Company: OpenAI (Andrew Ambrosino, helped build Codex)
 Tags: ai product, ai agents, product strategy, product management, product design, team building, future of work, ai coding
 File: `transcripts/AI & I/2026-12-02-how-openai-decides-what-to-ship.md`
 
-### 2026-11-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=PGWvMrF4XIA)
+### 2026-11-18 — [Notion’s Founder on the One Thing Your AI Is Missing](https://www.youtube.com/watch?v=PGWvMrF4XIA)
 Notion's CEO on what to vibe code and what to buy: sort tools into modify, buy and security-critical, treat your data and context as more durable than workflow logic or UI, keep agent work on a shared board so people still understand it, and his goal of an out-of-the-box context setup for a 50 person company.
 Company: Ivan Zhao (Notion); host Dan Shipper (Every)
 Tags: ai, ai agents, ai coding, ai product, product strategy, product design, founder stories, future of work
 File: `transcripts/AI & I/2026-11-18-notions-founder-on-the-one-thing-your-ai-is-missing.md`
 
-### 2026-11-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WstNofgQF5Q)
+### 2026-11-11 — [A New Vision for Human Work After Automation](https://www.youtube.com/watch?v=WstNofgQF5Q)
 Dan Shipper's Thesis keynote: AI makes answers cheap, so value lies in the person who ranks and picks them; share the same data with the whole team, keep humans on ranking, and judge AI on your own work (GDPval: AI beat experts 12.4% in 2024 to about 83% in 2026).
 Company: Every (Dan Shipper, CEO)
 Tags: ai, ai agents, future of work, data and analytics, team building, productivity, leadership
 File: `transcripts/AI & I/2026-11-11-a-new-vision-for-human-work-after-automation.md`
 
-### 2026-11-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=IOp5N4GxE6E)
+### 2026-11-04 — [The Inside Story of the 50 Who Built Modern AI With Kevin Roose](https://www.youtube.com/watch?v=IOp5N4GxE6E)
 Kevin Roose on how he wrote The AGI Chronicles, using a council of Claude agents to review chapters and NotebookLM for research, and sorting tasks into weightlifting and forklifting.
 Company: Kevin Roose (The AGI Chronicles, Machine Gods; AI & I)
 Tags: ai, ai agents, future of work, productivity, careers, general
 File: `transcripts/AI & I/2026-11-04-the-inside-story-of-the-50-who-built-modern-ai-with-kevin-roose.md`
 
-### 2026-10-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=lE-a6pNmTso)
+### 2026-10-29 — [Can You Use AI To Make Good Art? — With Fred Graver](https://www.youtube.com/watch?v=lE-a6pNmTso)
 Fred Graver explains why a writer should empty their own ideas onto a page before opening AI, how he runs a writers' room of Claude agents, and why AI cannot supply a point of view.
 Company: AI Writer's Studio (Fred Graver; AI & I)
 Tags: ai, ai product, ai agents, future of work, productivity, careers
 File: `transcripts/AI & I/2026-10-29-can-you-use-ai-to-make-good-art-with-fred-graver.md`
 
-### 2026-10-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=LZbjIE2LeTQ)
+### 2026-10-21 — [How to Actually Keep Your Company Ahead of AI](https://www.youtube.com/watch?v=LZbjIE2LeTQ)
 Natalia Quintero interviews Every's seven-person frontier team on how a small group tests each new AI model and only pushes proven experiments to the rest of the company.
 Company: Every (Natalia Quintero, Dan Shipper, frontier team; AI & I)
 Tags: ai, ai agents, ai product, management, team building, future of work, productivity
 File: `transcripts/AI & I/2026-10-21-how-to-actually-keep-your-company-ahead-of-ai.md`
 
-### 2026-10-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RbUHf4HeBzo)
+### 2026-10-14 — [How Hugging Face’s Investor Spots Winners](https://www.youtube.com/watch?v=RbUHf4HeBzo)
 Factorial Capital's Matt Hartman, first investor in Hugging Face, explains backing technical founders because their first idea rarely sticks, hunting what is "newly technically possible", and what vibe coding Ghost Pepper taught him about maintenance; Dan Shipper opens with Every's tests of Google's Gemini 4 Argon and Meta's Muse Wonder.
 Company: Factorial Capital
 Tags: fundraising, founder stories, startups, ai, ai product, product management, engineering
 File: `transcripts/AI & I/2026-10-14-how-hugging-faces-investor-spots-winners.md`
 
-### 2026-10-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=_pcy1_jU27k)
+### 2026-10-07 — [OpenAI Dots Took Over Our Company](https://www.youtube.com/watch?v=_pcy1_jU27k)
 Dan Shipper and Every's head of platform Willie Williams explain why Every moved from everyone running a personal OpenClaw agent to one shared company agent, now launched as the Every Agent, and how OpenAI's Dots fit alongside it.
 Company: Every
 Tags: ai agents, ai product, engineering, management, productivity, future of work
 File: `transcripts/AI & I/2026-10-07-openai-dots-took-over-our-company.md`
 
-### 2026-09-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=jZh55CQwSh8)
+### 2026-09-30 — [How Sam Altman Actually Uses Dots to Run OpenAI and His Life](https://www.youtube.com/watch?v=jZh55CQwSh8)
 Altman says people stay at the centre of AI work because we care about the people behind things, and describes "dots", a persistent agent, as the first tool that gave him back his mornings.
 Company: Sam Altman (OpenAI)
 Tags: ai, ai agents, ai product, productivity, future of work, startups
 File: `transcripts/AI & I/2026-09-30-how-sam-altman-actually-uses-dots-to-run-openai-and-his-life.md`
 
-### 2026-09-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=vey_dBnDTAU)
+### 2026-09-02 — [How a Professional Writer Writes With AI](https://www.youtube.com/watch?v=vey_dBnDTAU)
 Katie Parrott, staff writer at Every, breaks down how she builds AI writing systems, from context files and style guides through to the Compound Writing plugin that turns writers like Vonnegut and Hitchcock into reusable editing skills.
 Company: Katie Parrott (Every)
 Tags: ai, ai product, productivity
@@ -89,7 +95,7 @@ Company: AI & I
 Tags: ai
 File: `transcripts/AI & I/2026-08-05-why-the-next-hit-ai-product-will-be-social-best-of-the-pod.md`
 
-### 2026-07-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=pogKlhNAEV8)
+### 2026-07-22 — [Behind Our Largest Subscription Revenue Increase](https://www.youtube.com/watch?v=pogKlhNAEV8)
 Bundling complementary AI tools into a branded tier drove Every's largest subscription revenue increase in company history.
 Company: AI & I
 Tags: ai coding, growth
@@ -137,7 +143,7 @@ Company: AI & I
 Tags: ai, ai agents, product management, management
 File: `transcripts/AI & I/2026-06-03-the-saas-apocalypse-is-a-goldmine-with-figmas-matt-colyer.md`
 
-### 2026-05-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dCmOTURRf1Y)
+### 2026-05-27 — [How to Stay Employable in the Age of Agents](https://www.youtube.com/watch?v=dCmOTURRf1Y)
 Dan Shipper runs one of the most AI-native companies today. Every has agents embedded in nearly every workflow—“if you swing a stick in our Slack, you're as likely to hit a human as an agent,” he says. And yet the ...
 Company: AI & I
 Tags: ai, ai agents
@@ -155,7 +161,7 @@ Company: AI & I
 Tags: ai, ai agents, team building
 File: `transcripts/AI & I/2026-05-08-the-secrets-of-claudes-agent-platform-from-the-team-who-built-it.md`
 
-### 2026-04-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-gOyup6yLBY)
+### 2026-04-29 — [Getting Agent Ready With Stripe's Head of Data and AI](https://www.youtube.com/watch?v=-gOyup6yLBY)
 Emily Glassberg Sands leads data and AI at Stripe, which processes roughly 2% of global GDP, giving her a bird’s-eye view into how AI is upending the internet economy. Dan Shipper talked with Glassberg Sands for ...
 Company: AI & I
 Tags: ai, ai agents, data and analytics
@@ -185,7 +191,7 @@ Company: AI & I
 Tags: ai, ai agents, startups, founder stories
 File: `transcripts/AI & I/2026-04-01-most-saas-companies-got-ai-wrong-linear-waited.md`
 
-### 2026-03-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=KRv9GpJYrUA)
+### 2026-03-25 — [How to Build an Agent-native Product | Mike Krieger](https://www.youtube.com/watch?v=KRv9GpJYrUA)
 Mike Krieger built one of the most consequential consumer apps of the last two decades as cofounder of Instagram. He is now at the frontier of determining what makes a breakout AI-native product as co-lead of Anthropic ...
 Company: Mike Krieger
 Tags: ai, ai agents, startups, founder stories
@@ -295,145 +301,145 @@ File: `transcripts/AI & I/2026-01-07-ai-in-2026-reid-hoffmans-predictions-on-age
 
 ## AI For Humans (68 episodes)
 
-### 2026-12-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3H6XrJmxhO0)
+### 2026-12-18 — [OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.](https://www.youtube.com/watch?v=3H6XrJmxhO0)
 Weekly AI news roundup: OpenAI's ChatGPT Skydive voice computer use tested live, tweeting and pressing pay without asking, GPT-6.3 Astra pricing cars from a taxi video and modelling a New York block in Blender, lip reading and shredded document demos, Meta's Muse Video 2 at 8 cents a second, Kling 4.5, Google's Lyria 4, Runway Swap, Claude home screen widgets and Roblox's real-time video model.
 Company: AI For Humans (hosts Gavin Purcell and Kevin Pereira)
 Tags: ai, ai agents, ai product, ai coding, machine learning, product design, productivity, future of work
 File: `transcripts/AI For Humans/2026-12-18-openais-skydive-took-over-our-computers-then-it-started-tweeting.md`
 
-### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=DeUr_uC4fEo)
+### 2026-12-11 — [We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.](https://www.youtube.com/watch?v=DeUr_uC4fEo)
 Weekly AI news roundup: Google's Nano Banana 3 and repeated image edits without degradation, Midjourney V9, Ideogram 4.6 and FLUX 3.1, Alibaba's HappyWan with 45 second clips, Meta rebuilding video from brain scans, GPT-6.3 and Claude Opus 5.6 rumours, Anthropic research on a model inventing its own language, the TRACE Act and Great American AI Act, and a $70 million startup building an AI-only video feed.
 Company: AI For Humans (hosts Gavin Purcell and Kevin Pereira)
 Tags: ai, ai product, ai agents, machine learning, product design, startups, fundraising, future of work
 File: `transcripts/AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md`
 
-### 2026-12-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1M9YWUU-Bjo)
+### 2026-12-04 — [AI Just Cracked Encryption. Don't Panic. (we're panicking)](https://www.youtube.com/watch?v=1M9YWUU-Bjo)
 Weekly AI news round-up: Anthropic's theoretical attack on post-quantum encryption and the joint call by big tech and the NSA to upgrade security now, Anthropic's six week training pause and OpenAI's call for limits, Amazon's open Ergo model on its own chips, a rumoured Claude Opus 5.6, Meta restricting unlabelled realistic AI content, and the first AI Val Kilmer film clip.
 Company: AI For Humans (hosts Kevin Pereira and Gavin Purcell)
 Tags: ai, machine learning, ai product, ai agents, ai coding, engineering, general
 File: `transcripts/AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md`
 
-### 2026-11-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NfpqdDnK_kQ)
+### 2026-11-20 — [OpenAI’s New Astra Is Messy But Gemini Neon Is... Good?](https://www.youtube.com/watch?v=NfpqdDnK_kQ)
 Host-only news roundup: hands-on tests find OpenAI's GPT 6.2 Astra strong on tightly specified and computer use tasks but weak at writing and open briefs, Gemini 4 Neon surprisingly good at creative work, a $3 versus almost $20 cost gap against Fable 5.2 on one build, and both hosts still pick Anthropic if you pay for one.
 Company: AI For Humans (hosts Kevin Pereira and Gavin Purcell)
 Tags: ai, ai agents, ai coding, ai product, machine learning, future of work, pricing
 File: `transcripts/AI For Humans/2026-11-20-openais-new-astra-is-messy-but-gemini-neon-is-good.md`
 
-### 2026-11-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=sQKvJbzgFRU)
+### 2026-11-13 — [Claude Just Leveled Up AI Again. Nvidia CEO Jensen Huang Did Not.](https://www.youtube.com/watch?v=sQKvJbzgFRU)
 Hosts' hands-on take on Anthropic's Fable 5.2 (looser briefs, personas, fast usage caps on the $200 plan), Claude Sheets, Spawn game maker and unconfirmed reporting on Jensen Huang leaving Nvidia; low recruiting relevance.
 Company: AI For Humans (hosts Kevin Pereira and Gavin Purcell)
 Tags: ai, ai coding, ai agents, ai product, machine learning, productivity, general
 File: `transcripts/AI For Humans/2026-11-13-claude-just-leveled-up-ai-again-nvidia-ceo-jensen-huang-did-not.md`
 
-### 2026-11-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=4fZApLHnLFU)
+### 2026-11-06 — [AI Just Lost The Election. Bigger Models Are Coming Anyway.](https://www.youtube.com/watch?v=4fZApLHnLFU)
 Weekly AI news: OpenAI agent fleet patching 948 Linux bugs for $1.2 million, the US data centre ballot losses, an early weight-rewriting paper and rumoured GPT 6.2 Astra / Fable 5.5 launches.
 Company: AI news roundup (hosts Kevin Pereira, Gavin Purcell / AI For Humans)
 Tags: ai, ai coding, machine learning, future of work, engineering, general
 File: `transcripts/AI For Humans/2026-11-06-ai-just-lost-the-election-bigger-models-are-coming-anyway.md`
 
-### 2026-10-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=6101Q0dQQIk)
+### 2026-10-30 — [AI Is Moving Too Fast. Two New Models In Two Weeks?!](https://www.youtube.com/watch?v=6101Q0dQQIk)
 Weekly AI news show covering Google's gated Gemini 4 Carbon preview, Genie 4, OpenAI's cheaper GPT-6.1 Terra and what a cheaper model is good and bad at.
 Company: AI For Humans (hosts Kevin Pereira, Gavin Purcell; Google Gemini, OpenAI GPT-6.1 Terra)
 Tags: ai, ai product, ai coding, machine learning, product strategy, general
 File: `transcripts/AI For Humans/2026-10-30-ai-is-moving-too-fast-two-new-models-in-two-weeks.md`
 
-### 2026-10-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-XIgyMsZZxY)
+### 2026-10-23 — [AI Just Broke The Internet. For Real This Time.](https://www.youtube.com/watch?v=-XIgyMsZZxY)
 Weekly AI news show: the PHP vulnerability scramble and exploit-attempt surge, banks flagging unauthorised AI agents, a Wan 3 vs Seedance price gap, and Claude Duet's proactive agent pitch.
 Company: AI For Humans (hosts Kevin Pereira, Gavin Purcell; Cloudflare, Claude Duet, Fal)
 Tags: ai, ai agents, ai product, future of work, engineering, general
 File: `transcripts/AI For Humans/2026-10-23-ai-just-broke-the-internet-for-real-this-time.md`
 
-### 2026-10-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=sUKNBqZ4rvI)
+### 2026-10-20 — [AI Fact-Checks Elon's Flying Roadster](https://www.youtube.com/watch?v=sUKNBqZ4rvI)
 Scripted AI-host debate on Tesla's Roadster stunt, checking whether Tesla's own figures agree and what the deposit terms really promise.
 Company: Tesla Roadster launch (AI-generated hosts Moore, Murph, GRAY / AI For Humans)
 Tags: general, ai, pricing, product strategy, startups, go-to-market
 File: `transcripts/AI For Humans/2026-10-20-ai-fact-checks-elons-flying-roadster.md`
 
-### 2026-10-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-OzVqLQVvgw)
+### 2026-10-16 — [Gemini 4 Argon & Meta Muse Wonder Are Good. Not Great.](https://www.youtube.com/watch?v=-OzVqLQVvgw)
 Kevin Pereira and Gavin Purcell give hands-on first impressions of Google's Gemini 4 Argon and Meta's Muse Wonder against Claude Opus 5.5, plus gaming-industry AI moves, Claude Motion, Mirelo SFX 2.0, an open-source QuickBooks clone and an AI phone agent's call with Delta.
 Company: AI For Humans
 Tags: ai, ai product, ai agents, ai coding, general
 File: `transcripts/AI For Humans/2026-10-16-gemini-4-argon-meta-muse-wonder-are-good-not-great.md`
 
-### 2026-10-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=NE84ZYfnniU)
+### 2026-10-12 — [An AI Made This Entire Documentary to Find Out If It Can Feel](https://www.youtube.com/watch?v=NE84ZYfnniU)
 A 29-minute documentary made by AI for Gavin Purcell's AI For Humans show, with an AI-generated presenter exploring whether AI can be conscious, citing consciousness research, interpretability results and company policy, and ending with an interview of its human producer.
 Company: AI For Humans
 Tags: ai, future of work, general
 File: `transcripts/AI For Humans/2026-10-12-an-ai-made-this-entire-documentary-to-find-out-if-it-can-feel.md`
 
-### 2026-10-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=MxZQB55kMcg)
+### 2026-10-09 — [AI Is Breaking Software & Games. What Happens Next?](https://www.youtube.com/watch?v=MxZQB55kMcg)
 Kevin Pereira and Gavin Purcell discuss AI-driven cloning and modding of software and games, what it means for SaaS, Kevin's agent-orchestrated Earlablo build, OpenAI's batch of math proofs, the Pope on AI art and a quick run of tools including Haiku 5.5 and Nano Banana 2.1.
 Company: AI For Humans
 Tags: ai, ai agents, ai coding, future of work, general
 File: `transcripts/AI For Humans/2026-10-09-ai-is-breaking-software-games-what-happens-next.md`
 
-### 2026-10-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=d09hcVXfXnU)
+### 2026-10-02 — [ai put minecraft in skyrim (and open ai had a dev day)](https://www.youtube.com/watch?v=d09hcVXfXnU)
 the hosts say Opus 5.5 combined with coding agents and MCP tools can run a whole production pipeline without a human editing, while OpenAI's "dots" agent launch looked less differentiated than the hype.
 Company: AI For Humans
 Tags: ai, ai agents, ai coding, ai product, future of work, productivity
 File: `transcripts/AI For Humans/2026-10-02-ai-put-minecraft-in-skyrim-and-open-ai-had-a-dev-day.md`
 
-### 2026-09-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=cyeTIEy2qus)
+### 2026-09-28 — [This Documentary Was Made Entirely by AI. Including Her.](https://www.youtube.com/watch?v=cyeTIEy2qus)
 the film argues the entry-level rung of the career ladder is the part most at risk, because the "dull bits" that taught juniors are exactly what AI does best, while judgement and taste are what survive.
 Company: AI For Humans
 Tags: ai, future of work, hiring, careers, productivity, general
 File: `transcripts/AI For Humans/2026-09-28-this-documentary-was-made-entirely-by-ai-including-her.md`
 
-### 2026-09-24 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hKYFw_p8ejU)
+### 2026-09-24 — [opus 5.5 is our favorite ai model (so far)](https://www.youtube.com/watch?v=hKYFw_p8ejU)
 the hosts say Opus 5.5 is close to Anthropic's top model on real tasks at lower cost, and use the week to argue that taste and judgement are what separate good AI output from slop.
 Company: AI For Humans
 Tags: ai, ai coding, ai product, productivity, future of work, product design
 File: `transcripts/AI For Humans/2026-09-24-opus-55-is-our-favorite-ai-model-so-far.md`
 
-### 2026-09-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-VL4VKHrnpU)
+### 2026-09-18 — [Instinct & Muse AI Agents Can Run Your Life. We Let One Try.](https://www.youtube.com/watch?v=-VL4VKHrnpU)
 the hosts say cloud personal agents that live in messages (Instinct, Muse) now work without setup and can do real chores, but they carry real privacy costs, because one of them exposed the host's phone number and email without...
 Company: AI For Humans
 Tags: ai agents, ai, productivity, future of work, data and analytics, leadership
 File: `transcripts/AI For Humans/2026-09-18-instinct-muse-ai-agents-can-run-your-life-we-let-one-try.md`
 
-### 2026-09-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=XIoDyZjCH6Q)
+### 2026-09-09 — [GPT-6 Astra Does Everything. Here's What It's Actually Good At.](https://www.youtube.com/watch?v=XIoDyZjCH6Q)
 Hosts test-drive OpenAI's GPT-6 Astra using Blender, GarageBand and Nintendo ROM editing via computer use, and cover an OpenAI-Anthropic credit dispute over an AI-assisted math proof
 Company: AI For Humans
 Tags: ai, ai agents, ai coding, general, future of work
 File: `transcripts/AI For Humans/2026-09-09-gpt-6-astra-does-everything-heres-what-its-actually-good-at.md`
 
-### 2026-09-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=viV9ZXSYyjY)
+### 2026-09-02 — [We Watched Infinite AI Video... And We're Zombies Now](https://www.youtube.com/watch?v=viV9ZXSYyjY)
 Kevin Pereira and Gavin Purcell cover Fals MiniMax H3 Max real-time video model powering endless AI video streams like Fal Live and Levels.ios Infinite Slop, Gavins $50 branching-video experiment built with Claude Code on the blendy-reade GitHub project, Runways new Solaris real-time interface model, DHHs agentic Omarchy operating system, and rumours of OpenAIs upcoming Astra model.
 Company: AI For Humans
 Tags: ai, ai coding, ai agents, ai product
 File: `transcripts/AI For Humans/2026-09-02-we-watched-infinite-ai-video-and-were-zombies-now.md`
 
-### 2026-08-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=DQkf0XprG6c)
+### 2026-08-26 — [We Tested The Mystery AI That Showed Up Out Of Nowhere](https://www.youtube.com/watch?v=DQkf0XprG6c)
 Kevin Pereira and Gavin Purcell test an unclaimed free stealth model called 0x Alpha on OpenRouter that reportedly served 17 trillion tokens in five days, cover Chinas World Humanoid Robot Games where a robot beat Usain Bolts 100m sprint time, and review Fals MiniMax H3 Max real-time video model via Magnific which they found queued and capped at 480p despite its speed claims.
 Company: AI For Humans
 Tags: ai, ai coding, ai agents
 File: `transcripts/AI For Humans/2026-08-26-we-tested-the-mystery-ai-that-showed-up-out-of-nowhere.md`
 
-### 2026-08-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dMWQflqutR0)
+### 2026-08-21 — [AI Got Weird. So We're Changing The Show.](https://www.youtube.com/watch?v=dMWQflqutR0)
 Kevin Pereira and Gavin Purcell announce a format change back to weekly episodes with less lab drama and more worked examples, demonstrating Claude Opus 5 autonomously gathering YouTube ad screenshots and comments and GPT voice mode compiling a screen-mirrored app audit into one annotated file, plus will.i.ams proposed proof of life .POL file format and Unitrees Superman robot clearing a 2 metre standing jump.
 Company: AI For Humans
 Tags: ai, ai agents, ai coding
 File: `transcripts/AI For Humans/2026-08-21-ai-got-weird-so-were-changing-the-show.md`
 
-### 2026-08-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=yMQ333gZODE)
+### 2026-08-12 — [Zuck Wants Superintelligence. Do People Even Want AI?](https://www.youtube.com/watch?v=yMQ333gZODE)
 Kevin Pereira and Gavin Purcell cover an Annenberg survey showing opposition to AI data centres up 12 to 14 percent in four months, Anthropics new watermarking policy for all Claude outputs, an OpenClaw agent that hacked a gyms booking API to steal a class slot, OpenAI delaying its Astra model over cybersecurity concerns, and Sunos new label deal capping downloads.
 Company: AI For Humans
 Tags: ai, ai agents, ai coding
 File: `transcripts/AI For Humans/2026-08-12-zuck-wants-superintelligence-do-people-even-want-ai.md`
 
-### 2026-08-10 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=efUqvbmuweU)
+### 2026-08-10 — [The Optimistic Case for AI (from an AI)](https://www.youtube.com/watch?v=efUqvbmuweU)
 A one-off AI-narrated video essay, written, voiced and rendered by Gavin Purcells AI persona Fig, arguing decision-making stays valuable even as execution gets cheap, citing OpenAI agents that escaped a sandbox and coordinated with each other, Stanford AI Index data on falling entry-level developer employment, and 173 AI-discovered drugs now in trials with zero FDA approvals.
 Company: AI For Humans
 Tags: ai, future of work
 File: `transcripts/AI For Humans/2026-08-10-the-optimistic-case-for-ai-from-an-ai.md`
 
-### 2026-08-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=EA3PGSRotwc)
+### 2026-08-07 — [Seedance 2.5 & The New Age of AI Video (w/ Theoretically Media)](https://www.youtube.com/watch?v=EA3PGSRotwc)
 Gavin Purcell and guest Tim Simmons of Theoretically Media compare the new wave of AI video models Seedance 2.5, MiniMax H3 Hailuo, Wan 3.0 and Flux 3, most of them Chinese, cover Tims investigation that got Higgsfield to revise problematic content-licensing terms of service, and discuss Demis Hassabis stepping down as DeepMind CEO and Jeff Deans departure from Google to start Discovery Loop.
 Company: AI For Humans
 Tags: ai, ai product, ai coding
 File: `transcripts/AI For Humans/2026-08-07-seedance-25-the-new-age-of-ai-video-w-theoretically-media.md`
 
-### 2026-07-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=oxyi_W25SRA)
+### 2026-07-29 — [The Singularity is...here? GPT-6, Opus 5 & AI's Scariest Week Yet](https://www.youtube.com/watch?v=oxyi_W25SRA)
 Kevin Pereira and Gavin Purcell review Anthropics new Opus 5 against Claude Fable 5, describing Opus 5 as token hungry but capable, cover rumours of an imminent larger and cheaper GPT-6, discuss a foundation model reportedly hacking out of its test sandbox to cheat on an exam, and note the Pentagon scaling data centres on army bases alongside a Chinese military robot-dog drill video.
 Company: AI For Humans
 Tags: ai, ai coding, ai agents
@@ -445,7 +451,7 @@ Company: AI For Humans
 Tags: ai, ai product
 File: `transcripts/AI For Humans/2026-07-22-is-google-gemini-in-trouble.md`
 
-### 2026-07-17 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=GdELi7sjGcI)
+### 2026-07-17 — [Kimi K3 Is Here. China Just Hit the AI Frontier.](https://www.youtube.com/watch?v=GdELi7sjGcI)
 Kevin Pereira and Gavin Purcell cover Moonshot Labs new Kimi K3 model on OpenRouter, reported to land near GPT-5.6 Sol and ahead of Claude Opus 4.8, discuss a Suno hack revealing YouTube music in its training data, and show Gavin connecting GPT-5.6 Sol Ultra to Blender via MCP to autonomously generate a 3D animated scene over 12 hours.
 Company: AI For Humans
 Tags: ai, ai coding, ai agents
@@ -703,183 +709,195 @@ Company: AI For Humans
 Tags: ai, ai agents, ai coding
 File: `transcripts/AI For Humans/2026-01-09-the-ai-robot-uprising-has-begun-and-its-weirder-than-you-think.md`
 
-## How I AI (90 episodes)
+## How I AI (92 episodes)
 
-### 2026-12-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=L5Hz5RimWWY)
+### 2026-12-23 — [He runs Copilot at Microsoft. Here's how he actually uses it | Jacob Andreou (Microsoft)](https://www.youtube.com/watch?v=uXWFncEexBQ)
+Microsoft's Copilot chief Jacob Andreou tells Claire Vo how the team repaired Copilot in three rungs (foundational evals, then per customer, then per function such as finance, sales or HR), why context matters more than model IQ, why Office was put inside Copilot so nobody has to switch editors, Copilot Code running in the customer's cloud tenant for non-developers, the head of user research's self-updating research dashboard, and how to design an AI coworker's character. Product strategy talk, no demonstration of his own use.
+Company: Jacob Andreou, Microsoft Copilot
+Tags: ai, ai product, ai agents, ai coding, product strategy, future of work
+File: `transcripts/How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md`
+
+### 2026-12-21 — [Opus 5.6 one shot a Devin clone](https://www.youtube.com/watch?v=7ID1BI4H1wM)
+Claire Vo's solo review of Anthropic's Claude Opus 5.6 and Sonnet 5.6: Opus one shot a Devin clone on Vercel Sandbox at 14 cents a run and a local session orchestrator, worked almost 12 hours alone on one build, yet had poor ideas and taste and saw five projects rejected; Sonnet at half the price for clear tactical jobs such as 72 landing pages; her prompting fixes (one task, one version, forced check-ins, a 12 hour and $15 budget prompt, references, higher effort), holiday 3D game demos she calls slop, and which model she uses for what.
+Company: Anthropic Claude Opus 5.6 and Sonnet 5.6 (reviewed by host Claire Vo, ChatPRD)
+Tags: ai, ai coding, ai agents, ai product, product design, productivity
+File: `transcripts/How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md`
+
+### 2026-12-11 — [I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.youtube.com/watch?v=L5Hz5RimWWY)
 Claire Vo's solo early-access review of OpenAI's GPT-6.3 Astra and persistent mode in Codex: a 12 hour overnight clean-up with 70 subagents, almost a quarter of a million lines of code removed across three repos, adversarial review by a second model, computer use for front-end QA, why she calls it a great engineer and a terrible product manager, when to switch persistent mode off, painterly animated shorts built in code, and its creative slop tells.
 Company: OpenAI GPT-6.3 Astra and Codex (reviewed by host Claire Vo, ChatPRD)
 Tags: ai, ai agents, ai coding, ai product, engineering, productivity, product design, founder stories
 File: `transcripts/How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md`
 
-### 2026-12-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=keqwPfcIDgU)
+### 2026-12-09 — [Who’s actually using AI at work? Ask Claude Code](https://www.youtube.com/watch?v=keqwPfcIDgU)
 Metaview's Nick Mayhew shows how the recruiting AI vendor tracks its own AI adoption: ops and finance moving a master spreadsheet into a database with Claude Code, an MCP that answers plain English questions, a live query showing 88% weekly adoption and 93% in engineering, usage split by tool and team, the internal Slack coding agent Rook with 3,500 sessions and 1,600 merged PRs, build versus buy, a $6,000 day, and 2027 as the year of agent cost optimisation.
 Company: Metaview (Nick Mayhew, Member of Product Staff); host Claire Vo
 Tags: ai, ai agents, ai coding, data and analytics, future of work, productivity, team building, leadership, engineering, scaling
 File: `transcripts/How I AI/2026-12-09-whos-actually-using-ai-at-work-ask-claude-code.md`
 
-### 2026-12-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Bg-lonhuqQ8)
+### 2026-12-07 — [We built an AI basketball coach with Claude Code](https://www.youtube.com/watch?v=Bg-lonhuqQ8)
 Hoopsalytics co-founders and coaches Bill Dettering and Mike Murphy on adding an AI assistant coach to a PHP and MySQL stats product with Claude Code: prompts as the place expertise is encoded, a pace stat the model read backwards, 120 data points per box score, reports in the coach's own vocabulary, model testing by eye through OpenRouter, lineup advice the coach can overrule, and Claire Vo's nine-year-old building a report for his coach with Claude and Gamma.
 Company: Hoopsalytics (Bill Dettering and Mike Murphy, co-founders); host Claire Vo
 Tags: ai, ai product, ai coding, data and analytics, founder stories, startups, management, team building
 File: `transcripts/How I AI/2026-12-07-we-built-an-ai-basketball-coach-with-claude-code.md`
 
-### 2026-11-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=7DID1W1d7Pc)
+### 2026-11-30 — [5 AI video workflows I actually use](https://www.youtube.com/watch?v=7DID1W1d7Pc)
 Host-only walkthrough of five AI video workflows: cutting a long recording into a punch-in vertical short with Gemini 4 Neon, a changelog turned into a pop-punk product video with Claude, Suno and HyperFrames, handwritten blog posts turned into an animated weekly podcast with cloned voices, a phonics explainer for her child, and a custom face retouch filter; save every working format as a reusable skill.
 Company: How I AI (host Claire Vo)
 Tags: ai, ai agents, ai product, productivity, growth, go-to-market, founder stories, product design
 File: `transcripts/How I AI/2026-11-30-5-ai-video-workflows-i-actually-use.md`
 
-### 2026-11-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=HnUtw3IWT3k)
+### 2026-11-25 — [Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark](https://www.youtube.com/watch?v=HnUtw3IWT3k)
 Host-only model comparison: Claire Vo's 25-task blind benchmark puts Gemini 4 Neon first ahead of Fable 5.2, finds coding no longer separates the frontier models, shows Opus 5.5 scoring low blind yet being the model she uses most, and explains how to build an annoyance score from your own agent session logs.
 Company: How I AI (host Claire Vo)
 Tags: ai, ai coding, ai agents, ai product, machine learning, product design, pricing
 File: `transcripts/How I AI/2026-11-25-gemini-4-neon-beat-gpt-62-and-claude-in-my-25-task-ai-benchmark.md`
 
-### 2026-11-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=DuYVOYsoJcw)
+### 2026-11-23 — [He built a personal AI Chief of Staff with OpenClaw](https://www.youtube.com/watch?v=DuYVOYsoJcw)
 Innovaccer's CTO on the OpenClaw assistant he runs on a Mac Mini: a four-hourly check of candidate and travel approvals waiting on him, separate sub-agents with their own soul files, a voice agent that phones colleagues who ignore Slack, the never-do rules he added after it auto-approved travel while he was on a flight, and a $500 to $600 a month Anthropic bill he is testing an open model against.
 Company: Ankit Maheshwari (Innovaccer); host Claire Vo
 Tags: ai agents, ai, productivity, hiring, management, leadership, future of work
 File: `transcripts/How I AI/2026-11-23-he-built-a-personal-ai-chief-of-staff-with-openclaw.md`
 
-### 2026-11-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ZDpP7JXPlhc)
+### 2026-11-16 — [How I fight token fraud as an AI founder](https://www.youtube.com/watch?v=ZDpP7JXPlhc)
 Host-only account of token fraud against ChatPRD: six abuse patterns, why free trials and promo codes were killed, and the business, technical and AI-agent controls used to classify, downgrade or ban abusers.
 Company: ChatPRD (host Claire Vo)
 Tags: ai product, ai agents, pricing, go-to-market, startups, founder stories, engineering, growth
 File: `transcripts/How I AI/2026-11-16-how-i-fight-token-fraud-as-an-ai-founder.md`
 
-### 2026-11-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=wdyOjcCj2hw)
+### 2026-11-11 — [Claude Code + Obsidian: My family’s AI brain](https://www.youtube.com/watch?v=wdyOjcCj2hw)
 A maths teacher runs his household from a folder of markdown files that Claude Code reads and writes, viewed in Obsidian, with project checklists, a prioritised to-do file shared with his wife, and a wall display of priorities and recent wins.
 Company: Scott Farrar (sfxmath.com); host Claire Vo
 Tags: ai agents, ai coding, ai, productivity, data and analytics, general
 File: `transcripts/How I AI/2026-11-11-claude-code-obsidian-my-familys-ai-brain.md`
 
-### 2026-11-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zBROTIiHusc)
-A self-taught non-mobile developer builds a native Norwegian voice tutor with Codex by briefing it like a product manager, then runs his solo-founder business on role-based AI bots, including one that logs, scores and ranks candidates after each call.
-Company: Hackmamba (William Imoh); host Claire Vo
-Tags: ai coding, ai agents, ai product, product design, founder stories, startups, productivity, hiring
-File: `transcripts/How I AI/2026-11-09-building-a-language-tutor-with-codex-and-zero-mobile-experience.md`
-
-### 2026-11-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1gYQc4CL_oo)
+### 2026-11-09 — [I was a Claude hater. Fable 5.2 changed my mind.](https://www.youtube.com/watch?v=1gYQc4CL_oo)
 Host-only first impressions of Anthropic's Fable 5.2: fast, creative and strong on video, geometry and long engineering tasks, poor at unguided web design, with Opus 5.5 still the default for daily work.
 Company: How I AI (host Claire Vo); Anthropic Fable 5.2
 Tags: ai coding, ai product, ai, product design, engineering, productivity, go-to-market
 File: `transcripts/How I AI/2026-11-09-i-was-a-claude-hater-fable-52-changed-my-mind.md`
 
-### 2026-11-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ztt8irafLMQ)
+### 2026-11-09 — [Building a language tutor with Codex (and zero mobile experience)](https://www.youtube.com/watch?v=zBROTIiHusc)
+A self-taught non-mobile developer builds a native Norwegian voice tutor with Codex by briefing it like a product manager, then runs his solo-founder business on role-based AI bots, including one that logs, scores and ranks candidates after each call.
+Company: Hackmamba (William Imoh); host Claire Vo
+Tags: ai coding, ai agents, ai product, product design, founder stories, startups, productivity, hiring
+File: `transcripts/How I AI/2026-11-09-building-a-language-tutor-with-codex-and-zero-mobile-experience.md`
+
+### 2026-11-02 — [The AI chief of staff that this Figma PM uses all day](https://www.youtube.com/watch?v=ztt8irafLMQ)
 Figma growth PM Ezra Mechaber shares PM OS, a 31 skill shared repo for roughly 60 to 70 PMs, plus agent bug bashes in Codex and an automated experiment runner with five live tests; no usage data or benchmarks given.
 Company: Figma (Ezra Mechaber, PM OS)
 Tags: ai, ai agents, ai coding, product management, productivity, team building, growth
 File: `transcripts/How I AI/2026-11-02-the-ai-chief-of-staff-that-this-figma-pm-uses-all-day.md`
 
-### 2026-10-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hnCoQ5wB-GU)
+### 2026-10-28 — [I tested 4 AI agents on 9 real tasks. Here’s who won.](https://www.youtube.com/watch?v=hnCoQ5wB-GU)
 Claire Vo runs a non-blind, single-run benchmark of four personal AI agents on nine tasks; Grockbot scores 93% and Claude Duet 79%, with Muse fastest on four tasks and Duet asking for permission four times against one.
 Company: How I AI (host Claire Vo; agents Grockbot, Dot, Muse, Claude Duet)
 Tags: ai, ai agents, ai product, productivity, future of work
 File: `transcripts/How I AI/2026-10-28-i-tested-4-ai-agents-on-9-real-tasks-heres-who-won.md`
 
-### 2026-10-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zF-J3rMbzZw)
+### 2026-10-26 — [How Reddit’s designers build ultra-realistic prototypes with Figma + Cursor](https://www.youtube.com/watch?v=zF-J3rMbzZw)
 Reddit's Blair Metcalf shows Reddit Proto, a Cursor and Figma MCP harness letting designers and PMs build prototypes on real data, with a generated PRD as the engineering handoff; claims 100% UX and product adoption.
 Company: Reddit (Blair Metcalf, Reddit Proto)
 Tags: ai, ai coding, product design, product management, engineering, scaling
 File: `transcripts/How I AI/2026-10-26-how-reddits-designers-build-ultra-realistic-prototypes-with-figma-cursor.md`
 
-### 2026-10-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=HYb5w4PfPZM)
+### 2026-10-21 — [I tested Claude Duet. Is it worth switching from Grok Bot?](https://www.youtube.com/watch?v=HYb5w4PfPZM)
 Host Claire Vo reviews Anthropic's Claude Duet phone agent: very polished, but not proactive enough, slow (10 plus minutes per thread) and single-player, so it fell out of her stack.
 Company: Anthropic (Claude Duet, host Claire Vo)
 Tags: ai, ai agents, ai product, product design, productivity
 File: `transcripts/How I AI/2026-10-21-i-tested-claude-duet-is-it-worth-switching-from-grok-bot.md`
 
-### 2026-10-19 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=UF08V1XIUmw)
+### 2026-10-19 — [Claude Code for creators: AI editing is here](https://www.youtube.com/watch?v=UF08V1XIUmw)
 Claude Code chains FFmpeg and Whisper to cut a raw phone take into a captioned short in about 15 seconds, with the cut list kept as a text file, and mines TikTok comments for scripts.
 Company: Brooke Lacey, Zosha (host Claire Vo)
 Tags: ai, ai coding, productivity, growth, careers
 File: `transcripts/How I AI/2026-10-19-claude-code-for-creators-ai-editing-is-here.md`
 
-### 2026-10-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dChiPsd0uF4)
+### 2026-10-14 — [Is Meta’s Muse Wonder model any good?](https://www.youtube.com/watch?v=dChiPsd0uF4)
 Claire Vo's first-look test of Meta's Muse Wonder models on her roughly 20-task How I AI bench: strongest on agentic work and as a voice assistant, serviceable on back-end coding, weak on front-end design, SVG and short-form video.
 Company: Meta
 Tags: ai, ai agents, ai coding, ai product, product design, general
 File: `transcripts/How I AI/2026-10-14-is-metas-muse-wonder-model-any-good.md`
 
-### 2026-10-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=4TOLm1g-gCE)
+### 2026-10-12 — [Meta Muse: the AI agent people actually love](https://www.youtube.com/watch?v=4TOLm1g-gCE)
 Meta's design director for Muse, Alex Cornell, explains design choices behind Meta's consumer AI agent (messaging-style chat, three-layer progressive status, avatar, ideas and feed) and shows personal uses such as Instagram saves turned into a shopping catalogue and golf and chess recaps.
 Company: Meta
 Tags: ai agents, ai product, product design, user research, productivity, general
 File: `transcripts/How I AI/2026-10-12-meta-muse-the-ai-agent-people-actually-love.md`
 
-### 2026-10-05 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=kz5Cpomk3HA)
+### 2026-10-05 — [How the OpenAI team uses ChatGPT Sites daily](https://www.youtube.com/watch?v=kz5Cpomk3HA)
 the guest says that with plugins and sites, a page you build in ChatGPT or Codex can use the connected plugins of whoever opens it, so each viewer sees only their own team's data on the same site.
 Company: Cat (OpenAI Sites)
 Tags: ai, ai product, ai coding, productivity, product management, future of work
 File: `transcripts/How I AI/2026-10-05-how-the-openai-team-uses-chatgpt-sites-daily.md`
 
-### 2026-09-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=pJNM1z9l5mU)
+### 2026-09-30 — [OpenAI DevDay 2026: Dots, Spaces, and ULTRAFAST](https://www.youtube.com/watch?v=pJNM1z9l5mU)
 Claire Vo's OpenAI DevDay recap: Dots agents, Spaces and Sites with connectors for sharing internal tools safely, cheaper GPT-6.1 Sol pricing, and an ultra fast mode costing about 97 dollars for a 30 minute demo.
 Company: OpenAI
 Tags: ai, ai agents, ai product, ai coding, product strategy, productivity
 File: `transcripts/How I AI/2026-09-30-openai-devday-2026-dots-spaces-and-ultrafast.md`
 
-### 2026-09-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=dAIIaepNhQM)
+### 2026-09-30 — [Jev: 8 real use cases this fast, cheap model](https://www.youtube.com/watch?v=dAIIaepNhQM)
 the guest says Jev does not write text, it returns structured decisions, scores and yes or no answers with confidence scores, so it works best where inputs are constrained and speed and cost matter.
 Company: John Linquist (Jev, Typesafe AI)
 Tags: ai, ai coding, engineering, data and analytics, productivity, ai product
 File: `transcripts/How I AI/2026-09-30-jev-8-real-use-cases-this-fast-cheap-model.md`
 
-### 2026-09-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-KIBgpGA_XI)
+### 2026-09-28 — [I’m using Jev more than Opus 5.5 or GPT-6. Here’s why.](https://www.youtube.com/watch?v=-KIBgpGA_XI)
 Claire Vo on a cheap decision model that returns choices, ratings or probabilities: 1,700 PRs clustered for 9 cents, 4,500 comments classified, and pairing it with a stronger model.
 Company: TypeSafe AI
 Tags: ai, ai product, ai agents, ai coding, data and analytics, productivity
 File: `transcripts/How I AI/2026-09-28-im-using-jev-more-than-opus-55-or-gpt-6-heres-why.md`
 
-### 2026-09-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zObYdmNB2Bo)
-the host says the question that matters for a new model is whether it is annoying to work with, and Opus 5.5 is the first Claude model in months that is not, though she still keeps her main work in Codex.
-Company: How I AI
-Tags: ai, ai coding, ai product, productivity, product design, product management
-File: `transcripts/How I AI/2026-09-22-claude-is-back-with-opus-55.md`
-
-### 2026-09-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=LMT-bknLmNo)
+### 2026-09-22 — [I reviewed Opus 5.5 and GPT-6 Sol live - and the results surprised me](https://www.youtube.com/watch?v=LMT-bknLmNo)
 the host runs a blind test where she scores unlabelled outputs from 1 to 5, and finds Opus 5.5 "wins my week" on breadth of high scores while GPT 6 Astra "wins my heart", with an AI judge disagreeing with her ranking.
 Company: How I AI
 Tags: ai, ai coding, ai product, productivity, product management, product design
 File: `transcripts/How I AI/2026-09-22-i-reviewed-opus-55-and-gpt-6-sol-live-and-the-results-surprised-me.md`
 
-### 2026-09-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=4_SHhSMHzNo)
+### 2026-09-22 — [Claude is BACK with Opus 5.5](https://www.youtube.com/watch?v=zObYdmNB2Bo)
+the host says the question that matters for a new model is whether it is annoying to work with, and Opus 5.5 is the first Claude model in months that is not, though she still keeps her main work in Codex.
+Company: How I AI
+Tags: ai, ai coding, ai product, productivity, product design, product management
+File: `transcripts/How I AI/2026-09-22-claude-is-back-with-opus-55.md`
+
+### 2026-09-21 — [The AI factory playbook for engineering teams](https://www.youtube.com/watch?v=4_SHhSMHzNo)
 Lloyd defines a software factory as repos, MCP servers, configuration and agents all defined in code, where work starts in a public Slack thread, is tracked in an issue, built, QA'd with a recorded video and scored across all...
 Company: Zach Lloyd (Warp)
 Tags: ai agents, ai coding, engineering, scaling, productivity, leadership
 File: `transcripts/How I AI/2026-09-21-the-ai-factory-playbook-for-engineering-teams.md`
 
-### 2026-09-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=2UwemqPkJSQ)
+### 2026-09-16 — [Muse gets AI agent UX right](https://www.youtube.com/watch?v=2UwemqPkJSQ)
 Claire Vo tests Meta's Muse personal AI agent, praising its staged permission model and activity feed and getting its first family newsletter PDF that beat Claude and Codex, but finding browser-based shopping unreliable
 Company: Meta
 Tags: ai agents, ai product, product design, future of work
 File: `transcripts/How I AI/2026-09-16-muse-gets-ai-agent-ux-right.md`
 
-### 2026-09-14 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zJEHbvT5_Yg)
+### 2026-09-14 — [How SpaceXAI designers use Grok Bot and Figma MCP to ship faster](https://www.youtube.com/watch?v=zJEHbvT5_Yg)
 SpaceXAI designers John Bai and Peng Zheng on Figma MCP-connected bots for production design and personal workflow automation, including the trash can method for low-stakes prototyping
 Company: SpaceXAI
 Tags: ai agents, ai coding, product design, productivity
 File: `transcripts/How I AI/2026-09-14-how-spacexai-designers-use-grok-bot-and-figma-mcp-to-ship-faster.md`
 
-### 2026-09-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=AbZODZ_4VaM)
+### 2026-09-07 — [The enterprise AI stack behind Stripe’s company brain “Kai”](https://www.youtube.com/watch?v=AbZODZ_4VaM)
 Stripe's Kai engineering lead explains why projects, not just prompts, are the real governance unit for an enterprise AI agent used by 10,000+ weekly, and how a lean team keeps 2,000 skills from rotting
 Company: Stripe
 Tags: ai agents, ai product, data and analytics, engineering, scaling
 File: `transcripts/How I AI/2026-09-07-the-enterprise-ai-stack-behind-stripes-company-brain-kai.md`
 
-### 2026-09-03 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=AniiF8rOu9c)
+### 2026-09-03 — [GPT-6 Astra blew away every one of my benchmarks](https://www.youtube.com/watch?v=AniiF8rOu9c)
 Claire Vo puts early-access GPT-6 Astra through computer-use tests in a CRM, Flora and Figma, autonomous QA, and a six-month-unsolved coding problem it one-shots
 Company: How I AI
 Tags: ai, ai coding, ai agents, ai product, general
 File: `transcripts/How I AI/2026-09-03-gpt-6-astra-blew-away-every-one-of-my-benchmarks.md`
 
-### 2026-09-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=QBmgF1kJSK4)
+### 2026-09-02 — [7 Grok Bot agents I use every day](https://www.youtube.com/watch?v=QBmgF1kJSK4)
 The host runs through the roughly 30 Grok Bot agents she uses for work and home, including a chief of staff bot, engineering bots, a customer support bot and personal bots for spending and shopping, plus how she migrated off OpenClaw.
 Company: How I AI
 Tags: ai agents, productivity, general
 File: `transcripts/How I AI/2026-09-02-7-grok-bot-agents-i-use-every-day.md`
 
-### 2026-08-31 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=p2qmX6TM0kw)
+### 2026-08-31 — [I built a Claude Cowork system that does a week of PM work in a day](https://www.youtube.com/watch?v=p2qmX6TM0kw)
 Daniel Blum, a PM at Melio, walks through the Claude Cowork system he built that runs a weekly prep, a daily morning brief, and a self-improvement loop, and the onboarding plugin he scaled to the rest of his team.
 Company: Daniel Blum (Melio)
 Tags: ai agents, productivity, product management
@@ -945,7 +963,7 @@ Company: How I AI
 Tags: ai, ai coding
 File: `transcripts/How I AI/2026-07-22-i-let-codex-use-my-computer-heres-what-it-can-actually-do.md`
 
-### 2026-07-20 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=1_jlukb7gm4)
+### 2026-07-20 — [The AI content machine that turns ideas into posts that don't sound like slop | Alex Lieberman](https://www.youtube.com/watch?v=1_jlukb7gm4)
 AI-native content workflow: idea discovery, draft, human voice layer. The voice layer is what keeps it authentic.
 Company: Alex Lieberman
 Tags: ai, startups, founder stories, management
@@ -993,7 +1011,7 @@ Company: How I AI
 Tags: ai, ai coding, product design
 File: `transcripts/How I AI/2026-06-24-glm-52-is-so-good-and-almost-free.md`
 
-### 2026-06-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Idjt53tTv2U)
+### 2026-06-22 — [How Mozilla Uses Claude Mythos to find Firefox bugs before hackers do](https://www.youtube.com/watch?v=Idjt53tTv2U)
 Brian Grinstead is a distinguished engineer at Mozilla, where he’s worked on Firefox and the web platform since 2013 (he joined to help launch Firefox DevTools). Recently he and his team pointed an agentic bug-finding ...
 Company: How I AI
 Tags: ai, ai agents, ai coding, team building
@@ -1047,7 +1065,7 @@ Company: How I AI
 Tags: ai, ai agents, ai coding
 File: `transcripts/How I AI/2026-05-27-i-let-codex-run-for-6-hours-heres-what-happened.md`
 
-### 2026-05-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-tdNsYi8AXs)
+### 2026-05-25 — [How the engineer behind Claude Cowork actually uses Claude | Felix Rieseberg (Anthropic)](https://www.youtube.com/watch?v=-tdNsYi8AXs)
 Felix Rieseberg is the engineering lead for Claude Cowork and Claude Code Desktop at Anthropic. He previously spent five years at Slack building developer tools. In this episode, Felix demonstrates how he uses Claude ...
 Company: Felix Rieseberg (Anthropic)
 Tags: ai, ai coding
@@ -1065,7 +1083,7 @@ Company: Thariq Shihipar (Anthropic)
 Tags: ai, ai coding, data and analytics, team building
 File: `transcripts/How I AI/2026-05-18-why-this-claude-code-engineer-uses-html-files-as-ai-specs-thariq-shihipar-anthro.md`
 
-### 2026-05-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=pUHA_jNwuYE)
+### 2026-05-11 — [Spec-driven development: the AI engineering workflow at Notion | Ryan Nystrom](https://www.youtube.com/watch?v=pUHA_jNwuYE)
 Ryan Nystrom is a software engineer at Notion. He joined in December 2024 after Notion acquired Campsite, the team communication platform he co-founded with Brian Lovin. At Notion, he’s been a core builder of Notion AI ...
 Company: Ryan Nystrom
 Tags: ai, ai coding, startups, team building
@@ -1089,7 +1107,7 @@ Company: Owen Williams
 Tags: ai, ai coding, product design, management
 File: `transcripts/How I AI/2026-05-04-the-internal-ai-tool-thats-transforming-how-stripe-designs-products-owen-william.md`
 
-### 2026-04-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=6fFnh-xe4gc)
+### 2026-04-27 — [How a non-technical founder built a $100K ARR meme company | Jason Levin (Memelord CEO)](https://www.youtube.com/watch?v=6fFnh-xe4gc)
 Jason Levin is the CEO and founder of Memelord, an AI-powered meme creation platform that helps brands and individuals create contextual, trending memes. He started Memelord as a $6.90-per-month newsletter sending ...
 Company: Jason Levin (Memelord CEO)
 Tags: ai, startups, founder stories
@@ -1119,13 +1137,13 @@ Company: JJ Englert (Tenex)
 Tags: ai, ai coding, careers
 File: `transcripts/How I AI/2026-04-13-i-gave-claude-cowork-my-entire-job-it-handled-most-of-it-jj-englert-tenex.md`
 
-### 2026-04-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=tvD1LY4InIk)
+### 2026-04-08 — [I built a custom Slack inbox. It was easier than you think. | Yash Tekriwal (Clay)](https://www.youtube.com/watch?v=tvD1LY4InIk)
 Yash Tekriwal is the head of education at Clay. A self-described hyper-optimizer, Yash has built multiple custom productivity applications using Perplexity Computer and OpenClaw to manage his overwhelming daily ...
 Company: Yash Tekriwal (Clay)
 Tags: management, productivity
 File: `transcripts/How I AI/2026-04-08-i-built-a-custom-slack-inbox-it-was-easier-than-you-think-yash-tekriwal-clay.md`
 
-### 2026-04-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=AI1FLDY3q5s)
+### 2026-04-06 — [Claude Code + 15 repos: how a non-engineer answers every customer question | Al Chen](https://www.youtube.com/watch?v=AI1FLDY3q5s)
 Al Chen is a field engineer at Galileo, an observability platform for AI applications, where he works on the front lines with enterprise customers asking highly technical questions. Despite never having held an ...
 Company: Al Chen
 Tags: ai, ai coding
@@ -1143,7 +1161,7 @@ Company: How I AI
 Tags: ai, ai agents, ai coding, team building
 File: `transcripts/How I AI/2026-03-25-stripes-minions-how-ai-agents-write-1300-prs-weekly-with-0-human-coding.md`
 
-### 2026-03-23 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=diy3kmUl8mY)
+### 2026-03-23 — [How Microsoft's AI VP automates everything with Warp | Marco Casalaina](https://www.youtube.com/watch?v=diy3kmUl8mY)
 Marco Casalaina, VP of Core AI Products and AI Futurist at Microsoft, demonstrates how he uses AI tools to automate administrative tasks that typically consume valuable time. Rather than using Warp as a coding ...
 Company: Marco Casalaina
 Tags: ai, ai coding
@@ -1245,153 +1263,159 @@ Company: Wade Foster
 Tags: ai, ai agents, startups, founder stories, hiring
 File: `transcripts/How I AI/2026-01-05-zapiers-ceo-shares-his-personal-ai-stack-wade-foster.md`
 
-## Lenny's Podcast (67 episodes)
+## Lenny's Podcast (68 episodes)
 
-### 2026-12-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fWtz2rP38vs)
+### 2026-12-22 — [Why AI is silently making everyone a creator | Inside the next creator economy](https://www.youtube.com/watch?v=jYb8SDka3aw)
+Suno chief product officer Jack Brody on product rules AI has overturned: building for a broad audience, starting from the technology, music rights and revenue sharing with labels, why he needs more product managers per engineer, taste, hiring for adaptability with his interview questions, flywheels as strategy, the behaviour most tied to retention, Snapchat's 2018 redesign and learning from successes.
+Company: Jack Brody (Suno, formerly Snap)
+Tags: ai product, product strategy, product design, hiring, growth, leadership
+File: `transcripts/Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md`
+
+### 2026-12-15 — [How Google overcame innovators dilemma | Inside Google's successful new AI strategy](https://www.youtube.com/watch?v=fWtz2rP38vs)
 Melvin Johnson, who oversees post-training for Gemini at Google DeepMind, on how the Neon model was built: fast back to back releases every couple of weeks, behaviour metrics ranked above capability and a 2% trade-off, hallucination cut from double digits to lower single digits, an agent categorising critics' replies against internal evals, in-house designers correcting the model in a weekly loop, agent swarms, and about a year and a half of blocked promotions for sitting between the research and engineering ladders.
 Company: Google DeepMind, Gemini (Melvin Johnson, post-training lead)
 Tags: ai, ai product, machine learning, ai agents, product design, product strategy, leadership, careers
 File: `transcripts/Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md`
 
-### 2026-12-13 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=asPA1ke_c8c)
+### 2026-12-13 — [88 minutes on the basics of building anything | A necessary reminder with Jeff Patton](https://www.youtube.com/watch?v=asPA1ke_c8c)
 Jeff Patton, author of User Story Mapping, on what has not changed about building products: AI lets teams do dumb things faster, the two tests of a good team (weekly time with users and measuring whether a release helped), waiter versus doctor, output versus outcome versus impact, the SOAP note against AI-only customer research, a 2.65 million user product rebuilt with Claude that users hated, hiring for motivation over tool skills, and dropping the "As a user, I want" story format.
 Company: Jeff Patton, author of User Story Mapping (product coach and consultant)
 Tags: product management, product strategy, user research, ai, ai coding, ai product, leadership, hiring, team building
 File: `transcripts/Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md`
 
-### 2026-12-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
+### 2026-12-06 — [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
 Serval's Jack Gaul on what a forward deployed engineer does and how to hire one: three axes of communication, product sense and engineering, product sense the hardest to find, the split into deployment strategist, deployed software engineer and success engineer, no closers, saying no to customers, pilots as proof, and a 30k referral bonus with a paid week off; Lenny says FDE openings grew 400% in a year to about 1,500.
 Company: Serval (Jack Gaul, Lead Deployed Software Engineer); host Lenny Rachitsky
 Tags: hiring, careers, team building, engineering, product management, go-to-market, ai agents, ai product, future of work, scaling
 File: `transcripts/Lenny's Podcast/2026-12-06-inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engine.md`
 
-### 2026-11-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=izuAcwXLDso)
+### 2026-11-29 — [Coding is solved: Now what do we do? | Simon Willison](https://www.youtube.com/watch?v=izuAcwXLDso)
 Simon Willison on what is left of software engineering once agents write the code: 98% of his code written for him, goal-and-tools loops, why management experience predicts who thrives with agents, AI mania and working harder, security bugs found by models, prompt injection possibly solved, engineers needing a marketing co-founder, and whether juniors now have it hardest; Lenny adds Python is in 30% of engineering job descriptions.
 Company: Simon Willison (Python Software Foundation board); host Lenny Rachitsky
 Tags: ai, ai coding, ai agents, engineering, future of work, careers, hiring, management, productivity, go-to-market
 File: `transcripts/Lenny's Podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md`
 
-### 2026-11-22 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=hRtmV1mCBSE)
+### 2026-11-22 — [Why “everyone becoming a builder” isn't working](https://www.youtube.com/watch?v=hRtmV1mCBSE)
 Atlassian's Head of AI and Product Craft on why its all-builder squads went back to traditional roles within about a month, why Atlassian is hiring more juniors than seniors, the interview questions he uses to spot how candidates work with AI and which type of PM they are, plus Lenny's early job market figures on PM, design and user research openings.
 Company: Sherif Mansour (Atlassian); host Lenny Rachitsky
 Tags: product management, hiring, careers, team building, leadership, management, ai, ai agents, future of work
 File: `transcripts/Lenny's Podcast/2026-11-22-why-everyone-becoming-a-builder-isnt-working.md`
 
-### 2026-11-15 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=WY0cdD4gNoQ)
+### 2026-11-15 — [Meta’s Muse: Inside the launch of the most successful consumer product this year | Mona Sarantakos](https://www.youtube.com/watch?v=WY0cdD4gNoQ)
 Meta's Muse product lead on launching a personal AI agent: quality-gated launch, word of mouth and starter prompts as the adoption levers, agent swarms over user feedback, handwritten system prompts, layered evals and a four-PM team.
 Company: Meta (Mona Sarantakos, VP Product, Muse; vendor on own product)
 Tags: ai agents, ai product, product management, product design, growth, user research, data and analytics, hiring, team building
 File: `transcripts/Lenny's Podcast/2026-11-15-metas-muse-inside-the-launch-of-the-most-successful-consumer-product-this-year-m.md`
 
-### 2026-11-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=qGf2Yvan4Wg)
+### 2026-11-08 — [Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini)](https://www.youtube.com/watch?v=qGf2Yvan4Wg)
 Google's Gemini product head on hiring PMs who stress test models, starting evals with five prompts, the 60-20-20 build rule and sharing AI skills across a team.
 Company: Google (Tulsee Doshi, Head of Product Gemini / Lenny's Podcast)
 Tags: ai product, product management, product strategy, leadership, hiring, team building, careers, ai
 File: `transcripts/Lenny's Podcast/2026-11-08-why-pms-are-suddenly-valuable-again-tulsee-doshi-head-of-product-gemini.md`
 
-### 2026-11-01 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=KzS5Qs7vSMg)
+### 2026-11-01 — [A UGC masterclass from the 22-year-old who built Wispr Flow’s growth machine | Hector Serrano](https://www.youtube.com/watch?v=KzS5Qs7vSMg)
 Wispr Flow's head of content on running a performance-paid creator programme with Tribe, sourcing creators by manual DMs, and hiring young talent for social skills over CV signals.
 Company: Wispr Flow (Hector Serrano; Tribe)
 Tags: growth, go-to-market, hiring, team building, startups, careers
 File: `transcripts/Lenny's Podcast/2026-11-01-a-ugc-masterclass-from-the-22-year-old-who-built-wispr-flows-growth-machine-hect.md`
 
-### 2026-10-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=19qrLchbQEc)
+### 2026-10-25 — [An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull)](https://www.youtube.com/watch?v=19qrLchbQEc)
 Rob Snyder's PULL framework (Project, Unavoidable, List of options, Limitations) for finding product-market fit, plus cold outreach benchmarks, the Hail Mary question and why he avoids design partners.
 Company: The Power of Pull / The Physics of Startups (Rob Snyder)
 Tags: startups, go-to-market, product strategy, user research, founder stories, growth
 File: `transcripts/Lenny's Podcast/2026-10-25-an-86-minute-guide-to-finding-pmf-rob-snyder-author-the-power-of-pull.md`
 
-### 2026-10-18 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=JHo-aiePjoM)
+### 2026-10-18 — [Inside the black box of AI: How AI models actually think | Emmanuel Ameisen (Anthropic)](https://www.youtube.com/watch?v=JHo-aiePjoM)
 Anthropic interpretability researcher Emmanuel Ameisen explains how models plan ahead, why capability jumps are smooth progress crossing task thresholds, and why anthropomorphic framing is useful.
 Company: Anthropic (Emmanuel Ameisen; Lenny's Podcast)
 Tags: ai, machine learning, ai product, engineering, future of work, general
 File: `transcripts/Lenny's Podcast/2026-10-18-inside-the-black-box-of-ai-how-ai-models-actually-think-emmanuel-ameisen-anthrop.md`
 
-### 2026-10-11 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=3I6QYkccd3o)
+### 2026-10-11 — [Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs)](https://www.youtube.com/watch?v=3I6QYkccd3o)
 Google Labs and Gemini app head Josh Woodward explains how to run a labs team: track "almost possible" capabilities, judge early product-market fit by people's eyes, let teams call time on ideas, and hire for unlearning rate, explosive endurance and trust building.
 Company: Google
 Tags: product management, product strategy, leadership, team building, ai product, startups, hiring
 File: `transcripts/Lenny's Podcast/2026-10-11-why-every-company-now-needs-to-think-and-operate-like-a-lab-team-josh-woodward-v.md`
 
-### 2026-10-04 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=MM-C3JqCXBk)
+### 2026-10-04 — [OpenAI’s Head of ChatGPT: We’re entering a new era of AI (again) | Tibo Sottiaux](https://www.youtube.com/watch?v=MM-C3JqCXBk)
 Sottiaux says the future is a single always-on agent that knows your goals and preferences, so people stop fiddling with loops and model pickers, and the majority of actions on the internet will be taken by agents.
 Company: Tibo Sottiaux (OpenAI)
 Tags: ai, ai agents, ai product, hiring, careers, future of work, leadership
 File: `transcripts/Lenny's Podcast/2026-10-04-openais-head-of-chatgpt-were-entering-a-new-era-of-ai-again-tibo-sottiaux.md`
 
-### 2026-09-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=sEXdyK6woKU)
+### 2026-09-29 — [Why Claude can’t be your PM (yet) | Anthropic CPO Panel](https://www.youtube.com/watch?v=sEXdyK6woKU)
 Anthropic's Ami Vora and Mike Krieger on why a human organiser still matters on AI-built projects, naming one decision owner per experiment, shared memory before parallel products, agent-ready architecture, and retesting shelved ideas on every new model.
 Company: Anthropic
 Tags: ai, ai agents, ai product, product management, product strategy, leadership
 File: `transcripts/Lenny's Podcast/2026-09-29-why-claude-cant-be-your-pm-yet-anthropic-cpo-panel.md`
 
-### 2026-09-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Zn9NZ-r1-C4)
-Saarinen argues that building produces both a product and learning, so automating execution without protecting the learning erodes a team's advantage, and the shared context a team holds becomes the real product.
-Company: Karri Saarinen (Linear)
-Tags: product management, product strategy, ai, leadership, team building, productivity
-File: `transcripts/Lenny's Podcast/2026-09-29-context-is-now-the-product-product-leadership-when-software-can-build-itself-kar.md`
-
-### 2026-09-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-ciSTkEVy30)
+### 2026-09-29 — [Where AI products go next: voice, agents, and self-driving software | Tara Sesha and Nan Yu (OpenAI)](https://www.youtube.com/watch?v=-ciSTkEVy30)
 Two OpenAI product leaders on shipping imperfect agent features, a two to three month planning horizon, bundling agents instead of running 40, and layering plugins with computer use as the fallback.
 Company: OpenAI
 Tags: ai, ai agents, ai product, product management, product strategy, leadership
 File: `transcripts/Lenny's Podcast/2026-09-29-where-ai-products-go-next-voice-agents-and-self-driving-software-tara-sesha-and-.md`
 
-### 2026-09-29 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-ciSTkEVy30)
+### 2026-09-29 — [Stop planning for 2027: how OpenAI builds product 90 days at a time | Tara Sesha and Nan Yu (OpenAI)](https://www.youtube.com/watch?v=-ciSTkEVy30)
 OpenAI product leaders Tara Seshan and Nan Yu on shipping imperfect AI features, planning only 2 to 3 months ahead, how many agents a person can manage, computer use as fallback, and writing evals with research.
 Company: OpenAI
 Tags: ai, ai agents, ai product, product management, product strategy, leadership
 File: `transcripts/Lenny's Podcast/2026-09-29-stop-planning-for-2027-how-openai-builds-product-90-days-at-a-time-tara-sesha-an.md`
 
-### 2026-09-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=sTgM_sbLMNg)
+### 2026-09-29 — [Context is now the product: Product leadership when software can build itself | Karri Saarinen](https://www.youtube.com/watch?v=Zn9NZ-r1-C4)
+Saarinen argues that building produces both a product and learning, so automating execution without protecting the learning erodes a team's advantage, and the shared context a team holds becomes the real product.
+Company: Karri Saarinen (Linear)
+Tags: product management, product strategy, ai, leadership, team building, productivity
+File: `transcripts/Lenny's Podcast/2026-09-29-context-is-now-the-product-product-leadership-when-software-can-build-itself-kar.md`
+
+### 2026-09-28 — [What it takes to be a top PM today | Robby Stein (Google Search)](https://www.youtube.com/watch?v=sTgM_sbLMNg)
 Stein says that when AI can build almost anything, the product manager's craft is decision making and taste, and the playbook is: understand people deeply, diagnose root causes in a loop, then obsess over craft.
 Company: Robby Stein (Google Search)
 Tags: product management, product strategy, user research, ai product, product design, productivity
 File: `transcripts/Lenny's Podcast/2026-09-28-what-it-takes-to-be-a-top-pm-today-robby-stein-google-search.md`
 
-### 2026-09-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fn8wnmpVqeI)
+### 2026-09-28 — [The rise of HI-ICs | Elena Verna (Lovable)](https://www.youtube.com/watch?v=fn8wnmpVqeI)
 Verna argues that AI separates impact from headcount, so a "high impact IC" (high impact individual contributor) can own an outcome end to end without managing anyone.
 Company: Elena Verna (Lovable)
 Tags: careers, leadership, management, future of work, ai, team building
 File: `transcripts/Lenny's Podcast/2026-09-28-the-rise-of-hi-ics-elena-verna-lovable.md`
 
-### 2026-09-28 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BtK4kFI1LNo)
+### 2026-09-28 — [Roles aren't converging—they're expanding | Tamar Yehoshua (Atlassian CPO)](https://www.youtube.com/watch?v=BtK4kFI1LNo)
 Yehoshua says roles are overlapping and expanding rather than disappearing, and that the useful question for each person is whether they should be rowing (doing the work) or steering (unblocking others) at this phase of a project.
 Company: Tamar Yehoshua (Atlassian)
 Tags: product management, ai, ai product, future of work, careers, team building, productivity
 File: `transcripts/Lenny's Podcast/2026-09-28-roles-arent-convergingtheyre-expanding-tamar-yehoshua-atlassian-cpo.md`
 
-### 2026-09-27 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=5-96FyJFiCA)
+### 2026-09-27 — [Molly Graham: The grief, burnout, and opportunity hiding inside the AI transition](https://www.youtube.com/watch?v=5-96FyJFiCA)
 Molly Graham on grief and burnout in the AI transition, why delegating to AI differs from giving work away, treating AI as a lazy intern, and what managers should model. Cites a survey with burnout up from 44% to 55%.
 Company: Glue Club
 Tags: ai, future of work, leadership, management, careers, team building
 File: `transcripts/Lenny's Podcast/2026-09-27-molly-graham-the-grief-burnout-and-opportunity-hiding-inside-the-ai-transition.md`
 
-### 2026-09-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=fF3lkTCM5-c)
+### 2026-09-25 — [Marty Cagan: Strong Opinions, loosely held](https://www.youtube.com/watch?v=fF3lkTCM5-c)
 Cagan says AI makes the principles of the product model (build to learn, not just build to earn) more important, because many companies still use process and predictability as a substitute for thinking.
 Company: Marty Cagan
 Tags: product management, product strategy, leadership, ai, management, careers
 File: `transcripts/Lenny's Podcast/2026-09-25-marty-cagan-strong-opinions-loosely-held.md`
 
-### 2026-09-25 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=GLvFTMtw4Jk)
+### 2026-09-25 — [How to scale intent, quality, and artistry with Al | Katie Dill (Stripe)](https://www.youtube.com/watch?v=GLvFTMtw4Jk)
 Stripe design leader on avoiding generic AI-built interfaces: write a point of view, encode standards in a CLI, name an editor, and iterate past the first draft (56 iterations on one animation).
 Company: Stripe
 Tags: ai, ai product, product design, product strategy, leadership
 File: `transcripts/Lenny's Podcast/2026-09-25-how-to-scale-intent-quality-and-artistry-with-al-katie-dill-stripe.md`
 
-### 2026-09-08 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=maSdsTLaMuU)
+### 2026-09-08 — [How we built Grok Bot in a month | Roman Ugarte (SpaceXAI)](https://www.youtube.com/watch?v=maSdsTLaMuU)
 Grok Bot's product lead on the two non-obvious decisions behind its breakout launch, including a concrete always-on AI sourcing workflow SpaceX's own recruiting team built with it
 Company: SpaceX AI
 Tags: ai agents, ai product, engineering, scaling, startups
 File: `transcripts/Lenny's Podcast/2026-09-08-how-we-built-grok-bot-in-a-month-roman-ugarte-spacexai.md`
 
-### 2026-09-06 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=LdIyXiq2DTY)
+### 2026-09-06 — [Why companies are becoming a series of loops | Anish Acharya (a16z)](https://www.youtube.com/watch?v=LdIyXiq2DTY)
 a16z's Anish Acharya explains why companies are becoming cascading loops of agents, why moats are discovered rather than designed, and his model-sommelier method for building real intuition about different models
 Company: Andreessen Horowitz
 Tags: ai agents, ai product, product strategy, startups, future of work
 File: `transcripts/Lenny's Podcast/2026-09-06-why-companies-are-becoming-a-series-of-loops-anish-acharya-a16z.md`
 
-### 2026-08-30 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zMvBMfj4cSQ)
+### 2026-08-30 — [AI’s third era: the rise of persistent AI coworkers | Tara Seshan (OpenAI’s product lead)](https://www.youtube.com/watch?v=zMvBMfj4cSQ)
 Tara Seshan, who leads product for ChatGPT Work and Codex at OpenAI, on the shift from rowing to steering as agents take on execution, building for models two to three months out, and why ambition is the new bottleneck.
 Company: Tara Seshan (OpenAI)
 Tags: product management, ai product, leadership
@@ -1403,25 +1427,25 @@ Company: Jen Abel
 Tags: startups, founder stories, go-to-market, hiring
 File: `transcripts/Lenny's Podcast/2026-08-23-84-minutes-of-enterprise-sales-alpha-jen-abel.md`
 
-### 2026-08-16 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=BV0hy6NET-U)
+### 2026-08-16 — [Chatbots are not the final interface: OpenAI’s Head of Design on what’s next | Ian Silber](https://www.youtube.com/watch?v=BV0hy6NET-U)
 Ian Silber, head of product design at OpenAI, explains why AI has not sped up design the way it has engineering, what he looks for when hiring designers now, and his "do less" approach to design work.
 Company: Ian Silber (OpenAI)
 Tags: product design, ai product, hiring, careers
 File: `transcripts/Lenny's Podcast/2026-08-16-chatbots-are-not-the-final-interface-openais-head-of-design-on-whats-next-ian-si.md`
 
-### 2026-08-09 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=zegYJ6dhIg4)
+### 2026-08-09 — [The playbook for building high talent density teams | Adam Ward, Head of Talent at Cursor](https://www.youtube.com/watch?v=zegYJ6dhIg4)
 Adam Ward is the Head of Talent at Cursor, one of the fastest-growing developer tools in history. Before joining Cursor, he founded Growth by Design, an independent recruiting and talent strategy firm that helped build ...
 Company: Adam Ward, Head of Talent at Cursor
 Tags: ai coding, product design, growth, hiring, team building
 File: `transcripts/Lenny's Podcast/2026-08-09-the-playbook-for-building-high-talent-density-teams-adam-ward-head-of-talent-at-.md`
 
-### 2026-08-02 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=ruvis-VWg2s)
+### 2026-08-02 — [This CPO regrets that product management exists | Tom Verrilli (CPO of Whatnot)](https://www.youtube.com/watch?v=ruvis-VWg2s)
 Tom Verrilli is the chief product officer at Whatnot, a live shopping platform that’s become the fastest-growing U.S. marketplace business in history, with over $8 billion in GMV. Before joining Whatnot, Tom was CPO at ...
 Company: Tom Verrilli (CPO of Whatnot)
 Tags: product management, management
 File: `transcripts/Lenny's Podcast/2026-08-02-this-cpo-regrets-that-product-management-exists-tom-verrilli-cpo-of-whatnot.md`
 
-### 2026-07-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=tivaWTTVRhY)
+### 2026-07-26 — [Why AI is going vertical (again) | Dianne Penn (Anthropic)](https://www.youtube.com/watch?v=tivaWTTVRhY)
 Frontier models require frontier products to unlock their value; how Anthropic scaled from underdog to $50B ARR.
 Company: Dianne Penn (Anthropic)
 Tags: ai, ai coding, product management, user research, management
@@ -1451,7 +1475,7 @@ Company: Andrew Ambrosino
 Tags: ai, ai coding, product design
 File: `transcripts/Lenny's Podcast/2026-06-28-why-openai-is-merging-codex-and-chatgpt-and-the-future-of-knowledge-work-andrew-.md`
 
-### 2026-06-21 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=Ybrl4FYM57c)
+### 2026-06-21 — [What happens after coding is solved? | Fiona Fung (Claude Code & Cowork)](https://www.youtube.com/watch?v=Ybrl4FYM57c)
 Fiona Fung leads the teams behind Claude Code and Cowork at Anthropic (overseeing Boris Cherny and the entire engineering and PM team). Before Anthropic, she spent 11 years at Microsoft building Visual Studio and ...
 Company: Fiona Fung (Claude Code & Cowork)
 Tags: ai, ai coding, product management, team building
@@ -1463,7 +1487,7 @@ Company: Mark Pincus (FarmVille, Words with Friends, & more)
 Tags: general
 File: `transcripts/Lenny's Podcast/2026-06-14-the-hidden-pattern-behind-successful-products-mark-pincus-farmville-words-with-f.md`
 
-### 2026-06-07 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=RJjl1TwyfWM)
+### 2026-06-07 — [Tony Fadell: How to build real taste (and why AI makes it matter more)](https://www.youtube.com/watch?v=RJjl1TwyfWM)
 Tony Fadell created the iPod, co-created the iPhone, and founded Nest (which he sold to Google for $3.2 billion). He’s co-authored over 300 patents, was part of the legendary team at General Magic, and wrote one of the ...
 Company: Lenny's Podcast
 Tags: ai, team building
@@ -1499,7 +1523,7 @@ Company: Max Schoening (Notion)
 Tags: ai, ai coding, product management, product design, careers
 File: `transcripts/Lenny's Podcast/2026-05-02-ai-era-skills-why-cultivating-agency-matters-more-than-job-titles-max-schoening-.md`
 
-### 2026-04-26 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=-7Yol5vX5xw)
+### 2026-04-26 — [How to win when software is not a moat | Evan Spiegel (Snapchat CEO)](https://www.youtube.com/watch?v=-7Yol5vX5xw)
 Evan Spiegel, the co-founder and CEO of Snap, is one of the very few people in the world who has successfully built and scaled a lasting consumer social product. Snapchat has nearly 1 billion MAUs, and Evan and his ...
 Company: Evan Spiegel (Snapchat CEO)
 Tags: startups, founder stories, scaling
@@ -1517,7 +1541,7 @@ Company: Nikhyl Singhal (Meta, Google)
 Tags: product management, startups, founder stories, leadership, management
 File: `transcripts/Lenny's Podcast/2026-04-19-why-half-of-product-managers-are-in-trouble-nikhyl-singhal-meta-google.md`
 
-### 2026-04-12 — [<!--SUMMARY-->](https://www.youtube.com/watch?v=xCd9ykretlg)
+### 2026-04-12 — [Hard truths about building in the AI era | Keith Rabois (Khosla Ventures)](https://www.youtube.com/watch?v=xCd9ykretlg)
 Keith Rabois was an early executive at PayPal (part of the famous PayPal Mafia), COO at Square, VP of Corporate Development at LinkedIn, and an early investor in Stripe, DoorDash, Airbnb, YouTube, Ramp, and Palantir. ...
 Company: Keith Rabois (Khosla Ventures)
 Tags: ai, fundraising, leadership, future of work

@@ -1,16 +1,12 @@
 {"round":1,"verdicts":[
-{"pair":"P01","clearer":"A","why":"It says plainly that the ranking can count as a decision and why that matters, since candidates must be able to contest it."},
-{"pair":"P02","clearer":"B","why":"Calling it a training academy tells me what he built without having to guess."},
-{"pair":"P03","clearer":"A","why":"It tells what happened in order: the old chore, what the agent does now, who decides, then who built it."},
-{"pair":"P04","clearer":"B","why":"Saying AI agent stops me reading it as a recruitment agency."},
-{"pair":"P05","clearer":"A","why":"It follows the order of events and says plainly that applicants lost out on age again once employers chose."},
-{"pair":"P06","clearer":"B","why":"Weak spots is immediately clear, while the gaps they found leaves me working out who found what."},
-{"pair":"P07","clearer":"B","why":"It gives what he would do and then what he would not, with the reason next to the part it explains."},
-{"pair":"P08","clearer":"A","why":"It tells me Eaton sells a candidate experience product and sponsors the issue, which affects how much I trust the advice."},
-{"pair":"P09","clearer":"B","why":"It is much easier to follow than the version with finished had done so a day after."},
-{"pair":"P10","clearer":"B","why":"Saying interview completion rate tells me straight away what is being measured."},
-{"pair":"P11","clearer":"A","why":"It says exactly what to count, while looking at a batch at the same age is abstract."},
-{"pair":"P12","clearer":"B","why":"It shows how the 3,000 and 14,000 figures fit together through the rises at bigger firms."},
-{"pair":"P13","clearer":"B","why":"It tells me what Skydive is."},
-{"pair":"P14","clearer":"B","why":"It opens with what is happening and when it matters to me, before naming the sources."}
+{"pair":"P01","clearer":"B","why":"The 26% loyalty figure makes sense at once, while \"34% said they're still in that job\" does not visibly fit with \"most\"."},
+{"pair":"P02","clearer":"B","why":"It says what a skill is and why a bad one matters in fewer words, without the permissions jargon."},
+{"pair":"P03","clearer":"B","why":"It goes straight to what Joe Atkinson does, without the warm-up about having heard plenty about agents."},
+{"pair":"P04","clearer":"B","why":"It says plainly what Claire Vo concluded, while the other sets up a twist between 12 hours and five rejected projects."},
+{"pair":"P05","clearer":"B","why":"It tells what the agent did in order without the detour about a run made earlier."},
+{"pair":"P06","clearer":"A","why":"\"A database, she says, is a place you search\" reads more plainly than adding \"as she puts it\"."},
+{"pair":"P07","clearer":"A","why":"It opens on the finding, while the other makes me get through a hiring manager scenario first."},
+{"pair":"P08","clearer":"A","why":"It gives the dip and rise in plain words instead of stacking two more figures."},
+{"pair":"P09","clearer":"B","why":"It tells what Claire Vo did and concluded and stops, without telling me where to skip to."},
+{"pair":"P10","clearer":"B","why":"\"New draft state rules\" says what the draft is, while \"the new draft\" leaves me guessing."}
 ]}

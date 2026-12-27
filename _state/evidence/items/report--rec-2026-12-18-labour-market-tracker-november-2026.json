@@ -1,0 +1,94 @@
+{
+ "id": "REC/2026-12-18-labour-market-tracker-november-2026.md",
+ "kind": "report",
+ "source": "REC",
+ "title": "Labour Market Tracker: Slowdown in overall hiring as job postings fall 10%",
+ "date": "2026-12-18",
+ "url": "https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-slowdown-overall-hiring-job-postings-fall-10-percent-rec",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/REC/2026-12-18-labour-market-tracker-november-2026.md",
+ "in_window": true,
+ "what_it_is": "The REC's monthly Labour Market Tracker for November 2026: a count of UK online job postings from Lightcast data, with the biggest rises and falls by occupation and local area, and this month a look at Christmas hiring in retail, hospitality and logistics.",
+ "who": "The Recruitment and Employment Confederation (REC), with data from Lightcast; comment from Maxine Bligh, the REC's Chief Membership & Innovation Officer",
+ "who_source": "byline",
+ "interest": "The REC is the trade body for UK recruitment businesses, and the release uses the figures to call on the government to act on the economy and employer confidence.",
+ "for_whom": "You hire in UK retail, hospitality or logistics, or you want a quick read on whether UK job adverts are drying up before January.",
+ "announces": [
+  "overall active and new job postings for November 2026",
+  "the occupations and local areas with the biggest rises and falls",
+  "Christmas hiring in retail, hospitality and logistics, compared with November 2025",
+  "annex tables of key indicator occupations"
+ ],
+ "best_moment": {
+  "text": "UK retail saw no seasonal surge in job adverts in November, though postings were still a little higher than a year earlier.",
+  "quote": "This suggests that while there has been no notable surge in seasonal retail recruitment in November, some of the growth in job postings compared with last year has been retained.",
+  "where": "Sectors, Retail"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "UK",
+ "cautions": [
+  "complete: the REC's own press release was read in full with its notes and annex tables. The interactive charts on the REC's tracker page were not read.",
+  "The release gives no year-on-year change for total UK postings, only for retail, hospitality and logistics, and does not say how much of the monthly fall is seasonal. Its notes say the postings data 'is not smoothed'. Do not call the 10.9% fall unusual on our own authority.",
+  "The headline says postings 'fall 10%'; the text gives 10.9% for active postings and 10.1% for new postings. Use the text's figures.",
+  "'Hiring has picked up during 2026' is the REC's statement, with no figure beside it in this release.",
+  "The calls for government action are the REC's, a trade body. Attribute them or leave them out.",
+  "Local-area and occupation percentages rest on small counts (Gwynedd 910 postings, Driving Instructors 357), a point the REC makes itself about stonemasons.",
+  "The text prints 'Bus and Coach Drivers (-32.%)'; the annex gives -32.4%. Do not print that figure from the text.",
+  "These are online job postings collected by Lightcast, not vacancies or hires."
+ ],
+ "points": [
+  {
+   "point": "There were 1,591,797 active UK job postings in November 2026, 10.9% fewer than in October.",
+   "quote": "The total number of active job postings in November 2026 was 1,591,797. This represents a 10.9% decrease from October 2026.",
+   "where": "Opening summary"
+  },
+  {
+   "point": "New UK job postings fell 10.1% on October to 693,218.",
+   "quote": "There were 693,218 new job postings in November 2026, which represents a 10.1% decrease from October 2026.",
+   "where": "Opening summary"
+  },
+  {
+   "point": "UK retail postings fell 15% between October and November but were 2% higher than in November 2025.",
+   "quote": "But compared with November 2025, active retail job postings were 2% higher in November 2026.",
+   "where": "Sectors, Retail"
+  },
+  {
+   "point": "UK hospitality had 113,082 active postings, down 13.5% on October but up 15.5% on November 2025.",
+   "quote": "There were 113,082 active job postings in November 2026, down 13.5% from October 2026 but up 15.5% compared with November 2025.",
+   "where": "Sectors, Hospitality"
+  },
+  {
+   "point": "Within UK hospitality, postings for chefs were up 79.6% on a year earlier while postings for waiting and bar staff fell.",
+   "quote": "Active job postings increased among Chefs (79.6%), Restaurant and Catering Establishment Managers and Proprietors (77.4%), and Catering and Bar Managers (62.0%) compared with November 2025.",
+   "where": "Sectors, Hospitality"
+  },
+  {
+   "point": "UK logistics postings fell 16.9% on the month to 112,826, but were 1.9% up on the year.",
+   "quote": "Logistics saw a 16.9% decrease in the total number of active job postings between October 2026 and November 2026, with a total of 112,826 active job postings in November. However, there was a 1.9% increase year-on-year.",
+   "where": "Sectors, Logistics"
+  },
+  {
+   "point": "The REC's Maxine Bligh says hiring picked up during 2026 but the direction is now a concern, citing low business confidence, rising employment costs and uncertain demand.",
+   "quote": "Hiring has picked up during 2026, but the direction of travel is now a concern. Low business confidence, rising employment costs and uncertainty over future demand are clearly starting to weigh on employers’ resilience to recruit.",
+   "where": "Maxine Bligh's comment"
+  },
+  {
+   "point": "The figures are counts of online postings from Lightcast and are not smoothed.",
+   "quote": "The posting data in Lightcast products is not smoothed.",
+   "where": "Notes to editors"
+  }
+ ],
+ "draft_bullets": [
+  "UK job adverts fell in the run-up to Christmas. There were 1,591,797 active job postings in November, 10.9% fewer than in October, according to the REC's Labour Market Tracker, which counts online postings collected by Lightcast and doesn't smooth them.",
+  "UK retail saw \"no notable surge in seasonal retail recruitment\": postings fell 15% on the month, though they were still 2% higher than in November 2025. Hospitality postings were down 13.5% on October but up 15.5% on a year earlier, with postings for chefs up 79.6%."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Fast UK postings data with a useful Christmas-hiring cut for retail, hospitality and logistics recruiters, but it gives no year-on-year figure for the total, so it cannot say whether November was worse than usual.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

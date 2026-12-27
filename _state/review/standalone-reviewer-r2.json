@@ -2,6 +2,9 @@
  "reviewer": "standalone-reviewer",
  "round": 2,
  "pass": true,
- "withdrawn": [],
+ "withdrawn": [
+  "SA2",
+  "SA3"
+ ],
  "findings": []
 }

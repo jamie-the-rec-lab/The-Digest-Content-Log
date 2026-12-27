@@ -1,0 +1,95 @@
+{
+ "id": "Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+ "kind": "report",
+ "source": "Indeed",
+ "title": "UK Labour Market Snapshot, December 2026",
+ "date": "2026-12-21",
+ "url": "https://hiringlab.indeed.com/uk/blog/2026/12/21/uk-labour-market-snapshot-december-2026/",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+ "in_window": true,
+ "what_it_is": "Indeed Hiring Lab's monthly one-page read on the UK labour market: where job postings on Indeed, advertised pay, unemployment and redundancy notifications stand in mid-December 2026, by sector, region and city.",
+ "who": "Indeed Hiring Lab, the research arm of the job site Indeed",
+ "who_source": "byline",
+ "interest": "Indeed is a job site, and the postings and advertised-wage figures are its own platform data. The unemployment, vacancy and redundancy figures are official statistics it cites.",
+ "for_whom": "You hire in the UK and want to know whether demand, pay pressure and the supply of candidates are moving as you plan January's roles.",
+ "announces": [
+  "job postings",
+  "wages",
+  "unemployment",
+  "vacancies",
+  "the trends worth watching in the months ahead"
+ ],
+ "best_moment": {
+  "text": "UK redundancy notifications rose again in November, and Indeed suggests some cuts planned for 2027 may have been pulled forward to get ahead of new employment laws.",
+  "quote": "Some job cuts that were planned for 2027 may have been brought forward to get ahead of new employment laws set to come into force in the new year, which will make it easier for workers to challenge dismissals and win larger payouts.",
+  "where": "The Labour Market Balance, Job switching and redundancies"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "UK",
+ "cautions": [
+  "complete: the public post was read in full. Charts are held only as their text descriptions.",
+  "The postings and advertised-pay figures are Indeed's own platform data, not the whole UK market. Say 'job postings on Indeed'.",
+  "Two year-on-year figures sit side by side in the post: postings 'stand 7% lower than a year earlier' and 'the year-over-year decline widened to -6.6%'. Use one, as printed.",
+  "Do not compare with last month's snapshot: this post says the year-on-year decline was -2.9% in mid-November, where the November snapshot printed -5.8% for 13 November. The source does not explain the difference.",
+  "'May have been brought forward' is Indeed's suggestion about the redundancy figures, hedged, not a finding.",
+  "The AI-related postings share (10.7%, up from 6.3%) appears only in the description of the infographic, with no method beside it in the text.",
+  "Index values (72, 117, 61) are relative to 1 February 2020 = 100, not percentages. 'Pre-pandemic baseline' means that date."
+ ],
+ "points": [
+  {
+   "point": "UK job postings on Indeed slipped 2.3% in the four weeks to 11 December and sit 28% below their level on 1 February 2020.",
+   "quote": "UK job postings on Indeed slipped 2.3% in the four weeks to 11 December and sit 28% below their pre-pandemic baseline.",
+   "where": "The Big Picture"
+  },
+  {
+   "point": "Indeed says the UK economy has grown better than expected this year but that has not revived hiring, citing employers' cost pressures and new employment rights legislation.",
+   "quote": "But that hasn’t translated into a revival of hiring appetite, amid ongoing cost pressures faced by employers and new employment rights legislation which is expected to reinforce caution in hiring decisions.",
+   "where": "The Big Picture"
+  },
+  {
+   "point": "Advertised pay in the UK grew 3.7% over the year to November, only just ahead of inflation at 3.6%; Indeed says the gap that opened in mid-2023 has all but closed.",
+   "quote": "Advertised wages have grown faster than prices since mid-2023, but that gap has now all but closed: with inflation at 3.6% in November, posted wage growth is only slightly ahead of it.",
+   "where": "Wages"
+  },
+  {
+   "point": "Only 8 of the 49 UK sectors Indeed tracks have more postings than in early 2020, and four of those are engineering disciplines.",
+   "quote": "Of the 49 categories we track, only 8 are above their pre-pandemic baseline. Four of these are engineering disciplines: civil, mechanical, electrical and industrial engineering.",
+   "where": "Job Postings, Sector split"
+  },
+  {
+   "point": "By UK region, Northern Ireland, Scotland and the North East are above their early 2020 level; the South East and London are lowest.",
+   "quote": "The South East (61) and London (66) have the lowest JPI levels.",
+   "where": "Job Postings, Regional variation"
+  },
+  {
+   "point": "UK notifications of potential redundancies rose to 32,880 in November from 26,945 in October, after 50,904 in September.",
+   "quote": "notifications of potential redundancies rose to 32,880 in November, up from 26,945 in October and following a jump to 50,904 in September",
+   "where": "The Labour Market Balance"
+  },
+  {
+   "point": "UK job-to-job switching fell to 2.0% in the third quarter from 2.3% in the second.",
+   "quote": "Rates of job-to-job switching dropped to 2.0% in Q3, from 2.3% in Q2 and remain below their historical average.",
+   "where": "The Labour Market Balance"
+  },
+  {
+   "point": "There is about one UK vacancy for every 2.4 unemployed people, with unemployment at 4.7% in the three months to October.",
+   "quote": "the vacancy-to-unemployment ratio was stable at 0.4, about one job vacancy for every 2.4 unemployed people",
+   "where": "The Labour Market Balance"
+  }
+ ],
+ "draft_bullets": [
+  "UK hiring demand weakened again in the run-up to Christmas, even though the economy has done better than expected this year. Job postings on Indeed slipped 2.3% in the four weeks to 11 December and sit 28% below their level in early 2020, Indeed Hiring Lab's monthly snapshot says.",
+  "Advertised pay in the UK has stopped outrunning prices. Posted wage growth on Indeed was 3.7% over the year to November against inflation of 3.6%, so the gap that opened in mid-2023 \"has now all but closed\".",
+  "UK employers notified 32,880 potential redundancies in November, up from 26,945 in October. Indeed suggests some job cuts planned for 2027 may have been brought forward to get ahead of new employment laws due in the new year."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "A clean monthly UK read with one new angle, redundancies possibly pulled forward ahead of the new employment laws, but it is a regular market figure and most of it has not turned.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

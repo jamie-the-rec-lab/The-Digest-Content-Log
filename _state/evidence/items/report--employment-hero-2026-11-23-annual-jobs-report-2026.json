@@ -1,0 +1,96 @@
+{
+ "id": "Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+ "kind": "report",
+ "source": "Employment Hero",
+ "title": "The Annual Jobs Report 2026",
+ "date": "2026-11-23",
+ "url": "https://employmenthero.com/uk/news/annual-jobs-report-2026/",
+ "private_url": null,
+ "source_file": "library/reports/transcripts/Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+ "in_window": true,
+ "what_it_is": "Employment Hero's second annual UK jobs report: a YouGov survey of 1,550 UK employees on why they are staying put, what it would take to move, ghost jobs and AI in hiring, set beside pay and headcount data from around 4,800 small and medium businesses on its platform.",
+ "who": "Employment Hero, with a YouGov survey of 1,550 UK employees and commentary from Nina Skero, Chief Executive of the Centre for Economics and Business Research (Cebr)",
+ "who_source": "byline",
+ "interest": "Employment Hero sells an employment and payroll platform to small and medium businesses (the report says it works with more than 350,000 of them). It commissioned the survey, and the pay and headcount figures come from its own customers' payroll data.",
+ "for_whom": "Good people aren't answering your outreach or won't move for the offer, and you want UK numbers on why, and on how much they trust job adverts and AI in hiring.",
+ "announces": [
+  "61% of employees surveyed say they prioritise job security over ambition because of the cost of living, up from 58% in a similar survey conducted in 2025",
+  "Median pay growth on the Employment Hero platform eased from 6.4% year on year in April 2026 to 4.5% in October 2026",
+  "58% of employees surveyed have considered leaving a role before but stayed because changing felt too risky, and 34% are still in that job",
+  "Average monthly headcount growth has slowed to 0.7% in the quarter to October from 1.3% in the same quarter of 2025, according to Employment Hero data"
+ ],
+ "best_moment": {
+  "text": "Only 38% of UK employees trust job boards to show genuine, live vacancies, and 27% say they are staying in their current role because the market is too tough to get through.",
+  "quote": "It’s unsurprising then that only 38% of UK employees completely or mostly trust job boards to show genuine, live vacancies, and 27% say they’re choosing to stay in their current roles because the market is too tough to navigate.",
+  "where": "Trust in hiring is low (PDF page 11)"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "UK",
+ "cautions": [
+  "complete: the free 17-page PDF was read in full, and the web page it sits on. No form. Charts are images and were read only through their notes.",
+  "Vendor report: Employment Hero paid for the survey, and the pay and headcount data cover only businesses on its platform. The report says they describe 'employers on the platform, not the whole UK labour market'.",
+  "The survey is of people in work (1,550 employed adults, self-employed excluded), not of jobseekers or candidates. Say 'UK employees'.",
+  "The 15.4% pay rise needed to move is a hypothetical, median answer, and the report itself says people often name more than they would accept. The 3.5% 'average rise' is the mid-point of the median answer band among those who had a rise.",
+  "The £13,100 'cost of staying' is respondents' own guess (base 428), not a measured pay gap.",
+  "Ghost jobs: the 2025 survey asked about applying for one and the 2026 survey about encountering one, and the 2025 figure comes from a different pollster (Focaldata, n=1,000). Do not print 28% to 35% as a rise.",
+  "The 64% of recent job seekers who suspect a ghost job has no base size in the report.",
+  "A 'ghost job' is the report's term for an advert for a role that doesn't exist or isn't being filled, and the figure is what employees suspect, not what was found.",
+  "US figures come from a separate Focaldata survey (n=2,015) matched to the UK profile."
+ ],
+ "points": [
+  {
+   "point": "58% of UK employees surveyed have considered leaving a role but stayed because changing felt too risky, and 34% of those surveyed are still in that job.",
+   "quote": "Fifty-eight percent of those surveyed say they’ve considered leaving a role before but stayed because changing felt too risky. Thirty-four percent are still in that job now.",
+   "where": "Job security is winning over ambition"
+  },
+  {
+   "point": "Loyalty is not in the top three reasons UK employees give for staying: 43% say the current role is good enough, and only 26% cite loyalty.",
+   "quote": "Comfort comes first, with 43% saying their current role is good enough, ahead of benefits and perks they don’t want to give up (34%) and low confidence of finding something better (30%). Only 26% cite loyalty",
+   "where": "Job security is winning over ambition"
+  },
+  {
+   "point": "Asked what pay rise would make changing jobs worthwhile, UK employees gave a median of 15.4%; the report cautions that people often name more than they would accept.",
+   "quote": "respondents put the median response at a 15.4% pay rise.",
+   "where": "Job security is winning over ambition"
+  },
+  {
+   "point": "The report sets that 15.4% against the average 3.5% rise employees received last year, and expects few job moves until the gap narrows.",
+   "quote": "against the average 3.5% rise they received last year",
+   "where": "United Kingdom Forecast"
+  },
+  {
+   "point": "Fewer than half of UK employees (42%) are confident they could find a new job within three months; 36% of women against 49% of men.",
+   "quote": "Less than half (42%) are confident they could find a new job within three months if they lost their current one.",
+   "where": "Job security is winning over ambition"
+  },
+  {
+   "point": "35% of UK employees surveyed suspect they have come across a ghost job in the past two years, and 64% of those who started a new job in the past year.",
+   "quote": "For employees who started a new job in the past year (representing recent job seekers), 64% suspect they encountered a ghost job.",
+   "where": "Trust in hiring is low"
+  },
+  {
+   "point": "55% of UK employees are open to AI being used somewhere in hiring, most of all to match CVs to relevant jobs (34%), but 68% prefer a more human-led process even if it is slower.",
+   "quote": "Human-led processes are still preferred, with 68% of employees preferring a more human-led hiring process, even if it’s slower, over a faster AI-led approach.",
+   "where": "Trust in hiring is low"
+  },
+  {
+   "point": "38% of UK employees are not comfortable with AI in the recruitment process at all, against 26% of Americans; the report asks whether such candidates are being kept out of the pool.",
+   "quote": "For employers, the question is whether candidates who are new to the process and still uncertain about the technology are being kept out of the candidate pool.",
+   "where": "Trust in hiring is low"
+  }
+ ],
+ "draft_bullets": [
+  "UK employees are staying put because moving feels too risky: 58% of the 1,550 YouGov surveyed for Employment Hero have considered leaving a role but stayed for that reason. The median pay rise they say would make a move worthwhile is 15.4%, though the report admits people often name more than they'd accept.",
+  "Only 38% of UK employees completely or mostly trust job boards to show genuine, live vacancies. 35% suspect they've come across a ghost job in the past two years, meaning an advert for a role that doesn't exist or isn't being filled.",
+  "On AI in hiring, 55% of UK employees are open to it somewhere in the process, but 68% would rather have a more human-led process even if it's slower. Employment Hero, which paid for the survey, runs a payroll platform for small businesses."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "It puts UK numbers, with a stated YouGov sample, on three things recruiters argue about with hiring managers: why people won't move, how little they trust job adverts, and how they feel about AI screening them.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

@@ -1,0 +1,99 @@
+{
+ "id": "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+ "kind": "newsletter",
+ "source": "PromptMates Newsletter",
+ "title": "No annual hiring plan, no local pay",
+ "date": "2026-12-21",
+ "url": "https://promptmates.beehiiv.com/p/why-ro-ditched-annual-headcount-plans",
+ "private_url": "https://mail.google.com/mail/u/0/#all/1a2992265bd4774e",
+ "source_file": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+ "in_window": true,
+ "what_it_is": "The last PromptMates Weekly of 2026, a roundup with two lead stories: how telehealth company Ro stopped doing annual headcount plans, and Black Forest Labs paying everyone San Francisco rates, plus short items on Deel, junior developer hiring, LinkedIn profiles, the US and UK job markets and three AI tool releases.",
+ "who": null,
+ "who_source": null,
+ "interest": "Jack & Jill sponsors the issue, with a block for Jill, its AI agent for hiring.",
+ "for_whom": "You're about to be asked for next year's headcount plan, or you're arguing about location-based pay bands.",
+ "announces": [
+  "Black Forest Labs scrapped location-based pay.",
+  "Ro ditched annual headcount planning.",
+  "Deel launched a termination service and apologised two days later.",
+  "Plus... AI coding tools and junior dev hiring, rewritten LinkedIn profiles, OpenAI Skydive & Claude’s saved-login browser."
+ ],
+ "best_moment": {
+  "text": "After Ro scrapped its annual headcount plan and made every hire a case-by-case decision, complaints about being understaffed went down, even with a smaller team.",
+  "quote": "Complaints about understaffing fell despite the smaller team, because every request got a clear answer on why a role was or wasn’t approved.",
+  "where": "Ro ditched annual headcount planning and grew 10x with fewer people"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": "US and UK",
+ "cautions": [
+  "The public page carries this issue under a different title, 'Why Ro ditched annual headcount plans'; the title here is the email subject.",
+  "Ro's figures are its CFO's own account, as PromptMates summarises his LinkedIn article, and hedged: 'about 470 people', 'about 350 open roles', 'roughly half', 'more than 10x', '$3B+ run-rate'. Keep the hedges.",
+  "Susman is Ro's CFO, not a TA leader; the issue does not say what Ro's recruiting team did.",
+  "The 81% and 26% pay figures name no market or sample: Economic Research Institute data as cited by Deel's Kaila Caldwell, and Payscale.",
+  "The Copilot finding is a study as written up by Revelio Labs: figures are 'about', the companies employ 38% of US programmers, and the authors 'estimate' Copilot's share of the slump.",
+  "The LinkedIn finding is a working paper of US users.",
+  "The UK figures are attributed to the ONS with no month or comparison period given in the issue."
+ ],
+ "points": [
+  {
+   "point": "How the issue opens.",
+   "quote": "Welcome to the 49th and final PromptMates Weekly of 2026!",
+   "where": "Opening"
+  },
+  {
+   "point": "What Ro did with its last annual plan.",
+   "quote": "Ro’s last annual headcount plan, in early 2022, listed about 350 open roles, nearly a quarter of them carried over from the year before. Leadership wiped every open role to zero.",
+   "where": "Ro ditched annual headcount planning and grew 10x with fewer people"
+  },
+  {
+   "point": "How a role gets approved at Ro now.",
+   "quote": "Every new hire and backfill needs a short written business case covering the work, why a hire is the answer and what happens if the role stays empty.",
+   "where": "Ro ditched annual headcount planning and grew 10x with fewer people"
+  },
+  {
+   "point": "The CFO's argument against annual plans.",
+   "quote": "Ask a team lead in October what they need next August and the rational move is to pad the ask.",
+   "where": "Ro ditched annual headcount planning and grew 10x with fewer people"
+  },
+  {
+   "point": "Ro grew while its headcount fell.",
+   "quote": "grew more than 10x since 2021 to a $3B+ run-rate while going from about 470 people to 406",
+   "where": "Ro ditched annual headcount planning and grew 10x with fewer people"
+  },
+  {
+   "point": "Black Forest Labs pays one rate everywhere.",
+   "quote": "is moving every employee onto San Francisco pay bands, whether they work in San Francisco, Zurich, Freiburg or anywhere else it hires",
+   "where": "Black Forest Labs has scrapped location-based pay"
+  },
+  {
+   "point": "Most employers do the opposite.",
+   "quote": "cites Economic Research Institute data showing 81% of organisations adjust pay by location, while Payscale puts the share paying one flat rate at 26%",
+   "where": "Black Forest Labs has scrapped location-based pay"
+  },
+  {
+   "point": "Junior developer hiring after companies adopted GitHub Copilot.",
+   "quote": "Tech hiring fell about 29%, with no rise in layoffs, and junior software engineer hiring fell about 40%.",
+   "where": "AI coding tools cut junior developer hiring by 40%"
+  },
+  {
+   "point": "LinkedIn profiles get rewritten after the fact.",
+   "quote": "For anyone screening for AI experience, 2026 profiles overstate 2022 AI skills by about 35%.",
+   "where": "Nearly a quarter of LinkedIn users rewrite jobs they already left"
+  }
+ ],
+ "draft_bullets": [
+  "Ro, a telehealth company, gave up annual headcount planning after its last plan, in early 2022, listed about 350 open roles. Its CFO Aron Susman says leadership wiped every open role to zero, and now each hire or backfill needs a short written business case at the point the role is needed.",
+  "Susman argues that annual plans create the overhiring they're meant to prevent: ask a team lead in October what they need next August and they'll pad the ask. He says complaints about understaffing fell once every request got a clear answer on why a role was or wasn't approved.",
+  "The issue's other lead is Black Forest Labs, the European AI lab behind the FLUX image models, which is moving every employee onto San Francisco pay bands wherever they work. Jack & Jill sponsors the issue, which also covers a study where junior software engineer hiring fell about 40% at large companies that adopted GitHub Copilot."
+ ],
+ "send_to_a_friend": "yes",
+ "why": "The Ro story is a concrete alternative to the annual headcount plan that a TA leader could raise with finance in January, and the short items are well chosen.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

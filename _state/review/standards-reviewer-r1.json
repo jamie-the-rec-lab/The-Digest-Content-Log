@@ -6,73 +6,49 @@
  "findings": [
   {
    "id": "ST1",
-   "where": "sections[0].items[3].bullets[0]",
-   "line": "Shannon Ogborn interviewed 24 talent leaders this year, and this episode is the seven things she kept hearing from them. They include screening people in instead of out, and treating candidate experience as something that affects the bottom line.",
-   "code": "E1",
+   "where": "sections[0].items[0].bullets[0]",
+   "line": "Playing a head of talent, Joe Atkinson asks an AI agent called Grok Bot to find London events in the next month where his recruiters could meet people for their open roles. It reads the careers page, searches the web and comes back with events grouped by job.",
+   "code": "E10",
    "severity": "must",
-   "problem": "The show is made and sponsored by Ashby, a recruiting platform, which also employs the host. Nothing in the entry says so.",
-   "evidence": "Handover `interest`: \"Ashby, a recruiting platform, makes and sponsors the show and employs the host.\" docs/REVIEW.md E1: \"a sponsor's stake, or a vendor talking about its own product or market, not on the page (must). Say so in a few words inside a bullet, never in the who line\".",
-   "fix": "Shannon Ogborn hosts this show for Ashby, the recruiting platform that makes and sponsors it. This episode is the seven things she kept hearing from the 24 talent leaders she spoke to this year, including screening people in instead of out, and treating candidate experience as something that affects the bottom line."
+   "problem": "The bullet tells the demo as one run that came back with results. The handover's caution says the live run did not finish on air and the results shown were from an earlier run on a separate agent, which nobody checked. The edit notes record this under 'Could not confirm' but the page is silent, so a reader who opens the video sees something other than what the line describes.",
+   "evidence": "Handover cautions (podcast--promptmates-2026-12-21-what-is-grok-bot-how-recruiters-use-it.json): \"The live run did not finish on air. The 14 roles and eight groups come from a run he had made earlier on a separate agent. Nobody checks the events it found.\" docs/REVIEW.md E10: \"a caution in the handover that the page ignores (must) ... Attribute, hedge as the caution says, or cut.\"",
+   "fix": "Playing a head of talent, Joe Atkinson asks an AI agent called Grok Bot to find London events in the next month where his recruiters could meet people for their open roles. The run doesn't finish on air, so he shows the results of one he made earlier, with the events grouped by job."
   },
   {
    "id": "ST2",
-   "where": "sections[1].items[2].bullets[1]",
-   "line": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline.",
-   "code": "E1",
-   "severity": "must",
-   "problem": "The issue is sponsored by CandidHQ, the author's own product. Nothing in the entry says Eaton is selling something in it. Any bullet of the entry can carry it. Do not describe CandidHQ: the handover gives no description to use.",
-   "evidence": "Handover `interest`: \"CandidHQ, Eaton's own product, sponsors this issue; he says it launches fully on January 25th.\" Handover caution: \"The sponsor is the author's own product, and 25 January is a planned launch, not a release.\" docs/REVIEW.md E1 (must).",
-   "fix": "In a Greenhouse survey, 38% of US candidates said they'd pulled out of a hiring process because it included an AI interview. That's why Eaton, whose own product CandidHQ sponsors this issue, would use one for seasonal hiring, but never for his own niche deep tech roles, where he might have three people in the pipeline."
+   "where": "sections[1].items[0].bullets[2]",
+   "line": "LinkedIn profiles get rewritten long after the job has ended. A working paper from Stanford economists found that 23.4% of established US users had edited a job they'd already left. If you screen for AI experience, the newsletter says, 2026 profiles overstate the AI skills people had in 2022 by about 35%.",
+   "code": "E8",
+   "severity": "should",
+   "problem": "A third bullet with no takeaway behind it, and it is a second story from the issue's 'Plus...' list given a bullet of its own.",
+   "evidence": "Handover: \"takeaway\": null. docs/STYLE.md, The entry: \"Bullet 3 is something to use this week, only when the handover's `takeaway` is not null.\" Size: \"What else is in an issue goes in a clause, never a bullet of its own, and only when it is a reason to open.\"",
+   "fix": "cut"
   },
   {
    "id": "ST3",
-   "where": "sections[0].items[4].bullets[0]",
-   "line": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends her a recommendation in Slack. She still makes the decision.",
-   "code": "E10",
-   "severity": "must",
-   "problem": "\"sends her a recommendation\" and \"She still makes the decision\" follow a sentence whose subject is Casey Firey, so they read as Firey. The handover says nothing in the file gives Firey's pronoun, and it is the head of recruiting, not Firey, who gets the recommendation and decides.",
-   "evidence": "Handover caution: \"Pronouns: nothing in the file says whether Casey Firey is he or she. Use the name.\" Handover points: \"The recommendation goes to the head of recruiting in Slack\" and \"The head of recruiting still decides and can overrule the agent.\"",
-   "fix": "At Camunda, the head of recruiting used to pull dozens of reports to work out which recruiter should take each new role. Casey Firey shows the AI agent, built in Camunda's own software, that now does the digging and sends a recommendation to the head of recruiting in Slack. The head of recruiting still makes the decision."
+   "where": "sections[2].items[0].bullets[2]",
+   "line": "Asked what pay rise would make changing jobs worthwhile, UK employees gave a middle answer of 15.4%. The report says that isn't what you'd really have to offer, because people often name more than they'd accept.",
+   "code": "E8",
+   "severity": "should",
+   "problem": "A third bullet with no takeaway behind it. It is a second specific, not something to use this week.",
+   "evidence": "Handover: \"takeaway\": null. docs/STYLE.md, The entry: \"Bullet 3 is something to use this week, only when the handover's `takeaway` is not null.\" docs/SELECT.md: \"Two when one of those is missing\".",
+   "fix": "cut"
   },
   {
    "id": "ST4",
    "where": "sections[3].items[1].bullets[0]",
-   "line": "New rules on AI in hiring start in Colorado on 14 January, and they matter if a tool scores or ranks your candidates there. Law firm Ogletree Deakins says they cover employers' use of AI tools. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review.",
-   "code": "E10",
-   "severity": "must",
-   "problem": "The first sentence says on our own authority that these are rules \"on AI in hiring\" and that they matter for tools that score or rank candidates. The handover says the Attorney General's letter never mentions hiring, and that this reading must be attributed. The attribution comes only in the next sentence, after the flat claim.",
-   "evidence": "Handover caution: \"The Attorney General's letter never mentions hiring or employers: it says deployers and consumers. That the act covers hiring comes from Ogletree Deakins and Bloomberg Law, so attribute it to them.\" docs/REVIEW.md E10: \"'Hiring included' stated flat when the caution said it was a law firm's reading (rehearsal). Attribute, hedge as the caution says, or cut.\" docs/STYLE.md: \"Never state the law on our own authority.\"",
-   "fix": "New AI rules start in Colorado on 14 January, and law firm Ogletree Deakins says they cover employers' use of AI tools, so they matter if a tool scores or ranks your candidates there. Bloomberg Law reports that people you reject must get the chance to contest inaccurate data and ask for a human review."
-  },
-  {
-   "id": "ST5",
-   "where": "sections[1].items[3].bullets[1]",
-   "line": "Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. On Flowmingo, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited.",
-   "code": "E1",
+   "line": "Claire Vo tried the two new Claude models on her own work. She'd give big projects to Opus 5.6 and small, clear jobs like email to Sonnet 5.6, but she doesn't think either has good ideas of its own. Most of her demos are software. If that's not you, go straight to how she briefs them, near the end.",
+   "code": "E8",
    "severity": "should",
-   "problem": "The entry names Flowmingo as the platform but never says the figures are Flowmingo's own. Raised as a \"should\" because the platform is named, so the stake is partly on the page. The fix is on the second bullet so the first, which Jamie preferred (call C07), stays as it is.",
-   "evidence": "Handover `interest`: \"The lead piece's figures are Flowmingo's own platform data, and the issue does not say what tie Nhi Vu has to Flowmingo.\" Handover caution: \"All figures are one vendor's own data, 'the Flowmingo data'\". docs/STYLE.md, Numbers: \"Say whose number it is when that changes how to read it: a vendor's own data\".",
-   "fix": "Decide who you're counting before you report a completion rate, Nhi Vu writes in the main article. By Flowmingo's own figures, 90.2% of candidates who pressed start went on to finish, but you'd get a very different number if you counted everyone you invited."
-  },
-  {
-   "id": "ST6",
-   "where": "sections[3].items[1].meta",
-   "line": "null",
-   "code": "E3",
-   "severity": "should",
-   "problem": "Both bullets are about hiring, and the link opens a PDF of the Attorney General's letter, which never mentions hiring. The letter is the piece itself, so this is not a must, but a reader who clicks will not find what the bullets describe. A meta line would say so.",
-   "evidence": "Handover `link_opens`: \"PDF\". Handover caution: \"The link opens the Attorney General's PDF letter, which does not mention hiring.\" docs/STYLE.md, meta line: \"when the link does not open the piece itself, the meta line says so\".",
-   "fix": "The link opens the Attorney General's letter, a PDF that doesn't mention hiring"
-  },
-  {
-   "id": "ST7",
-   "where": "opening.points[0].text",
-   "line": "The UK data regulator's final guidance, out on 9 December, gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can be a significant decision in itself, the PromptMates Newsletter reports.",
-   "code": "E10",
-   "severity": "should",
-   "problem": "The point gives this reading of the guidance as the newsletter's reporting. The handover says it is Martyn Redstone's reading, and the entry attributes it to him. A \"should\" because the point is attributed and hedged, so the law is not stated on our authority.",
-   "evidence": "Handover caution: \"Never state the law on our authority: the EEOC item is as PromptMates and Berkshire Associates report it, the ICO item as Martyn Redstone reads it.\"",
-   "fix": "The UK data regulator's final guidance, out on 9 December, gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can be a significant decision in itself, Martyn Redstone of Warden AI says in the PromptMates Newsletter."
+   "problem": "The bullet runs four sentences and 59 words, and its last sentence repeats what the meta line already says (\"the briefing advice starts at 35:00\"). \"Most of her demos are software.\" is enough to honour the handover's caution.",
+   "evidence": "docs/STYLE.md, Size: \"A bullet is one or two sentences, up to about 55 words ... a bullet the reader would not miss is cut.\" Meta line on the page: \"42 min, the briefing advice starts at 35:00\".",
+   "fix": "Claire Vo tried the two new Claude models on her own work. She'd give big projects to Opus 5.6 and small, clear jobs like email to Sonnet 5.6, but she doesn't think either has good ideas of its own. Most of her demos are software."
   }
+ ],
+ "notes": [
+  "E1 reading used: a sponsor is owed on the page when it has a stake in what the entry says (the guest's or author's own company, or the entry repeating its claims). Advert-only sponsors named in `interest` that the entries never touch were not raised: Maki and Pebble (Recruiting Future), Jack & Jill (PromptMates Newsletter), WorkOS and DX (Lenny's Podcast), Exa and GiveDirectly (How I AI). If Jamie wants every sponsor named, these four entries each owe a few words.",
+  "E1 met where a stake exists: Employment Hero (\"paid for by the payroll platform Employment Hero\", and in the top point), Suno (\"He runs product at Suno\"), Workable (\"Workable says\"), Duane Morris (\"says the law firm Duane Morris\"), Bond Global (printed beside the show's name).",
+  "SHRM handover caution: \"check the link opens before featuring it\". scripts-page.json has links_checked false. Not a fault in the wording, so no finding, but the link check is still owed before proposing.",
+  "E2, E3, E4, E5, E6, E7 and E9: nothing found."
  ]
 }

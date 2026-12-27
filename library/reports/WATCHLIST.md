@@ -42,11 +42,14 @@ library; update it when a newer one is ingested.
 | APSCo | Technology Sector Report / Recruitment Index | quarterly + monthly | 2026 Q2 |
 | Mercer | Global Talent Trends | annual | 2026 |
 | ONS | Labour market overview, UK | monthly | 2026-12 (published 2026-12-15, full; next release 2027-01-19) |
-| Indeed Hiring Lab | UK Labour Market Snapshot | monthly | 2026-11 (published 2026-11-24, full; the December edition was not yet out on 2026-12-20) |
+| Indeed Hiring Lab | UK Labour Market Snapshot | monthly | 2026-12 (published 2026-12-21, complete; next edition due late January 2027) |
 | Bullhorn | Staffing Industry Indicator (SIA) | weekly | 2026-12 (week ending 5 Dec, published 2026-12-15, full; w/e 17 Oct not held) |
 | Indeed Hiring Lab / Glassdoor | U.S. Hiring and Worklife Trends Report | annual (November) | 2027 edition (published 2026-11-18, full) |
 | Robert Half | UK Salary Guide | annual (October) | 2027 edition (published 2026-10-15, full; free web guide at roberthalf.com/gb/en/insights/salary-guide) |
 | hackajob | What Talent Wants | annual (November) | 2027 edition (published 2026-11-19, full web report; vendor, sells Archer) |
 | Greenhouse | Future of Hiring Employer Report / Candidate Report | annual (October/November, new 2026) | 2026 (candidate report 2026-10-20, employer report 2026-11-19, both partial; vendor, sells Voice AI) |
+| REC / Lightcast | Labour Market Tracker (UK job postings) | monthly (mid-month, as a press release on rec.uk.com) | 2026-12 (November 2026 data, published 2026-12-18, complete; added 2026-12-27) |
+| Employment Hero | The Annual Jobs Report (UK) | annual (November) | 2026 edition (published 2026-11-23, complete, free PDF; vendor, sells an employment and payroll platform to small businesses; added 2026-12-27) |
+| SHRM | Labor Demand and Shortage Review (US) | quarterly | Q4 2026 (published 2026-12-11, complete; added 2026-12-27) |
 
 Add new recurring sources here as they are discovered.

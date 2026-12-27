@@ -271,6 +271,14 @@ Company: Employ
 Tags: applications per hire, time to fill, time to hire, offer acceptance rate, source of hire, funnel conversion, candidate experience, attrition & retention, annual benchmark, product data study
 File: `transcripts/Employ/2026-01-07-hiring-benchmarks-report.md`
 
+## Employment Hero (1 episodes)
+
+### 2026-11-23 — [The Annual Jobs Report 2026](https://employmenthero.com/uk/news/annual-jobs-report-2026/)
+Employment Hero Annual Jobs Report 2026, UK (YouGov survey of 1,550 employed adults, 15 to 22 October 2026, plus payroll data for around 4,800 UK SMEs): 58% have considered leaving a role but stayed because changing felt too risky; median pay rise needed to move 15.4% (hypothetical) against an average 3.5% rise received; 35% suspect they met a ghost job in the past two years and only 38% trust job boards to show live vacancies; 68% prefer a human-led hiring process and 38% are not comfortable with AI in recruitment at all; SME median pay growth eased from 6.4% to 4.5%.
+Company: Employment Hero
+Tags: attrition & retention, compensation benchmarks, candidate experience, ai in hiring, hiring volume, uk data, us data, survey, product data study
+File: `transcripts/Employment Hero/2026-11-23-annual-jobs-report-2026.md`
+
 ## Gem (2 episodes)
 
 ### 2026 — [The 2026 Recruiting Benchmarks Report](https://www.gem.com/resource/recruiting-benchmarks)
@@ -355,7 +363,13 @@ Company: ISE
 Tags: uk data, early career talent, applications per hire, hiring volume, ai adoption, candidate fraud, survey, annual benchmark
 File: `transcripts/ISE/2025-10-01-student-recruitment-survey-2025.md`
 
-## Indeed (7 episodes)
+## Indeed (8 episodes)
+
+### 2026-12-21 — [UK Labour Market Snapshot, December 2026](https://hiringlab.indeed.com/uk/blog/2026/12/21/uk-labour-market-snapshot-december-2026/)
+UK job postings on Indeed slipped 2.3% in the four weeks to 11 December 2026 and sit 28% below early 2020 (index 72), with the year-over-year decline widening to -6.6%; only 8 of 49 sectors are above baseline, four of them engineering; posted wage growth 3.7% against inflation of 3.6%; UK unemployment 4.7%, youth 14.9%; redundancy notifications up to 32,880 in November, which Indeed suggests may be cuts brought forward ahead of new employment laws; AI-related postings 10.7%, up from 6.3%.
+Company: Indeed
+Tags: hiring volume, compensation benchmarks, ai adoption, by industry, uk data, product data study, trends / predictions
+File: `transcripts/Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md`
 
 ### 2026-12-01 — [Young UK Jobseekers Lose Confidence About Finding Work](https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/)
 Indeed Workforce Insights Survey with YouGov (Q2 2025 and Q2 2026, eight countries, sample size not stated in the post): only 18% of UK jobseekers aged 18 to 24 are confident of finding a job within a month, down from 31% and the lowest of eight countries; 51% of young UK adults cite lack of work experience as a barrier against 19% of those aged 25 to 64; UK graduate postings on Indeed down about 4% on the year and overall postings 28% below pre-pandemic.
@@ -471,7 +485,7 @@ Company: ManpowerGroup
 Tags: hiring volume, workforce planning, by industry, by company size, global data, uk data, survey, trends / predictions
 File: `transcripts/ManpowerGroup/2026-12-08-employment-outlook-survey-q1-2027.md`
 
-### 2026-09-08 — [<!--SUMMARY-->](https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-outlook-strengthens-q4-workforce-transformation)
+### 2026-09-08 — [ManpowerGroup Employment Outlook Survey Q4 2026 (Global Findings)](https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-outlook-strengthens-q4-workforce-transformation)
 ManpowerGroup Q4 2026 survey of 39,878 employers in 42 countries: global Net Employment Outlook 29% (+2 QoQ, +6 YoY), 62% of hirers cite changing roles and skills, and time to hire is faster for only 28% despite AI use
 Company: ManpowerGroup
 Tags: hiring volume, workforce planning, time to hire, early career talent, ai in hiring, by industry, by company size, global data, survey, trends / predictions
@@ -583,7 +597,13 @@ Company: PwC
 Tags: attrition & retention, ai adoption, skills-based hiring, compensation benchmarks, workforce planning, global data, survey
 File: `transcripts/PwC/2024-06-25-global-workforce-hopes-and-fears-2024.md`
 
-## REC (8 episodes)
+## REC (9 episodes)
+
+### 2026-12-18 — [Labour Market Tracker: Slowdown in overall hiring as job postings fall 10% - REC](https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-slowdown-overall-hiring-job-postings-fall-10-percent-rec)
+REC/Lightcast Labour Market Tracker for November 2026 (online postings data, not smoothed): UK active job postings fell 10.9% on October to 1,591,797 and new postings fell 10.1% to 693,218; retail postings down 15% on the month with no seasonal surge but 2% up on November 2025; hospitality 113,082 postings, down 13.5% on the month and up 15.5% on the year, chefs up 79.6%; logistics down 16.9% on the month and up 1.9% on the year; no year-on-year figure for the total.
+Company: REC
+Tags: hiring volume, by industry, by function, uk data, product data study, trends / predictions
+File: `transcripts/REC/2026-12-18-labour-market-tracker-november-2026.md`
 
 ### 2026-12-07 — [KPMG and REC, UK Report on Jobs December 2026 (November data)](https://kpmg.com/uk/en/media/press-releases/2026/12/kpmg-and-rec-uk-report-on-jobs-december-2026.html)
 KPMG and REC UK Report on Jobs, December 2026 edition (November data, panel of about 400 UK recruitment consultancies, press release only, no index values): permanent placements fell for a second month, temp billings fell at the steepest rate in over a year, starting salaries rose at the slowest rate since May, vacancies declined at the steepest rate since August and candidate supply kept rising sharply; placements rose modestly in London and the North of England.
@@ -615,7 +635,7 @@ Company: REC
 Tags: hiring volume, uk data, survey, trends / predictions, by industry
 File: `transcripts/REC/2026-09-29-jobsoutlook-september-2026.md`
 
-### 2026-09-07 — [<!--SUMMARY-->](https://kpmg.com/uk/en/media/press-releases/2026/09/kpmg-and-rec-uk-report-on-jobs-september-2026.html)
+### 2026-09-07 — [KPMG and REC, UK Report on Jobs September 2026](https://kpmg.com/uk/en/media/press-releases/2026/09/kpmg-and-rec-uk-report-on-jobs-september-2026.html)
 UK permanent placements rise for the first time since 2022 while temp billings and starting salary growth accelerate, but vacancies fall for a 34th consecutive month
 Company: REC
 Tags: uk data, hiring volume, workforce planning, compensation benchmarks, survey, trends / predictions
@@ -649,7 +669,13 @@ Company: Robert Walters
 Tags: uk data, compensation benchmarks, attrition & retention, workforce planning, survey, annual benchmark
 File: `transcripts/Robert Walters/2026-01-01-uk-salary-survey-2026.md`
 
-## SHRM (2 episodes)
+## SHRM (3 episodes)
+
+### 2026-12-11 — [Q4 2026 Labor Demand and Shortage Review: Mixed Signals in a Shifting Market](https://www.shrm.org/topics-tools/news/q4-2026-labor-demand-shortage-review-mixed-signals-shifting)
+SHRM quarterly review of US labour demand from Lightcast postings data to October 2026: the 12-month postings index edged up from 97.7% to 98.3% of its February 2020 level, with the West about 25% below; postings grew 3.9% over the year, led by architecture and engineering (+21.8%) and legal (+17.9%), with computer and mathematical roles up 10.4%; postings mentioning recruiting skills grew 45.6%; by SHRM's own mismatch measure 38% of US openings could not be filled by unemployed people with the relevant occupational experience, up from 31.8% in January.
+Company: SHRM
+Tags: hiring volume, talent intelligence, workforce planning, by industry, by function, us data, topic deep-dive, trends / predictions
+File: `transcripts/SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md`
 
 ### 2026-04-27 — [SHRM 2026 Talent Trends Report](https://www.shrm.org/topics-tools/research/2026-talent-trends)
 Survey of 2,094 HR pros: nearly 70% still struggle to recruit full-time roles and 42% to retain them; social media is the most-used sourcing channel (59%) but ranks 9th in effectiveness.

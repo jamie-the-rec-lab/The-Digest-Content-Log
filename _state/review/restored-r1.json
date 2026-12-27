@@ -1,10 +1,19 @@
 {
  "round": 1,
- "restored": [],
- "kept": 14,
+ "restored": [
+  {
+   "pair": "P01",
+   "where": "opening.points[0]",
+   "text": "Most UK employees have thought about leaving a job and stayed because moving felt too risky. That's from a YouGov survey for the payroll platform Employment Hero. Only 26% said loyalty is what keeps them where they are.",
+   "why": "The 26% loyalty figure makes sense at once, while \"34% said they're still in that job\" does not visibly fit with \"most\".",
+   "closes": []
+  }
+ ],
+ "kept": 9,
  "blocked_by_must": [
-  "P07",
-  "P14"
+  "P02",
+  "P05",
+  "P08"
  ],
  "skipped": []
 }

@@ -115,7 +115,13 @@ Company: Data Driven Recruiter
 Tags: candidate experience, candidate communication, ai screening, ai interviewing, rec tech, recruiter productivity, high-volume hiring, ai strategy
 File: `transcripts/Data Driven Recruiter/2026-07-01-ddr77-are-we-enshitifying-recruitment.md`
 
-## Full Stack Recruiter (9 episodes)
+## Full Stack Recruiter (10 episodes)
+
+### 2026-12-21 — [Recruiting in 2027: Finding Is Easy, Proving Real Is Hard]()
+Jan Tegze's 2027 predictions checked against published data: cold outreach gets harder as Gmail's AI Inbox filters it, so the list you already own matters most (Gem: 46% of sourced hires were rediscovered candidates, 26% in 2021); inbound fills most roles by count and sourcing the hard hires; LinkedIn keeps its data closed; agency perm fees squeezed; a builder on most TA teams; malicious Claude skills (Snyk: 76 payloads in 3,984 skills); then a separate piece on building or buying candidate-scoring tools under the EU AI Act's high-risk rules from 2 December 2027, with a plan by quarter.
+Company: Full Stack Recruiter
+Tags: ai strategy, sourcing, outbound sourcing, building ai tools, claude code, ai bias, ai screening, rec tech, talent market data, staffing and agencies
+File: `transcripts/Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md`
 
 ### 2026-12-01 — [Your Coworkers Already Know Your Next Hire]()
 Paid collaboration with Metaview on its new Referrals feature: it finds candidates for a role, shows which colleague probably knows each one and why (Strong or Likely), and asks that colleague through a private link with one reminder after four days; the author's cautions are colleague goodwill, favours for friends and no data yet on how often a Likely becomes a yes.
@@ -171,7 +177,13 @@ Company: Full Stack Recruiter
 Tags: recruitment marketing, employer branding, employer storytelling, recruiter workflow, building ai tools, prompt engineering, recruiter productivity
 File: `transcripts/Full Stack Recruiter/2026-07-14-the-linkedin-posts-you-remember-are-lying-to-you.md`
 
-## PromptMates Newsletter (27 episodes)
+## PromptMates Newsletter (28 episodes)
+
+### 2026-12-21 — [No annual hiring plan, no local pay]()
+Ro's CFO Aron Susman on scrapping annual headcount planning (about 350 open roles wiped to zero, a written business case for every hire and backfill, complaints about understaffing fell); Black Forest Labs moving every employee onto San Francisco pay bands while 81% of organisations adjust pay by location; Deel's Termination Service and apology; a study of 5,414 Copilot-adopting companies where junior software engineer hiring fell about 40%; a working paper finding 23.4% of US LinkedIn users edited a job they had left; US and UK labour market figures; OpenAI Skydive, Claude's cloud browser logins and Notion Custom Blocks; Jack & Jill sponsored.
+Company: PromptMates Newsletter
+Tags: headcount planning, capacity planning, compensation, talent market data, engineering hiring, early career talent, ai agents, stakeholder management, rec tech
+File: `transcripts/PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md`
 
 ### 2026-12-14 — [AI screening cut name bias by 63%]()
 The EEOC voting 2 to 1 on 8 December to rescind the guidelines containing the four-fifths rule and the ICO's final guidance on automated decisions of 9 December; Nisos on North Korean IT workers paying Americans to sit interviews; Zapier replacing a roughly $30,000 a year reference check tool; Camunda's recruiter-assignment agents on Ashby, Bob and Slack; an 8090 engineering VP's interview teleprompter built with Claude; a working paper where an LLM cut a 27% name penalty by 63%; Scede sponsored.
@@ -335,7 +347,13 @@ Company: PromptMates
 Tags: ai agents, building ai tools, claude code, recruiter workflow, ai bias, outbound sourcing, ai screening, context engineering, candidate fraud, deepfake candidates
 File: `transcripts/PromptMates Newsletter/2026-06-16-rebuilding-your-talent-team-around-ai.md`
 
-## RecOps Collective (23 episodes)
+## RecOps Collective (24 episodes)
+
+### 2026-12-24 — [Week of December 21st, 2026]()
+Holiday-week issue with no lead article: the weekly list of articles (year-end summaries, goodpeople and Cassillon AI's How Job Seekers Used AI in 2026), vendor updates (Dover Quality of Hire Surveys, Gem conversational AI sourcing beta and fraud detection, HiPeople Interview Notes, Juicebox Compensation Intelligence), January events, five recops jobs and one job seeker's profile.
+Company: RecOps Collective
+Tags: recruiting operations, rec tech, recruiter career growth, quality of hire, headcount planning, candidate ai tools
+File: `transcripts/RecOps Collective/2026-12-24-week-of-december-21st-2026.md`
 
 ### 2026-12-18 — [Week of December 14th, 2026]()
 Excerpt from Nhi Vu on first-round completion timing using Flowmingo data (47.9% of finishers done within a day, 84.8% by day 3, 97.4% by a week): report by cohort age, name the denominator, bucket hours in the candidate's time zone, and offer a multi-day window with an evening deadline; then the weekly list of articles, vendor updates (Dover Talent Pools, Greenhouse Plugin for ChatGPT, Pin mobile, SmartRecruiters December), events and seven recops jobs.

@@ -1,0 +1,96 @@
+{
+ "id": "Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md",
+ "kind": "podcast",
+ "source": "Recruiting Future",
+ "title": "Recruiting Through Talent Communities",
+ "date": "2026-12-22",
+ "url": "https://www.youtube.com/watch?v=5ffPMdgo-bY",
+ "private_url": null,
+ "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md",
+ "in_window": true,
+ "what_it_is": "A 33 minute interview in which Andreea Lungulescu, who runs a recruiters' community in Berlin, explains what separates a talent community from a database, how she piloted one for engineering roles at Zalando, and how she measures whether a community is working.",
+ "who": "Andreea Lungulescu, founder of The Principal Recruiter and of the Talent Crunch community in Berlin",
+ "who_source": "description",
+ "interest": "The episode carries sponsor reads for Maki and Pebble. Neither is the guest's company. Lungulescu runs a consultancy and a community of her own.",
+ "for_whom": "You're getting three times the applications for every hire and wonder whether a pool of people you already rate would beat starting from scratch on each role.",
+ "announces": [
+  "Three elements of a community of practice: domain, community, practice",
+  "Principles of belonging ('five or six'); she names boundaries, onboarding, rituals, a safe place and stories",
+  "Three categories for measuring a community: community health, outcomes, business outcomes"
+ ],
+ "best_moment": {
+  "text": "The Zalando pilot: for roles that were always open, candidates who nearly got the job or turned down an offer were kept together and invited to the engineering team's meetups.",
+  "quote": "if we have a bronze medalist, if we have a silver medalist or if we have someone who rejected our offer, chances are these people are at high enough level and standard and quality of delivery that we would want to keep in contact with them",
+  "where": "24:10"
+ },
+ "takeaway": {
+  "text": "If you run a talent community or talent pool, ask whether people would still have a reason to take part if you stopped advertising your jobs to it.",
+  "quote": "if you stop advertising your jobs, would people still have a reason to participate in your community?",
+  "where": "10:34"
+ },
+ "running_time": "33 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Every market figure is recalled from memory with a hedge and is someone else's: applications per hire 'at 100 in 2021, I think' and '290 to 300 in 2026' (Ashby), global hiring 'I think it was 30% below prepandemic' (LinkedIn), loneliness 'one in five or one in six' (WHO). The hedge and the owner travel with each, and none names a market.",
+  "She gives no results for the Zalando pilot: no hires, no numbers. It was 'before co', a small pilot in one part of the business.",
+  "The captions spell her name 'Andrea Longlescu' and garble Zalando ('Zelando'), Ashby ('Ashb'), Gem ('Jem') and her other former employer ('Wfair'). Her name is taken from the description. Do not print the other employer.",
+  "The host's name, Matt Alder, is in the spoken intro only, not the description.",
+  "The measures she lists are what she would look at, not results she reports.",
+  "The closing section is her 'wishful thinking' about the future, in her own words 'not a prediction but a vision'."
+ ],
+ "points": [
+  {
+   "point": "How the host opens: talent communities were a big topic more than 10 years ago, and he asks whether their time has come.",
+   "quote": "With employers currently drowning in a sea of applications, is the talent community an idea whose time has finally come?",
+   "where": "0:00"
+  },
+  {
+   "point": "Her plain test for telling the three apart.",
+   "quote": "a database is a place we query",
+   "where": "7:54"
+  },
+  {
+   "point": "A community is many to many, an audience one to many.",
+   "quote": "Then we have an audience, which is the communication is one to many. And then we have community and that is many to many.",
+   "where": "7:54"
+  },
+  {
+   "point": "She questions spending on technology to manage volume without asking where the volume comes from.",
+   "quote": "I wonder if we shouldn't question how and why we generate this volume in the first place.",
+   "where": "5:31"
+  },
+  {
+   "point": "The figure she recalls from Ashby for applications per hire, hedged.",
+   "quote": "we were at 100 in 2021, I think, and then we ended up at 290 to 300 in 2026",
+   "where": "5:03"
+  },
+  {
+   "point": "Build it around what the profession wants to learn, not around your employer brand or vacancies.",
+   "quote": "build a community around the professional interest of people, not around your recruitment needs",
+   "where": "25:24"
+  },
+  {
+   "point": "Recruitment, employer branding or HR should not be the ones producing everything; practitioners of the job design it.",
+   "quote": "I would definitely not expect recruitment or employer branding or HR to be the professionals who produce everything",
+   "where": "20:35"
+  },
+  {
+   "point": "Her first layer of measurement, community health.",
+   "quote": "For me that means NPS it means repeat participation it means attendance rates.",
+   "where": "26:49"
+  }
+ ],
+ "draft_bullets": [
+  "Andreea Lungulescu says most company talent communities are really databases. Her way to tell them apart: a database is somewhere you query, an audience is one to many, and a community is many to many, where members create value for each other.",
+  "At Zalando she piloted a community for engineering roles that were always open. Silver and bronze medallists, and people who'd turned down an offer, joined a small online platform and were invited to the engineering team's meetups, because she reckoned they were good enough to keep in contact with.",
+  "If you run a talent community, Lungulescu's check is to ask whether people would still have a reason to take part if you stopped advertising your jobs. She'd build it around their professional interests, with people who do the job choosing the topics."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The database, audience, community distinction and the stop-advertising test are clear and usable, but the one worked example has no results and the figures are all half-remembered from other people's reports.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

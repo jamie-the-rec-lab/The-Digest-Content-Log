@@ -89,7 +89,7 @@
  "send_to_a_friend": "maybe",
  "why": "Useful to a recruiter whose company runs both Greenhouse and ChatGPT, and the release says plainly what the plugin does, but it is a vendor announcement with no evidence behind it and it repeats October's Greenhouse in Claude story for a second AI tool.",
  "could_not_read": null,
- "collected": "2026-12-20",
+ "collected": "2026-12-27",
  "first_collected": "2026-12-20",
- "carried": false
+ "carried": true
 }

@@ -1,0 +1,99 @@
+{
+ "id": "AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md",
+ "kind": "tech",
+ "source": "AI & I",
+ "title": "How Sahil Lavingia Built an IRS App With Claude",
+ "date": "2026-12-23",
+ "url": "https://www.youtube.com/watch?v=VjnX5qfQXdk",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md",
+ "in_window": true,
+ "what_it_is": "A 32 minute on-stage interview, with audience questions, in which Gumroad founder Sahil Lavingia explains how he rebuilt the IRS mobile app with Claude and got it approved inside a 75,000 person organisation.",
+ "who": "Sahil Lavingia, Gumroad founder and IRS IT specialist, interviewed by Brandon Gell, COO of Every, at Every's Thesis: 2027 conference.",
+ "who_source": "description",
+ "interest": "Recorded at Every's own conference, Thesis: 2027, which the description says is made possible by founding partners Lovable and Notion. Lavingia says on stage that the IRS is hiring AI engineers.",
+ "for_whom": "You want sign-off for a new tool or process in a big, slow organisation and it keeps getting stuck in approvals. Hiring comes up only in passing.",
+ "announces": [],
+ "best_moment": {
+  "text": "Lavingia went to the final go or no-go meeting on the IRS app with the work already finished and a kill switch in place, so the only decision left for the room was whether to stop it. He says they thought he was joking.",
+  "quote": "there's a kill switch which goes off at the end of the meeting. So, if you tell me not to release it, we'll not release it.",
+  "where": "30:32"
+ },
+ "takeaway": {
+  "text": "When you want approval for a change, bring it built instead of pitching the idea, so that a yes means it can go live. Lavingia pairs this with saying out loud that you assume the approvers want the same outcome you do.",
+  "quote": "don't pitch ideas just do all of the work such that when they approve the thing you can go live"
+ },
+ "running_time": "32 min",
+ "where_to_start": null,
+ "link_opens": "video",
+ "market": "US",
+ "cautions": [
+  "Captions carry no speaker names, and there are at least four voices: an intro narrator, Brandon Gell, Sahil Lavingia and two audience questioners. Lavingia's answers are clear from context, but short interjections are not, including \"Well, now you have Claude do it.\" at 21:45. Attribute that one to nobody.",
+  "\"3 months\" is the intro narrator's and the interviewer's figure. Lavingia himself says only \"the last couple months\". The \"10 years\" it would once have taken is the interviewer's \"understanding\"; Lavingia's own comparison is online payments, \"I think uh six years seven years\".",
+  "\"$100 million a year\" for Gumroad is the interviewer's figure and nobody says whether it is revenue or sales through the platform. Lavingia corrects only the headcount.",
+  "An audience member asks for \"three simple tricks\". Lavingia numbers two (assume they want what you want; build, don't pitch) and never reaches a third. Do not print \"three\".",
+  "\"anything is achievable within a one-year period\" comes with \"I'm not speaking for the IRS on this specific point\".",
+  "\"We've actually just lost 25,000 people and we've added one\" is Lavingia voicing a colleague's objection, not an official headcount.",
+  "The tax total is \"5.3 trillion\" from the interviewer and \"six trillion\" from Lavingia. Print neither without its speaker.",
+  "Captions spell the guest Levenia and Levindia, Claude as \"Claw\" and \"cloud\", Jira as \"Jura\". Model names (\"Opus 5.5\", \"GPT images too\"), the book title and author he mentions, and the nationality he gives for DHH are captions only: do not print them.",
+  "How the kill switch works is not explained beyond the quote. Do not describe it further."
+ ],
+ "points": [
+  {
+   "point": "How it opens: the intro frames it as a tech founder who found coding boring and went looking for a bigger problem, with approval harder than building.",
+   "quote": "Within 3 months of joining the IRS, he rebuilt the entire mobile app. Well, maybe Claude did. And that wasn't even the hard part. The hard part was getting it approved.",
+   "where": "0:21"
+  },
+  {
+   "point": "Lavingia says Claude wrote most of the app and he merged it, about 3,000 times.",
+   "quote": "hit squash and merge uh 3,000 times",
+   "where": "6:13"
+  },
+  {
+   "point": "His role formally needs a master's degree, which he doesn't have.",
+   "quote": "you need a master's degree which I don't have so I had to kind of ask really nicely",
+   "where": "3:04"
+  },
+  {
+   "point": "The size of the place, by his account: about 75,000 staff in tax collection, about 5,000 of them in IT.",
+   "quote": "IRS has about 75,000 employees that do tax collection. Uh and about 5,000 of them work in it.",
+   "where": "5:48"
+  },
+  {
+   "point": "Why speed changes what is possible: a project slower than the yearly filing season never ships.",
+   "quote": "if it takes a year and a half to ship something, but we have filing season every year. It's never going to get shipped.",
+   "where": "13:46"
+  },
+  {
+   "point": "On why government struggles to hire software people: it can't match private pay, whatever value the person creates.",
+   "quote": "can't pay someone like $700,000 a year to go work at the IRS, even though they may be generating $70 million a year of value",
+   "where": "20:11"
+  },
+  {
+   "point": "On the paperwork that puts applicants off, including a clearance form of about three hours, his answer is to use AI for the application.",
+   "quote": "we are hiring AI engineers, right? It's like use AI to apply.",
+   "where": "21:55"
+  },
+  {
+   "point": "He says approvals are a memory problem more than an obstruction, and should be written down for the next joiner.",
+   "quote": "It's not hard to email nine people. What's hard is memorizing the order of the nine people you have to email.",
+   "where": "26:45"
+  },
+  {
+   "point": "His first rule for working with the people who approve things is to assume good intent and say so.",
+   "quote": "They wanted it before you wanted it because they were there before you got there.",
+   "where": "29:31"
+  }
+ ],
+ "draft_bullets": [
+  "Sahil Lavingia, the founder of Gumroad, now works at the IRS, where he rebuilt its mobile app with Claude writing most of the code. In this live interview he says the building was easy and explains how he got it approved in an organisation of about 75,000 people.",
+  "Lavingia's advice for getting a change through a big organisation is \"don't pitch ideas\", build the thing first. He took the finished IRS app to its final go or no-go meeting with a kill switch ready, and told the room that if they said no it wouldn't be released.",
+  "If a new tool or process of yours keeps stalling at sign-off, try bringing it already working, so a yes means it can go live. Lavingia also tells approvers out loud that he assumes they want what he wants, because they were there before he was."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "It's a quick, funny 32 minutes and the build it before you ask advice travels to any big employer, but it is a software and government story and hiring gets only a few passing remarks.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

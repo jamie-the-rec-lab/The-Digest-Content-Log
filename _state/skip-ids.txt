@@ -9,3 +9,4 @@
 # still held: the fetcher now recognises a held video by its id, whatever
 # YouTube calls it, so they need no entry.
 sFua-mYgnFo  # Recruiting Future: "EP 844 What AI Is Really Doing In Recruiting" (2026-12-04), a second upload of 2026-12-05-what-ai-is-really-doing-in-recruiting.md (video BsCE77MujvA). Removed by hand on 13 and 20 Dec 2026.
+VK8iV75jbrQ  # Recruiting Future: "Recruiting Future Round Up Live" (2026-12-11), a second upload of 2026-12-10-round-up-november-2026.md (video JfzDOtREKLo). Removed by hand on 27 Dec 2026.

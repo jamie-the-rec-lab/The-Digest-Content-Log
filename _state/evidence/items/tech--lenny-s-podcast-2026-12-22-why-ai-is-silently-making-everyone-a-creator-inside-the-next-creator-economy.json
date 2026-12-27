@@ -1,0 +1,105 @@
+{
+ "id": "Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md",
+ "kind": "tech",
+ "source": "Lenny's Podcast",
+ "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+ "date": "2026-12-22",
+ "url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
+ "private_url": null,
+ "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md",
+ "in_window": true,
+ "what_it_is": "A 1 hour 13 minute interview in which Jack Brody, who runs product at the AI music company Suno, explains which product rules AI has overturned for him, why he now expects to need more product managers, and what he looks for when he hires.",
+ "who": "Jack Brody, chief product officer at Suno, leading product, design, growth and data science. Before Suno he spent a decade at Snap, starting as a product designer and becoming head of design and then head of product. Interviewed by Lenny, the show's host.",
+ "who_source": "description",
+ "interest": "Brody is talking about his own company, Suno, and closes by saying it is hiring. WorkOS and DX sponsor the episode, and the description says Lenny may be an investor in the companies discussed.",
+ "for_whom": "You hire product managers, designers or engineers for tech companies, and you keep hearing that AI means teams will need fewer of them.",
+ "announces": [
+  "why the conventional wisdom of \"pick a narrow ICP\" no longer holds",
+  "how Suno handled the backlash over AI and music rights, and the revenue-sharing model it built with major labels",
+  "the \"creative entertainment\" loop",
+  "why the AI era requires more PMs per engineer, not fewer",
+  "how to identify emergent behaviours in your product",
+  "how to create a product strategy",
+  "what Jack looks for when hiring today"
+ ],
+ "best_moment": {
+  "text": "Brody expected AI to mean fewer product managers and now thinks the opposite. A PM never managed the engineers, he says, only their output, and with AI the same engineers produce far more of it to be managed.",
+  "quote": "you need more a higher PM to engineering ratio than you did previously because the engineers can just do so much more",
+  "where": "32:11"
+ },
+ "takeaway": {
+  "text": "Try Brody's interview question for spotting people who adapt. He says the answer shows how many hats someone is willing to wear and whether they can identify problems.",
+  "quote": "tell me about a time you did something outside of your job scope"
+ },
+ "running_time": "1 hr 13 min",
+ "where_to_start": "29:09, why demand for product managers is growing, followed at 37:23 by what Brody looks for when hiring",
+ "link_opens": "video",
+ "market": null,
+ "cautions": [
+  "Captions carry no speaker names. There are two voices and which is host and which is guest is clear from context.",
+  "That designer hiring is flat and product management is the fastest growing role in product teams is the host's summary of his own job reports. He gives no figures, dates or market.",
+  "\"one PM to like eight to 10 engineers, something like that\" is a hedged recollection, and \"the work of 50 engineers\" is his illustration, not a measurement. He says \"I'm certainly not hiring five PMs for every one\" and never gives Suno's own ratio.",
+  "Claims about Suno (one of the fastest growing consumer businesses, models that outpace every other music model) are the host's and the company's own, with no figures.",
+  "The Warner Music chief executive's name appears only in captions: do not print it. The \"watershed moment\" remark is Brody's report of an earnings call.",
+  "Facebook's \"seven friends in the first seven days\" comes with \"I think\". Snapchat's \"over 500 million daily active users\" is Brody's passing figure.",
+  "Captions write Suno as Sono, Juno, Zuno and Suna. The company is Suno."
+ ],
+ "points": [
+  {
+   "point": "How it opens: the conventional advice to pick a narrow audience no longer holds for Brody. When candidates ask whether Suno builds for consumers or professionals, he answers yes.",
+   "quote": "the most common question I get from candidates is who are you building for?",
+   "where": "2:00"
+  },
+  {
+   "point": "The host says his job reports show demand for designers flat and for product managers rising, against the talk that AI ends the PM role.",
+   "quote": "it's the fastest growing role in in product teams right now",
+   "where": "29:09"
+  },
+  {
+   "point": "Brody's old benchmark for team shape, hedged.",
+   "quote": "one PM to like eight to 10 engineers, something like that",
+   "where": "32:11"
+  },
+  {
+   "point": "He is adding PMs, but not in proportion to the extra output.",
+   "quote": "I'm certainly not hiring five PMs for every one",
+   "where": "32:11"
+  },
+  {
+   "point": "On how to spot taste in a hire, he offers no test.",
+   "quote": "You know it when you see it.",
+   "where": "35:33"
+  },
+  {
+   "point": "Because nobody knows where AI is taking each role, he hires for adaptability over a fixed skill set.",
+   "quote": "people who are very agile, very adaptable, very comfortable with ambiguity",
+   "where": "39:15"
+  },
+  {
+   "point": "What he asks in interviews: how candidates use AI today, on which side projects, and what they can do now that they couldn't before. An entrepreneurial background counts in their favour.",
+   "quote": "what are they doing now that they couldn't do a couple years before",
+   "where": "40:48"
+  },
+  {
+   "point": "His designers must seek feedback early and often, and may sometimes overrule it.",
+   "quote": "you have permission to ignore that feedback at least occasionally",
+   "where": "27:16"
+  },
+  {
+   "point": "He would rather run retros on what worked than on what failed.",
+   "quote": "we learn so much more from our successes than our failures",
+   "where": "59:28"
+  }
+ ],
+ "draft_bullets": [
+  "Jack Brody, who runs product at the AI music company Suno, expected AI to mean fewer product managers and now thinks the opposite. One PM used to cover something like eight to 10 engineers, he says, and those engineers now turn out far more work that someone has to manage.",
+  "When he hires, Brody looks for people who are \"very agile, very adaptable, very comfortable with ambiguity\". He asks candidates how they use AI today and what they can do now that they couldn't a couple of years ago, and he counts an entrepreneurial background as a good sign.",
+  "One of Brody's interview questions is easy to borrow: \"tell me about a time you did something outside of your job scope\". He says the answer shows how many hats someone is willing to wear and whether they can spot problems."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "The 12 minutes from 29:09 give a tech recruiter a clear argument on product manager demand and usable interview questions from a hiring product leader, but the other hour is product strategy and Suno's own story.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

@@ -1,0 +1,89 @@
+{
+ "id": "https://resources.workable.com/backstage-at-workable/workable-360-agent/",
+ "kind": "launch",
+ "source": "Workable",
+ "title": "The Workable Agent goes beyond screening with 360 Agent",
+ "date": "2026-12-21",
+ "url": "https://resources.workable.com/backstage-at-workable/workable-360-agent/",
+ "private_url": null,
+ "source_file": "library/news/transcripts/Workable/2026-12-21-360-agent.md",
+ "in_window": true,
+ "what_it_is": "A Workable blog post, with a press release of the same day, announcing 360 Agent: an addition to the Workable Agent that re-scores a candidate after screening, each time the hiring team adds comments, scorecards or interview evaluations.",
+ "who": "Workable's own announcement. The press release quotes Maria Filippousi, Chief Product Officer at Workable",
+ "who_source": "byline",
+ "interest": "Workable sells the applicant tracking system and the Workable Agent that 360 Agent is part of. The press release was issued and paid for by Workable.",
+ "for_whom": "You use Workable's AI agent to screen applicants, and the score it gave at application is out of date by the time the interviews are done.",
+ "announces": [],
+ "best_moment": {
+  "text": "The agent flags where members of the hiring team disagree about a candidate, so the team knows what to talk through.",
+  "quote": "Surface discrepancies between hiring team members' assessments, helping teams recognize areas that require further discussion.",
+  "where": "Press release, list of what the capability does"
+ },
+ "takeaway": null,
+ "running_time": null,
+ "where_to_start": null,
+ "link_opens": "article",
+ "market": null,
+ "cautions": [
+  "Everything here is Workable's own claim, from its blog post and a press release it paid for: no independent test and no customer quoted on 360 Agent itself.",
+  "Released, not a beta: both versions say it is 'now available within the Workable Agent'. No plan, price or region is stated, so say none. Do not say every Workable customer has it: it sits inside the Workable Agent.",
+  "Workable's figures, to be attributed and not about 360 Agent: more than 2,300 customers, more than 19,600 jobs, nearly 2.9 million candidates matched, more than 1 million invited to chat, nearly 72% completing a chat, 0.3% asking for a human. They describe the Workable Agent since its launch in 2026, with no method given.",
+  "The customer results (H2 Health 'at least 10 hours per recruiter each week', Belong Villages 'seven days', CacheFly 'more than 930 applications' in 36 hours) are about the Workable Agent, not 360 Agent. The H2 Health figure is an estimate.",
+  "'A leading provider' and 'impressive results' are Workable's words. Do not repeat them.",
+  "The agent re-scores candidates; Workable says recruiters and hiring managers stay in control of hiring decisions. Do not say the agent decides.",
+  "The date 21 December 2026 is from the press release dateline and the blog page's metadata. The blog page itself shows only 'Dec-2026'.",
+  "'360 Agent' is not Workable's 360 performance reviews, a separate product.",
+  "Tier B vendor: docs/SELECT.md takes it only when it clearly outweighs what tier A shipped. No tier A vendor had a new material release this week."
+ ],
+ "points": [
+  {
+   "point": "Who can get it: stated as available now, inside the Workable Agent. No plan, price or region is given.",
+   "quote": "The new capability is now available within the Workable Agent.",
+   "where": "Blog post, last paragraph"
+  },
+  {
+   "point": "What it does: the agent re-scores a candidate against the role's ideal candidate profile as new information comes in during the process.",
+   "quote": "With 360 Agent, the Agent reassesses candidates against your ideal candidate profile (ICP) as relevant new information becomes available throughout the hiring process.",
+   "where": "Blog post, What's new?"
+  },
+  {
+   "point": "What triggers a new score: hiring team comments, scorecards, interview evaluations and one-way video interview evaluations, when added or updated.",
+   "quote": "Automatically reassess candidates as relevant hiring team comments, scorecards, interview evaluations and one-way video interview evaluations are added or updated.",
+   "where": "Press release, list of what the capability does"
+  },
+  {
+   "point": "It keeps a dated history of each score change, with the evidence used and the hiring criteria it affected.",
+   "quote": "Access a chronological history of candidate score updates, including the evidence considered and the specific hiring criteria affected.",
+   "where": "Press release, list of what the capability does"
+  },
+  {
+   "point": "It shows where hiring team members disagree about a candidate.",
+   "quote": "When hiring team members disagree on a candidate’s qualifications, the Agent surfaces those differences.",
+   "where": "Blog post, What's new?"
+  },
+  {
+   "point": "Workable says the hiring decision stays with the team and existing job-level permissions apply.",
+   "quote": "Your team remains in control of hiring decisions, with existing job-level permissions respected throughout the process.",
+   "where": "Blog post, What's new?"
+  },
+  {
+   "point": "The problem Workable says it answers: a screening score is a snapshot from one point in time.",
+   "quote": "Traditionally, candidate screening provides a snapshot of an applicant's qualifications at a single point in time.",
+   "where": "Press release, second paragraph"
+  },
+  {
+   "point": "Workable's own usage figure for the Workable Agent as a whole, not for 360 Agent.",
+   "quote": "Since then, more than 2,300 customers have used the Agent, more than 19,600 jobs have been created using it, and nearly 2.9 million candidates have been matched against job-specific criteria.",
+   "where": "Blog post, opening"
+  }
+ ],
+ "draft_bullets": [
+  "Workable's AI agent can now change its mind about a candidate after screening. 360 Agent re-scores each candidate as comments, scorecards and interview evaluations come in, keeps a history of what changed and why, and flags where interviewers disagree. Workable says it's available now inside the Workable Agent, and gives no plan or price."
+ ],
+ "send_to_a_friend": "maybe",
+ "why": "Worth a line for a recruiter already using the Workable Agent, because an AI score that moves after interviews changes what the score means, but it is a vendor announcement with no evidence about the new capability and no word on who gets it or what it costs.",
+ "could_not_read": null,
+ "collected": "2026-12-27",
+ "first_collected": "2026-12-27",
+ "carried": false
+}

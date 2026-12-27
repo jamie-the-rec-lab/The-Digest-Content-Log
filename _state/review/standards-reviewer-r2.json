@@ -2,19 +2,14 @@
  "reviewer": "standards-reviewer",
  "round": 2,
  "pass": true,
- "withdrawn": [
-  "ST1"
- ],
- "findings": [
-  {
-   "id": "ST101",
-   "where": "opening.points[0]",
-   "line": "If AI ranks your UK applicants, saying \"a human makes the final decision\" may not cover you. The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI, and candidates must be able to contest decisions like that.",
-   "code": "E8",
-   "severity": "should",
-   "problem": "The round 1 fix to this point took the top of the page to about 226 words by a plain word count, over the 220 the guide allows. Advisory only: it does not reopen the page.",
-   "evidence": "docs/STYLE.md, The top of the page: \"Write it last, in up to 220 words\" and \"Over 220 words: drop the weakest point. Never squeeze a line to fit.\"",
-   "fix": "The UK data regulator's final guidance gives the example of a system that scores applicants and so decides who recruiters see first. That ranking can count as a decision in itself, says Martyn Redstone of Warden AI."
-  }
+ "withdrawn": [],
+ "findings": [],
+ "notes": [
+  "Re-checked all 11 lines in changed-r1.json against E1 to E10, plus opening.points[0] as restored by the line judge (the round 1 wording, which passed).",
+  "ST1 (E10) is closed: sections[0].items[0].bullets[0] now says the results are from a run he made earlier, which honours the handover caution. ST2 and ST3 were cut and ST4 was taken; none of my findings was declined, so nothing is withdrawn.",
+  "After the two cuts, the PromptMates Newsletter and Employment Hero entries still say what the piece is, and Employment Hero's stake is still in its first bullet and in the top point.",
+  "Market still named on the changed figures: 'US postings' (SHRM), 'UK employers' (Indeed). The Illinois bullet keeps 'draft' and 'could still change'. The AI point now carries no figure and gives the verdict to Claire Vo.",
+  "Not a finding, since only a 'must' reopens the page from round 2: the ST1 fix takes the PromptMates entry to about 151 words, over the 140 in docs/STYLE.md.",
+  "E1: advert-only sponsors are not owed, as decided and logged by the coordinator."
  ]
 }
