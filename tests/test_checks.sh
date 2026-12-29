@@ -932,13 +932,28 @@ for name, change in (("opening: null", lambda e: e.__setitem__("opening", None))
     built = script("build_page.py", "_state/tmp/shape.json", "--out-dir", os.path.join(WORK, "shape-out"))[0] == 0
     blocked = has(new(change), "M2", "must")
     check(built != blocked, f"{name}: build_page.py {'builds' if built else 'refuses'} it and page_check.py {'blocks' if blocked else 'passes'} it")
-# --- no opening section from Version 15 on (Jamie, 29 December 2026)
+# --- topics at the top from Version 15 on (Jamie, 29 December 2026)
 def v15(change):
     def f(e):
-        e["version"] = 15; change(e)
-    return [x for x in new(f) if x["where"] == "opening" and x["severity"] == "must"]
-check(len(v15(lambda e: None)) == 1, "Version 15 with an opening is refused")
-check(not v15(lambda e: e.__setitem__("opening", None)), "Version 15 with opening null passes")
+        e["version"] = 15
+        ids = [i["id"] for s in e["sections"] for i in s["items"]]
+        e["opening"] = {"lead": None, "ai_point": None, "points": [
+            {"lead": "How much to let AI do.", "text": "Two pieces disagree about it.", "items": ids[0:2]},
+            {"lead": "Who is really applying.", "text": "One side doubts the CVs, the other the ads.", "items": ids[2:4]}]}
+        change(e)
+    return [x["problem"] for x in new(f) if x["where"].startswith("opening") and x["severity"] == "must"]
+top = lambda e: e["opening"]["points"]
+check(v15(lambda e: None) == [], f"two good topics pass: {v15(lambda e: None)}")
+check(v15(lambda e: e.__setitem__("opening", None)) == [], "no topics at all passes")
+for what, change in (("one topic", lambda e: top(e).pop()),
+                     ("a topic one entry is about", lambda e: top(e)[0].__setitem__("items", top(e)[0]["items"][:1])),
+                     ("the same entry twice", lambda e: top(e)[0].__setitem__("items", [top(e)[0]["items"][0]] * 2)),
+                     ("an entry not on the page", lambda e: top(e)[0]["items"].append("Nobody/x.md")),
+                     ("a figure", lambda e: top(e)[0].__setitem__("text", "It is 38% of them.")),
+                     ("a quote", lambda e: top(e)[0].__setitem__("text", 'One calls it "toxic".')),
+                     ("an AI point", lambda e: e["opening"].__setitem__("ai_point", {"text": "And in the world of AI, x.", "item": None})),
+                     ("an old point", lambda e: top(e).__setitem__(0, {"lead": "A claim that is old.", "text": "More.", "item": top(e)[0]["items"][0]}))):
+    check(v15(change), f"Version 15 with {what} is refused")
 shutil.rmtree(os.path.join(SB, "_state/tmp"))
 # --- M-a: wrong types are M2 findings in the findings file, never a crash
 for name, change in (("id is a list", lambda e: it(e, 0, 0).__setitem__("id", ["a"])),

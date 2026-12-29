@@ -108,10 +108,17 @@ def read_page(src):
     p["lead"]=_plain(le)
     points=[]
     for bp in soup.select(".summary .brief-pts .brief-pt"):
+        # A topic (Version 15 on) ends in a line of links to the entries it covers.
+        srcs=[]; se=bp.select_one(".brief-src")
+        if se:
+            for a in se.find_all("a"):
+                note=a.next_sibling if isinstance(a.next_sibling, str) else ""
+                srcs.append((_plain(a), a.get("href",""), note.strip().strip(",").strip()))
+            se.extract()
         st=bp.find("strong"); la=bp.find("a")
         first=_plain(st); whole=_plain(bp)
         rest=whole[len(first):].strip() if first and whole.startswith(first) else whole
-        if whole: points.append((first, la.get("href","") if la else "", rest))
+        if whole: points.append((first, la.get("href","") if la else "", rest, srcs))
     p["points"]=points
     je=soup.select_one(".summary .jamie")
     jl=je.select_one(".jamie-label") if je else None
@@ -270,9 +277,14 @@ def build(p, biz):
     jamie_html=""
     if new:
         # The whole point is one link in the text colour, bold first sentence included.
-        def point_row(first, href, rest):
+        def point_row(first, href, rest, srcs):
             inner=(f'<strong style="color:{DARK};">{esc(first)}</strong> ' if first else '')+esc(rest)
-            return f'<a href="{esc(href)}" style="color:{BODY};text-decoration:none;">{inner}</a>' if href else inner
+            if href: inner=f'<a href="{esc(href)}" style="color:{BODY};text-decoration:none;">{inner}</a>'
+            if srcs:
+                inner+=f'<br><span style="font-size:13px;color:{MUT};">'+", ".join(
+                    f'<a href="{esc(h)}" style="color:{COR};text-decoration:none;">{esc(n)}</a>'+(f' {esc(w)}' if w else '')
+                    for n,h,w in srcs)+'</span>'
+            return inner
         lead_html=(f'<p style="margin:0 0 {10 if points else 18}px;font-family:{FONT};font-size:15px;color:{DARK};line-height:1.5;">{esc(lead)}</p>' if lead else '')
         brief_html=lead_html+(point_table([point_row(*pt) for pt in points]) if points else '')
         if not (lead or points): label_html=""
@@ -319,7 +331,7 @@ def build(p, biz):
         if lead or points:
             lines.append(brief_label)
             if lead: lines+=[lead, ""]
-            lines+=[f"* {(f+' ') if f else ''}{r}{(' '+h) if h else ''}" for f,h,r in points]
+            lines+=[f"* {(f+' ') if f else ''}{r}{(' '+h) if h else ''}"+"".join(f"\n    {n}{(' '+w) if w else ''}: {u}" for n,u,w in srcs) for f,h,r,srcs in points]
             lines.append("")
         if p["jamie"]:
             lines+=[p["jamie_label"], JAMIE_SLOT, ""]

@@ -35,7 +35,7 @@ Read during the weekly run:
 | `docs/GATHER.md` | How each collection is gathered | the main thread, gather helpers |
 | `docs/READING.md` | The library summary and the handover: two outputs from one read | readers, gather helpers |
 | `docs/READER.md` | Who the digest is for, and the voice | readers, the editor, reviewers |
-| `docs/SELECT.md` | What gets in, how big, in what order | the editor |
+| `docs/SELECT.md` | What gets in, how big, in what order, the topics | the editor |
 | `docs/STYLE.md` | How a line, an entry and the top of the page are written | readers, the editor, reviewers |
 | `docs/calls.json` | The lines Jamie compared and what he said: the standard, and the test set | the editor, anyone changing the rules |
 | `docs/PREFERENCES.md` | What Jamie has said he wants, dated, in his words | the editor, the standards reviewer |
@@ -133,7 +133,8 @@ names, display names and credits from there.
   quotes to back it. It is carried over from week to week until the item is
   featured or leaves the window.
 - **Edition:** `_state/edition.json`, the page as data.
-- **Point:** one of up to five linked lines at the top of Version 14. Older editions had an opening and up to three picks (Listen, Read, Try). From Version 15 the page has neither.
+- **Point:** one of up to five linked lines at the top of Version 14. Older editions had an opening and up to three picks (Listen, Read, Try). From Version 15 the page has topics instead.
+- **Topic:** one of two or three lines at the top of the page: a discussion that two or more entries are having, with links to them.
 - **Finding:** one problem a reviewer or a check script reports, with a code.
 - **Build copy, public copy:** the same page twice. The build copy links
   newsletters by Gmail permalink, which opens only for the mailbox owner. The

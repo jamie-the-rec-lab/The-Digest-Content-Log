@@ -63,7 +63,7 @@ Each line gives the fault, a real case where one helps, and the standard fix. V4
 
 **Standalone** (`digest-standalone-reviewer`). Jamie's check: "does each individual point make sense to read alone with no other context". The opening's lead sentence is not in its shuffled lines: the cold reader and the fact-checker cover it.
 
-- **S1 the line does not say who or what it is about** (must). "Nobody goes near a candidate for the first two weeks." (call C01). Name who or what.
+- **S1 the line does not say who or what it is about** (must). "Nobody goes near a candidate for the first two weeks." (call C01). Name who or what. A topic at the top of the page is printed with the names of its sources after it, so "two shows" or "one company" there is not a finding.
 - **S2 a pointer with nothing in the line to point at** (must): "he", "she", "it", "they", "this". "This episode", "the show", "the issue", "the newsletter" and "the report" are not pointers: they mean the piece the line sits under (call C05).
 - **S3 a name the line depends on that a working recruiter would not know**, with nothing to show what it is: "Flowmingo's data". Two or three plain words from the source. Never for a name recruiters know (LinkedIn, Indeed, Greenhouse, Workday, Monster, ChatGPT, OpenAI), a person, or the show or newsletter itself.
 - **S4 a fragment.** A full sentence, or fold it in.

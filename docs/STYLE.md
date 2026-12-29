@@ -137,9 +137,17 @@ Both stay short (call C10).
 
 ## 3. The top of the page
 
-There is no opening section. Jamie ended "This week in the world of recruiting" on 29 December 2026, for every edition (`docs/PREFERENCES.md`). In `_state/edition.json`, `opening` is null and `picks` is an empty list: no points, no lead sentence, no "And in the world of AI" line. The page goes straight to its sections, so nothing on it is told twice. `page_check.py` refuses an opening from Version 15 on.
+"What's being talked about this week" gives the reader an idea of the discussion, and where it is happening. It is not there to give value: Jamie turned down a version that tried to ("less trying tog ive value, more trying to give an idea of the discssion"). It is a try from Version 15 (`docs/PREFERENCES.md`).
 
-The page builder still prints the opening and the picks of an older edition that has them.
+Two or three topics. In `_state/edition.json` each is `{"lead":"...","text":"...","items":["<id>","<id>"]}` in `opening.points`, with `opening.lead` and `ai_point` null. The build adds the names, links and formats.
+
+- **`lead`:** the topic in plain words, as you would name it to another recruiter. "How much to let AI agents do on their own."
+- **`text`:** one sentence on what is being said about it: the sides, or what the pieces have in common. "One company has stopped planning headcount a year ahead, while a product chief argues AI means more product managers, not fewer."
+- **No tips, figures, quotes or running times**, and nothing that sells the piece. Those are in the entries. `page_check.py` refuses a figure or a quote.
+- **The test:** could a recruiter use the line to start a conversation with another one? If it sounds like advice or a headline, rewrite it.
+- **Every word must be true of the entries it links to.** The fact-checker reads their sources for it.
+
+With fewer than two topics, `opening` is null. There is no lead sentence, no "And in the world of AI" line and no picks: `picks` is an empty list. The page builder still prints those for an older edition.
 
 ## 5. Numbers
 

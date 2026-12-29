@@ -12,7 +12,7 @@ You check one thing for Jamie, who owns this digest. His rule: "Every sentence n
 
 **Judge each line as a recruiter who sees only that line.** Can they tell who or what it is about?
 
-- **S1** (must): the line does not say who or what it is about.
+- **S1** (must): the line does not say who or what it is about. A topic at the top of the page is printed with the names of its sources after it, so "two shows" or "one company" there is not a finding.
 - **S2** (must): "he", "she", "it", "they" or "this" with nothing in the line to point at.
 - **S3**: a name the line depends on that a working recruiter would not know, with nothing in the line to show what it is.
 - **S4**: a fragment, not a sentence.

@@ -335,6 +335,26 @@ open(f"{copy}/digest/template.html", "w").write(template.replace("{{PICKS}}", ""
 r = subprocess.run(["python3", f"{copy}/scripts/build_page.py", f"{copy}/_state/edition.json"], capture_output=True, text=True)
 check("a template with a slot missing is refused", r.returncode != 0 and "slot missing or repeated: PICKS" in r.stderr, r.stderr)
 
+# Topics at the top, from Version 15: the page and the email name and link every source.
+ed = json.load(open(FIX)); ed["version"] = 15; ed["picks"] = []
+its = [i for sec in ed["sections"] for i in sec["items"]]
+ed["opening"] = {"lead": None, "ai_point": None, "points": [
+    {"lead": "Topic one.", "text": "Both sides of it.", "items": [its[0]["id"], its[-1]["id"]]},
+    {"lead": "Topic two.", "text": "What is said.", "items": [its[1]["id"], its[2]["id"]]}]}
+json.dump(ed, open(f"{TMP}/topics.json", "w"))
+r = subprocess.run([sys.executable, "scripts/build_page.py", f"{TMP}/topics.json", "--out-dir", f"{TMP}/topics"], capture_output=True, text=True, cwd=REPO)
+page = open(f"{TMP}/topics/public.html").read() if r.returncode == 0 else ""
+sp = BeautifulSoup(page, "html.parser")
+links = [a["href"] for a in sp.select(".summary .brief-pt .brief-src a")]
+want = [its[0]["url"], its[-1]["url"], its[1]["url"], its[2]["url"]]
+check("topics: the page has the new label, two topics and a link to each entry", links == want
+      and "What's being talked about this week" in page and "in the world of recruiting" not in page, r.stderr + str(links))
+r = subprocess.run([sys.executable, "scripts/build_email.py", f"{TMP}/topics/public.html", f"{TMP}/topics-email"], capture_output=True, text=True, cwd=REPO)
+mail = open(f"{TMP}/topics-email.html").read() if r.returncode == 0 else ""
+words = open(f"{TMP}/topics-email.txt").read() if r.returncode == 0 else ""
+check("topics: the email carries them with every link, in both forms",
+      all(html.escape(u) in mail and u in words for u in want) and "Topic one." in mail and "Topic two." in words, r.stderr)
+
 sys.path.insert(0, f"{REPO}/scripts")
 import datetime, digestlib as dl
 d = datetime.date

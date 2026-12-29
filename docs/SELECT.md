@@ -53,6 +53,11 @@ Record every in-window item you left out in `dropped`, with one sentence of why:
 - **Two vendors a week at most**, one or none in a strong reports week.
 - **Tier A first** (`config/sources.yaml`). Tier B only when its launch clearly outweighs anything tier A shipped.
 
-## 9. No opening section
+## 9. The topics at the top
 
-The page has no points at the top: `docs/STYLE.md`, section 3. The first entry of each section does that job, so put the best one there.
+`docs/STYLE.md`, section 3, says how they are written. Two or three, each a discussion that two or more entries on the page are really having.
+
+- **Look for it after the entries are written.** Which entries would two recruiters end up talking about together? They may agree, disagree or come at it from different sides.
+- **A subject one entry is about is not a topic**, however good the entry.
+- **Specific to this week.** If the line could have run last week, or any week ("AI in hiring"), it is a category. Find the actual question, or leave it out.
+- **Never stretch an entry to make a topic.** With fewer than two honest topics, `opening` is null and the section does not print.

@@ -54,6 +54,10 @@ PICK_LABELS = list(dl.PICK_LABELS)
 AI_OPENER = dl.AI_OPENER
 # The wording printed on the page that is not in the template.
 OPENING_LABEL = "This week in the world of recruiting"
+TOPICS_LABEL = "What's being talked about this week"
+# The word printed after a source's name in a topic, unless the name already says it.
+FORMATS = {"podcast": "podcast", "tech": "podcast", "newsletter": "newsletter", "report": "report",
+           "launch": "launch", "news": "news", "event": "event", "essay": "essay"}
 PICKS_HEADING = "Standout content from this week"
 JAMIE_LABEL = "Jamie says"
 
@@ -292,7 +296,14 @@ def check(ed, sources=None):
                 continue
             _text(p.get("lead"), f"{w}.lead", errors)
             _text(p.get("text"), f"{w}.text", errors)
-            on_page(p.get("item"), f"{w}.item")
+            if "items" in p:                         # a topic, from dl.TOPICS_FROM on
+                if not isinstance(p["items"], list) or not p["items"]:
+                    errors.append(f"{w}.items: must be a list of item ids")
+                else:
+                    for x in p["items"]:
+                        on_page(x, f"{w}.items")
+            else:
+                on_page(p.get("item"), f"{w}.item")
         ai = op.get("ai_point")
         if ai is not None:
             if not isinstance(ai, dict):
@@ -387,7 +398,9 @@ def build_view(ed, sources=None):
 
     op = ed.get("opening") or {}
     # "kind" is carried for the record (scripts/record_edition.py) and never printed.
-    points = [{"lead": clean(p["lead"]), "text": clean(p["text"]), "item": items[p["item"]],
+    points = [{"lead": clean(p["lead"]), "text": clean(p["text"]),
+               "item": None if "items" in p else items[p["item"]],
+               "items": [items[x] for x in p.get("items") or []],
                "kind": p.get("kind") if p.get("kind") in dl.POINT_KINDS else None}
               for p in (op.get("points") or [])]
     ai = op.get("ai_point")
@@ -430,10 +443,20 @@ def _a(view, private, inner, cls=""):
     return f'<a{c} href="{_link(view, private)}" target="_blank" rel="noopener">{inner}</a>'
 
 
+def opening_label(v):
+    return TOPICS_LABEL if any(p.get("items") for p in v["points"]) else OPENING_LABEL
+
+
+def source_note(item):
+    """" (podcast)" after a source's name in a topic, or nothing when the name says it."""
+    word = FORMATS.get(item["kind"], "")
+    return f" ({word})" if word and word not in item["display"].lower() else ""
+
+
 def html_opening(v, private):
     if not v["lead"] and not v["points"]:
         return ""
-    L = [f'    <p class="brief-label">{esc(OPENING_LABEL)}</p>']
+    L = [f'    <p class="brief-label">{esc(opening_label(v))}</p>']
     if v["lead"]:
         solo = "" if v["points"] else " solo"
         L.append(f'    <p class="brief-lead{solo}">{esc(v["lead"])}</p>')
@@ -444,6 +467,9 @@ def html_opening(v, private):
             inner = f'<strong>{esc(p["lead"])}</strong> {esc(p["text"])}'
             if p["item"]:
                 inner = _a(p["item"], private, inner)
+            if p.get("items"):
+                inner += ' <span class="brief-src">' + ", ".join(
+                    _a(i, private, esc(i["display"])) + esc(source_note(i)) for i in p["items"]) + '</span>'
             L.append(f'      <p class="{cls}" role="listitem">{inner}</p>')
         L.append('    </div>')
     return "\n".join(L) + "\n"
@@ -541,10 +567,11 @@ def render_html(v, template, private):
 def render_text(v):
     L = ["TheRecLab Weekly Digest", v["edition_line"], ""]
     if v["lead"] or v["points"]:
-        L += [OPENING_LABEL.upper(), ""]
+        L += [opening_label(v).upper(), ""]
         if v["lead"]:
             L += [v["lead"], ""]
-        L += [f'* {p["lead"]} {p["text"]}' for p in v["points"]]
+        L += [f'* {p["lead"]} {p["text"]}' + (" [" + ", ".join(i["display"] + source_note(i) for i in p["items"]) + "]"
+                                              if p.get("items") else "") for p in v["points"]]
         L.append("")
     if v["jamie_says"]:
         L += [JAMIE_LABEL.upper(), ""] + v["jamie_says"] + [""]

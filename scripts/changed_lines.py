@@ -118,10 +118,12 @@ def changed(old, new):
             point_text(opts[i]) if i is not None else None,
             point_text(npts[j]) if j is not None else None, "point", src.get("item"))
     # A point whose words stayed but which now links to another entry.
-    was = {point_text(p): p.get("item") for p in opts}
+    def links(p):                                 # a topic links to several entries
+        return ", ".join(map(str, p["items"])) if isinstance(p.get("items"), list) else p.get("item")
+    was = {point_text(p): links(p) for p in opts}
     for j, p in enumerate(npts):
-        if point_text(p) in was and was[point_text(p)] != p.get("item"):
-            add(f"opening.points[{j}].item", was[point_text(p)], p.get("item"), "link", p.get("item"))
+        if point_text(p) in was and was[point_text(p)] != links(p):
+            add(f"opening.points[{j}].item", was[point_text(p)], links(p), "link", links(p))
     oai = oop.get("ai_point") if isinstance(oop.get("ai_point"), dict) else {}
     nai = nop.get("ai_point") if isinstance(nop.get("ai_point"), dict) else {}
     add("opening.ai_point.text", text(oai.get("text")), text(nai.get("text")), "ai_point",

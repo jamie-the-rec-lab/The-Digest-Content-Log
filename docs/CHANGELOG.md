@@ -11,7 +11,7 @@ Format: date, what changed, why.
 
 ## 2026-12-29
 
-- the top of the page: "This week in the world of recruiting" is gone from every edition, from Version 15. `docs/STYLE.md` section 3, `docs/SELECT.md` section 9 and the editor's brief say so, and `scripts/page_check.py` refuses an opening. The template is unchanged: its slot prints nothing. The news scan no longer looks for a general AI story, which only that section used. The email's preview text is now the title of the first entry. Why: Jamie, "yes remove it going forweard and everyweek".
+- the top of the page: "This week in the world of recruiting", its points and its "And in the world of AI" line are gone from Version 15. In their place, as a try, "What's being talked about this week": two or three topics, each a discussion that two or more entries are having, with links to them and no tips, figures or quotes. `docs/STYLE.md` section 3, `docs/SELECT.md` section 9, the editor's brief, `scripts/build_page.py`, `scripts/build_email.py`, `scripts/page_check.py` and two style lines in the template. The news scan no longer looks for a general AI story, which only the old section used. The email's preview text is now the topics. Why: Jamie dropped the old section ("yes remove it going forweard and everyweek"), then asked for topics that give "an idea of the discssion".
 - `scripts/health_report.py`: on a page with no picks it said NOT SAVED when the run was saved, because one variable held both the save problems and the count of points. Why: it happened on 27 December, and would have every week.
 
 ## 2026-12-23

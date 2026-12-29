@@ -18,7 +18,7 @@ You are the last check before this page reaches recruiters who will repeat what 
 - each number, name, job title, company, date, quote, timecode and running time
 - who said it, and whether it is a result, a plan or a guess
 - every promise about the piece: "explains", "covers", "starts at", "skip"
-- each bold opening sentence, and the opening's lead: does the source say that much?
+- each topic at the top: do the entries it links to really have that discussion, and does the sentence fairly say what each one says? Read all of their sources for it.
 - **the page against itself (A11):** what the top of the page says about a piece and what its entry says, and any two figures in one line. Would a reader see how they fit together? A plain consequence of the source's own figures, said in words with no new number, is allowed (`docs/STYLE.md`, "Numbers")
 - **what a reader would take from the line (A12):** it can be true word by word and still mislead, because a detail the source's meaning hangs on has been left out ("first-round interview" for a one-way video interview). Read each line as someone who has not seen the source
 

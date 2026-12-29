@@ -407,9 +407,12 @@ def iter_texts(edition):
                 yield f"{where}.bullets[{bi}]", b, item.get("id"), "bullet"
 
 
-# Jamie ended the opening section on 29 December 2026: from this version on,
-# an edition has none. Older editions keep theirs.
-NO_OPENING_FROM = 15
+# On 29 December 2026 Jamie ended the old opening and asked for topics instead:
+# what is being talked about, and where. From this version on, opening.points
+# holds topics: {"lead", "text", "items": [two or more entry ids]}. Older
+# editions keep their points, which have one "item" each.
+TOPICS_FROM = 15
+MIN_TOPICS, MAX_TOPICS = 2, 3
 
 
 def count_points(points):

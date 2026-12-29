@@ -243,11 +243,8 @@ class Checker:
         points = op.get("points")
         if points is None:
             points = []
-        if (isinstance(ed.get("version"), int) and ed["version"] >= dl.NO_OPENING_FROM
-                and (op.get("lead") or points or op.get("ai_point"))):
-            add("M2", "must", "opening", "",
-                f"the page has no opening section from Version {dl.NO_OPENING_FROM} on (docs/STYLE.md, section 3)",
-                fix="set opening to null")
+        if isinstance(ed.get("version"), int) and ed["version"] >= dl.TOPICS_FROM:
+            self.topics(op, points)
         if not isinstance(points, list):
             add("M2", "must", "opening.points", str(points)[:80], "points must be a list (it may be empty)")
             points = []
@@ -262,7 +259,7 @@ class Checker:
             for key in ("lead", "text"):
                 if not (isinstance(p.get(key), str) and p[key].strip()):
                     add("M2", "must", f"{w}.{key}", str(p.get(key)), f"a point needs its {key}")
-            if not (isinstance(p.get("item"), str) and p["item"].strip()):
+            if "items" not in p and not (isinstance(p.get("item"), str) and p["item"].strip()):
                 add("M2", "must", f"{w}.item", str(p.get("item")), "a point must name the entry it links to")
             if p.get("kind") is not None and p.get("kind") not in dl.POINT_KINDS:
                 add("M2", "must", f"{w}.kind", str(p.get("kind"))[:80],
@@ -329,6 +326,37 @@ class Checker:
         self.sections()
         if not isinstance(ed.get("dropped", []), list):
             add("M2", "should", "dropped", str(ed.get("dropped"))[:80], "dropped should be a list of {id, title, why}")
+
+    def topics(self, op, points):
+        """The top of the page from dl.TOPICS_FROM on: topics only, each linking
+        to two or more entries, with no figure or quote to get wrong."""
+        add = self.add
+        if op.get("lead") or op.get("ai_point"):
+            add("M2", "must", "opening", "", "the top of the page holds topics only: no lead sentence, no AI point",
+                fix="set lead and ai_point to null")
+        if not isinstance(points, list) or not points:
+            return
+        if not dl.MIN_TOPICS <= len(points) <= dl.MAX_TOPICS:
+            add("M2", "must", "opening.points", "%d topics" % len(points),
+                f"the page takes {dl.MIN_TOPICS} or {dl.MAX_TOPICS} topics, or none",
+                fix="keep the best three; with fewer than two, set opening to null")
+        on_page = {i.get("id") for _, _, _, i in dl.iter_items(self.ed)}
+        for i, p in enumerate(points):
+            if not isinstance(p, dict):
+                continue
+            w, ids = f"opening.points[{i}]", p.get("items")
+            if not isinstance(ids, list) or not all(isinstance(x, str) for x in ids) or len(set(ids)) < 2:
+                add("M2", "must", f"{w}.items", str(ids)[:80], "a topic links to two or more different entries",
+                    fix="a subject only one entry is about is not a topic: cut it")
+            else:
+                for x in ids:
+                    if x not in on_page:
+                        add("M2", "must", f"{w}.items", x, "this is not an entry on the page",
+                            fix="name an entry that is on the page")
+            line = " ".join(x for x in (p.get("lead"), p.get("text")) if isinstance(x, str))
+            if re.search(r'[0-9"\u201c\u201d%]', line):
+                add("M2", "must", w, line, "a topic has a figure or a quote in it",
+                    fix="say what is being discussed, and leave figures and quotes to the entry")
 
     def sections(self):
         ed, add = self.ed, self.add
