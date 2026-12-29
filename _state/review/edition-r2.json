@@ -1,0 +1,363 @@
+{
+ "version": 15,
+ "run_date": "2026-12-27",
+ "opening": {
+  "lead": null,
+  "points": [
+   {
+    "kind": "news",
+    "lead": "Most UK employees have thought about leaving a job and stayed because moving felt too risky.",
+    "text": "That's from a YouGov survey for the payroll platform Employment Hero. Only 26% said loyalty is what keeps them where they are.",
+    "item": "Employment Hero/2026-11-23-annual-jobs-report-2026.md"
+   },
+   {
+    "kind": "news",
+    "lead": "Be careful with the free Claude skills people send you for commenting on their LinkedIn post.",
+    "text": "A skill you install into an AI agent gets that agent's full permissions by default, Jan Tegze writes, so a bad one can get at anything the agent can. He expects at least one recruiting team to leak candidate data that way in 2027.",
+    "item": "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md"
+   },
+   {
+    "kind": "listen",
+    "lead": "In a 15 minute video, Joe Atkinson asks an AI agent for events where his recruiters could meet candidates.",
+    "text": "It finds the events and drafts a Slack message to each recruiter, but won't send any until he says so.",
+    "item": "PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md"
+   },
+   {
+    "kind": "read",
+    "lead": "If you've been asked for next year's headcount plan, here's a company that gave them up.",
+    "text": "Ro, a telehealth company, now decides on each hire when it's needed. Its CFO says people complain less about being understaffed, even with a smaller team.",
+    "item": "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md"
+   }
+  ],
+  "ai_point": {
+   "text": "And in the world of AI, Anthropic has two new Claude models. Claire Vo of How I AI tried both and calls them upgrades, but says you still have to show them what good looks like.",
+   "item": "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md"
+  }
+ },
+ "jamie_says": null,
+ "picks": [],
+ "sections": [
+  {
+   "label": "Recruiting Podcasts",
+   "items": [
+    {
+     "id": "PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+     "kind": "podcast",
+     "source": "PromptMates",
+     "title": "What Is Grok Bot & How Recruiters Use It",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=aSlBi0Grq-o",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+     "who": "Joe Atkinson and Jason Miller",
+     "meta": "15 min",
+     "bullets": [
+      "Playing a head of talent, Joe Atkinson asks an AI agent called Grok Bot to find London events in the next month where his recruiters could meet people for their open roles. It reads the careers page and searches the web. That takes a while, so he shows the results of a run he made earlier, grouped by job.",
+      "With two more prompts, Atkinson's agent puts the events into a shared calendar in Notion and writes a Slack message to each recruiter about the ones for their roles. When he's happy with the result, he tells it to do the same every week.",
+      "If you try out an AI agent, make \"check with me first\" one of its first instructions. Atkinson's simply went ahead and did things until he told it that. The hosts also say not to use one at work without permission from whoever looks after your AI policy."
+     ]
+    },
+    {
+     "id": "Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md",
+     "kind": "podcast",
+     "source": "Recruiting Future",
+     "title": "Recruiting Through Talent Communities",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=5ffPMdgo-bY",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/Recruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md",
+     "who": "Andreea Lungulescu · Founder @ The Principal Recruiter",
+     "meta": "33 min",
+     "bullets": [
+      "What companies call a talent community is really a database, says Andreea Lungulescu, who runs a community of her own in Berlin. A database, she says, is a place you search. In a community, the members get something from each other too.",
+      "At Zalando, Lungulescu tried building a community of engineers who'd nearly got the job or turned down an offer. Engineering roles were always open, and she didn't want to start from scratch each time, so the idea was to invite them to the team's own meetups. She doesn't say how many were later hired.",
+      "Lungulescu has a test for any talent community: if you stopped advertising your jobs, would people still have a reason to take part? An engineer may have no reason to join one that's about your employer brand, she says, so she'd build it around what engineers want to learn."
+     ]
+    },
+    {
+     "id": "House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+     "kind": "podcast",
+     "source": "House of Visionaries",
+     "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=BcAHLDVFRjQ",
+     "private_url": null,
+     "source_file": "library/podcasts/transcripts/House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md",
+     "who": "Ryan O'Hara, with Lucy Szypula and Matt Doucette",
+     "meta": "47 min, the part on AI-written CVs starts at 12:52",
+     "bullets": [
+      "Two talent leaders, Lucy Szypula and Matt Doucette, vote on six predictions about recruiting in 2030 and then argue them out. Both think LinkedIn will have lost its place as recruiters' number one tool, and neither thinks AI will make better hiring decisions than the average recruiter.",
+      "Recruiters are turning down CVs for matching the job too perfectly, Doucette says. Candidates' AI writes them against JDs that AI also wrote, so recruiters are going back to hiring through people they know. He calls that \"toxic because that's nepotism\".",
+      "Next time you're shown a recruiting tool, it's worth asking how many of the people who built it have been recruiters. When Doucette worked at Monster, he says, \"not a single product manager used to be a recruiter\". He worries tools built that way make you faster without helping you hire better people."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Recruiting Newsletters",
+   "items": [
+    {
+     "id": "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+     "kind": "newsletter",
+     "source": "PromptMates Newsletter",
+     "title": "No annual hiring plan, no local pay",
+     "date": "2026-12-21",
+     "url": "https://promptmates.beehiiv.com/p/why-ro-ditched-annual-headcount-plans",
+     "private_url": "https://mail.google.com/mail/u/0/#all/1a2992265bd4774e",
+     "source_file": "library/newsletters/transcripts/PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+     "who": null,
+     "meta": null,
+     "bullets": [
+      "Ro, a telehealth company, has stopped doing an annual headcount plan, because its CFO Aron Susman thinks they cause the overhiring they're meant to prevent. Ask a team lead in October what they'll need next August, he argues, and they'll pad the ask.",
+      "Every new hire at Ro now needs a short written case at the point the role comes up. It covers what the work is, why a hire is the answer and what happens if the role stays empty."
+     ]
+    },
+    {
+     "id": "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+     "kind": "newsletter",
+     "source": "Full Stack Recruiter",
+     "title": "Recruiting in 2027: Finding Is Easy, Proving Real Is Hard",
+     "date": "2026-12-21",
+     "url": "https://newsletter.fullstackrecruiter.net/p/recruiting-2027-predictions",
+     "private_url": "https://mail.google.com/mail/u/0/#all/1a298fdc01758ec6",
+     "source_file": "library/newsletters/transcripts/Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+     "who": null,
+     "meta": "The EU AI Act part needs a free sign-up",
+     "bullets": [
+      "Finding candidates will be the easy part of 2027, Jan Tegze predicts. The hard part will be getting a reply, and then proving that the person who replied is real. He checked his predictions against published data, and he says which ones didn't hold up.",
+      "Check any Claude skill someone shares with you before you install it, Tegze says, even if it's from a friend. When Snyk audited 3,984 skills in February, it confirmed 76 \"malicious payloads\", including some built to steal logins.",
+      "If someone on your EU team has built their own tool for scoring candidates, your company could take on a vendor's legal duties from 2 December 2027. That's how Tegze reads the EU AI Act, though he says he's not a lawyer. He'd start by listing every tool that touches candidates and noting which ones evaluate a person."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Recruiting reports, product updates, and more",
+   "items": [
+    {
+     "id": "Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+     "kind": "report",
+     "source": "Employment Hero",
+     "title": "The Annual Jobs Report 2026",
+     "date": "2026-11-23",
+     "url": "https://employmenthero.com/uk/news/annual-jobs-report-2026/",
+     "private_url": null,
+     "source_file": "library/reports/transcripts/Employment Hero/2026-11-23-annual-jobs-report-2026.md",
+     "who": "YouGov survey of 1,550 UK employees",
+     "meta": null,
+     "bullets": [
+      "If good people in the UK seem reluctant to move, the risk may be what's stopping them. In a YouGov survey paid for by the payroll platform Employment Hero, 58% of employees had considered leaving a job but stayed because changing felt too risky.",
+      "Only 38% of UK employees completely or mostly trust job boards to show real, live vacancies. Of those who started a new job in the past year, 64% suspect they came across a ghost job, which is an ad for a role that doesn't exist or isn't being filled."
+     ]
+    },
+    {
+     "id": "SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md",
+     "kind": "report",
+     "source": "SHRM",
+     "title": "Q4 2026 Labor Demand and Shortage Review: Mixed Signals in a Shifting Market",
+     "date": "2026-12-11",
+     "url": "https://www.shrm.org/topics-tools/news/q4-2026-labor-demand-shortage-review-mixed-signals-shifting",
+     "private_url": null,
+     "source_file": "library/reports/transcripts/SHRM/2026-12-11-q4-2026-labor-demand-and-shortage-review.md",
+     "who": null,
+     "meta": null,
+     "bullets": [
+      "Filling US jobs from the people who are out of work has got harder this year. By SHRM's own measure, 38% of openings in October couldn't be filled because too few unemployed people had experience in that kind of work, up from 31.8% in January.",
+      "Four kinds of work make up roughly 70% of the US postings SHRM counts as unfillable: clinical healthcare, management, computing and maths, and business and finance."
+     ]
+    },
+    {
+     "id": "Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+     "kind": "report",
+     "source": "Indeed",
+     "title": "UK Labour Market Snapshot, December 2026",
+     "date": "2026-12-21",
+     "url": "https://hiringlab.indeed.com/uk/blog/2026/12/21/uk-labour-market-snapshot-december-2026/",
+     "private_url": null,
+     "source_file": "library/reports/transcripts/Indeed/2026-12-21-uk-labour-market-snapshot-december-2026.md",
+     "who": null,
+     "meta": null,
+     "bullets": [
+      "UK employers gave notice of 50,904 possible redundancies in September, the most in any month since October 2020. The number fell to 26,945 in October, then rose to 32,880 in November. Indeed suggests some cuts planned for 2027 may have been brought forward, because new employment laws in the new year will make it easier for workers to challenge a dismissal."
+     ]
+    },
+    {
+     "id": "https://resources.workable.com/backstage-at-workable/workable-360-agent/",
+     "kind": "launch",
+     "source": "Workable",
+     "title": "The Workable Agent goes beyond screening with 360 Agent",
+     "date": "2026-12-21",
+     "url": "https://resources.workable.com/backstage-at-workable/workable-360-agent/",
+     "private_url": null,
+     "source_file": "library/news/transcripts/Workable/2026-12-21-360-agent.md",
+     "who": null,
+     "meta": null,
+     "bullets": [
+      "The score Workable's AI agent gives a candidate can now change after screening. Its new 360 Agent re-scores people as your team adds comments, scorecards and interview evaluations, shows what changed and why, and points out where the team disagrees. Workable says it's available now inside its Workable Agent, but gives no price."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "AI & Tech Picks",
+   "items": [
+    {
+     "id": "Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md",
+     "kind": "tech",
+     "source": "Lenny's Podcast",
+     "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
+     "private_url": null,
+     "source_file": "library/tech/transcripts/Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md",
+     "who": "Jack Brody · Chief Product Officer @ Suno",
+     "meta": "1 hr 13 min, the part on hiring starts at 29:09",
+     "bullets": [
+      "Tech companies may need more product managers because of AI, says Jack Brody, who used to expect they'd need fewer. He runs product at Suno, an AI music company, and finds that engineers now get so much done with AI that it takes more product managers to look after the work.",
+      "Nobody knows where tech jobs are heading, Brody says, so he hires people who are \"very agile, very adaptable, very comfortable with ambiguity\". To find them, he asks how they use AI today and what they're doing now that they couldn't do a couple of years ago.",
+      "Brody has an interview question you could borrow: \"tell me about a time you did something outside of your job scope\". The answer shows how many hats someone is willing to wear, he says, and whether they can spot problems."
+     ]
+    },
+    {
+     "id": "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+     "kind": "tech",
+     "source": "How I AI",
+     "title": "Opus 5.6 one shot a Devin clone",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=7ID1BI4H1wM",
+     "private_url": null,
+     "source_file": "library/tech/transcripts/How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md",
+     "who": "Claire Vo",
+     "meta": "42 min, the briefing advice starts at 35:00",
+     "bullets": [
+      "Claire Vo tried the two new Claude models on her own work. She'd give big projects to Opus 5.6 and small, clear jobs like email to Sonnet 5.6, but she doesn't think either has good ideas of its own. Most of her demos are software.",
+      "When you give an AI model a big job, ask for one version and make it check in with you. Otherwise, Vo says, Opus will go off and build something without asking. For a job that runs overnight she sets limits, such as 12 hours and $15, and says what evidence she wants at the end."
+     ]
+    },
+    {
+     "id": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+     "kind": "news",
+     "source": "Duane Morris",
+     "title": "Illinois Proposes Rules Implementing AI Notice Requirements for Employers",
+     "date": "2026-12-21",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+     "private_url": null,
+     "source_file": "library/news/transcripts/Duane Morris/2026-12-21-illinois-proposes-rules-implementing-ai-notice-requirements-for-employers.md",
+     "who": "US law firm",
+     "meta": null,
+     "bullets": [
+      "Employers in Illinois could have to say in their job ads when AI has a part in who gets hired. Rules the state has proposed would cover screening CVs and targeting job ads with AI, but not scheduling interviews, says the law firm Duane Morris. Everyone else can skip this one.",
+      "Illinois employers already have to tell applicants when AI is used to make hiring decisions, Duane Morris says, and new draft state rules spell out how. The draft could still change, but the firm suggests checking your AI tools now and getting from each vendor the details a notice would need."
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "10x Recruiting/2026-12-15-grading-our-2026-hiring-recruiting-predictions.md",
+   "title": "Grading Our 2026 Hiring & Recruiting Predictions",
+   "why": "Older than the 10x Recruiting episode featured last week, so it cannot run."
+  },
+  {
+   "id": "House of Visionaries/2026-11-24-house-of-visionaries-uk-board-of-visionaries-podcast-2030-talent-acquisition-pre.md",
+   "title": "House of Visionaries UK | Board of Visionaries Podcast | 2030 Talent Acquisition Predictions",
+   "why": "The same six predictions with a different panel. The 25 November one says more about recruiting. This is older, so it cannot run later."
+  },
+  {
+   "id": "Recruiting Future/2026-12-10-round-up-november-2026.md",
+   "title": "Round Up November 2026",
+   "why": "Older than the Recruiting Future episode featured last week, so it cannot run."
+  },
+  {
+   "id": "Recruiting Future/2026-12-11-ep-846-are-you-getting-real-value-from-ai.md",
+   "title": "Are You Getting Real Value From AI?",
+   "why": "Older than the Recruiting Future episode featured last week, so it cannot run."
+  },
+  {
+   "id": "Recruiting Future/2026-12-17-ep-848-what-can-ta-learn-from-ais-trailblazers.md",
+   "title": "What Can TA Learn From AI's Trailblazers?",
+   "why": "One item a source: a vendor promoting his own book on an episode he sponsors, with no figure tied to a named client. It is older than the episode on the page, so it cannot run later."
+  },
+  {
+   "id": "Full Stack Recruiter/2026-12-01-your-coworkers-already-know-your-next-hire.md",
+   "title": "Your Coworkers Already Know Your Next Hire",
+   "why": "One item a source: a paid piece about Metaview's Referrals feature, which was itself featured on 7 December. It is older than the issue on the page, so it cannot run later."
+  },
+  {
+   "id": "TA Unboxed/2026-12-18-the-top-5-biggest-ta-ideas-in-2026.md",
+   "title": "The top 5 biggest TA ideas in 2026",
+   "why": "A year-end list of the newsletter's own earlier editions, with nothing new in it. Still eligible."
+  },
+  {
+   "id": "RecOps Collective/2026-12-24-week-of-december-21st-2026.md",
+   "title": "Week of December 21st, 2026",
+   "why": "A holiday issue with no main article, only a list of links that nobody opened, so there is nothing to say about what is in them."
+  },
+  {
+   "id": "Bullhorn/2026-12-08-staffing-industry-indicator-week-ending-november-28.md",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending November 28, 2026",
+   "why": "Replaced by the 15 December edition, and its big moves are Thanksgiving closures."
+  },
+  {
+   "id": "Bullhorn/2026-12-15-staffing-industry-indicator-week-ending-december-5.md",
+   "title": "SIA | Bullhorn Staffing Indicator, week ending December 5, 2026",
+   "why": "A regular figure that has not turned since the one featured on 7 December: US temp hours are still well up on last year, led by industrial. Still eligible, but a newer one is due."
+  },
+  {
+   "id": "REC/2026-12-18-labour-market-tracker-november-2026.md",
+   "title": "Labour Market Tracker: Slowdown in overall hiring as job postings fall 10%",
+   "why": "Indeed's snapshot covers UK job ads with a comparison to last year. This gives none for the total, so it cannot say whether November was worse than usual. Still eligible."
+  },
+  {
+   "id": "https://www.greenhouse.com/newsroom/greenhouse-brings-live-hiring-data-and-actions-into-chatgpt",
+   "title": "Greenhouse Brings Live Hiring Data and Actions into ChatGPT",
+   "why": "An integration, and close to a repeat of Greenhouse in Claude, featured on 16 November."
+  },
+  {
+   "id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "why": "The AI point uses the How I AI episode instead, where someone outside Anthropic tries the same models and says what went wrong. Every result in the announcement is Anthropic's own."
+  },
+  {
+   "id": "AI For Humans/2026-12-04-ai-just-cracked-encryption-dont-panic-were-panicking.md",
+   "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+   "why": "Older than the AI For Humans episode featured last week, so it cannot run."
+  },
+  {
+   "id": "AI For Humans/2026-12-11-we-tested-nano-banana-3-it-fixed-the-worst-thing-about-ai-images.md",
+   "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+   "why": "Older than the AI For Humans episode featured last week, so it cannot run."
+  },
+  {
+   "id": "AI & I/2026-12-16-jevs-cofounder-doesnt-hold-back-on-modern-ai.md",
+   "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+   "why": "Fails the subject gate: mostly how AI models are trained, and the founder's case for his own product."
+  },
+  {
+   "id": "AI & I/2026-12-23-how-sahil-lavingia-built-an-irs-app-with-claude.md",
+   "title": "How Sahil Lavingia Built an IRS App With Claude",
+   "why": "Borderline on the subject gate: a good story about getting a finished app approved at the IRS, but hiring comes up only in passing. Still eligible."
+  },
+  {
+   "id": "How I AI/2026-12-11-i-hated-gpt-62-gpt-63-astra-changed-my-mind.md",
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "why": "Fails the subject gate: about two thirds of it is code clean-up and animation. It is older than the episode on the page, so it cannot run later."
+  },
+  {
+   "id": "How I AI/2026-12-23-he-runs-copilot-at-microsoft-heres-how-he-actually-uses-it-jacob-andreou-microso.md",
+   "title": "He runs Copilot at Microsoft. Here's how he actually uses it",
+   "why": "Fails the subject gate: Microsoft product strategy with no demonstration, and he never shows how he uses Copilot, whatever the title says."
+  },
+  {
+   "id": "Lenny's Podcast/2026-12-13-88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-pat.md",
+   "title": "88 minutes on the basics of building anything | A necessary reminder",
+   "why": "One item a source: 77 minutes about product teams, with a few minutes on hiring that he hedges himself. It is older than the episode on the page, so it cannot run later."
+  },
+  {
+   "id": "Lenny's Podcast/2026-12-15-how-google-overcame-innovators-dilemma-inside-googles-successful-new-ai-strategy.md",
+   "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+   "why": "Fails the subject gate: how Google tunes an AI model, with about five minutes on career ladders."
+  }
+ ]
+}

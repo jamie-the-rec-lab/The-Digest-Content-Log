@@ -1,39 +1,7 @@
 {
  "version": 15,
  "run_date": "2026-12-27",
- "opening": {
-  "lead": null,
-  "points": [
-   {
-    "kind": "news",
-    "lead": "Most UK employees have thought about leaving a job and stayed because moving felt too risky.",
-    "text": "That's from a YouGov survey for the payroll platform Employment Hero. Only 26% said loyalty is what keeps them where they are.",
-    "item": "Employment Hero/2026-11-23-annual-jobs-report-2026.md"
-   },
-   {
-    "kind": "news",
-    "lead": "Be careful with the free Claude skills people send you for commenting on their LinkedIn post.",
-    "text": "A skill you install into an AI agent gets that agent's full permissions by default, Jan Tegze writes, so a bad one can get at anything the agent can. He expects at least one recruiting team to leak candidate data that way in 2027.",
-    "item": "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md"
-   },
-   {
-    "kind": "listen",
-    "lead": "In a 15 minute video, Joe Atkinson asks an AI agent for events where his recruiters could meet candidates.",
-    "text": "It finds the events and drafts a Slack message to each recruiter, but won't send any until he says so.",
-    "item": "PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md"
-   },
-   {
-    "kind": "read",
-    "lead": "If you've been asked for next year's headcount plan, here's a company that gave them up.",
-    "text": "Ro, a telehealth company, now decides on each hire when it's needed. Its CFO says people complain less about being understaffed, even with a smaller team.",
-    "item": "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md"
-   }
-  ],
-  "ai_point": {
-   "text": "And in the world of AI, Anthropic has two new Claude models. Claire Vo of How I AI tried both and calls them upgrades, but says you still have to show them what good looks like.",
-   "item": "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md"
-  }
- },
+ "opening": null,
  "jamie_says": null,
  "picks": [],
  "sections": [

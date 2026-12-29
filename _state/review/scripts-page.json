@@ -82,23 +82,13 @@
    "problem": "could not verify this link (HTTP 403, likely a bot check or a login wall)",
    "evidence": "",
    "fix": "not counted as dead; open it by hand if the entry leans on it"
-  },
-  {
-   "id": "P109",
-   "where": "_state/public.html",
-   "line": "https://www.gem.com",
-   "code": "M3",
-   "severity": "should",
-   "problem": "could not verify this link (HTTP 503, likely the server's own error)",
-   "evidence": "",
-   "fix": "not counted as dead; open it by hand if the entry leans on it"
   }
  ],
- "checked_at": "2026-12-27T10:53:40",
+ "checked_at": "2026-12-29T09:37:43",
  "edition": {
   "version": 15,
   "run_date": "2026-12-27",
-  "sha256": "e6f6cfac2603b644f9eb237dbb8f39778e1df9bbf693e9f919e1b602c57cab3e"
+  "sha256": "6412dc1f0d790630400f58e76ebf800c9f44536323f4c1b8668939e4b5a16f20"
  },
  "notes": [
   "banned list: 29 entries from docs/STYLE.md, the BANNED-LIST block",
