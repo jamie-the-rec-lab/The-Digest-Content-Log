@@ -407,6 +407,11 @@ def iter_texts(edition):
                 yield f"{where}.bullets[{bi}]", b, item.get("id"), "bullet"
 
 
+# Jamie ended the opening section on 29 December 2026: from this version on,
+# an edition has none. Older editions keep theirs.
+NO_OPENING_FROM = 15
+
+
 def count_points(points):
     """Opening points as a count: {"count": n, "kinds": {"news": 3, "listen":
     1}}. "kinds" holds only the kinds some point carries, in the order of

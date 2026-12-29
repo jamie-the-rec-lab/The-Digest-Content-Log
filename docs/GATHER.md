@@ -157,20 +157,13 @@ Vendor quirks:
 
 ## 5. The AI news scan (`digest-news`)
 
-One or two searches for each of two things:
+One or two searches for the week's one AI development that matters to someone
+who hires, such as a rule on AI in hiring. Not general tech news, and not
+something a launch or report already covers. Confirm it on two independent
+sources and name its market. If nothing clears the bar, save nothing.
 
-1. **The recruiter item:** the week's one AI development that matters to
-   someone who hires, such as a rule on AI in hiring. Not general tech news, and
-   not something a launch or report already covers. Confirm it on two
-   independent sources and name its market. If nothing clears the bar, save
-   nothing.
-2. **The general AI story:** the week's biggest AI story with no recruiting
-   angle, for the opening's AI point, from the maker's own announcement where
-   there is one. Its first caution reads "General AI story, no recruiting
-   angle".
-
-Save each to `library/news/transcripts/<Publisher>/` with the header, the full
+Save it to `library/news/transcripts/<Publisher>/` with the header, the full
 text and its source links, then write its TSV line and handover (`kind` is
 `news`).
 
-Log `"AI news" "ran: <recruiter item or none>; general story: <title or none>"`.
+Log `"AI news" "ran: <recruiter item or none>"`.

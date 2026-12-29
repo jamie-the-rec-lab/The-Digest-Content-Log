@@ -355,11 +355,11 @@ def build(root, today, check_git=True, save_failed=None):
             L.append("**Picks:** " + " · ".join(f"{a}: {clip(b, 70)}" for a, b in picks))
         else:
             # A page with no picks leads with its points. Say how many, and of which kinds.
-            top = (dl.count_points((edition.get("opening") or {}).get("points") if isinstance(edition.get("opening"), dict) else None)
+            lead_points = (dl.count_points((edition.get("opening") or {}).get("points") if isinstance(edition.get("opening"), dict) else None)
                    if edition_today else pub.get("points"))
-            if isinstance(top, dict) and top.get("count"):
-                kinds = top.get("kinds") if isinstance(top.get("kinds"), dict) else {}
-                L.append(f"**At the top:** {plural(top['count'], 'point')}"
+            if isinstance(lead_points, dict) and lead_points.get("count"):
+                kinds = lead_points.get("kinds") if isinstance(lead_points.get("kinds"), dict) else {}
+                L.append(f"**At the top:** {plural(lead_points['count'], 'point')}"
                          + (" (" + ", ".join(f"{n} {k}" for k, n in kinds.items()) + ")" if kinds else "") + ".")
         dropped = edition.get("dropped") if edition_today else None
         if dropped:

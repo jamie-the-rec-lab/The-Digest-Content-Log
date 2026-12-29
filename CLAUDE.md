@@ -104,9 +104,9 @@ other documents go through a pull request.
 
 - **Dates.** The run is on Sunday. The edition is dated the Monday after (a
   run on a Monday keeps that Monday). The 8 week window ends on the run date.
-- **Page shape.** One list of up to five linked points at the top (a try
-  since the Version 14 rewrite, until Jamie says it is standing), then
-  plain-bullet entries with no labels: `docs/STYLE.md`, `docs/SELECT.md`.
+- **Page shape.** No opening section: the page goes straight to its sections
+  (29 December 2026, "going forweard and everyweek"). Plain-bullet entries
+  with no labels: `docs/STYLE.md`, `docs/SELECT.md`.
 - **How it is written.** The lines Jamie compared, with his words, are
   `docs/calls.json`. They are the standard, and the test of any change to the
   writing rules or the reviewers (`docs/REVIEW.md`, "Jamie's calls").

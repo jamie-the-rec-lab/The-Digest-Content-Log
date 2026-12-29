@@ -932,6 +932,13 @@ for name, change in (("opening: null", lambda e: e.__setitem__("opening", None))
     built = script("build_page.py", "_state/tmp/shape.json", "--out-dir", os.path.join(WORK, "shape-out"))[0] == 0
     blocked = has(new(change), "M2", "must")
     check(built != blocked, f"{name}: build_page.py {'builds' if built else 'refuses'} it and page_check.py {'blocks' if blocked else 'passes'} it")
+# --- no opening section from Version 15 on (Jamie, 29 December 2026)
+def v15(change):
+    def f(e):
+        e["version"] = 15; change(e)
+    return [x for x in new(f) if x["where"] == "opening" and x["severity"] == "must"]
+check(len(v15(lambda e: None)) == 1, "Version 15 with an opening is refused")
+check(not v15(lambda e: e.__setitem__("opening", None)), "Version 15 with opening null passes")
 shutil.rmtree(os.path.join(SB, "_state/tmp"))
 # --- M-a: wrong types are M2 findings in the findings file, never a crash
 for name, change in (("id is a list", lambda e: it(e, 0, 0).__setitem__("id", ["a"])),
@@ -1480,6 +1487,9 @@ out = report(kinds)
 check("**At the top:** 3 points (2 news, 1 read)." in out and "**Picks:**" not in out, out)
 out = report(lambda e: (e.__setitem__("picks", []), e["opening"].__setitem__("points", e["opening"]["points"][:1])))
 check("**At the top:** 1 point." in out, out)
+# 27 December 2026: the count of points overwrote the save problems, so a saved run read NOT SAVED
+out = script("health_report.py", "--no-git", "--save-failed", "the push was refused")[1]
+check("NOT SAVED: the push was refused" in out and "**kinds**" not in out, "a page with points still leads with a failed save\n" + out)
 out = report(lambda e: (e.__setitem__("picks", []), e["opening"].__setitem__("points", [])))
 check("**At the top:**" not in out and "**Picks:**" not in out and "none this week" not in out and "**In the edition:**" in out, "no picks and no points: neither line\n" + out)
 # when the edition file is not today's, the recorded copy speaks
