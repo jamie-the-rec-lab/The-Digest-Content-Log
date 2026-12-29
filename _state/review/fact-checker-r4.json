@@ -1,0 +1,28 @@
+{
+ "reviewer": "fact-checker",
+ "round": 4,
+ "pass": false,
+ "withdrawn": [],
+ "findings": [
+  {
+   "id": "FC301",
+   "where": "opening.points[0].text",
+   "line": "Two shows give one a real job and talk about when it should stop and ask.",
+   "code": "A12",
+   "severity": "must",
+   "problem": "\"A real job\" holds for How I AI and not for PromptMates. Claire Vo gives the model work on her own products and ships it. Joe Atkinson's task is a staged example: he pretends to be head of talent at a company he does not work for, shows results from a run made before the session, and sends nothing. The page's own PromptMates entry opens \"Playing a head of talent\", so the top line and the entry do not fit together either (A11). The rest of the line is supported in both pieces: both give an agent a job and both talk about making it check in first.",
+   "evidence": "PromptMates [9:35] \"Let's say I've promoted myself to head of talent at Metaview for a moment.\" [11:16] \"So, what I did is I ran this on a separate agent already just for the sake of this demo.\" [13:30] \"But for the sake of this demo, let's just say these are good to send.\" [0:40] \"then also test some recruiting examples\". [6:28] \"unless I say otherwise don't take actions. So check with me first.\" How I AI [25:43] \"I had it fix a billing solution. It built three versions. It tested it 65 times. It picks the best one. We shipped it.\" [35:07] \"it will go off and build something without checking in with you. So make sure that it's forced to check in with you.\"",
+   "fix": "Two shows give one a job to do and talk about when it should stop and ask."
+  },
+  {
+   "id": "FC302",
+   "where": "opening.points[1].text",
+   "line": "One side is fake applicants, the other is CVs so well matched that recruiters don't trust them.",
+   "code": "A12",
+   "severity": "should",
+   "problem": "Not squarely A12, so a should: in House of Visionaries Matt Doucette says recruiters are declining these CVs because they match too perfectly. He does not say recruiters distrust them. \"Don't trust them\" is a fair reading, but it is the page's inference, and the entry itself says \"turning down\". \"Fake applicants\" is supported by the Full Stack Recruiter issue.",
+   "evidence": "House of Visionaries [12:52] \"AI agents are building CVs against AI written job descriptions and so a recruiter's looking in their database and things are almost so perfect that recruiters are declining because the level of perfection a CV is to a job description. So what are they doing? Everybody's going back to network based hiring again\". Full Stack Recruiter: \"getting a reply, and then proving the person who replied is real\"; \"Gartner expects 1 in 4 candidate profiles worldwide to be fake by 2028\"; \"some form of identity checks move to the front of the funnel in 2027\".",
+   "fix": "One side is fake applicants, the other is CVs so well matched that recruiters turn them down."
+  }
+ ]
+}

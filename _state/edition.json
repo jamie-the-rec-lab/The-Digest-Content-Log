@@ -1,7 +1,36 @@
 {
  "version": 15,
  "run_date": "2026-12-27",
- "opening": null,
+ "opening": {
+  "lead": null,
+  "points": [
+   {
+    "lead": "How much to let AI agents do on their own.",
+    "text": "Two shows give one a job to do and talk about when it should stop and ask.",
+    "items": [
+     "PromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md",
+     "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md"
+    ]
+   },
+   {
+    "lead": "Whether candidates are who they say they are.",
+    "text": "One side is fake applicants, the other is CVs so well matched that recruiters turn them down.",
+    "items": [
+     "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md",
+     "House of Visionaries/2026-11-25-house-of-visionaries-uk-board-of-visionaries-podcast-2030-ta-predictions-ryan-lu.md"
+    ]
+   },
+   {
+    "lead": "How many people you really need.",
+    "text": "One company has stopped planning headcount a year ahead, while a product chief argues AI means more product managers, not fewer.",
+    "items": [
+     "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md",
+     "Lenny's Podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy.md"
+    ]
+   }
+  ],
+  "ai_point": null
+ },
  "jamie_says": null,
  "picks": [],
  "sections": [

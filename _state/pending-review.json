@@ -9,8 +9,8 @@
  "previous_live_version": 14,
  "archive": "digest/published/2026-12-28-v15.html",
  "archive_data": "digest/published/2026-12-28-v15.json",
- "site_commit": "5e0b103cc05b35faaf39b94bee1b7944ea13b53a",
- "edition_sha256": "6412dc1f0d790630400f58e76ebf800c9f44536323f4c1b8668939e4b5a16f20",
+ "site_commit": "3d7886ecacdbdbc83996462c652209659bedada4",
+ "edition_sha256": "8cb346ec6cad296c2ef22468e5cfdc8717aadcc9954b983d0fa2eda3ae2fca8b",
  "featured_rows": [
   "2026-12-27\tPromptMates\tPromptMates/2026-12-21-what-is-grok-bot-how-recruiters-use-it.md\tWhat Is Grok Bot & How Recruiters Use It",
   "2026-12-27\tRecruiting Future\tRecruiting Future/2026-12-22-ep-849-recruiting-through-talent-communities.md\tRecruiting Through Talent Communities",

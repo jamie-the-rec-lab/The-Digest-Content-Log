@@ -1,10 +1,10 @@
 {
  "reviewer": "scripts-page",
- "round": 2,
+ "round": 3,
  "pass": true,
  "findings": [
   {
-   "id": "P101",
+   "id": "P201",
    "where": "sections[2].items[2].bullets[0]",
    "line": "UK employers gave notice of 50,904 possible redundancies in September, the most in any month since October 2020. The number fell to 26,945 in October, then rose to 32,880 in November. Indeed suggests some cuts planned for 2027 may have been brought forward, because new employment laws in the new year will make it easier for workers to challenge a dismissal.",
    "code": "E8",
@@ -14,7 +14,7 @@
    "fix": "check nothing in it could be cut or moved to another bullet"
   },
   {
-   "id": "P102",
+   "id": "P202",
    "where": "sections[0].items[0]",
    "line": "What Is Grok Bot & How Recruiters Use It",
    "code": "E8",
@@ -24,7 +24,7 @@
    "fix": "check for a bullet that could be cut with no loss"
   },
   {
-   "id": "P103",
+   "id": "P203",
    "where": "sections[0].items[1]",
    "line": "Recruiting Through Talent Communities",
    "code": "E8",
@@ -34,7 +34,7 @@
    "fix": "check for a bullet that could be cut with no loss"
   },
   {
-   "id": "P104",
+   "id": "P204",
    "where": "sections[0].items[2]",
    "line": "House of Visionaries UK | Board of Visionaries Podcast | 2030 TA Predictions | Ryan, Lucy & Matt",
    "code": "E8",
@@ -44,7 +44,7 @@
    "fix": "check for a bullet that could be cut with no loss"
   },
   {
-   "id": "P105",
+   "id": "P205",
    "where": "sections[1].items[1]",
    "line": "Recruiting in 2027: Finding Is Easy, Proving Real Is Hard",
    "code": "E8",
@@ -54,7 +54,7 @@
    "fix": "check for a bullet that could be cut with no loss"
   },
   {
-   "id": "P106",
+   "id": "P206",
    "where": "_state/public.html",
    "line": "https://www.linkedin.com/in/jamiejaylyons/",
    "code": "M3",
@@ -64,7 +64,7 @@
    "fix": "not counted as dead; open it by hand if the entry leans on it"
   },
   {
-   "id": "P107",
+   "id": "P207",
    "where": "_state/public.html",
    "line": "https://www.robertwalters.co.uk",
    "code": "M3",
@@ -74,7 +74,7 @@
    "fix": "not counted as dead; open it by hand if the entry leans on it"
   },
   {
-   "id": "P108",
+   "id": "P208",
    "where": "_state/public.html",
    "line": "https://www.reed.co.uk",
    "code": "M3",
@@ -84,11 +84,11 @@
    "fix": "not counted as dead; open it by hand if the entry leans on it"
   }
  ],
- "checked_at": "2026-12-29T09:37:43",
+ "checked_at": "2026-12-29T09:53:13",
  "edition": {
   "version": 15,
   "run_date": "2026-12-27",
-  "sha256": "6412dc1f0d790630400f58e76ebf800c9f44536323f4c1b8668939e4b5a16f20"
+  "sha256": "8cb346ec6cad296c2ef22468e5cfdc8717aadcc9954b983d0fa2eda3ae2fca8b"
  },
  "notes": [
   "banned list: 29 entries from docs/STYLE.md, the BANNED-LIST block",

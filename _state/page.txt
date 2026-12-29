@@ -1,6 +1,12 @@
 TheRecLab Weekly Digest
 Version 15 (28th December 2026)
 
+WHAT'S BEING TALKED ABOUT THIS WEEK
+
+* How much to let AI agents do on their own. Two shows give one a job to do and talk about when it should stop and ask. [PromptMates Live (podcast), How I AI (podcast)]
+* Whether candidates are who they say they are. One side is fake applicants, the other is CVs so well matched that recruiters turn them down. [Full Stack Recruiter (newsletter), House of Visionaries (podcast)]
+* How many people you really need. One company has stopped planning headcount a year ahead, while a product chief argues AI means more product managers, not fewer. [PromptMates Newsletter, Lenny's Podcast]
+
 RECRUITING PODCASTS (3)
 
 PromptMates Live · 21 Dec 2026

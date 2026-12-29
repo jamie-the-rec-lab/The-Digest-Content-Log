@@ -69,3 +69,10 @@
 {"at": "2026-12-29T09:37:43", "kind": "page_check", "items": 12, "must": 0, "should": 8, "public": true, "links": true}
 {"at": "2026-12-29T09:37:43", "kind": "reconcile", "outcome": "open", "version": 15, "pr_url": "https://github.com/jamie-the-rec-lab/thereclab-site/pull/59"}
 {"at": "2026-12-29T09:38:16", "kind": "record", "outcome": "edited", "version": 15, "site_commit": "5e0b103cc05b35faaf39b94bee1b7944ea13b53a", "rows_removed": 0, "rows_added": 0, "removed_rows": [], "edition_sha256": "6412dc1f0d790630400f58e76ebf800c9f44536323f4c1b8668939e4b5a16f20"}
+{"at": "2026-12-29T09:50:28", "kind": "quote_check", "quotes": 6, "figures": 22, "must": 0, "should": 0}
+{"at": "2026-12-29T09:50:28", "kind": "build", "version": 15, "edition_date": "28th December 2026", "items": 12, "picks": 0, "sections": {"Recruiting Podcasts": 3, "Recruiting Newsletters": 2, "Recruiting reports, product updates, and more": 4, "AI & Tech Picks": 3}, "build": "digest/builds/2026-12-28.html", "public": "_state/public.html"}
+{"at": "2026-12-29T09:50:28", "kind": "page_check", "items": 12, "must": 0, "should": 5, "public": true, "links": false}
+{"at": "2026-12-29T09:52:16", "kind": "quote_check", "quotes": 6, "figures": 22, "must": 0, "should": 0}
+{"at": "2026-12-29T09:52:16", "kind": "build", "version": 15, "edition_date": "28th December 2026", "items": 12, "picks": 0, "sections": {"Recruiting Podcasts": 3, "Recruiting Newsletters": 2, "Recruiting reports, product updates, and more": 4, "AI & Tech Picks": 3}, "build": "digest/builds/2026-12-28.html", "public": "_state/public.html"}
+{"at": "2026-12-29T09:53:13", "kind": "page_check", "items": 12, "must": 0, "should": 8, "public": true, "links": true}
+{"at": "2026-12-29T09:53:26", "kind": "record", "outcome": "edited", "version": 15, "site_commit": "3d7886ecacdbdbc83996462c652209659bedada4", "rows_removed": 0, "rows_added": 0, "removed_rows": [], "edition_sha256": "8cb346ec6cad296c2ef22468e5cfdc8717aadcc9954b983d0fa2eda3ae2fca8b"}

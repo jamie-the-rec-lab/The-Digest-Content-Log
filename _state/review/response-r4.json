@@ -1,0 +1,17 @@
+{
+ "round": 4,
+ "responses": [
+  {
+   "id": "FC301",
+   "action": "fixed",
+   "new": "Two shows give one a job to do and talk about when it should stop and ask.",
+   "why": "The PromptMates task is a staged demo."
+  },
+  {
+   "id": "FC302",
+   "action": "fixed",
+   "new": "One side is fake applicants, the other is CVs so well matched that recruiters turn them down.",
+   "why": "The source's own verb."
+  }
+ ]
+}

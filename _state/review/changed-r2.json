@@ -2,22 +2,36 @@
  {
   "where": "opening.points[0]",
   "old": "Most UK employees have thought about leaving a job and stayed because moving felt too risky. That's from a YouGov survey for the payroll platform Employment Hero. Only 26% said loyalty is what keeps them where they are.",
-  "new": "Most UK employees don't fully trust job boards to show real vacancies. In a YouGov survey for the payroll platform Employment Hero, only 38% said they completely or mostly do. If your job is live and you're hiring now, say so in the ad.",
+  "new": "How much to let AI agents do on their own. Two shows give one a real job and talk about when it should stop and ask.",
   "role": "point",
-  "item": "Employment Hero/2026-11-23-annual-jobs-report-2026.md"
+  "item": null
  },
  {
   "where": "opening.points[1]",
   "old": "Be careful with the free Claude skills people send you for commenting on their LinkedIn post. A skill you install into an AI agent gets that agent's full permissions by default, Jan Tegze writes, so a bad one can get at anything the agent can. He expects at least one recruiting team to leak candidate data that way in 2027.",
-  "new": null,
+  "new": "Whether candidates are who they say they are. One side is fake applicants, the other is CVs so well matched that recruiters don't trust them.",
   "role": "point",
-  "item": "Full Stack Recruiter/2026-12-21-recruiting-in-2027-finding-is-easy-proving-real-is-hard.md"
+  "item": null
  },
  {
-  "where": "sections[2].items[0].bullets[1]",
-  "old": "Only 38% of UK employees completely or mostly trust job boards to show real, live vacancies. Of those who started a new job in the past year, 64% suspect they came across a ghost job, which is an ad for a role that doesn't exist or isn't being filled.",
-  "new": "35% of UK employees suspect they've come across a ghost job in the past two years, which is an ad for a role that doesn't exist or isn't being filled. Among those who started a new job in the past year, it's 64%.",
-  "role": "bullet",
-  "item": "Employment Hero/2026-11-23-annual-jobs-report-2026.md"
+  "where": "opening.points[2]",
+  "old": "In a 15 minute video, Joe Atkinson asks an AI agent for events where his recruiters could meet candidates. It finds the events and drafts a Slack message to each recruiter, but won't send any until he says so.",
+  "new": "How many people you really need. One company has stopped planning headcount a year ahead, while a product chief argues AI means more product managers, not fewer.",
+  "role": "point",
+  "item": null
+ },
+ {
+  "where": "opening.points[3]",
+  "old": "If you've been asked for next year's headcount plan, here's a company that gave them up. Ro, a telehealth company, now decides on each hire when it's needed. Its CFO says people complain less about being understaffed, even with a smaller team.",
+  "new": null,
+  "role": "point",
+  "item": "PromptMates Newsletter/2026-12-21-no-annual-hiring-plan-no-local-pay.md"
+ },
+ {
+  "where": "opening.ai_point.text",
+  "old": "And in the world of AI, Anthropic has two new Claude models. Claire Vo of How I AI tried both and calls them upgrades, but says you still have to show them what good looks like.",
+  "new": null,
+  "role": "ai_point",
+  "item": "How I AI/2026-12-21-opus-56-one-shot-a-devin-clone.md"
  }
 ]

@@ -1,20 +1,20 @@
 {
  "reviewer": "scripts-quotes",
- "round": 2,
+ "round": 3,
  "pass": true,
  "findings": [],
- "checked_at": "2026-12-29T09:35:32",
+ "checked_at": "2026-12-29T09:52:16",
  "edition": {
   "version": 15,
   "run_date": "2026-12-27",
-  "sha256": "6412dc1f0d790630400f58e76ebf800c9f44536323f4c1b8668939e4b5a16f20"
+  "sha256": "8cb346ec6cad296c2ef22468e5cfdc8717aadcc9954b983d0fa2eda3ae2fca8b"
  },
  "stats": {
   "quotes": 6,
   "figures": 22,
   "exact": 6,
   "by_words": 0,
-  "lines": 40,
+  "lines": 43,
   "items": 12
  }
 }
