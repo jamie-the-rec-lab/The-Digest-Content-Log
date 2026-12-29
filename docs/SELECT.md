@@ -15,7 +15,7 @@ An item is never older than the newest item already featured from the same sourc
 Passing the gates is the floor. An item earns its place with this reader (`docs/READER.md`) or it is dropped, however new.
 
 - **One item a source, the best eligible one**, not always the newest. A second only when it would beat anything else on the page.
-- **Free to read.** Never feature a report the reader would have to pay for. A free email sign-up is fine for an entry whose meta line says so, never for a "worth your time" point at the top. When the summary is free and the full data is paid, link the summary and use only its figures.
+- **Free to read.** Never feature a report the reader would have to pay for. A free email sign-up is fine for an entry whose meta line says so. When the summary is free and the full data is paid, link the summary and use only its figures.
 - **A vendor or sponsor is no reason to drop an item.** Having nothing left once the vendor's own unsourced figures are set aside is.
 
 ## 4. What fills each section
@@ -26,8 +26,6 @@ Passing the gates is the floor. An item earns its place with this reader (`docs/
 
 **The subject gate for tech episodes.** An episode qualifies only if it is about hiring, talent, teams or people, or about AI in a way a recruiter could act on or would raise at work. Finish the sentence "after this, a recruiter would". If you cannot, or it is borderline, drop it.
 
-**The general AI story** the news helper saves gets a one-bullet entry in "AI & Tech Picks" only when the opening's AI point uses it. Reader fit does not apply to it.
-
 An empty section is left out.
 
 ## 5. Order
@@ -36,7 +34,7 @@ Best first inside each section: what this reader would most want to open. Date o
 
 ## 6. How many, and what size
 
-There is no quota. Keep the top of the page and the entries together under about 1,900 words. Over that, drop the weakest item. Never trim everything evenly.
+There is no quota. Keep the entries together under about 1,900 words. Over that, drop the weakest item. Never trim everything evenly.
 
 **Too thin to send.** With fewer than four eligible items across all sections, write no edition and say so in your reply. `docs/RUN.md` says what the run does then.
 
@@ -55,16 +53,6 @@ Record every in-window item you left out in `dropped`, with one sentence of why:
 - **Two vendors a week at most**, one or none in a strong reports week.
 - **Tier A first** (`config/sources.yaml`). Tier B only when its launch clearly outweighs anything tier A shipped.
 
-## 9. The points at the top
+## 9. No opening section
 
-`docs/STYLE.md`, section 3, says how they are written. Up to five, each an item already on the page, and no item has two.
-
-**News: up to three.** What one recruiter would bring up with another this week: a rule with a date, a finding that changes what they would do, a move in the market. Not a regular figure that has not turned.
-
-**Worth your time: up to three**, at most one of each:
-
-- **To listen to:** the recruiting episode you would send a colleague, a practitioner with a method and enough detail to copy. A tech episode only when it is clearly the week's best listen. Never Brainfood.
-- **To read:** the newsletter, report or essay that most changes what the reader would say or do. Its link must open the piece itself, free: `link_opens` is "article" or "PDF".
-- **To try:** the most usable thing on the page, from any item, that a recruiter can do this week whatever tools they have. A launch only when most readers could use it.
-
-Weigh, in order: would they do something differently, would they retell it, has the speaker done the job. Leave a slot empty when there is no honest candidate: three good points beat five.
+The page has no points at the top: `docs/STYLE.md`, section 3. The first entry of each section does that job, so put the best one there.

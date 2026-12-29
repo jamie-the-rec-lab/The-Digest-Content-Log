@@ -243,6 +243,11 @@ class Checker:
         points = op.get("points")
         if points is None:
             points = []
+        if (isinstance(ed.get("version"), int) and ed["version"] >= dl.NO_OPENING_FROM
+                and (op.get("lead") or points or op.get("ai_point"))):
+            add("M2", "must", "opening", "",
+                f"the page has no opening section from Version {dl.NO_OPENING_FROM} on (docs/STYLE.md, section 3)",
+                fix="set opening to null")
         if not isinstance(points, list):
             add("M2", "must", "opening.points", str(points)[:80], "points must be a list (it may be empty)")
             points = []

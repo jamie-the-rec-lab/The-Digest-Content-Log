@@ -89,7 +89,7 @@ Write each line the way you would tell a colleague across the desk. `docs/calls.
 > GOOD (call C02): "Recruiters use AI on tasks it's bad at as readily as tasks it's good at. Veris Insights, a consulting firm, asked recruiters about 396 tasks: do you use AI for this, and how well does AI suit it? It found "no relationship" between the two answers."
 > BAD (call C02): "Where recruiters use AI has nothing to do with where it's any good. That's from recruiters' own answers on 396 tasks, says consultancy Veris Insights."
 
-**A second subject gets its own line.** A point at the top links to one item, so a second item never rides on it. Jamie on call C03: "the way it pivots fairly abruptly to Colorado is not ideal".
+**A second subject gets its own line.** Jamie on call C03: "the way it pivots fairly abruptly to Colorado is not ideal".
 
 **Every line says who or what it is about.** Cover everything but this one line. Can a recruiter tell who or what it is about?
 
@@ -113,7 +113,7 @@ How to pass that test without sounding like a wire report:
 
 `docs/SELECT.md` says how many bullets an item gets. A bullet is one or two sentences, up to about 55 words. An entry runs up to about 140 words. Nothing is padded: a bullet the reader would not miss is cut. What else is in an issue goes in a clause, never a bullet of its own, and only when it is a reason to open.
 
-**Over a limit, drop a bullet or a point. Never squeeze a line to fit.** Call C02's bad line was made by shortening a clear one to stay inside a word limit.
+**Over a limit, drop a bullet. Never squeeze a line to fit.** Call C02's bad line was made by shortening a clear one to stay inside a word limit.
 
 ### Bullet 1 by kind
 
@@ -137,28 +137,9 @@ Both stay short (call C10).
 
 ## 3. The top of the page
 
-"This week in the world of recruiting" is all some readers read. It is one list: an optional lead sentence, up to five linked points (usually three or four), then an optional AI point. Write it last, in up to 220 words. Each point also carries an unprinted `kind`: news, listen, read or try. One list in place of an opening and separate picks is a try from the Version 14 rewrite, until Jamie says it is standing (`docs/PREFERENCES.md`).
+There is no opening section. Jamie ended "This week in the world of recruiting" on 29 December 2026, for every edition (`docs/PREFERENCES.md`). In `_state/edition.json`, `opening` is null and `picks` is an empty list: no points, no lead sentence, no "And in the world of AI" line. The page goes straight to its sections, so nothing on it is told twice. `page_check.py` refuses an opening from Version 15 on.
 
-- **Lead sentence**, optional: the week's thread, as a question or claim a recruiter would repeat, with no figures, and only when three or more items honestly share it.
-- **Points.** Each links to its item, opens on a bold sentence that makes sense alone, and runs two or three sentences. A point is one of two kinds, and `docs/SELECT.md` chooses them:
-  - **News a recruiter should know even if they open nothing.** The bold sentence is a plain claim. Then what happened and why it matters, with its owner ("Bloomberg Law reports").
-  - **A piece worth their time**: at most one to listen to, one to read and one to try. The bold sentence is a plain statement that says who it is for by naming their problem. Then why this one in a sentence or two, and for something to listen to, how long it is. Never a label or an order ("Listen:", "Try this"). Jamie on call C04 liked "how snappy it is while still covering the same value", and that the other version said who it was for.
-
-    > GOOD (call C04): "If you can't find good recruiters, grow your own. Eitan Sheer trained five graduates as recruiters, expecting one to stick, and all five are still doing it. The episode's 36 minutes long."
-- **AI point**, optional and last, opening "And in the world of AI,". The test: would this still be a story if no recruiter ever used it? A story about a recruiting team is a point above.
-
-Then:
-
-- **News first**, and a date to act on first of all, only if it falls after the Thursday that follows the page's date. The email goes out after Jamie's review.
-- **Choose** what one recruiter would bring up with another this week. A regular market figure only when it has turned, and never a figure the last three editions led on.
-- **Nothing is told three times.** A point says in its own words what its entry then gives in detail. It never repeats the entry's example or figure word for word, and a figure appears in its entry and at most once more on the page.
-- **Over 220 words: drop the weakest point.** Never squeeze a line to fit.
-
-> GOOD (call C02): "Recruiters use AI on tasks it's bad at as readily as tasks it's good at."
-
-## 4. The picks
-
-There is no separate "Standout content" list in a new edition: what was the Listen, Read and Try picks are now points in the top of the page (section 3), and `picks` is written as an empty list. The page builder still prints picks for an old edition that has them.
+The page builder still prints the opening and the picks of an older edition that has them.
 
 ## 5. Numbers
 

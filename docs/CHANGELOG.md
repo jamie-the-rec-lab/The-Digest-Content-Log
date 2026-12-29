@@ -9,6 +9,11 @@ Format: date, what changed, why.
 
 ---
 
+## 2026-12-29
+
+- the top of the page: "This week in the world of recruiting" is gone from every edition, from Version 15. `docs/STYLE.md` section 3, `docs/SELECT.md` section 9 and the editor's brief say so, and `scripts/page_check.py` refuses an opening. The template is unchanged: its slot prints nothing. The news scan no longer looks for a general AI story, which only that section used. The email's preview text is now the title of the first entry. Why: Jamie, "yes remove it going forweard and everyweek".
+- `scripts/health_report.py`: on a page with no picks it said NOT SAVED when the run was saved, because one variable held both the save problems and the count of points. Why: it happened on 27 December, and would have every week.
+
 ## 2026-12-23
 
 The writing rules and the review checks were rebuilt from Jamie's own line-by-line calls. Why: a rehearsal of the rewrite produced an accurate page he liked less than the one he had picked, and a line he called gibberish had passed three review rounds.

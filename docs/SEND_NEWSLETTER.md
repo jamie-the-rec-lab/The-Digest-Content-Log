@@ -58,8 +58,7 @@ The build writes four files into `_state/tmp/`, which is never committed:
 - the test copies, `email-v<N>-test.html` and `-test.txt`, where that token is
   a plain link, because a single send does not fill it in
 
-Check what it prints against the page: the same sections with the same counts,
-the opening and the picks. Do not send if it warns that the sender's name or
+Check what it prints against the page: the same sections with the same counts. Do not send if it warns that the sender's name or
 address is missing, or that the build carries anything that tracks. If it says
 the email carries the one-off note, ask Jamie whether this send should.
 
@@ -117,7 +116,7 @@ Then tell Jamie the test is in both inboxes, and wait.
      subscriber list: a broadcast reaches everyone in it)
    - `from` and `replyTo`: as for the test
    - `subject`: `TheRecLab Weekly Digest, Version <N>`
-   - `previewText`: the first sentence of the opening
+   - `previewText`: the title of the page's first entry
    - `html` and `text`: the broadcast copies, with the unsubscribe token intact
 3. **Read it back** with `get-broadcast` before scheduling. Compare its `html`
    with `_state/tmp/email-v<N>.html` as in section 2. Check the reply-to still
